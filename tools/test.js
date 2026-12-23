@@ -66,4 +66,12 @@ ok(K("elemental-iron", { w: 10, n: 10, mg: 300, s: "0.2" }).headline[1], "60 mg/
 assert(/10 units\/h = \*\*1 mL\/h\*\*.*5 g\/h = \*\*25 mL\/h/.test(txt(K("high-dose-insulin", { w: 10, r: 1, c: 10, x: 20 })))); ok(K("high-dose-insulin", { w: 10, r: 12, c: 10, x: 20 }).headline[0], "Check");
 ok([D.limit(L.lipid, 90, 16).hits.map(h => h.text)[0], D.limit(L.nac2, 130, 16).hits.map(h => h.text), D.limit(L.octS, 60, 14).hits.map(h => h.text)], ["100 mL", ["22,000 mg"], ["50 mcg"]]);
 ok(D.scan("dantrolene 2.5 mg/kg IV repeated (total max 10 mg/kg)", 20)[0].text, "50 mg"); // a per-kg total is not a fixed cap
+// blood pressure: table shape, known cells from AAP Tables 4 and 5, stages, and ages with no table
+const B = o.BP, bp = (sex, age, ht, s, d, ga) => B.read({ sex, age, ht, ga }, s, d);
+// boys of 13 really read 61, 60, 61 in the printed table, so a 1 mmHg dip is allowed
+for (const x of ["m", "f"]) { assert.strictEqual(B.T[x].length, 17); B.T[x].forEach((r, i) => { assert(r[0].length === 7 && r.slice(1).every(v => v.length === 14), x + i); for (const v of [r[0], ...r.slice(1).flatMap(v => [v.slice(0, 7), v.slice(7)])]) v.forEach((c, k) => k && assert(c >= v[k - 1] - 1, x + (i + 1) + " order")); for (let k = 0; k < 14; k++) assert(r[1][k] < r[2][k] && r[2][k] < r[3][k], x + (i + 1) + " centiles"); }); }
+ok(bp("m", 6.9, 115).ref.rows, [["50th", 94, 55], ["90th", 106, 67], ["95th", 110, 70], ["95th + 12", 122, 82]]); ok(bp("f", 12, 154.8).ref.s, [105, 118, 122, 134]); ok(bp("f", 17, 200).ref.rows[2], ["95th", 128, 82]);
+ok([[105, 60], [106, 60], [110, 60], [122, 60], [105, 83], [141, 60], [80, 40]].map(v => bp("m", 6, 115, ...v).name), ["Usual range", "Elevated", "Stage 1 range", "Stage 2 range", "Stage 2 range", "Severe range", "Low"]);
+ok([[119, 79], [120, 79], [118, 80], [140, 70], [181, 90], [180, 120]].map(v => bp(null, 15, null, ...v).name), ["Usual range", "Elevated", "Stage 1 range", "Stage 2 range", "Severe range", "Stage 2 range"]);
+ok([bp(null, 4, 100).ref.kind, bp("m", 0.5, 60).ref.kind, bp(null, 0.06, null, 90, 50, 31).name, bp(null, 0.01, null, 90, 60, 34).level || null], ["none", "none", "99th or above", null]); assert(bp("m", 6, 115, 60, 70).bad); assert(bp("m", 6, 170).ref.odd);
 console.log("total:", n, "assertions");
