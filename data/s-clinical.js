@@ -3,7 +3,21 @@ Object.assign(SCORE_DEFS, {
 
   "pews": {
     formula: `Brighton PEWS = Behavior (0–3) + Cardiovascular (0–3) + Respiratory (0–3) + 2 if nebulized bronchodilator used + 2 if persistent vomiting post-operatively. Total 0–13.`,
-    note: `Score against age-appropriate ranges. Heart rate at rest (approx.): <1 yr 110–150, 1–2 yr 100–150, 2–6 yr 95–140, 6–12 yr 80–120, >12 yr 70–110 /min. Respiratory rate (approx.): <1 yr 30–40, 1–2 yr 25–35, 2–6 yr 25–30, 6–12 yr 20–25, >12 yr 15–20 /min. Cardiovascular: score 3 = tachycardia ≥20 above upper limit, bradycardia, or capillary refill ≥5 s / mottled-grey core. Respiratory: score 3 = rate ≥20 above upper limit, marked recession/grunting, or FiO2 ≥0.6 / ≥8 L/min oxygen to keep saturations ≥92%. Add 2 for continuous or frequent nebulized bronchodilator, and 2 for persistent post-operative vomiting. Escalate per local PEWS policy; this is the original Brighton score: Monaghan A, Paediatr Nurs 2005;17(1):32-35 (doi:10.7748/paed2005.02.17.1.32.c964; PMID 15751446).`,
+    note: `Score against age-appropriate ranges at rest (approx.):
+>> Age | Heart rate | Breaths
+> [0-1] <1 yr | 110–150 | 30–40
+> [1-2] 1–2 yr | 100–150 | 25–35
+> [2-6] 2–6 yr | 95–140 | 25–30
+> [6-12] 6–12 yr | 80–120 | 20–25
+> [12-] >12 yr | 70–110 | 15–20
+---
+What scores 3:
+>> Part | Any of
+> Cardiovascular | Rate ≥20 above upper limit ;; Bradycardia ;; Capillary refill ≥5 s, or mottled-gray core
+> Respiratory | Rate ≥20 above upper limit ;; Marked recession or grunting ;; FiO2 ≥0.6 or ≥8 L/min to keep saturations ≥92%
+---
+Add 2 for continuous or frequent nebulized bronchodilator, and 2 for persistent post-operative vomiting.
+Escalate per local PEWS policy; this is the original Brighton score.`,
     max: 13,
     resultLabel: "PEWS total",
     items: [
@@ -28,7 +42,7 @@ Object.assign(SCORE_DEFS, {
 
   "westley": {
     formula: `Westley croup score = stridor + retractions + air entry + cyanosis + level of consciousness. Total 0–17.`,
-    note: `Westley et al., Am J Dis Child 1978;132(5):484-487 (doi:10.1001/archpedi.1978.02120300044008; PMID 347921). For viral croup (laryngotracheitis). Score the child undisturbed where possible — agitation worsens stridor, retractions and cyanosis scores. A score ≥6 needs senior review and continuous monitoring; do not delay nebulized epinephrine or dexamethasone while scoring.`,
+    note: `For viral croup (laryngotracheitis). Score the child undisturbed where possible — agitation worsens stridor, retractions and cyanosis scores. A score ≥6 needs senior review and continuous monitoring; do not delay nebulized epinephrine or dexamethasone while scoring.`,
     max: 17,
     resultLabel: "Westley score",
     items: [
@@ -53,7 +67,7 @@ Object.assign(SCORE_DEFS, {
 
   "pram": {
     formula: `PRAM (Pediatric Respiratory Assessment Measure) = suprasternal retractions + scalene contraction + air entry + wheezing + oxygen saturation. Total 0–12.`,
-    note: `Chalut et al., J Pediatr 2000;137(6):762-768 (doi:10.1067/mpd.2000.110121; PMID 11113831). For acute asthma exacerbation in children (validated mainly 2–17 years). Assess before bronchodilator where possible. Air entry and wheezing are scored on the most severely affected of the anterior and lateral chest zones. Oxygen saturation is on room air.`,
+    note: `For acute asthma exacerbation in children (validated mainly 2–17 years). Assess before bronchodilator where possible. Air entry and wheezing are scored on the most severely affected of the anterior and lateral chest zones. Oxygen saturation is on room air.`,
     max: 12,
     resultLabel: "PRAM score",
     items: [
@@ -77,7 +91,7 @@ Object.assign(SCORE_DEFS, {
 
   "pass": {
     formula: `PASS (Pediatric Asthma Severity Score, Gorelick 2004) = wheezing + work of breathing / accessory muscle use + prolonged expiration, each 0–2. Total 0–6.`,
-    note: `Derived and validated in children 1–18 years presenting with acute asthma (Gorelick et al., Acad Emerg Med 2004;11(1):10-18; doi:10.1197/j.aem.2003.07.015; PMID 14709423). Three clinical components only, each scored 0–2; oxygen saturation is not part of the score. Use alongside saturations and response to treatment, not instead of them.`,
+    note: `Derived and validated in children 1–18 years presenting with acute asthma. Three clinical components only, each scored 0–2; oxygen saturation is not part of the score. Use alongside saturations and response to treatment, not instead of them.`,
     max: 6,
     resultLabel: "PASS total",
     items: [
@@ -98,7 +112,7 @@ Object.assign(SCORE_DEFS, {
 
   "four": {
     formula: `FOUR score (Full Outline of UnResponsiveness) = Eye + Motor + Brainstem reflexes + Respiration, each 0–4. Total 0–16. Lower is worse.`,
-    note: `Wijdicks et al., Ann Neurol 2005;58(4):585-593 (doi:10.1002/ana.20611; PMID 16178024). Unlike the GCS it has no verbal component, so it works in intubated patients, and it tests brainstem reflexes and breathing pattern. A total of 0 means no response in any domain — consider the brain death evaluation pathway in the right clinical context (after excluding confounders: sedation, paralysis, hypothermia, metabolic derangement). Score the best response.`,
+    note: `Unlike the GCS it has no verbal component, so it works in intubated patients, and it tests brainstem reflexes and breathing pattern. A total of 0 means no response in any domain — consider the brain death evaluation pathway in the right clinical context (after excluding confounders: sedation, paralysis, hypothermia, metabolic derangement). Score the best response.`,
     max: 16,
     resultLabel: "FOUR score",
     items: [
@@ -121,7 +135,7 @@ Object.assign(SCORE_DEFS, {
 
   "comfortb": {
     formula: `COMFORT-B = alertness + calmness/agitation + respiratory response (ventilated) or crying (non-ventilated) + physical movement + muscle tone + facial tension, each 1–5. Total 6–30.`,
-    note: `Behavioural scale for sedation / distress in PICU (Ambuel COMFORT, behavioural items per Ista et al., Pediatr Crit Care Med 2005;6(1):58-63; doi:10.1097/01.PCC.0000149318.40279.1A; PMID 15636661). Use the respiratory response item in ventilated children; in non-ventilated children score the same slot by crying: 1 = no crying, 2 = quietly crying / whimpering, 3 = moaning / sobbing, 4 = crying, 5 = screaming. Observe for a full 2 minutes before scoring. COMFORT-B has no pain-specific item — pair with FLACC or NRS for pain.`,
+    note: `Behavioral scale for sedation / distress in PICU. Use the respiratory response item in ventilated children; in non-ventilated children score the same slot by crying: 1 = no crying, 2 = quietly crying / whimpering, 3 = moaning / sobbing, 4 = crying, 5 = screaming. Observe for a full 2 minutes before scoring. COMFORT-B has no pain-specific item — pair with FLACC or NRS for pain.`,
     max: 30,
     resultLabel: "COMFORT-B total",
     items: [
@@ -147,7 +161,7 @@ Object.assign(SCORE_DEFS, {
 
   "flacc": {
     formula: `FLACC = Face + Legs + Activity + Cry + Consolability, each 0–2. Total 0–10.`,
-    note: `Merkel et al., Pediatr Nurs 1997;23(3):293-297 (PMID 9220806), for procedural / post-operative pain in children 2 months–7 years who cannot self-report; a revised version (r-FLACC) individualises descriptors for children with cognitive impairment. Observe for 1–5 minutes. Score what you see, then treat and re-score.`,
+    note: `For procedural / post-operative pain in children 2 months–7 years who cannot self-report; a revised version (r-FLACC) individualizes descriptors for children with cognitive impairment. Observe for 1–5 minutes. Score what you see, then treat and re-score.`,
     max: 10,
     resultLabel: "FLACC total",
     items: [
@@ -172,7 +186,7 @@ Object.assign(SCORE_DEFS, {
 
   "capd": {
     formula: `CAPD (Cornell Assessment of Pediatric Delirium, Traube 2014): 8 items. Items 1–4 are positive behaviors scored Never = 4 → Always = 0. Items 5–8 are negative behaviors, reverse-scored (Never = 0 → Always = 4). Total 0–32; ≥9 = delirium present.`,
-    note: `Traube et al., Crit Care Med 2014;42(3):656-663 (doi:10.1097/CCM.0b013e3182a66b76; PMID 24145848). Score over the whole shift / observation period, with input from the bedside nurse and parents — a single snapshot under-scores. Items 1–4 below show their final points directly. Items 5–8 are entered on the same Never→Always scale and are REVERSED by the calculator (so for items 5–8, Never counts 0 and Always counts 4). Developmental anchor points matter in infants — judge against the child's baseline, and ask the parents. Validated from 0–21 years, including developmentally delayed children.`,
+    note: `Score over the whole shift / observation period, with input from the bedside nurse and parents — a single snapshot under-scores. Items 1–4 below show their final points directly. Items 5–8 are entered on the same Never→Always scale and are REVERSED by the calculator (so for items 5–8, Never counts 0 and Always counts 4). Developmental anchor points matter in infants — judge against the child's baseline, and ask the parents. Validated from 0–21 years, including developmentally delayed children.`,
     resultLabel: "CAPD total",
     items: [
       { id: "eyecontact", label: "Item 1 — Makes eye contact with the caregiver (Never = 4, Always = 0)", type: "select",
@@ -216,7 +230,7 @@ Object.assign(SCORE_DEFS, {
 
   "wat1": {
     formula: `WAT-1 (Withdrawal Assessment Tool-1, Franck 2008): 10 items scored 0/1 from chart review and observation, plus time-to-calm scored 0/1/2. Total 0–12; ≥3 = withdrawal present.`,
-    note: `Franck et al., Pediatr Crit Care Med 2008;9(6):573-580 (doi:10.1097/PCC.0b013e31818c8328; PMID 18838937). For iatrogenic withdrawal (opioids / benzodiazepines) in PICU. Items cover the previous 12 hours: check the chart for loose stools, vomiting and temperature, then do the 2-minute observation with a pre-stimulus SBS (State Behavioral Scale) score, a stimulus (voice, then touch) for startle and tone, and a post-stimulus time-to-calm. Start scoring once weaning begins; score twice daily. WAT-1 ≥3 has ~87% sensitivity / 88% specificity for withdrawal.`,
+    note: `For iatrogenic withdrawal (opioids / benzodiazepines) in PICU. Items cover the previous 12 hours: check the chart for loose stools, vomiting and temperature, then do the 2-minute observation with a pre-stimulus SBS (State Behavioral Scale) score, a stimulus (voice, then touch) for startle and tone, and a post-stimulus time-to-calm. Start scoring once weaning begins; score twice daily. WAT-1 ≥3 has ~87% sensitivity / 88% specificity for withdrawal.`,
     max: 12,
     resultLabel: "WAT-1 total",
     items: [
@@ -241,11 +255,11 @@ Object.assign(SCORE_DEFS, {
 
   "pards-sev": {
     formula: `PALICC-2 (2023) oxygenation indices: OI = mean airway pressure × FiO2 × 100 / PaO2 · OSI = mean airway pressure × FiO2 × 100 / SpO2 · P/F = PaO2 / FiO2 · S/F = SpO2 / FiO2 (FiO2 as a fraction).`,
-    note: `Emeriaud et al. (PALICC-2), Pediatr Crit Care Med 2023;24(2):143-168 (doi:10.1097/PCC.0000000000003147; PMID 36661420). Enter FiO2 as a percentage (21–100). PaO2 is optional — without it, OSI and S/F are used. OSI and S/F are only valid when SpO2 ≤97%; above that the oxyhemoglobin curve is flat and the indices underestimate severity. PARDS oxygenation severity is graded on invasive ventilation with PEEP ≥5 cmH2O. On full-face NIV CPAP/BiPAP ≥5 cmH2O, P/F ≤300 or S/F ≤264 defines possible (at-risk) PARDS. HFNC and other support do not meet PALICC-2 oxygenation criteria — indices are shown for information only. Always interpret with imaging (new infiltrate/s) and the absence of cardiac failure / fluid overload as the full explanation.`,
+    note: `Enter FiO2 as a percentage (21–100). PaO2 is optional — without it, OSI and S/F are used. OSI and S/F are only valid when SpO2 ≤97%; above that the oxyhemoglobin curve is flat and the indices underestimate severity. Severity is graded here on invasive ventilation with PEEP ≥5 cmH2O. On full-face CPAP/BiPAP ≥5 cmH2O, P/F ≤300 or S/F ≤250 meets the PARDS criterion. On nasal CPAP/BiPAP, or HFNC ≥1.5 L/kg/min or ≥30 L/min, the same values mean possible PARDS. Always interpret with imaging (new infiltrate/s) and the absence of cardiac failure / fluid overload as the full explanation.`,
     resultLabel: "Oxygenation indices",
     items: [
       { id: "support", label: "Respiratory support type", type: "select",
-        options: [[0, "Invasive mechanical ventilation (IMV), PEEP ≥5 cmH2O"], [1, "NIV — full-face CPAP / BiPAP ≥5 cmH2O"], [2, "HFNC or other support (not classifiable by PALICC-2 oxygenation criteria)"]] },
+        options: [[0, "Invasive mechanical ventilation (IMV), PEEP ≥5 cmH2O"], [1, "NIV — full-face CPAP / BiPAP ≥5 cmH2O"], [2, "Nasal CPAP / BiPAP, or HFNC ≥1.5 L/kg/min or ≥30 L/min"], [3, "Other oxygen"]] },
       { id: "mapaw", label: "Mean airway pressure (cmH2O)", type: "number", hint: "From the ventilator. Needed for OI / OSI." },
       { id: "fio2", label: "FiO2 (%)", type: "number", hint: "21–100." },
       { id: "pao2", label: "PaO2 (mmHg) — optional", type: "number", hint: "Arterial gas. Leave blank to use OSI / S/F." },
@@ -289,19 +303,19 @@ Object.assign(SCORE_DEFS, {
         } else {
           verdict = "Cannot grade: enter mean airway pressure plus PaO2 (for OI) or SpO2 (for OSI).";
         }
-      } else if (v.support === 1) {
-        var nivMet = (pf !== null && pf <= 300) || (sf !== null && v.spo2 <= 97 && sf <= 264);
+      } else if (v.support === 1 || v.support === 2) {
+        var nivMet = (pf !== null && pf <= 300) || (sf !== null && v.spo2 <= 97 && sf <= 250);
         if (pf === null && sf === null) {
           verdict = "Cannot assess: enter PaO2 (for P/F) or SpO2 (for S/F).";
         } else if (nivMet) {
-          verdict = "Possible / at-risk PARDS on NIV (P/F ≤300 or S/F ≤264) with full-face CPAP / BiPAP ≥5 cmH2O — PALICC-2. Monitor closely; severity grading by OI / OSI applies once invasively ventilated.";
+          verdict = (v.support === 1 ? "PARDS oxygenation criterion met on full-face NIV" : "Possible PARDS on nasal support") + " (P/F ≤300 or S/F ≤250) — PALICC-2. Confirm the clinical / imaging criteria and monitor closely; OI / OSI apply once invasively ventilated.";
         } else if (sf !== null && v.spo2 > 97 && pf === null) {
           verdict = "S/F not valid at SpO2 >97% — obtain a PaO2 and assess by P/F.";
         } else {
-          verdict = "NIV oxygenation criterion not met (P/F >300 and S/F >264).";
+          verdict = "Oxygenation criterion not met (P/F >300 and S/F >250).";
         }
       } else {
-        verdict = "HFNC / other support: PALICC-2 oxygenation criteria for PARDS require IMV, or full-face NIV ≥5 cmH2O for possible PARDS. Indices above are for information and trending only.";
+        verdict = "No PALICC-2 cut-off applies to this support. Use the indices for trending only.";
       }
       return { lines: lines, verdict: verdict };
     }

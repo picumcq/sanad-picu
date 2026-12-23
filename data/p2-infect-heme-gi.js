@@ -19,7 +19,9 @@ Object.assign(PATHWAY_CONTENT, {
 • Serial lactate, perfusion and limb perfusion checks; photograph / chart purpura progression and limb viability.
 • Echo if shock persists — myocardial dysfunction is common in meningococcal septicemia.`,
     treatment: `1. ABCDE, high-flow oxygen, continuous monitoring, large-bore IV / IO access; treat as septic shock from the first minute.
-2. **Ceftriaxone 50 mg/kg IV (max 2 g)** immediately, then every 12 h (100 mg/kg/day, max 4 g/day) while meningitis is possible — in the community or on first suspicion, do not wait for investigations or transfer.
+2. **Ceftriaxone 50 mg/kg IV (max 2 g)** immediately, in the community or on first suspicion.
+- Then every 12 h (100 mg/kg/day, max 4 g/day) while meningitis is possible.
+- Do not wait for investigations or transfer.
 3. Fluids with caution: **balanced crystalloid 10 mL/kg IV** boluses with reassessment after each — myocardial dysfunction is common, so start vasoactive support early rather than giving repeated large boluses.
 4. Adrenal insufficiency / refractory shock: **hydrocortisone 1–2 mg/kg IV q6h (max 50 mg/dose)** as stress cover per sepsis guidance.
 5. Correct hypoglycemia, hypocalcemia, hypokalemia and acidosis driven by poor perfusion; transfuse blood products for DIC with bleeding or before procedures, guided by hematology.
@@ -117,7 +119,8 @@ Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infection
 4. Wound care: thorough debridement and cleaning of the entry wound after immunoglobulin has been given, removing necrotic tissue and foreign material.
 5. Stop further toxin: **metronidazole 7.5 mg/kg IV q6h (max 500 mg/dose)** for 7–10 days.
 - Penicillin is the fallback. Later trials found no difference in deaths.
-6. Control spasms and rigidity: **diazepam 0.1–0.2 mg/kg IV per dose, titrated and repeated / converted to a scheduled regimen per local protocol**, escalating to a midazolam infusion and neuromuscular blockade with full ventilation if spasms threaten ventilation.
+6. Control spasms and rigidity: **diazepam 0.1–0.2 mg/kg IV per dose, titrated and repeated**, or a scheduled regimen per local protocol.
+- If spasms threaten ventilation: midazolam infusion, neuromuscular blockade and full ventilation.
 7. Autonomic storms: first look for a trigger (pain, retention, hypoxia).
 - **Magnesium sulfate infusion**, by level and reflexes, with opioids. It cut spasms, ventilation and stay, but not deaths.
 - Short-acting drugs on senior advice. A long-acting beta-blocker can cause collapse.`,
@@ -158,9 +161,16 @@ Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Preven
 > Piperacillin-tazobactam | **100 mg/kg IV q6h (max 4 g)** of piperacillin ;; 80 mg/kg at 2–9 months
 > Cefepime | **50 mg/kg IV q8h (max 2 g/dose)**
 > Meropenem | **20 mg/kg IV q8h (max 1 g/dose)** ;; For past resistant germs, severe allergy, or local policy
-3. Add **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)** ONLY for: suspected catheter-related infection, skin / soft-tissue infection, hemodynamic instability, known MRSA colonization, or severe mucositis with viridans risk per local policy — not routinely.
+3. Not routine: add **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)** ONLY for:
+- Suspected catheter-related infection
+- Skin / soft-tissue infection
+- Hemodynamic instability
+- Known MRSA colonization
+- Severe mucositis with viridans risk, per local policy
 4. Add an aminoglycoside or escalate the beta-lactam for shock or suspected resistant Gram-negatives, on microbiology advice; review and de-escalate at 24–48 h with culture results.
-5. Persistent or recurrent fever at day 4 or beyond of broad-spectrum antibiotics: reassess for invasive fungal infection (CT chest, biomarkers, cultures) and start empiric antifungal therapy per the invasive fungal pathway with hematology / microbiology.
+5. Persistent or recurrent fever at day 4 or beyond of broad-spectrum antibiotics:
+- Look for invasive fungal infection: CT chest, biomarkers, cultures.
+- Start empiric antifungal therapy per the invasive fungal pathway, with hematology / microbiology.
 6. Typhlitis: bowel rest, NG drainage if obstructed, broad Gram-negative and anaerobic cover, surgical review — operate only for perforation, uncontrolled bleeding or deterioration.
 7. Supportive care: cautious fluids for sepsis physiology, transfusion per thresholds, G-CSF only on oncology direction, strict mouth and line care.`,
     escalation: `• PICU for shock, respiratory compromise, typhlitis with deterioration, or any organ dysfunction.
@@ -187,7 +197,15 @@ Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fe
 • EBV, CMV and other viral infections; visceral leishmaniasis where endemic
 • Primary immunodeficiency and metabolic disease in infants
 • Severe liver failure and multi-organ dysfunction from other causes`,
-    investigations: `• HLH-2004 features (5 of 8): fever, splenomegaly, cytopenias in ≥ 2 lineages, hypertriglyceridemia and/or hypofibrinogenemia, hemophagocytosis on marrow / tissue, low / absent NK activity, ferritin ≥ 500 mcg/L (often far higher), raised soluble IL-2 receptor (sCD25).
+    investigations: `• HLH-2004 features (5 of 8):
+- Fever
+- Splenomegaly
+- Cytopenias in ≥ 2 lineages
+- Hypertriglyceridemia and/or hypofibrinogenemia
+- Hemophagocytosis on marrow / tissue
+- Low / absent NK activity
+- Ferritin ≥ 500 mcg/L, often far higher
+- Raised soluble IL-2 receptor (sCD25)
 • Core labs: CBC, ferritin (serial), fibrinogen, triglycerides, LFTs, LDH, coagulation, U&E, blood gas, lactate; soluble IL-2 receptor and NK function where available.
 • Trigger hunt: EBV and CMV PCR, full infection screen and cultures, malignancy screen; bone marrow aspirate looks for hemophagocytosis AND leukemia — absence of hemophagocytosis does not exclude HLH.
 • CNS assessment: lumbar puncture and MRI brain if CNS features and the child is stable enough.
@@ -246,7 +264,10 @@ Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage 
 > [0-30kg] Under 30 kg | **12 mg/kg (max 800 mg)**
 > [30-kg] 30 kg or more | **8 mg/kg (max 800 mg)**
 - No improvement: repeat per protocol, usually no more than 4 doses in all.
-4. Corticosteroids for ICANS (any grade with CRS treated concurrently, and for isolated ICANS per protocol) and for CRS refractory to tocilizumab: **dexamethasone 0.5 mg/kg IV q6h (max 10 mg/dose)**, escalating to high-dose methylprednisolone per cellular-therapy protocol for severe or worsening ICANS.
+4. Corticosteroids: **dexamethasone 0.5 mg/kg IV q6h (max 10 mg/dose)** for:
+- ICANS of any grade with CRS treated concurrently, and isolated ICANS per protocol
+- CRS refractory to tocilizumab
+- Severe or worsening ICANS: escalate to high-dose methylprednisolone per cellular-therapy protocol.
 5. Seizure prophylaxis in high-risk products / prior ICANS per protocol: **levetiracetam 10 mg/kg IV/PO q12h (max 500 mg/dose)**; treat clinical or electrographic seizures with levetiracetam escalation and benzodiazepines per status epilepticus pathway.
 6. Refractory CRS / IEC-HS: discuss **anakinra per cellular-therapy protocol** and other salvage immunomodulation with the CAR-T center; treat tumor lysis and HLH features on their own pathways.
 7. Avoid G-CSF in the early post-infusion period unless the CAR-T protocol directs it, and avoid additional immunosuppressants outside protocol — document every agent given to the cellular therapy team.`,
@@ -278,11 +299,17 @@ Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children un
 • Tissue diagnosis by the least invasive route possible: peripheral blood / marrow, pleural fluid, peripheral node — under local anesthesia with the child upright where feasible.
 • Cord compression: urgent whole-spine MRI (within hours, immediately if neurology is progressing); plain films do not exclude it.
 • Labs: CBC, U&E, LFTs, LDH, uric acid and tumor lysis profile, group and save; tumor markers per oncology.`,
-    treatment: `1. Mediastinal mass / SVC: sit the child up in their position of comfort, give oxygen, and AVOID sedation, paralysis and general anesthesia unless a senior anesthesiologist with a rescue plan (rigid bronchoscopy, ECMO standby at specialist centers) directs otherwise.
+    treatment: `1. Mediastinal mass / SVC: sit the child up in their position of comfort and give oxygen.
+- AVOID sedation, paralysis and general anesthesia, unless a senior anesthesiologist directs otherwise.
+- That needs a rescue plan: rigid bronchoscopy, ECMO standby at specialist centers.
 2. Secure access in a lower limb if SVC obstruction is severe (upper-limb infusions may not reach the circulation reliably); avoid upper-limb venepuncture congestion where possible.
-3. Start corticosteroids once oncology directs — ideally after the least-invasive diagnostic sample, but do not delay steroids in a life-threatening airway: **dexamethasone per oncology protocol (commonly 0.5–1 mg/kg IV loading, max 10 mg)** followed by protocol maintenance dosing.
+3. Start corticosteroids once oncology directs: **dexamethasone per oncology protocol (commonly 0.5–1 mg/kg IV loading, max 10 mg)**, then protocol maintenance.
+- Ideally after the least-invasive diagnostic sample.
+- Do not delay them in a life-threatening airway.
 4. Urgent oncology-directed therapy: chemotherapy and/or radiotherapy planning starts immediately; diuretics and head-up nursing are adjuncts only.
-5. Cord compression: **dexamethasone 1–2 mg/kg IV once, then 0.25–0.5 mg/kg every 6 h**, with the ceiling agreed with oncology, given as soon as compression is suspected — do not wait for MRI to give the first dose if neurology is present.
+5. Cord compression: **dexamethasone 1–2 mg/kg IV once, then 0.25–0.5 mg/kg every 6 h**.
+- Give as soon as compression is suspected. With neurology present, do not wait for MRI.
+- Agree the ceiling with oncology.
 6. Cord compression: urgent neurosurgical and radiation oncology referral; definitive treatment (surgery, radiotherapy or chemotherapy for chemosensitive tumors) is decided jointly within hours, with strict spinal precautions and bladder care meanwhile.
 7. Monitor for tumor lysis as therapy starts (hydration and rasburicase / allopurinol per oncology and lysis risk), and for reperfusion / airway deterioration in the first 24 h of tumor shrinkage.`,
     escalation: `• PICU / HDU for any mediastinal mass with airway symptoms, SVC syndrome, or new neurology.
@@ -298,7 +325,11 @@ Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children un
 Symptomatic malignant spinal cord compression in children: a single-center experience. Ital J Pediatr. 2019;45:80. DOI: 10.1186/s13052-019-0671-5. PMID: 31300063. (Cord-compression section: presentation, urgent MRI and corticosteroid/neurosurgical practice.)`
   },
   "splenic-sequestration": {
-    presentation: `Acute splenic sequestration in sickle cell disease: sudden splenic enlargement with an acute hemoglobin drop of ≥ 2 g/dL from the child's baseline, reticulocytosis, and thrombocytopenia — blood is pooled in the spleen, not lost or hemolyzed alone.
+    presentation: `Acute splenic sequestration in sickle cell disease:
+- Sudden splenic enlargement
+- Hemoglobin down by ≥ 2 g/dL from the child's baseline
+- Reticulocytosis and thrombocytopenia
+- Blood is pooled in the spleen, not lost or hemolyzed alone.
 • Typically in young children with HbSS whose spleen has not yet autoinfarcted; also occurs in older children with HbSC and sickle-beta thalassemia.
 • Hypovolemia and hypovolemic shock can develop fast; pallor, tachycardia, abdominal pain and a rapidly enlarging spleen are the bedside clues.
 • It recurs in up to half of cases, so every episode changes the long-term plan.
@@ -314,11 +345,16 @@ Symptomatic malignant spinal cord compression in children: a single-center exper
 • Abdominal ultrasound if the diagnosis is uncertain or a surgical cause is possible.
 • Parvovirus B19 testing if the reticulocyte count is low (aplastic crisis instead).`,
     treatment: `1. ABCDE, large-bore access, continuous monitoring; treat hypovolemia first with **balanced crystalloid 10 mL/kg IV** while blood is prepared, reassessing perfusion.
-2. Transfuse cautiously in small aliquots: **packed red cells 3–5 mL/kg IV per aliquot**, reassess hemoglobin, perfusion and spleen size, and repeat only as needed — the sequestered blood re-enters the circulation as the spleen releases, so full correction overshoots.
+2. Transfuse cautiously in small aliquots: **packed red cells 3–5 mL/kg IV per aliquot**.
+- Reassess hemoglobin, perfusion and spleen size. Repeat only as needed.
+- The spleen releases its blood later, so full correction overshoots.
 3. Target a return towards the child's baseline hemoglobin, NOT a normal hemoglobin — over-transfusion risks hyperviscosity and stroke once sequestered cells are released.
 4. Treat triggers and companions: empiric antibiotics if febrile, analgesia for pain, oxygen only if hypoxemic, careful fluids avoiding overload.
 5. Monitor closely for recurrence during the same admission — serial hemoglobin and spleen size at least daily, more often if unstable.
-6. After recovery, hematology plans recurrence prevention: options are a chronic transfusion program or splenectomy (usually deferred until after age 2 years and after recurrent / severe episodes, per hematology), with family education on spleen palpation and early presentation.
+6. After recovery, hematology plans recurrence prevention:
+- Chronic transfusion program, or
+- Splenectomy, usually after age 2 years and after recurrent / severe episodes
+- Teach the family spleen palpation and early presentation.
 7. Ensure post-splenectomy / functional asplenia protection is complete: pneumococcal, meningococcal and Hib vaccination up to date and penicillin prophylaxis per hematology.`,
     escalation: `• PICU / HDU for shock, a falling hemoglobin despite transfusion, or a very young infant.
 • Hematology involvement from diagnosis; urgent transfusion laboratory liaison for matched (extended phenotype) blood.

@@ -139,7 +139,7 @@
     fields: [field("w", "Weight (kg)", { prefill: "weight" }), pick("a", "Age", [["c", "1 year or over"], ["i", "Term baby to under 1 year"], ["n", "38–40 weeks postmenstrual"], ["p", "Under 38 weeks postmenstrual"]])],
     compute: function (v) { if (!(v.w > 0)) return null; var k = { i: 3, n: 1.5, p: 1 }[v.a], d = k ? k * v.w : v.w <= 15 ? 30 : v.w <= 23 ? 45 : v.w <= 40 ? 60 : 75;
       return { headline: ["Dose, twice a day", Dose.num(d) + " mg"], lines: [k ? k + " mg/kg per dose." : "Weight band dose.", "Reduce the frequency in kidney impairment. Longer courses are common in severe or immunocompromised cases."] }; },
-    formula: "Under 1 year: 1, 1.5 or 3 mg/kg by maturity. From 1 year: 30 mg to 15 kg, 45 mg to 23 kg, 60 mg to 40 kg, then 75 mg.", source: "Harriet Lane Handbook, 24th ed., 2026, formulary." });
+    formula: ">> Child | Dose\n> [0-1] Under 1 year | 1, 1.5 or 3 mg/kg by maturity\n> [1- 0-15.01kg] From 1 year, to 15 kg | 30 mg\n> [1- 15.01-23.01kg] To 23 kg | 45 mg\n> [1- 23.01-40.01kg] To 40 kg | 60 mg\n> [1- 40.01-kg] Above 40 kg | 75 mg", source: "Harriet Lane Handbook, 24th ed., 2026, formulary." });
   Object.assign(LIMITS, {
     amik: ["Amikacin, child", "7.5 mg/kg IV every 8 h, then by level", "By level", HL, { minAge: 0.08 }],
     linez: ["Linezolid, under 12 years", "10 mg/kg IV/PO every 8 h", "600 mg", HL, { maxAge: 12 }],

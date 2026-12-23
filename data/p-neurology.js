@@ -21,7 +21,9 @@ Object.assign(PATHWAY_CONTENT, {
     treatment: `1. Neuroprotective RSI and ventilation: avoid hypoxia and hypotension at induction; ventilate to PaCO₂ **35–40 mmHg** — no prophylactic hyperventilation.
 2. Head up 30 degrees, head midline, loose ETT ties, adequate sedation and analgesia; treat pain and agitation.
 3. Maintain SBP above age threshold (avoid any hypotension): roughly **> 70 + (2 × age in years) mmHg** as a minimum guide; use fluids and vasoactives early.
-4. ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolemic.
+4. ICP crisis:
+- **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min, or
+- **mannitol 0.25–1 g/kg IV (max 100 g)** if normotensive and euvolemic
 5. Brief hyperventilation only as a bridge for imminent herniation while definitive treatment is arranged.
 6. Seizure prophylaxis for 7 days (e.g. **levetiracetam** or **phenytoin** per local protocol); treat clinical and electrographic seizures promptly.
 7. Maintain normoglycemia, normothermia, Na 135–145 mmol/L (higher target often used with hypertonic therapy per neurosurgery), platelets and coagulation corrected.
@@ -100,7 +102,9 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 • Consider metabolic work-up: plasma amino acids, urine organic acids, especially in infants or recurrent episodes.`,
     treatment: `1. ABCDE: airway protection / intubation if indicated, oxygen to normal saturations, support circulation; treat hypotension promptly.
 2. Correct hypoglycemia immediately: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, then a glucose infusion to prevent recurrence.
-3. Treat seizures; if opioid toxicity is plausible, give **naloxone 1–5 mcg/kg IV (max 100 mcg)** titrated to breathing (full reversal dose **100 mcg/kg, max 2 mg**) per local protocol.
+3. Treat seizures. If opioid toxicity is plausible, give naloxone per local protocol:
+- Titrate to breathing: **naloxone 1–5 mcg/kg IV (max 100 mcg)**
+- Full reversal: **naloxone 100 mcg/kg IV (max 2 mg)**
 4. If CNS infection is possible, give age-appropriate empiric antibiotics plus **acyclovir** for encephalitis cover without delay.
 5. Raised ICP signs: head up 30 degrees, hyperosmolar therapy with **3% saline 2–5 mL/kg IV (max 250 mL)**, urgent imaging and neurosurgical discussion.
 6. Hyperammonemia: stop protein feeds, give IV glucose to suppress catabolism, seek metabolic advice urgently — ammonia scavengers and dialysis are specialist decisions.
@@ -179,7 +183,10 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • Bloods: FBC, coagulation, U&E, glucose; sickle cell status; consider thrombophilia and inflammatory markers as directed.
 • ECG and echocardiogram for cardioembolic source; carotid / neck vessel imaging for arteriopathy or dissection.
 • EEG if seizures or diagnostic doubt; LP only after imaging and if infection remains a concern.`,
-    treatment: `1. ABCDE; correct hypoglycemia; maintain normoxia, normothermia and normoglycemia; avoid hypotension.
+    treatment: `1. ABCDE:
+- Correct hypoglycemia.
+- Maintain normoxia, normothermia and normoglycemia.
+- Avoid hypotension.
 2. Urgent stroke / neurology and hematology consultation — treatment decisions in pediatric stroke are specialist-led.
 3. Thrombolysis is generally NOT recommended in children outside specialist consultation and protocol settings; do not give adult-protocol alteplase routinely.
 4. Mechanical thrombectomy may be considered in selected children with large-vessel occlusion at an experienced center — early referral is essential.

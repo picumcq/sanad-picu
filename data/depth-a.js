@@ -40,7 +40,11 @@ Rising lactate on high-dose salbutamol is usually drug effect. More salbutamol t
 a: `Step down in reverse order of what was added: stop IV agents first, then space nebulizers from hourly to 2-, 3- and 4-hourly.
 Steroid for 3–5 days in total; no taper is needed for a short course.
 Before home: inhaler technique with spacer, a daily preventer, a written action plan and review within 48 h. Any PICU admission marks a high-risk child.` },
-"pards": { n: `Invasive ventilation, OI: mild 4 to below 16; severe 16 or more. OSI: mild 5 to below 12; severe 12 or more (PALICC-2). NIV: full face mask with CPAP 5 or more and P/F 300 or less or S/F 250 or less.
+"pards": { n: `Severity (PALICC-2):
+>> Invasive | Mild | Severe
+> OI | 4 to below 16 | 16 or more
+> OSI | 5 to below 12 | 12 or more
+- NIV: full face mask with CPAP 5 or more and P/F 300 or less or S/F 250 or less.
 Plateau 28 cmH₂O or less, driving pressure 15 cmH₂O or less.
 Bedside check: tidal volume in mL per kg of predicted, not actual, body weight.`,
 m: `Severity (OI or OSI) at 4 h, then at least daily.
@@ -146,7 +150,12 @@ Bacteria from the mouth matter later, or from the start in children with poor de
 a: `If antibiotics were started and the child is clearly better at 48 h with negative cultures, stop them.
 Recurrent aspiration: swallow assessment, reflux and airway review, feeding plan.
 Never induce vomiting after hydrocarbon ingestion.` },
-"undifferentiated-shock": { n: `Low systolic BP: below 60 (neonate), 70 (infant), 70 + 2 × age (1–10 years), 90 mmHg (over 10).
+"undifferentiated-shock": { n: `Low systolic BP, mmHg:
+>> Age | Below
+> [0-0.0767] Neonate | 60
+> [0.0767-1] Infant | 70
+> [1-10] 1–10 years | 70 + 2 × age
+> [10-] Over 10 | 90
 Shock index (HR ÷ systolic) that stays high after fluid is a warning.
 Blood volume is about 80 mL/kg; hypotension appears after roughly 30% is lost.`,
 m: `Every 5–10 min at first: heart rate, pulses, capillary refill, mental state, liver edge, lung bases.
@@ -460,7 +469,13 @@ Kidney disease, transplant, chemotherapy, sickle cell disease and lupus are the 
 a: `Stop or change the offending drug with the primary team.
 Most recover in 1–2 weeks. Repeat MRI if recovery is incomplete.
 Antiseizure treatment is usually short; stop when the trigger and imaging have cleared.` },
-"status-dystonicus": { n: `Dystonia Severity Action Plan: grade 1 sits comfortably; 2 irritable; 3 cannot lie; 4 early metabolic change; 5 full decompensation.
+"status-dystonicus": { n: `Dystonia Severity Action Plan:
+>> Grade | Child
+> 1 | Sits comfortably
+> 2 | Irritable
+> 3 | Cannot lie
+> 4 | Early metabolic change
+> 5 | Full decompensation
 CK above 1000 IU/L, fever and dark urine mark danger.
 Triggers are found in most: infection, pain, drug change, device failure.`,
 m: `CK, potassium, creatinine and urine color every 6–12 h.
@@ -469,7 +484,11 @@ Check baclofen pump volume and alarms, and brain stimulator battery.`,
 w: `Uncontrolled co-contraction makes heat, breaks muscle and exhausts the child. Then pain feeds the dystonia.
 Common causes: dystonic cerebral palsy, genetic and metabolic disease (Wilson, PKAN).
 Metoclopramide and antipsychotics can start it. An acute drug reaction responds to an anticholinergic within minutes.`,
-a: `Steps: treat trigger; clonidine and sleep; IV dexmedetomidine or midazolam; then anesthesia with ventilation.
+a: `Steps:
+- Treat the trigger.
+- Clonidine and sleep.
+- IV dexmedetomidine or midazolam.
+- Then anesthesia with ventilation.
 Refractory: urgent deep brain stimulation or intrathecal baclofen.
 Never stop baclofen suddenly. Leave with a written crisis plan.` },
 "botulism": { n: `Infant botulism: usually 6 weeks–6 months. Constipation, then weak cry, poor suck, ptosis, sluggish pupils, floppy.

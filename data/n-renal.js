@@ -115,7 +115,7 @@
     pitfalls: "• Furosemide before volume: it makes calcium rise.\n• Bisphosphonate in vitamin D deficiency or kidney failure: severe low calcium follows.\n• Digoxin with high calcium.\n• Steroid before a tumor diagnosis can hide leukemia.",
     sources: "Pediatric Nephrology, 8th ed.\nRogers Textbook of Pediatric Intensive Care, 5th ed.\n" + HLs
   }, {
-    n: "Mild: total below 3 mmol/L (12 mg/dL). Severe: above 3.5 mmol/L (14 mg/dL).\nCalcitonin works in 4–6 h, pamidronate in 1–3 days, steroid in 2–5 days.",
+    n: "Total calcium:\n>> Grade | mmol/L | mg/dL\n> Mild | Below 3 | Below 12\n> Severe | Above 3.5 | Above 14\nCalcitonin works in 4–6 h, pamidronate in 1–3 days, steroid in 2–5 days.",
     m: "Calcium every 6–12 h, potassium, magnesium, phosphate, creatinine.\nUrine output 3 mL/kg/h or more while on fluids; weigh daily.\nIonized calcium for a week after a bisphosphonate.",
     w: "High calcium blocks ADH in the kidney. The child loses water, the filtration rate falls, and less calcium leaves: a loop that saline breaks.\nMost severe cases come from bone, which is why bisphosphonates last longer than fluid.",
     a: "Move an immobile child early.\nLow-calcium feed for Williams syndrome and fat necrosis.\nRepeat kidney ultrasound for stones and nephrocalcinosis."
@@ -223,7 +223,7 @@
       if (v.ph < 6.9) L.push("Bicarbonate only for poor heart contractility or life-threatening potassium.");
       if (sev === 3 || cna < 135) L.push("Higher risk of cerebral edema: neurological check every hour; mannitol or 3% saline at the bedside.");
       return { headline: ["Severity", ["Not DKA by pH", "Mild", "Moderate", "Severe"][sev]], lines: L };
-    }, formula: "Severe: pH below 7.1 or HCO₃⁻ below 5. Moderate: below 7.2 or 10. Mild: below 7.3 or 18. Anion gap = Na⁺ − Cl⁻ − HCO₃⁻. Corrected Na⁺ = Na⁺ + 1.6 × (glucose − 5.6) ÷ 5.6. Osmolality = 2 × Na⁺ + glucose. Rate = 4-2-1 maintenance + (deficit − bolus) ÷ hours, limit 500 mL/h.",
+    }, formula: ">> Severity | pH below | or HCO₃⁻ below\n> Mild | 7.3 | 18\n> Moderate | 7.2 | 10\n> Severe | 7.1 | 5\n---\nAnion gap = Na⁺ − Cl⁻ − HCO₃⁻.\nCorrected Na⁺ = Na⁺ + 1.6 × (glucose − 5.6) ÷ 5.6.\nOsmolality = 2 × Na⁺ + glucose.\nRate = 4-2-1 maintenance + (deficit − bolus) ÷ hours, limit 500 mL/h.",
     source: "Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23(7):835-856. DOI: 10.1111/pedi.13406.\nThe dehydration used (5, 7 or 10%) follows severity; change the plan if the examination disagrees." });
   addCalc({ id: "sodium-type", group: "renal", name: "SIADH, Salt Wasting or DI", blurb: "Reads sodium, urine and volume state together.",
     fields: [field("na", "Serum Na⁺ (mmol/L)", { def: 126 }), field("una", "Urine Na⁺ (mmol/L)", { def: 120 }), field("uo", "Urine osmolality (mOsm/kg)", { def: 450 }), field("out", "Urine output (mL/kg/h)", { def: 5 }), pick("vol", "Volume state", [["d", "Dry, losing weight"], ["n", "Normal"], ["w", "Overloaded"]])],

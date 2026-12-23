@@ -284,3 +284,5 @@ h1 + .filter { margin-top: 14px; }
 @media (max-width: 480px) { .rx th, .rx td { padding: 9px 10px; } .rx tbody { font-size: .9375rem; } .rx3 th, .rx3 td { padding: 9px 8px; } }
 @media (max-width: 360px) { .steps .rx { width: calc(100% + 44px); margin-left: -44px; } }
 @media print { .rx { break-inside: avoid; } }
+
+.dev { margin-top: 10px; font-size: .75rem; line-height: 1.5; color: var(--ink2); } .dev a { display: inline-block; padding: 6px 0; color: inherit; text-decoration: underline; text-underline-offset: 2px; }

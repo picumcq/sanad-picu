@@ -137,6 +137,14 @@ for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id]; let cols = 0;
 { const x = o.DOSING.hydroxocobalamin.bolus[0]; assert(o.Dose.bolus(x, x.d, 90).amount === 5000, "hydroxocobalamin max"); const g = o.DOSING.immunoglobulin.bolus[0]; assert(o.Dose.bolus(g, g.d, 80).amount === 100, "IVIG max"); }
 // a name declared twice in app.js silently replaces the first (it once wiped the sheet's sign-off line)
 { const c = {}; for (const m of require("fs").readFileSync(__dirname + "/../js/app.js", "utf8").matchAll(/^  (?:var|function) ([A-Za-z_]\w*)/gm)) { assert(!c[m[1]], "declared twice: " + m[1]); c[m[1]] = 1; } }
+// tables elsewhere: every pathway section, tool formula and score note
+{ const rows = (id, text) => { let cols = 0; for (const l of String(text || "").split("\n")) { if (l.startsWith(">>")) cols = l.split("|").length; else if (l.startsWith("> ")) { assert(l.split("|").length === cols, id + " columns: " + l); for (const m of l.matchAll(/(?:\[|\s)([\d.]+)-([\d.]+)(?:kg)?(?=[\]\s])/g)) if (/^> \[/.test(l) && m.index < l.indexOf("]")) assert(+m[1] < +m[2], id + " range: " + l); } else cols = 0; } };
+  for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id], d = o.DEPTH[p.id]; [c.presentation, c.investigations, c.pitfalls, d.m, d.n, d.w, d.a].forEach(x => rows(p.id, x)); }
+  for (const c of o.LIB_CALCS.concat(o.CALCULATORS)) rows(c.id, c.formula);
+  for (const k in o.SCORE_DEFS) rows(k, o.SCORE_DEFS[k].note); }
+// PALICC-2 non-invasive cut-off is S/F 250, not the 2015 value of 264
+{ const P = (s, sf) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2: 50, spo2: sf / 2 }).verdict; assert(/^PARDS oxygenation criterion met/.test(P(1, 186)), "NIV met");
+  const Q = (s, fio2, spo2) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2, spo2 }).verdict; assert(/not met/.test(Q(1, 37, 95)), "S/F 257 is not PARDS"); assert(/^Possible PARDS/.test(Q(2, 40, 95)), "nasal possible"); assert(/No PALICC-2/.test(Q(3, 40, 95)), "other oxygen"); }
 // drug pages use the same tables
 for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols = 0; for (const l of String(o.DRUG_CONTENT[id][k] || "").split("\n")) {
     if (/^• (>|-|#|\|)/.test(l)) assert(false, id + " bulleted table row: " + l);

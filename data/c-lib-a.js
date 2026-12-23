@@ -673,7 +673,7 @@
       return { headline: [t[2], mmol.toFixed(3) + " mmol"], lines: ["= " + mg.toFixed(2) + " mg", "= " + meq.toFixed(3) + " mEq (valence " + t[1] + ", atomic weight " + t[0] + ")."] };
     } },
   { id: "steroid-equivalence", group: "infusions", name: "Steroid Equivalence", blurb: "Equivalent glucocorticoid doses",
-    formula: "Equivalent doses: hydrocortisone 20 mg = prednisolone 5 mg = methylprednisolone 4 mg = dexamethasone 0.75 mg",
+    formula: ">> Steroid | Equal dose\n> Hydrocortisone | 20 mg\n> Prednisolone | 5 mg\n> Methylprednisolone | 4 mg\n> Dexamethasone | 0.75 mg",
     source: "Method note: conventional glucocorticoid equivalence table (hydrocortisone 20 mg = prednisolone 5 mg = methylprednisolone 4 mg = dexamethasone 0.75 mg, anti-inflammatory potency); verify against local formulary - no single originating paper.",
     fields: [
       { id: "drug", label: "Drug given", type: "select", options: [["hydrocortisone", "Hydrocortisone"], ["prednisolone", "Prednisolone"], ["methylprednisolone", "Methylprednisolone"], ["dexamethasone", "Dexamethasone"]], def: "hydrocortisone" },
@@ -692,7 +692,7 @@
       return { headline: [names[v.drug] + " " + v.amount + " mg", "HC-equivalent " + hcEq.toFixed(2) + " mg"], lines: lines };
     } },
   { id: "opioid-conversion", group: "infusions", name: "Opioid Conversion (Approximate)", blurb: "Equianalgesic equivalents relative to IV morphine",
-    formula: "IV morphine 10 mg = PO morphine 30 mg = IV fentanyl 0.1 mg = PO oxycodone 20 mg = IV hydromorphone 1.5 mg",
+    formula: ">> Equal to IV morphine 10 mg | Dose\n> PO morphine | 30 mg\n> IV fentanyl | 0.1 mg\n> PO oxycodone | 20 mg\n> IV hydromorphone | 1.5 mg",
     source: "Method note: approximate equianalgesic opioid conversion table; ratios vary between references and patients - verify against local formulary before prescribing.",
     fields: [
       { id: "drug", label: "Drug and route given", type: "select", options: [["iv_morphine", "IV morphine"], ["po_morphine", "PO morphine"], ["iv_fentanyl", "IV fentanyl"], ["po_oxycodone", "PO oxycodone"], ["iv_hydromorphone", "IV hydromorphone"]], def: "iv_morphine" },

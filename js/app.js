@@ -75,6 +75,12 @@
     });
     to(""); return html;
   }
+  // Long notes under a tool: each sentence is its own point, unless the text already has rows.
+  function facts(text) {
+    text = String(text || "").trim(); if (!text) return "";
+    if (/^[>-]/m.test(text)) return prose(text.split("\n").map(function (l) { return /^(>|- |---)/.test(l) ? l : l.replace(/([.!])\s+(?=[A-Z])/g, "$1\n"); }).join("\n"));
+    var L = text.split(/(?<=[a-z0-9)%\]²]{2}[.;])\s+(?=[A-Z])/); return L.length < 2 ? "<p>" + esc(text) + "</p>" : '<ul class="pts">' + L.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ul>";
+  }
   function sources(text) {
     return '<ul class="src">' + String(text || "").split(/\n|;\s(?=[A-Z][\w-]+ (?:et al|&|[A-Z]{1,3}\b))/).filter(Boolean).map(function (l) {
       return "<li>" + esc(l.trim()).replace(/(?:DOI:\s*|doi:)(10\.\d{4,}\/[^\s;]+?)([).;]*)(?=\s|;|$)/gi, function (_, d, t) { var o = (d.match(/\(/g) || []).length - (d.match(/\)/g) || []).length; if (o > 0 && t[0] === ")") { d += ")"; t = t.slice(1); } return '<a href="https://doi.org/' + d + '" target="_blank" rel="noopener">DOI</a>' + t; }).replace(/PMID:?\s*(\d{6,8})/g, '<a href="https://pubmed.ncbi.nlm.nih.gov/$1/" target="_blank" rel="noopener">PubMed</a>') + "</li>";
@@ -241,7 +247,7 @@
       '<div class="now"><a class="act red" href="#/arrest">' + ic("pulse") + "<b>" + (CodeBlue.running() ? "Arrest running" : "Arrest timer") + '</b><span>Clock, energies, record</span></a><a class="act" href="#/sheet">' + ic("sheet") + "<b>Emergency sheet</b><span>Drugs, tube, joules in one place</span></a>" + '<a class="act v" href="#/calc/bp-percentile">' + ic("cuff") + "<b>Blood pressure</b><span>Limits, reading, lowering</span></a>" + '<a class="act v" href="#/pathway/vent-cmv">' + ic("wave") + "<b>Ventilator settings</b><span>First settings by disease</span></a></div>" +
       '<section><h2>First ten minutes</h2><ul class="tiles">' + first.map(function (id) { var p = by(PATHWAYS, id); return '<li><a href="#/pathway/' + id + '">' + ic(p.system) + "<b>" + esc(TILE[id] || short(p.title)) + "</b></a></li>"; }).join("") + "</ul></section>" +
       (rec.length ? '<section><h2>Recent</h2><ul class="rows">' + rec.map(function (x) { return row(x.h, x.t, "", "", KI[x.k]); }).join("") + "</ul></section>" : "") +
-      '<section><h2>Browse by system</h2><ul class="rows cols">' + SYSTEMS.map(function (s) { var n = PATHWAYS.filter(function (p) { return p.system === s.id || (p.also || []).indexOf(s.id) > -1; }).length; return row("#/pathways/" + s.id, s.name, "", '<em class="num">' + n + "</em>", s.id); }).join("") + "</ul></section>" + SIGN + '<p class="foot"><a href="#/figures">Figures</a><a href="#/evidence">What was checked</a><span>Version ' + APP.version + "</span></p></div>";
+      '<section><h2>Browse by system</h2><ul class="rows cols">' + SYSTEMS.map(function (s) { var n = PATHWAYS.filter(function (p) { return p.system === s.id || (p.also || []).indexOf(s.id) > -1; }).length; return row("#/pathways/" + s.id, s.name, "", '<em class="num">' + n + "</em>", s.id); }).join("") + "</ul></section>" + SIGN + '<p class="foot"><a href="#/figures">Figures</a><a href="#/evidence">What was checked</a><span>Version ' + APP.version + '</span></p><p class="dev">Developer contact, for suggestions and comments: <a href="mailto:' + APP.email + '?subject=' + encodeURIComponent(APP.name) + '">' + APP.email + "</a></p></div>";
   }
   var TILE = { "rsi-airway": "Intubation (RSI)", "dka": "DKA", "severe-tbi": "Severe TBI", "hyperkalemia": "Hyperkalemia" };
   function short(t) { return t.replace(/\s*[(:].*$/, "").replace(/ & Escalation of Support/, "").replace(/^Severe Traumatic Brain Injury.*/, "Severe TBI"); }
@@ -404,7 +410,7 @@
   }
   function calc(id) {
     var c = by(CALCS, id); if (!c) return missing();
-    return '<article class="tool"><header class="ph"><div><a class="crumb" href="#/tools">' + esc(by(CALC_GROUPS, c.group).name) + "</a><h1>" + esc(c.name) + '</h1><p class="muted">' + esc(c.blurb) + "</p></div>" + pinBtn() + '</header>' + (/^bp-/.test(id) ? '<div class="seg wide"><a href="#/calc/bp-percentile"' + (id === "bp-percentile" ? ' aria-current="true"' : "") + '>Limits and reading</a><a href="#/calc/bp-lowering"' + (id === "bp-lowering" ? ' aria-current="true"' : "") + '>Lowering plan</a></div>' : "") + calcForm(c) + '<section class="sec"><h2>Formula</h2><p>' + esc(c.formula) + '</p></section><section class="sec sources"><h2>Source</h2>' + sources(c.source) + "</section>" + SIGN + "</article>";
+    return '<article class="tool"><header class="ph"><div><a class="crumb" href="#/tools">' + esc(by(CALC_GROUPS, c.group).name) + "</a><h1>" + esc(c.name) + '</h1><p class="muted">' + esc(c.blurb) + "</p></div>" + pinBtn() + '</header>' + (/^bp-/.test(id) ? '<div class="seg wide"><a href="#/calc/bp-percentile"' + (id === "bp-percentile" ? ' aria-current="true"' : "") + '>Limits and reading</a><a href="#/calc/bp-lowering"' + (id === "bp-lowering" ? ' aria-current="true"' : "") + '>Lowering plan</a></div>' : "") + calcForm(c) + '<section class="sec"><h2>Formula</h2>' + facts(c.formula) + '</section><section class="sec sources"><h2>Source</h2>' + sources(c.source) + "</section>" + SIGN + "</article>";
   }
   function show(r) { return r ? (r.headline ? '<p class="lab">' + esc(r.headline[0]) + '</p><p class="big num' + (String(r.headline[1]).length > 16 ? " long" : "") + '">' + esc(r.headline[1]) + "</p>" : "") + (r.bp ? bpView(r.bp, true) : "") + (r.plan ? planView(r.plan) : "") + (r.meds ? medsView(r.meds) : "") + (r.lines && r.lines.length ? '<ul class="pts">' + r.lines.map(function (l) { return "<li>" + rich(l) + "</li>"; }).join("") + "</ul>" : "") : ""; }
   function wireCalc(id) {
@@ -419,12 +425,12 @@
     $$(".tap").forEach(function (b) { var s = $("select", b), sync = function () { $$("button", b).forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.v === s.value); }); }; b.addEventListener("click", function (e) { var x = e.target.closest("button"); if (!x) return; s.value = s.value === x.dataset.v && b.className === "tap" ? "" : x.dataset.v; sync(); go(); }); sync(); }); go();
   }
   function score(id) {
-    var s = by(SCORES, id); if (!s) return missing(); var d = SCORE_DEFS[id], m = (d.note || "").replace(/^[^.]*et al\.[^)]*\)\.?\s*(\([^)]*\)\.?\s*)?/, "");
+    var s = by(SCORES, id); if (!s) return missing(); var d = SCORE_DEFS[id], m = d.note;
     return '<article class="tool score"><header class="ph"><div><a class="crumb" href="#/tools/scores">' + (s.kind === "score" ? "Scores" : "Diagnostic criteria") + "</a><h1>" + esc(s.name) + "</h1></div>" + pinBtn() + '</header><div class="tw"><form class="items" onsubmit="return false">' + d.items.map(function (i) {
       if (i.type === "check") return '<label class="ck"><input type="checkbox" data-i="' + i.id + '"><span>' + esc(clean(i.label)) + "</span></label>";
       if (i.type === "number") return '<label class="nm">' + esc(i.label) + '<input data-i="' + i.id + '" inputmode="decimal" autocomplete="off">' + (i.hint ? "<small>" + esc(i.hint) + "</small>" : "") + "</label>";
       return '<fieldset data-i="' + i.id + '"><legend>' + esc(i.label.replace(/\s*\((?:Never = 4|REVERSE-scored)[^)]*\)/, "")) + "</legend>" + i.options.map(function (o, k) { return '<label><input type="radio" name="' + i.id + '" value="' + o[0] + '"' + (k === 0 && o[0] === 0 ? " checked" : "") + "><span>" + esc(o[1]) + "</span></label>"; }).join("") + "</fieldset>";
-    }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div><section class="sec"><h2>How it works</h2><p>' + esc(d.formula) + "</p><p>" + esc(m) + '</p></section><section class="sec sources"><h2>Source</h2>' + sources(s.source) + revBlock(id) + "</section>" + SIGN + "</article>";
+    }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div><section class="sec"><h2>How it works</h2>' + facts(d.formula) + facts(m) + '</section><section class="sec sources"><h2>Source</h2>' + sources(s.source) + revBlock(id) + "</section>" + SIGN + "</article>";
   }
   function wireScore(id) {
     var d = SCORE_DEFS[id];

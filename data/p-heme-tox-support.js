@@ -21,13 +21,24 @@ Compare Hb and platelets with steady-state values — a falling Hb or platelets 
 Transcranial Doppler velocities guide chronic stroke-prevention program, not acute management.`,
     treatment: `1. ABCDE, high-flow O₂ to keep SpO₂ ≥95% or at child's baseline; sit upright, continuous monitoring.
 2. Incentive spirometry — 10 maximal inspirations every 2 h while awake; encourage mobilization and oral fluids.
-3. Analgesia: **paracetamol 15 mg/kg (max 1 g) q6h** plus **morphine 0.1 mg/kg (max 10 mg) IV** titrated for severe pain; avoid oversedation.
-4. Antibiotics: **ceftriaxone 50 mg/kg (max 2 g) IV once daily** plus **azithromycin 10 mg/kg (max 500 mg) PO/IV once daily**.
+3. Analgesia, avoiding oversedation:
+- **paracetamol 15 mg/kg (max 1 g) q6h**
+- Severe pain: add **morphine 0.1 mg/kg (max 10 mg) IV**, titrated
+4. Antibiotics, both:
+- **ceftriaxone 50 mg/kg (max 2 g) IV once daily**
+- **azithromycin 10 mg/kg (max 500 mg) PO/IV once daily**
 5. Maintenance fluids only if unable to drink — avoid overload; correct dehydration cautiously.
-6. Simple transfusion **10 mL/kg packed red cells** if Hb has fallen >10–20 g/L, Hb <60 g/L, or worsening hypoxemia — target Hb ~100 g/L, do not exceed 110 g/L.
+6. Simple transfusion **10 mL/kg packed red cells** for any of:
+- Hb down by >10–20 g/L
+- Hb <60 g/L
+- Worsening hypoxemia
+- Target Hb ~100 g/L. Do not exceed 110 g/L.
 7. Exchange transfusion (urgent, hematology-led) for severe ACS: SpO₂ <90% despite O₂, multilobar disease, rapid progression, or any acute stroke — aim HbS <30%.
 8. Bronchodilator only if wheeze / known asthma; involve hematology and PICU early.
-9. Severity-stratify ACS: mild (SpO₂ ≥92% in air, single lobe) — ward/HDU care with the measures above; moderate–severe (SpO₂ <92%, multilobar, rising O₂ need) — PICU, high-flow nasal cannula or CPAP early rather than late, and discuss exchange transfusion before exhaustion.
+9. Place the child by severity of ACS:
+>> Severity | Care
+> Mild: SpO₂ ≥92% in air, single lobe | Ward or HDU, measures above
+> Moderate–severe: SpO₂ <92%, multilobar, rising O₂ need | PICU. High flow or CPAP early. Discuss exchange transfusion before exhaustion
 10. If ventilated: lung-protective settings, treat coexisting asthma physiology (bronchospasm prolongs ACS), and transfuse to keep Hb ~100 g/L while avoiding overload — involve hematology in all ventilated ACS.`,
     escalation: `Escalate to PICU / hematology center for SpO₂ <90% on O₂, rising respiratory rate or PaCO₂, multilobar ACS, or need for exchange transfusion.
 Non-invasive ventilation for hypoxemia despite O₂; intubation for exhaustion, apnea or falling GCS.
@@ -62,7 +73,10 @@ Define Cairo–Bishop grade to guide dialysis discussion with nephrology.`,
     treatment: `1. Stop nephrotoxins, continuous ECG monitoring, strict input/output; involve oncology and nephrology early.
 2. Hyperhydration: **0.9% saline / balanced crystalloid 2–3 L/m²/day** (no added potassium), aim urine output >2 mL/kg/h; no routine urinary alkalinization.
 3. Uric acid control — low / intermediate risk: **allopurinol 10 mg/kg/day (max 800 mg/day) PO divided q8h**.
-4. High risk or established TLS: **rasburicase 0.1–0.2 mg/kg IV once** (round down to a whole 1.5 mg vial) (repeat per uric acid) — avoid in G6PD deficiency (hemolysis / methemoglobinemia); blood for uric acid must go on ice after rasburicase.
+4. High risk or established TLS: **rasburicase 0.1–0.2 mg/kg IV once**, repeat per uric acid.
+- Round down to a whole 1.5 mg vial.
+- Avoid in G6PD deficiency: hemolysis / methemoglobinemia.
+- Afterwards, blood for uric acid must go on ice.
 5. High K⁺:
 >> Aim | Give
 > Protect the heart, if ECG changes | **Calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)**
@@ -199,7 +213,10 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 Restrictive strategy is standard in stable PICU patients (TRIPICU): threshold Hb 70 g/L.
 Higher thresholds apply in cyanotic congenital heart disease, severe hypoxemia, hemodynamic instability and active bleeding.
 Know the product, dose, compatibility check and transfusion reaction response before starting.
-Severe anemia: Hb <40–50 g/L, or any anemia with high-output cardiac failure — tachycardia, gallop rhythm, hepatomegaly, respiratory distress, lactic acidosis or altered consciousness. Chronic severe anemia (malaria, nutritional, hemolysis) tolerates low Hb surprisingly well until compensation fails — transfuse for the physiology, slowly.`,
+Severe anemia: Hb <40–50 g/L, or any anemia with high-output cardiac failure.
+- Failure looks like: tachycardia, gallop rhythm, hepatomegaly, respiratory distress, lactic acidosis or altered consciousness.
+- Chronic severe anemia (malaria, nutritional, hemolysis) tolerates low Hb surprisingly well until compensation fails.
+- Transfuse for the physiology, slowly.`,
     differentials: `• Acute hemorrhage vs chronic anemia vs hemolysis — cause changes urgency and product choice
 • Transfusion reaction: febrile, allergic, TRALI, TACO, acute hemolytic reaction
 • Fluid overload (TACO) vs new ARDS (TRALI) in post-transfusion respiratory deterioration

@@ -97,7 +97,7 @@ var BP = (function () {
       }
       if (b.level > 0) l.push("One high reading is not a diagnosis. Check the cuff size, treat pain and agitation, and repeat by auscultation.");
       return { tile: r.kind === "neo" ? "" : "High ≥" + r.s[2] + "/" + r.d[2], headline: v.sys == null ? [r.kind === "neo" ? "95th centile" : "High from", r.s[r.kind === "neo" ? 1 : 2] + "/" + r.d[r.kind === "neo" ? 1 : 2]] : [v.sys + (v.dia == null ? "" : "/" + v.dia) + " mmHg" + (b.map ? ", MAP about " + Math.round(b.map) : ""), b.name], bp: b, lines: l }; },
-    formula: "Read from the AAP 2017 tables by sex, whole years of age and the nearest height column. Weight is not part of these tables. Under 13 years: elevated from the 90th centile or 120/80, stage 1 from the 95th or 130/80, stage 2 from the 95th + 12 or 140/90, whichever is lower. The higher of the systolic and diastolic stage counts.", source: SRC });
+    formula: "Read from the AAP 2017 tables by sex, whole years of age and the nearest height column. Weight is not part of these tables.\n---\nUnder 13 years, whichever limit is lower:\n>> Stage | Centile | or BP\n> Elevated | From the 90th | 120/80\n> Stage 1 | From the 95th | 130/80\n> Stage 2 | From the 95th + 12 | 140/90\n- The higher of the systolic and diastolic stage counts.", source: SRC });
   // Lowering plan. Each value is the lowest BP allowed at that hour, rounded up so the fall never exceeds the share.
   var STEP = [[0, 0], [8, 0.25], [24, 0.5], [48, 1]];
   function share(h) { for (var i = 1; i < STEP.length; i++) if (h <= STEP[i][0]) { var a = STEP[i - 1], b = STEP[i]; return a[1] + (b[1] - a[1]) * (h - a[0]) / (b[0] - a[0]); } return 1; }

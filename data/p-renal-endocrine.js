@@ -135,7 +135,13 @@ TSH and morning cortisol if SIADH is unexplained — exclude hypothyroidism and 
 Fluid balance, daily weights, and urine output rate (DI: >4 mL/kg/h of dilute urine).
 In DI: serum sodium and osmolality rising with urine osmolality <300 mOsm/kg supports the diagnosis; MRI pituitary for central DI.
 Recheck sodium every 2–4 h during active correction.
-Cerebral salt wasting (CSW) vs SIADH — both give hyponatremia with high urine sodium and concentrated urine; they differ in volume: CSW follows CNS injury/surgery with polyuria, negative fluid balance, weight loss and hypovolemia; SIADH is euvolemic. Serum urate is low in both during the episode but stays low after correction only in SIADH; a rising fractional urate excretion after sodium normalizes points to CSW. When in doubt, volume status and fluid balance decide.`,
+Cerebral salt wasting (CSW) or SIADH? Both give low sodium, high urine sodium, concentrated urine and low serum urate.
+>> Look at | CSW | SIADH
+> Volume | Low, with weight loss | Normal
+> Fluid balance | Negative, with polyuria | Not negative
+> Setting | CNS injury or surgery | Many triggers
+> Urate once sodium is corrected | Stays low, urate excretion stays high | Both return to normal
+- When in doubt, volume status and fluid balance decide.`,
     treatment: `1. Symptomatic hyponatremia (seizures, coma): **3% sodium chloride 2–3 mL/kg IV over 10–20 min**; repeat once or twice until symptoms settle — aim for an acute rise of 4–6 mmol/L, no more.
 2. Limit total correction to **≤8–10 mmol/L in 24 h** to avoid osmotic demyelination.
 3. SIADH: fluid restrict to **50–70% of maintenance**, treat the cause, stop offending drugs; oral salt ± loop diuretic only with specialist advice.
@@ -158,7 +164,8 @@ Neurosurgical/endocrine work-up for a pituitary or hypothalamic cause of DI.`,
 • In DI, replacing urine losses with isotonic fluid — sodium climbs further; losses are free water
 • Stopping desmopressin/vasopressin without a plan — rebound polyuria and hypernatremia
 • Fluid-restricting cerebral salt wasting as if it were SIADH — CSW needs salt and volume replacement; restriction deepens hypovolemia and cerebral risk`,
-    sources: `Saba L, Hanna C, Creo AL. Updates in hyponatremia and hypernatremia. Curr Opin Pediatr. 2024;36(2):219-227. DOI: 10.1097/MOP.0000000000001324. PMID: 38174733.
+    sources: `Maesaka JK, Gupta S, Fishbane S. Cerebral salt-wasting syndrome: does it exist? Nephron. 1999;82(2):100-9. DOI: 10.1159/000045384. PMID: 10364700 (abstract read).
+Saba L, Hanna C, Creo AL. Updates in hyponatremia and hypernatremia. Curr Opin Pediatr. 2024;36(2):219-227. DOI: 10.1097/MOP.0000000000001324. PMID: 38174733.
 Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (European Society of Endocrinology / ERA-EDTA / ESICM). Nephrol Dial Transplant. 2014;29 Suppl 2:i1-i39. DOI: 10.1093/ndt/gfu040. PMID: 24569496.
 National Institute for Health and Care Excellence. Intravenous fluid therapy in children and young people in hospital. NICE Guideline NG29. 2015.`
   },
@@ -226,7 +233,9 @@ HbA1c and diabetes autoantibodies in new diagnoses, before insulin if possible.`
 > Above 5.5, or no urine | No potassium until it falls and urine passes
 - Some local protocols hold insulin below 3.3–3.5.
 5. Add dextrose (5%, up to 10–12.5%) when glucose falls to **14–17 mmol/L** or falls faster than 5 mmol/L/h — keep insulin running to clear ketones.
-6. Cerebral edema: raise head, cut fluid rate by one third, give **mannitol 20% 0.5–1 g/kg IV (max 100 g)** or **3% sodium chloride 2.5–5 mL/kg (max 250 mL)**, and call PICU/neurosurgery.
+6. Cerebral edema: raise head, cut fluid rate by one third, and call PICU/neurosurgery. Give one of:
+- **mannitol 20% 0.5–1 g/kg IV (max 100 g)**
+- **3% sodium chloride 2.5–5 mL/kg (max 250 mL)**
 7. No bicarbonate — even in severe acidosis — unless life-threatening hyperkalemia or compromised cardiac contractility, and only with PICU/endocrine agreement.
 8. ISPAD 2026 additions:
 - Continuous glucose monitoring may support blood glucose checks.
@@ -263,7 +272,9 @@ Glucose requirement: a glucose infusion rate >8 mg/kg/min to hold normoglycemia 
 Rebound/recurrence pattern and timing relative to feeds, fasting and illness.`,
     treatment: `1. Conscious and safe to swallow: fast-acting oral carbohydrate; recheck in 15 min.
 2. IV treatment: **D10% 5 mL/kg IV (0.5 g/kg, max 250 mL)**; recheck glucose in 15 min and repeat once if still low.
-3. No IV access: **glucagon 0.03 mg/kg IM (max 1 mg)** (about 0.5 mg under 20 kg, 1 mg from 20 kg) — ineffective if glycogen stores are empty (starvation, liver failure, glycogen storage disease).
+3. No IV access: **glucagon 0.03 mg/kg IM (max 1 mg)**.
+- Simple dose: about 0.5 mg under 20 kg, 1 mg from 20 kg.
+- It fails if glycogen stores are empty: starvation, liver failure, glycogen storage disease.
 4. Follow with a maintenance glucose infusion, typically D10% at maintenance rate; calculate and chart the glucose infusion rate.
 5. Persistent or recurrent hypoglycemia: escalate the infusion rate/concentration (central access for >12.5% dextrose) and treat the cause — **hydrocortisone 2 mg/kg IV (max 100 mg)** if adrenal insufficiency is possible.
 6. Confirmed hyperinsulinism: diazoxide and octreotide only with endocrinology/metabolic guidance; frequent feeds and uncooked cornstarch are ward measures, not rescue therapy.
@@ -348,7 +359,10 @@ Repeat ammonia every 4 h during therapy to judge trajectory, not just the peak.`
 6. Treat cerebral edema (head up, avoid hypotonic fluids, hypertonic therapy as needed), seizures without valproate, and any precipitating infection.
 7. Reintroduce protein/essential amino acids by 24–48 h with dietetics and the metabolic team, even if by NG essential amino acid mixture.`,
     escalation: `Escalate to PICU and the regional metabolic center immediately for any encephalopathic child or ammonia >250 micromol/L.
-Dialysis/CVVHD thresholds: ammonia **>500 micromol/L**, or **>250 micromol/L** with encephalopathy, coma, or failure to fall within 4–6 h of medical therapy — arrange transfer and vascular access early, do not wait for the number to force it.
+Dialysis/CVVHD thresholds:
+- Ammonia **>500 micromol/L**, or
+- **>250 micromol/L** with encephalopathy, coma, or failure to fall within 4–6 h of medical therapy
+- Arrange transfer and vascular access early: do not wait for the number to force it.
 Continuous modalities (CVVHD/high-dose CVVHDF) are preferred to prevent rebound; intermittent hemodialysis clears fastest in larger children — center decision.
 Neuroprotective PICU care for coma: avoid hyperthermia, treat seizures, monitor for cerebral edema.`,
     pitfalls: `• Valproate given for seizures — it raises ammonia and can be lethal in urea cycle defects; use levetiracetam or benzodiazepines

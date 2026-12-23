@@ -291,7 +291,12 @@ a: `Start rescue breaths first; no abdominal thrusts, no drainage positions.
 Rewarm to 32–34 °C before stopping resuscitation in true icy-water drowning.
 Antibiotics only for clear pneumonia or grossly dirty water. Look for seizure, long QT, trauma, alcohol or neglect.
 Talk with every family about four-sided pool fencing.` },
-"non-accidental-trauma": { n: `Red flags: any bruise in an infant not yet cruising; bruises on torso, ear, neck, jaw, cheek or eyelid; torn frenulum; changing or absent history; delay in seeking care.
+"non-accidental-trauma": { n: `Red flags:
+- Any bruise in an infant not yet cruising
+- Bruises on torso, ear, neck, jaw, cheek or eyelid
+- Torn frenulum
+- Changing or absent history
+- Delay in seeking care
 Highly specific fractures: posterior rib, metaphyseal, scapula, sternum, spinous process.
 Full skeletal survey under 2 years, repeated at 11–14 days.`,
 m: `Record exact words, who said them and the time. Photograph with a scale by hospital policy.
@@ -303,7 +308,12 @@ Exclude mimics fairly: bleeding disorder, bone fragility, birth injury, glutaric
 a: `Medical stability comes first, then a report to the child protection team the same day. In the Kingdom the national family violence line is 1919.
 You report a concern; you do not need proof.
 Check the safety of siblings, especially twins and those under 2 years. Do not discharge until a safe plan exists.` },
-"scorpion-envenomation": { n: `Grade 1 local pain; 2 vomiting, sweating, priapism, agitation; 3 heart failure, pulmonary edema, shock; 4 multi-organ failure or coma.
+"scorpion-envenomation": { n: `Severity:
+>> Grade | Signs
+> 1 | Local pain
+> 2 | Vomiting, sweating, priapism, agitation
+> 3 | Heart failure, pulmonary edema, shock
+> 4 | Multi-organ failure or coma
 Most who will deteriorate do so in the first 4–6 h. Highest risk: under 5 years.
 Dangerous local genera: Leiurus and Androctonus.`,
 m: `Heart rate, BP, sweating, limb temperature and lungs every 15–30 min for 6 h, then hourly.
@@ -457,7 +467,12 @@ Myeloid blasts are bigger and stickier than lymphoid ones, so AML is worse at th
 a: `Definitive treatment is prompt chemotherapy. Hydroxyurea or leucapheresis is a bridge by local practice.
 Avoid leucapheresis in acute promyelocytic leukemia: it worsens bleeding. Start ATRA on suspicion.
 Platelets above 20–50 × 10⁹/L and corrected clotting before any line. Avoid diuretics.` },
-"dic": { n: `ISTH score 5 or more: platelets (below 100 = 1, below 50 = 2), D-dimer (moderate 2, strong 3), PT longer by 3–6 s = 1, above 6 s = 2, fibrinogen below 1 g/L = 1.
+"dic": { n: `ISTH, 5 or more is overt DIC:
+>> Test | Points
+> Platelets | Below 100 = 1 ;; Below 50 = 2
+> D-dimer | Moderate 2 ;; Strong 3
+> PT longer by | 3–6 s = 1 ;; Above 6 s = 2
+> Fibrinogen | Below 1 g/L = 1
 Trend matters more than one value. Fibrinogen is an acute-phase protein: a "normal" value in sepsis may be low.
 Bleeding goals: platelets above 50, fibrinogen above 1.5 g/L.`,
 m: `Platelets, PT, aPTT, fibrinogen and D-dimer every 6–8 h while active.
@@ -483,7 +498,15 @@ a: `Vancomycin only for shock, skin or line infection, pneumonia or resistant co
 Fever for 96 h or more: antifungal and CT of chest.
 Unstable: add a second Gram-negative drug and widen to a carbapenem.
 Remove the line for S. aureus, Candida, Pseudomonas, tunnel infection or persistent bacteremia.` },
-"hlh-mas": { n: `HLH-2004: five of eight: fever; big spleen; two low cell lines; triglyceride 3 mmol/L or above or fibrinogen 1.5 g/L or below; hemophagocytosis; ferritin 500 µg/L or above; low NK activity; sCD25 2400 U/mL or above.
+"hlh-mas": { n: `HLH-2004, five of eight:
+- Fever
+- Big spleen
+- Two low cell lines
+- Triglyceride 3 mmol/L or above, or fibrinogen 1.5 g/L or below
+- Hemophagocytosis
+- Ferritin 500 µg/L or above
+- Low NK activity
+- sCD25 2400 U/mL or above
 Ferritin above 10,000 µg/L is highly suggestive in children.
 MAS in systemic JIA: ferritin above 684 with two of platelets 181 or below, AST above 48, triglyceride above 156 mg/dL, fibrinogen 360 mg/dL or below.`,
 m: `Ferritin, full count, fibrinogen, triglyceride and liver tests daily at first. A falling ESR with rising CRP suggests fibrinogen use-up.
@@ -571,7 +594,11 @@ Staff: no mouth-to-mouth, remove clothing, wash skin.
 Late parkinsonism can follow survivors.` },
 "serotonin-nms": { n: `Serotonin: starts within 24 h, usually 6. Clonus, tremor, brisk reflexes (legs above arms), dilated pupils, diarrhea.
 NMS: starts over 1–3 days or more. Lead-pipe rigidity, slow, reduced reflexes, CK often above 1000 IU/L.
-Hunter rule: serotonergic drug plus spontaneous clonus; or inducible or ocular clonus with agitation or sweating; or tremor with brisk reflexes; or temperature above 38 °C with rigidity and clonus.`,
+Hunter rule: serotonergic drug plus one of:
+- Spontaneous clonus
+- Inducible or ocular clonus with agitation or sweating
+- Tremor with brisk reflexes
+- Temperature above 38 °C with rigidity and clonus`,
 m: `Core temperature every 15–30 min above 38.5 °C. CK, potassium, creatinine, gas and clotting every 6–12 h.
 Clonus at ankles and eyes shows response.
 QT interval.`,

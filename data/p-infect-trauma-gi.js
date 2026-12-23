@@ -27,7 +27,12 @@ Object.assign(PATHWAY_CONTENT, {
 > Ampicillin | **50 mg/kg IV q8h** ;; If meningitis is possible: 75–100 mg/kg q6–8h
 > Plus gentamicin | **4 mg/kg IV q24h**
 > Or, in place of gentamicin, ceftazidime | **50 mg/kg IV q8h** ;; First week of life: q12h
-4. 22–28 days: **ceftriaxone 50 mg/kg IV** if CSF is normal; ampicillin plus ceftazidime if CSF is abnormal. 29–60 days: **ceftriaxone 50 mg/kg IV** if urinalysis is positive. Ceftriaxone is contraindicated in neonates with hyperbilirubinemia or IV calcium.
+4. Older bands, by test result:
+>> Age | Give
+> [0.0603-0.0795] 22–28 days, CSF normal | **ceftriaxone 50 mg/kg IV**
+> [0.0603-0.0795] 22–28 days, CSF abnormal | ampicillin plus ceftazidime
+> [0.0795-0.167] 29–60 days, urinalysis positive | **ceftriaxone 50 mg/kg IV**
+- Ceftriaxone is contraindicated in neonates with hyperbilirubinemia or IV calcium.
 5. Add **acyclovir 20 mg/kg IV q8h (max dose per renal function)** if HSV is suspected — vesicles, seizures, hepatitis, or ill neonate without source.
 6. Well-appearing 29–60 days with normal markers and negative urinalysis may be managed without LP/antibiotics under close follow-up per AAP shared decision-making; any abnormal marker changes the pathway.
 7. Supportive care: correct hypoglycemia, cautious fluids only if perfusion is poor, antipyretic for comfort — response to antipyretics does not exclude serious infection.`,
@@ -63,10 +68,15 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 • Apply CDC case criteria but do not wait for all criteria or desquamation to treat.`,
     treatment: `1. ABCDE, high-flow oxygen, large-bore access, treat as septic shock with balanced crystalloid boluses and early vasoactive support per sepsis pathway.
 2. **Source control immediately**: remove tampon / foreign body, drain abscesses, urgent surgical exploration and debridement for suspected necrotizing fasciitis.
-3. Empiric cover: **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)** plus **ceftriaxone 50 mg/kg IV (max 2 g)** or an anti-staphylococcal beta-lactam per local MRSA risk.
+3. Empiric cover, by local MRSA risk:
+- **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)**, plus
+- **ceftriaxone 50 mg/kg IV (max 2 g)** or an anti-staphylococcal beta-lactam
 4. Add **clindamycin 13 mg/kg IV q8h (max 900 mg/dose)** from the start — it suppresses toxin production and is a core part of TSS therapy.
 5. Confirmed Group A streptococcal TSS: **penicillin G per local dosing** plus clindamycin once susceptibilities allow de-escalation.
-6. Consider **IVIG 2 g/kg IV as a single dose (max per local protocol)** in streptococcal TSS with refractory shock, and in staphylococcal TSS not responding to fluids, antibiotics and source control — evidence is limited, discuss with PICU / infectious diseases.
+6. Consider **IVIG 2 g/kg IV as a single dose (max per local protocol)** in:
+- Streptococcal TSS with refractory shock
+- Staphylococcal TSS not responding to fluids, antibiotics and source control
+- Evidence is limited: discuss with PICU / infectious diseases.
 7. Support organ failures: correct coagulopathy and hypocalcemia, renal support, stress-dose steroids only for refractory shock / adrenal insufficiency per sepsis guidance.`,
     escalation: `• PICU for all cases with hypotension or multisystem involvement.
 • Urgent surgical / plastics involvement for any painful, rapidly progressive or necrotic soft-tissue focus.
@@ -102,7 +112,10 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
     treatment: `1. ABCDE, monitoring, cautious small fluid boluses with reassessment; start vasoactive support early for cardiogenic / mixed shock rather than repeated large boluses.
 2. Give empiric antibiotics until bacterial sepsis / TSS is reasonably excluded.
 3. First-line immunomodulation: **IVIG 2 g/kg IV (max 100 g)** as a single dose — give slowly with cardiac monitoring, and consider splitting or slowing further in ventricular dysfunction.
-4. Add **methylprednisolone 1–2 mg/kg/day IV divided q12h (max 60 mg/day)** for moderate–severe disease; pulse dosing **10–30 mg/kg IV daily (max 1 g)** for life-threatening or refractory disease, per rheumatology / cardiology.
+4. Add steroid, per rheumatology / cardiology:
+>> Disease | Give
+> Moderate–severe | **methylprednisolone 1–2 mg/kg/day IV divided q12h (max 60 mg/day)**
+> Life-threatening or refractory | **methylprednisolone 10–30 mg/kg IV daily (max 1 g)**, pulse
 5. Antiplatelet: **aspirin 3–5 mg/kg PO daily (max 81 mg)** until platelets and coronaries normalize, typically at least 4 weeks, if no bleeding risk.
 6. Anticoagulation: therapeutic **enoxaparin per weight-based local protocol** for coronary aneurysm (z-score ≥ 10), documented thrombosis, or moderate–severe ventricular dysfunction (EF < 35%); prophylactic dosing for lesser risk per cardiology.
 7. Refractory disease: discuss anakinra or infliximab with rheumatology; taper steroids over 2–3 weeks or longer, not abruptly.`,
@@ -120,7 +133,9 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
   },
   "dengue-malaria": {
     presentation: `Febrile returned traveler or child from an endemic area — consider dengue and malaria in every such presentation.
-• Severe dengue: plasma leakage around defervescence (days 3–7) with warning signs — severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy, hepatomegaly, rising hematocrit with falling platelets — progressing to shock, effusions, severe bleeding or organ failure.
+• Severe dengue: plasma leakage around defervescence (days 3–7).
+- Warning signs: severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy, hepatomegaly, rising hematocrit with falling platelets.
+- Then: shock, effusions, severe bleeding or organ failure.
 • Severe malaria (usually Plasmodium falciparum): cerebral malaria (impaired consciousness / seizures), severe anemia, hypoglycemia, acidosis, jaundice, renal failure, pulmonary edema or shock.
 • Both can present as undifferentiated sepsis; a negative first malaria film does not exclude malaria.
 • ABCDE, check glucose early and often in malaria.`,
@@ -143,7 +158,11 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
 > [20-kg] From 20 kg | **2.4 mg/kg**
 - Strong suspicion: do not wait for the film. Involve infectious diseases.
 3. Continue artesunate until the child can swallow, then complete a full oral artemisinin-combination course per specialist advice; monitor for post-artesunate delayed hemolysis.
-4. Malaria supportive care: treat hypoglycemia with **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, correct severe anemia by transfusion on clinical grounds, manage seizures, avoid overhydration — pulmonary edema is a recognized complication.
+4. Malaria supportive care:
+- Hypoglycemia: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**.
+- Severe anemia: transfuse on clinical grounds.
+- Manage seizures.
+- Avoid overhydration: pulmonary edema is a recognized complication.
 5. Severe dengue shock:
 >> Shock | Fluid
 > Compensated | **Balanced crystalloid 10–20 mL/kg IV over 1 h** ;; Reassess, then repeat or step up per the WHO algorithm
@@ -190,9 +209,13 @@ World Health Organization. WHO guidelines for malaria, 10 September 2026. WHO; 2
 > Platelets | 15–20 mL/kg | 1 pack
 > Cryoprecipitate | 10 mL/kg | 2 pools
 - Reassess after each round.
-4. **Tranexamic acid 15 mg/kg IV (max 1 g) within 3 h of injury**, followed by **tranexamic acid 2 mg/kg/h IV infusion for 8 h (max per local protocol)** per CRASH-2 / pediatric major hemorrhage practice.
+4. Tranexamic acid within 3 h of injury, per CRASH-2 / pediatric major hemorrhage practice:
+- Load: **tranexamic acid 15 mg/kg IV (max 1 g)**
+- Then: **tranexamic acid 2 mg/kg/h IV infusion for 8 h (max per local protocol)**
 5. Give **calcium chloride 10% 0.2 mL/kg IV (max 10 mL)** or equivalent calcium gluconate during massive transfusion, guided by ionized calcium — citrate toxicity and hypocalcemia worsen coagulopathy.
-6. Limit crystalloid; use blood products as primary resuscitation fluid. In non-TBI hemorrhage, avoid over-raising blood pressure before surgical control (permissive hypotension), but in children targets are age-appropriate and in traumatic brain injury hypotension must be avoided — maintain cerebral perfusion per neurotrauma guidance.
+6. Limit crystalloid. Use blood products as primary resuscitation fluid.
+- Hemorrhage without TBI: avoid over-raising BP before surgical control (permissive hypotension), with age-appropriate targets.
+- TBI: avoid hypotension and maintain cerebral perfusion per neurotrauma guidance.
 7. Definitive hemorrhage control: OR, interventional radiology or pelvic stabilization; give analgesia, keep the child warm, and correct the lethal triad of hypothermia, acidosis and coagulopathy (plus hypocalcemia).`,
     escalation: `• Immediate trauma team, pediatric surgery, neurosurgery, interventional radiology and PICU involvement per injury pattern.
 • OR without delay for uncontrolled intra-abdominal / thoracic bleeding; do not wait for full imaging in the unstable child.
@@ -226,12 +249,17 @@ Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic B
 • ECG monitoring for electrical burns and hyperkalemia.
 • Bronchoscopy at the specialist center grades inhalation injury; chest imaging if respiratory signs.
 • Safeguarding screen on every pediatric burn.`,
-    treatment: `1. Stop the burning process, remove non-adherent clothing and jewelry, cool the burn with cool running water (ideally 20 min, within 3 h) and cover with cling film / clean dressing — do not use ice and do not delay transfer for cooling.
+    treatment: `1. Stop the burning process and remove non-adherent clothing and jewelry.
+- Cool with cool running water, ideally 20 min, within 3 h. No ice.
+- Cover with cling film / clean dressing.
+- Do not delay transfer for cooling.
 2. Airway: intubate early and electively for suspected inhalation injury, facial / oropharyngeal swelling or reduced consciousness — a swollen burned airway becomes impossible quickly; use an uncut tube.
 3. Burns of 10% TBSA or more, balanced crystalloid by Parkland: **4 mL/kg × %TBSA** over 24 h.
 - First half in the first 8 h **from the time of injury**.
 - **Plus** maintenance fluid, with glucose per local practice.
-4. Titrate to urine output **≥ 1 mL/kg/h** (young children) rather than following the formula blindly — Parkland is a starting estimate (ABLS starts children at 3 mL/kg × %TBSA); adjust up or down on perfusion, lactate and urine output.
+4. Titrate to urine output **≥ 1 mL/kg/h** (young children) rather than following the formula blindly.
+- Parkland is a starting estimate. ABLS starts children at 3 mL/kg × %TBSA.
+- Adjust up or down on perfusion, lactate and urine output.
 5. Analgesia: **morphine 0.1 mg/kg IV (max 10 mg)** titrated, plus paracetamol; sedation for dressing changes.
 6. Keep warm, correct hypoglycemia, give tetanus cover if needed; antibiotics only for documented infection, not prophylactically.
 7. Escharotomy for circumferential full-thickness burns with compromised limb perfusion or chest expansion — urgent, at or in discussion with the burns center; assess compartments in electrical and deep burns.`,
@@ -267,7 +295,11 @@ Cartotto R et al. American Burn Association Clinical Practice Guidelines on Burn
 • Document submersion time, water type, CPR duration and lowest temperature factually for prognostication discussions.`,
     treatment: `1. Rescue and resuscitation per PALS / ALS: in-water resuscitation by trained rescuers, then ventilation is the priority — drowning arrest is hypoxic, so give rescue breaths / effective ventilation early.
 2. Oxygen to target saturations 94–98%; CPAP / high-flow or intubation with PEEP for persistent hypoxemia or reduced consciousness; lung-protective ventilation for ARDS.
-3. Rewarm: remove wet clothing, warm blankets and warmed fluids for mild hypothermia; active internal rewarming and extracorporeal life support discussion for severe hypothermia or hypothermic arrest — continue CPR during transport in refractory hypothermic arrest per local ECLS criteria.
+3. Rewarm:
+>> Hypothermia | Do
+> Mild | Remove wet clothing, warm blankets, warmed fluids
+> Severe, or hypothermic arrest | Active internal rewarming. Discuss extracorporeal life support
+> Refractory hypothermic arrest | Continue CPR during transport, per local ECLS criteria
 4. Correct hypoglycemia, electrolytes and acidosis by restoring oxygenation and perfusion; treat seizures if present.
 5. No prophylactic antibiotics and no steroids — treat pneumonia only when there is clinical evidence of infection (later fever, rising inflammatory markers, purulent secretions, new infiltrate).
 6. Neuroprotection after cardiac arrest: avoid hyperoxia, hypocapnia and hyperthermia; target normothermia and treat fever.
@@ -286,7 +318,12 @@ World Health Organization. Global Report on Drowning: Preventing a Leading Kille
   },
   "non-accidental-trauma": {
     presentation: `Injury that is unexplained, inconsistently explained, or incompatible with the child's development — presentation may be the injury itself, collapse / apnea, seizures, or an incidental finding.
-• Red-flag bruising: TEN-4-FACESp — bruising in a child < 4 months, or bruising of the Torso, Ear or Neck in a child < 4 years, or of the Frenulum, Angle of jaw, Cheek, Eyelids, Subconjunctiva, Patterned bruising or neck / torso bruising in older children, warrants full evaluation.
+• Red-flag bruising (TEN-4-FACESp) warrants full evaluation:
+>> Child | Bruise
+> [0-0.3334] < 4 months | Any
+> [0-4] < 4 years | Torso, Ear or Neck
+> Any age | Frenulum, Angle of jaw, Cheek, Eyelids, Subconjunctiva, or Patterned
+- In older children, neck or torso bruising too.
 • Other flags: rib and metaphyseal fractures, retinal hemorrhages, subdural hemorrhage, patterned burns, oral injury in a non-mobile infant, delay in seeking care, changing histories.
 • Medical care of injuries comes first; safeguarding runs in parallel, not instead.
 • Document factually: verbatim history, who gave it, timing, and examination findings with body maps / photographs per local policy.`,
@@ -323,7 +360,9 @@ Christian CW et al. The Evaluation of Suspected Child Abuse. Pediatrics (AAP Cli
 Narang SK et al. Abusive Head Trauma in Infants and Children. Pediatrics. 2020 (AAP Clinical Report).`
   },
   "acute-liver-failure": {
-    presentation: `Pediatric acute liver failure (PALF): acute liver injury with coagulopathy not corrected by vitamin K — INR ≥ 1.5 with encephalopathy, or INR ≥ 2.0 even without encephalopathy, in a child without known chronic liver disease.
+    presentation: `Pediatric acute liver failure (PALF): no known chronic liver disease, and coagulopathy not corrected by vitamin K.
+- INR ≥ 1.5 with encephalopathy, or
+- INR ≥ 2.0 even without encephalopathy
 • Encephalopathy is hard to grade in infants; irritability, sleep reversal and poor feeding may be the only signs, and it is NOT required for the PALF definition in children.
 • Hypoglycemia, coagulopathy / bleeding, jaundice, ascites, renal dysfunction and sepsis susceptibility dominate the PICU course.
 • Causes vary by age: metabolic and viral in infants; viral, autoimmune and drug-induced (including paracetamol) in older children; many cases remain indeterminate.
@@ -343,11 +382,19 @@ Narang SK et al. Abusive Head Trauma in Infants and Children. Pediatrics. 2020 (
 • Avoid sedative confounders when grading encephalopathy; EEG / neuroimaging if seizures or focal signs.`,
     treatment: `1. Admit to PICU, contact the regional liver / transplant center immediately, and manage ABCDE with neuroprotective care if encephalopathy is present.
 2. Correct and prevent hypoglycemia: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)** for hypoglycemia, then a glucose-containing maintenance infusion titrated to frequent glucose checks.
-3. Give **vitamin K 1–10 mg IV (weight / age-based per local protocol)** once; do not repeatedly correct INR with plasma unless there is bleeding or a procedure — INR is a prognostic marker and unnecessary correction obscures it.
+3. Give **vitamin K 1–10 mg IV (weight / age-based per local protocol)** once.
+- No repeated plasma to correct INR, unless there is bleeding or a procedure.
+- INR is a prognostic marker, and unnecessary correction obscures it.
 4. Paracetamol-induced ALF: **N-acetylcysteine IV per the standard 3-bag / local protocol** without delay. For non-paracetamol ALF, NAC may be considered on transplant-center advice — pediatric evidence is weaker than in adults; document the discussion.
-5. Treat raised intracranial pressure: head-up 30°, avoid hypercapnia and hyponatremia, **3% saline 2–5 mL/kg IV (max 250 mL)** or **mannitol 0.5–1 g/kg IV (max 100 g)** for surges, and discuss ICP monitoring / neuroimaging with the center.
+5. Treat raised intracranial pressure: head-up 30°, avoid hypercapnia and hyponatremia.
+- Surge: **3% saline 2–5 mL/kg IV (max 250 mL)** or **mannitol 0.5–1 g/kg IV (max 100 g)**.
+- Discuss ICP monitoring and neuroimaging with the center.
 6. Broad infection surveillance with a low threshold for empiric antibiotics and antifungals on specialist advice; treat sepsis aggressively.
-7. Supportive care: correct electrolytes (especially potassium, phosphate, magnesium), treat renal failure (early continuous renal replacement for hyperammonemia / fluid overload per center advice), avoid hepatotoxic and sedating drugs, and give PPI cover for stress ulceration.`,
+7. Supportive care:
+- Correct electrolytes, especially potassium, phosphate, magnesium.
+- Renal failure: early continuous renal replacement for hyperammonemia / fluid overload, per center advice.
+- Avoid hepatotoxic and sedating drugs.
+- PPI cover for stress ulceration.`,
     escalation: `• Same-day referral to a pediatric liver transplant center for every PALF case; apply King's College Criteria as an aid, recognizing they perform less well in children and must not delay referral.
 • Transfer early while the child is transportable — encephalopathy and coagulopathy can progress within hours.
 • Escalate for grade III–IV encephalopathy: intubation for airway protection and neuroprotection in discussion with the center.
@@ -387,7 +434,9 @@ Squires JE, Alonso EM, Ibrahim SH, et al. North American Society for Pediatric G
 > Antibiotic, in chronic liver disease | **Ceftriaxone 50 mg/kg IV (max 2 g)**
 5. Acid suppression: **pantoprazole / omeprazole IV per weight-based local dosing** — high-dose PPI after endoscopic therapy for high-risk ulcer stigmata; PPI does not replace endoscopy.
 6. Endoscopy timing: urgent (within 12 h, sooner if unstable after resuscitation) for variceal or ongoing bleeding; within 24 h for stabilized non-variceal bleeding.
-7. Balloon tamponade (Sengstaken–Blakemore / Minnesota) only as a bridge for uncontrolled variceal bleeding, placed by an experienced team with a protected airway — it is a temporizing, high-risk measure pending endoscopy, banding, TIPS assessment or transfer.`,
+7. Balloon tamponade (Sengstaken–Blakemore / Minnesota): only as a bridge for uncontrolled variceal bleeding.
+- Placed by an experienced team with a protected airway.
+- Temporizing and high-risk, pending endoscopy, banding, TIPS assessment or transfer.`,
     escalation: `• PICU / HDU for any hemodynamic instability, transfusion requirement, or variceal bleeding.
 • Gastroenterology for urgent endoscopy; interventional radiology / hepatology for TIPS assessment in refractory variceal bleeding; surgery for uncontrolled non-variceal bleeding.
 • Transfer to a center with pediatric gastroenterology and hepatology if not on site.
@@ -424,7 +473,10 @@ Baveno VII consensus on portal hypertension (de Franchis et al., J Hepatol. 2022
 - Then about **1.5–2 × maintenance**.
 - Reassess often: perfusion, urine 1 mL/kg/h or more, hematocrit and urea trends. Cut back as the child improves.
 3. Correct electrolytes, especially potassium, calcium and magnesium; treat symptomatic hypocalcemia.
-4. Early enteral nutrition: start oral / nasogastric feeding as soon as tolerated, ideally within 24–72 h — early enteral feeding protects the gut barrier and reduces infection; nasojejunal only if gastric feeding fails. Parenteral nutrition is a last resort.
+4. Early enteral nutrition: oral / nasogastric feeding as soon as tolerated, ideally within 24–72 h.
+- It protects the gut barrier and reduces infection.
+- Nasojejunal only if gastric feeding fails.
+- Parenteral nutrition is a last resort.
 5. No prophylactic antibiotics. Antibiotics only for documented or strongly suspected infected necrosis, cholangitis, or another defined infection, on gastroenterology / surgical advice.
 6. Treat the cause: stop culprit drugs, ERCP only for cholangitis or obstructing stone on specialist advice, manage hypertriglyceridemia with the metabolic / endocrine team.
 7. Monitor for and manage complications: ARDS, acute kidney injury, abdominal compartment syndrome (measure bladder pressure if tense ascites / oliguria), and pseudocyst / walled-off necrosis with specialist input.`,

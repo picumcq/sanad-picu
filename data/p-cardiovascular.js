@@ -253,7 +253,9 @@ Adenosine response is itself diagnostic: termination suggests AV-node-dependent 
     treatment: `1. ABCDE, monitoring, IV access. Unstable at any point → go straight to step 5.
 2. Stable: vagal maneuvers first — modified Valsalva in older children; ice-cold water to the face (diving reflex) in infants.
 3. **Adenosine 0.1 mg/kg IV** (max **6 mg**) rapid push with fast flush, arm raised; record a continuous strip.
-4. If no response: **adenosine 0.2 mg/kg IV** (max **12 mg**); a third dose of **0.3 mg/kg (max 12 mg)** and expert help if still in SVT.
+4. If no response:
+- **adenosine 0.2 mg/kg IV** (max **12 mg**)
+- Still in SVT: a third dose, **adenosine 0.3 mg/kg IV (max 12 mg)**, and expert help
 5. Unstable: **synchronized cardioversion 0.5–1 J/kg** under sedation if it does not delay the shock; if unsuccessful, **2 J/kg**.
 6. Recurrent or refractory (2025 AHA/AAP options). Do not stack drugs without electrophysiology advice:
 >> Drug | Dose
@@ -334,13 +336,18 @@ Document times, rhythms, drugs and shocks contemporaneously — a scribe is part
 > Second | **4 J/kg**
 > Later | **4 J/kg or more**, up to **10 J/kg**, not above the adult dose
 4. Give **epinephrine 0.01 mg/kg IV/IO** (max **1 mg**) during CPR after the 2nd shock, then every 3–5 min (AHA/AAP 2025). ERC teaches after the 3rd shock — follow your local course.
-5. Refractory VF / pVT: **amiodarone 5 mg/kg IV/IO** (max **300 mg**) or **lidocaine 1 mg/kg IV/IO** (max **100 mg**) after the 3rd shock. Amiodarone may be repeated, up to 3 doses in total (later doses max **150 mg**).
+5. Refractory VF / pVT, after the 3rd shock, one of:
+>> Drug | Dose
+> Amiodarone | **amiodarone 5 mg/kg IV/IO** (max **300 mg**) ;; Up to 3 doses in total, later doses max **150 mg**
+> Lidocaine | **lidocaine 1 mg/kg IV/IO** (max **100 mg**)
 6. Secure the airway with a cuffed tracheal tube when skilled help allows; confirm with waveform capnography; once intubated, compressions are continuous with ventilation at **20–30 breaths/min**.
 7. Consider reversible causes at every cycle — in post-cardiac-surgery arrest, emergency resternotomy within 5 min if no ROSC.`,
     escalation: `Call the full resuscitation team and PICU consultant at the start; assign a team leader, scribe and family liaison.
 No ROSC with a potentially reversible cause → early discussion of extracorporeal CPR (ECPR) where available — in-house cardiac arrests, especially post-surgical, are the strongest indication.
 Post-cardiac-surgery arrest → resternotomy trolley to the bedside immediately; open-chest CPR per unit protocol.
-Decisions to stop: team-led, usually after at least 20–30 min of high-quality CPR without ROSC and no reversible cause — longer in hypothermia, toxins and ECPR candidates. A single low end-tidal CO₂ value must not by itself determine termination (2025 AHA/AAP).`,
+Decisions to stop: team-led, usually after at least 20–30 min of high-quality CPR without ROSC and no reversible cause.
+- Longer in hypothermia, toxins and ECPR candidates.
+- A single low end-tidal CO₂ value must not by itself determine termination (2025 AHA/AAP).`,
     pitfalls: `• Pausing compressions for intubation, access or rhythm debates — quality CPR is the treatment
 • Hyperventilating after intubation — it raises intrathoracic pressure and reduces coronary perfusion
 • Wrong energy or unsynchronized / synchronized confusion: arrest rhythms get unsynchronized shocks
@@ -361,7 +368,10 @@ Continuous monitoring, arterial line and neuroprotective ventilation from the mo
 • Re-arrest from untreated electrolyte disturbance, hypoxia or tube displacement
 • Raised intracranial pressure after prolonged hypoxic–ischemic injury`,
     investigations: `Continuous ECG, arterial BP, capnography, temperature; hourly urine output and neurology observations.
-Gas with lactate trend, glucose, electrolytes; 12-lead ECG; CXR; echo for function and cause.
+First tests:
+- Gas with lactate trend, glucose, electrolytes
+- 12-lead ECG and CXR
+- Echo for function and cause
 EEG monitoring (continuous where available) — treat electrographic seizures, not just clinical ones.
 Neuroimaging once stable (CT acutely if a cause is sought; MRI for prognostication later, not in the first hours).
 Troponin, coagulation, FBC, cultures and cause-directed tests; document arrest duration and CPR quality for prognostication.`,
@@ -451,7 +461,10 @@ Continuous temperature, ECG and saturation monitoring; prostaglandin causes apne
 6. For single-ventricle / systemic duct physiology: target saturations **75–85%**, avoid hyperoxia and hyperventilation (they increase pulmonary steal), and keep hemoglobin adequate.
 7. Arrange urgent transfer to a cardiac center — prostaglandin buys time; it is not the treatment.`,
     escalation: `Immediate neonatal and pediatric cardiology involvement; transfer to a cardiac surgical center as soon as prostaglandin is running.
-Deterioration despite prostaglandin → check the infusion is actually running (line, dose, access), escalate the dose within range, and re-image — consider obstructed TAPVC or a restrictive atrial septum (transposition may need urgent balloon atrial septostomy).
+Deterioration despite prostaglandin:
+- Check the infusion is actually running: line, dose, access.
+- Escalate the dose within range.
+- Re-image: consider obstructed TAPVC or a restrictive atrial septum. Transposition may need urgent balloon atrial septostomy.
 Refractory shock / acidosis → PICU, inotropic support and ECMO-center discussion for the peri-operative period.
 Never delay prostaglandin for a lumbar puncture, imaging queue or transfer paperwork.`,
     pitfalls: `• Waiting for echo confirmation before starting prostaglandin in a collapsing neonate

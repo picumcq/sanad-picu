@@ -3,7 +3,12 @@
 Object.assign(PATHWAY_CONTENT, {
   "kawasaki": {
     presentation: `Acute self-limited vasculitis of medium arteries, mainly under 5 years — the coronary arteries are the target that matters.
-Classic criteria: fever for **≥ 5 days** plus at least 4 of 5 — bilateral non-exudative conjunctivitis, mucosal changes (strawberry tongue, cracked lips), polymorphous rash, extremity changes (edema, later periungual desquamation), cervical lymphadenopathy **≥ 1.5 cm** (usually unilateral).
+Classic criteria: fever for **≥ 5 days** plus at least 4 of 5:
+- Bilateral non-exudative conjunctivitis
+- Mucosal changes: strawberry tongue, cracked lips
+- Polymorphous rash
+- Extremity changes: edema, later periungual desquamation
+- Cervical lymphadenopathy **≥ 1.5 cm**, usually unilateral
 Incomplete Kawasaki disease is common in infants: prolonged fever with fewer features but supportive labs or echo changes — treat on suspicion, do not wait for all criteria.
 Kawasaki shock syndrome: hypotension and poor perfusion at presentation, often with myocardial dysfunction and IVIG resistance.
 ABCDE and cardiology involvement early; coronary aneurysms develop in about **25%** untreated, under **5%** with timely IVIG.`,
@@ -17,7 +22,13 @@ ABCDE and cardiology involvement early; coronary aneurysms develop in about **25
 AHA supplemental lab criteria for incomplete disease: anemia for age, platelets **≥ 450 × 10⁹/L** after day 7, albumin ≤ 3.0 g/dL, raised ALT, WBC **≥ 15 × 10⁹/L**, urine WBC **≥ 10/hpf**.
 Bloods: FBC, U&E, LFT, CRP, ESR, ferritin, troponin and BNP if shock or myocardial dysfunction; blood culture before IVIG.
 **Echocardiography at diagnosis** — coronary dimensions as Z-scores (adjusted for body surface area), ventricular function, effusion, valvular regurgitation.
-Coronary Z-score bands: **< 2** normal, **2 to < 2.5** dilation only, **2.5 to < 5** small aneurysm, **5 to < 10** medium aneurysm, **≥ 10** (or absolute diameter **≥ 8 mm**) large / giant aneurysm.
+Coronary Z-score:
+>> Z-score | Meaning
+> **< 2** | Normal
+> **2 to < 2.5** | Dilation only
+> **2.5 to < 5** | Small aneurysm
+> **5 to < 10** | Medium aneurysm
+> **≥ 10**, or diameter **≥ 8 mm** | Large / giant aneurysm
 Repeat echo at **1–2 weeks** and **4–6 weeks** if normal; more often and cardiology-led if coronaries are abnormal.`,
     treatment: `1. Admit, monitor, ABCDE; treat shock as septic / cardiogenic shock in parallel while the diagnosis is confirmed (see Shock pathways).
 2. **Immunoglobulin (IVIG) 2 g/kg** as one infusion over **10–12 hours**:
@@ -112,7 +123,9 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 > [0-1] Infusion, under 1 year | **28 units/kg/h**
 > [1-] Infusion, from 1 year | **20 units/kg/h**
 - Highest first rate 1650 units/h. Titrate to aPTT or anti-Xa per local protocol.
-5. Massive PE with hypotension or arrest: systemic thrombolysis with alteplase per hematology and the local massive-PE protocol, given in PICU with bleeding precautions — dosing regimens vary, so prescribe only against the local protocol (see Pitfalls).
+5. Massive PE with hypotension or arrest: systemic thrombolysis with alteplase, in PICU with bleeding precautions.
+- Per hematology and the local massive-PE protocol.
+- Dosing regimens vary, so prescribe only against the local protocol (see Pitfalls).
 6. Remove or replace an infected or malpositioned culprit CVC once anticoagulated, with hematology and interventional advice; do not pull a line the child still depends on without a plan.
 7. Continue anticoagulation for at least **3 months** for a provoked PE, with hematology follow-up and thrombophilia work-up as advised.`,
     escalation: `Massive PE or shock → PICU consultant, hematology, cardiology, interventional radiology and cardiothoracic surgery as a combined PE response.
@@ -147,7 +160,11 @@ Renal ultrasound with Dopplers — kidney size, scarring and renal artery flow.
 CT / MRI head if encephalopathy, seizures or focal signs (look for PRES); do not delay BP treatment for imaging in the deteriorating child.
 Medication and fluid-balance review, and a dialysis / nephrology history where relevant.`,
     treatment: `1. Admit to PICU / HDU, arterial line, continuous monitoring; treat seizures and protect the airway if consciousness is reduced.
-2. Reduce BP in a controlled way: **no more than 25% of the planned reduction in the first 8 hours**, aiming for gradual normalization over **24–48 hours** — precipitous falls cause cerebral, coronary and renal ischemia.
+2. Reduce BP in a controlled way:
+>> Time | Goal
+> First 8 hours | **No more than 25% of the planned reduction**
+> **24–48 hours** | Gradual normalization
+- Precipitous falls cause cerebral, coronary and renal ischemia.
 3. First-line IV infusion, choose one and titrate: **nicardipine 0.5–1 mcg/kg/min**, increased every 15–30 min (max 5 mcg/kg/min or 15 mg/h).
 4. Alternatives:
 >> Drug | Dose
@@ -193,13 +210,19 @@ CT chest if a massive air leak persists, the lung will not re-expand, or broncho
 2. **Immediate decompression**: needle thoracocentesis in the **4th–5th intercostal space, anterior axillary line** or 2nd intercostal space mid-clavicular line, with a large-bore cannula — expect a hiss of air and rapid improvement.
 3. In trained hands (trauma / pre-hospital / senior PICU), finger thoracostomy is an effective alternative and proceeds directly to drain insertion.
 4. Follow immediately with a formal intercostal drain — decompression with a cannula is only a bridge.
-5. Drain size guide: approximately **4 × the tracheal tube internal diameter (mm)** in French gauge — e.g. a 4.0 mm tube → about a **16 Fr** drain; choose the largest practical size for hemothorax or a large leak.
+5. Drain size, French: approximately **4 × the tracheal tube internal diameter (mm)**.
+- Example: a 4.0 mm tube → about a **16 Fr** drain.
+- Hemothorax or a large leak: choose the largest practical size.
 6. Connect to an underwater seal, confirm swinging and bubbling, secure and dress the drain, give analgesia, and obtain a CXR.
 7. Blocked or kinked drain in a child who is getting worse:
 - Unkink, reposition, check connections and suction.
 - Milk or flush only per local policy.
 - Tension signs and a drain that is not working: decompress as a new emergency, then replace the drain.
-8. Massive air leak (continuous bubbling, failure to re-expand): check for a displaced drain side-hole outside the chest, increase suction per surgical advice, minimize mean airway pressures, and involve thoracic surgery — consider bronchopleural fistula management at a specialist center.`,
+8. Massive air leak (continuous bubbling, failure to re-expand):
+- Check for a drain side-hole outside the chest.
+- Increase suction per surgical advice.
+- Minimize mean airway pressures.
+- Involve thoracic surgery: consider bronchopleural fistula management at a specialist center.`,
     escalation: `Any tension event → PICU consultant and, for trauma or surgical causes, the trauma / thoracic surgical team immediately.
 Failure to re-expand, massive air leak beyond **48 hours**, or recurrent pneumothorax → thoracic surgery and consideration of pleurodesis, VATS or fistula repair.
 Ventilated child with bilateral pneumothoraces or refractory hypoxemia → discuss high-frequency or independent lung strategies and ECMO only at a specialist center, after drains are proven patent.

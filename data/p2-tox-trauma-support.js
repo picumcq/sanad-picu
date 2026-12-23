@@ -110,7 +110,9 @@ Reassess temperature continuously during cooling — overshoot hypothermia is co
 2. Remove all clothing; rapid cooling by cold-water immersion where feasible (fastest), or continuous water spraying plus fanning (evaporative cooling); ice packs to neck, axillae and groin as adjuncts.
 3. Target: reduce core temperature to **38.5–39 °C**, then STOP active cooling to avoid overshoot; aim to achieve this within 30 min of recognition.
 4. Airway: intubate for coma / seizures / airway compromise; use non-depolarizing blockade if paralysis needed — avoid succinylcholine if hyperkalemia / rhabdomyolysis suspected.
-5. Shivering and agitation generate heat — treat with **lorazepam 0.1 mg/kg (max 4 mg) IV** or **diazepam 0.15–0.2 mg/kg (max 10 mg) IV**, titrated.
+5. Shivering and agitation generate heat. Treat, titrated, with one of:
+- **lorazepam 0.1 mg/kg (max 4 mg) IV**
+- **diazepam 0.15–0.2 mg/kg (max 10 mg) IV**
 6. Fluids: **0.9% saline / balanced crystalloid 10–20 mL/kg IV** boluses for hypotension, then titrate — anticipate rhabdomyolysis and protect kidneys with adequate urine output.
 7. Treat complications: hyperkalemia per standard protocol, seizures with benzodiazepines, correct hypoglycemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**.
 8. Do NOT give antipyretics (paracetamol / NSAIDs) — the set point is normal, they do not cool, and they worsen liver injury / coagulopathy. Dantrolene has no role in environmental heat stroke.
@@ -187,7 +189,10 @@ Document exposure agent, concentration, route, time and estimated amount if know
 > Then infuse | 10–20% of the loading dose per hour, to effect
 - A fast heart and large pupils are **not** end points.
 4. Oxime early, before aging: **pralidoxime 20–50 mg/kg (max 2 g) IV over 15–30 min**, then infusion **10–20 mg/kg/h IV** — per poison center advice; benefit is greatest within the first hours.
-5. Seizures / severe agitation: **diazepam 0.15–0.2 mg/kg (max 10 mg) IV** or **lorazepam 0.1 mg/kg (max 4 mg) IV** — benzodiazepines are also neuroprotective in OP poisoning; avoid phenytoin.
+5. Seizures / severe agitation, one of:
+- **diazepam 0.15–0.2 mg/kg (max 10 mg) IV**
+- **lorazepam 0.1 mg/kg (max 4 mg) IV**
+- Benzodiazepines are also neuroprotective in OP poisoning. Avoid phenytoin.
 6. Hypotension: **0.9% saline 10 mL/kg IV** boluses and vasoactive support as needed; correct hypoxia before treating bradycardia with more atropine alone.
 7. Activated charcoal **1 g/kg (max 50 g) PO/NG** only within 1 h and only with a protected airway, on poison center advice.
 8. Continue atropine infusion with daily review — premature weaning causes relapse of secretions; watch for intermediate syndrome weakness for at least 96 h.`,
@@ -219,7 +224,11 @@ Compare SpO₂ with co-oximeter SaO₂ — the gap is the diagnostic clue.
 Exposure history for the whole family; check co-residents and involve environmental / civil defense services for the source.`,
     treatment: `1. ABCDE. CO poisoning: **100% oxygen via non-rebreather mask** (or FiO₂ 1.0 if intubated) immediately and continuously — this shortens carboxyhemoglobin half-life from ~4–6 h in air to under 1 h.
 2. Continue high-flow O₂ until asymptomatic and carboxyhemoglobin normalized (<3–5%); monitor ECG and neurology.
-3. Hyperbaric oxygen: discuss with the poison center / hyperbaric unit for coma, seizures, cardiac ischemia, severe acidosis, pregnancy, or very high carboxyhemoglobin — indications are qualitative and center-dependent; do not delay 100% O₂ or transfer stabilization for it.
+3. Hyperbaric oxygen: discuss with the poison center / hyperbaric unit for any of:
+- Coma, seizures, cardiac ischemia or severe acidosis
+- Pregnancy
+- Very high carboxyhemoglobin
+- Indications are qualitative and center-dependent. Do not delay 100% O₂ or transfer stabilization for it.
 4. MetHb: remove the oxidant. Treat symptoms, or MetHb above 30% (above 10–20% with anemia, heart or lung disease).
 >> Dose | Methylene blue 1%
 > First, over 5 min | **1–2 mg/kg IV** (0.1–0.2 mL/kg)
@@ -341,7 +350,11 @@ Labs: blood gas (mixed respiratory / metabolic acidosis), potassium, ionized cal
 Urine color / myoglobin; document peak temperature, EtCO₂ and total dantrolene dose.
 After the crisis: referral for MH registry, genetic testing and in-vitro contracture testing per national pathway; counsel the family and issue an MH alert.
 Check the anesthetic machine / circuit as a differential only in parallel with treatment.`,
-    treatment: `1. STOP the trigger: discontinue volatile agents, do not give further succinylcholine, change to total IV anesthesia, hyperventilate with **100% oxygen at high fresh gas flows**, insert activated charcoal filters / change circuit per MH protocol.
+    treatment: `1. STOP the trigger:
+- Discontinue volatile agents. No further succinylcholine.
+- Change to total IV anesthesia.
+- Hyperventilate with **100% oxygen at high fresh gas flows**.
+- Insert activated charcoal filters / change circuit per MH protocol.
 2. Call for help, declare MH, contact the national MH hotline / on-call service early for real-time advice.
 3. **Dantrolene 2.5 mg/kg IV** at once, as fast as possible:
 - Repeat every 10–15 min until EtCO₂, heart rate and rigidity fall.
@@ -390,8 +403,13 @@ Cultures from patient and unit if bacterial contamination suspected; report ever
 2. Clerical check at the bedside and inform the blood bank urgently — another patient may be at risk from a paired / swapped unit.
 3. Acute hemolytic reaction: aggressive fluids **0.9% saline 10–20 mL/kg IV** to maintain urine output ≥1–2 mL/kg/h, treat DIC / hyperkalemia, PICU and hematology involvement; vasopressors for refractory shock.
 4. Anaphylaxis: **epinephrine 0.01 mg/kg (max 0.5 mg) IM** immediately, repeat every 5 min as needed; antihistamine and steroids are adjuncts only, never substitutes.
-5. Febrile non-hemolytic / mild allergic: **paracetamol 15 mg/kg (max 1 g) PO/IV** and / or antihistamine per blood bank advice; transfusion may restart ONLY if the blood bank confirms a minor reaction and symptoms fully settle — otherwise the unit stays stopped.
-6. Breathlessness: TACO — sit up, oxygen, **furosemide 0.5–1 mg/kg (max 40 mg) IV**, slow / stop further fluids. TRALI — oxygen and ventilatory support (lung-protective, CPAP / intubation as needed); diuretics do NOT help TRALI and may harm.
+5. Febrile non-hemolytic / mild allergic: **paracetamol 15 mg/kg (max 1 g) PO/IV** and / or antihistamine per blood bank advice.
+- Restart ONLY if the blood bank confirms a minor reaction and symptoms fully settle.
+- Otherwise the unit stays stopped.
+6. Breathlessness:
+>> Cause | Do
+> TACO | Sit up, oxygen, **furosemide 0.5–1 mg/kg (max 40 mg) IV**. Slow or stop further fluids
+> TRALI | Oxygen and lung-protective support, CPAP or intubation as needed ;; Diuretics do NOT help and may harm
 7. Bacterial contamination: stop unit, cultures, and start broad-spectrum **antibiotics per sepsis pathway** immediately with PICU support.
 8. Document fully, complete the hemovigilance report, and inform the family honestly — duty of candour applies to transfusion errors.`,
     escalation: `PICU for hemolytic reaction, anaphylaxis, TRALI, significant TACO, or any reaction with hypotension / hypoxemia.

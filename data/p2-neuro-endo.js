@@ -20,7 +20,9 @@ Object.assign(PATHWAY_CONTENT, {
 • Neurosurgery reviews imaging and the shunt; CSF sampling and any shunt tap are by neurosurgery only — do not tap or compress the reservoir yourself.
 • If infection suspected: CSF (via neurosurgery), wound and abdominal ultrasound for pseudocyst as directed.`,
     treatment: `1. ABCDE: airway protection if GCS ≤ 8, neuroprotective ventilation, head up 30 degrees, head midline; treat seizures and correct hypoglycemia.
-2. Raised ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolemic.
+2. Raised ICP crisis:
+- **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min, or
+- **mannitol 0.25–1 g/kg IV (max 100 g)** if normotensive and euvolemic
 3. Urgent neurosurgical referral in every suspected malfunction or infection — definitive treatment is surgical (revision, externalization or removal), not medical.
 4. Suspected shunt infection: after cultures, cover skin and hospital organisms (IDSA ventriculitis guidance and local policy).
 >> Cover | Give
@@ -67,7 +69,9 @@ Tunkel AR, Hasbun R, Bhimraj A, et al. 2017 Infectious Diseases Society of Ameri
 > Nicardipine | **0.5–5 mcg/kg/min IV**
 > Labetalol | **0.4–1 mg/kg/h**, max 3 mg/kg/h
 > Hydralazine, if no infusion | **0.1–0.2 mg/kg IV (max 20 mg)**
-4. Treat seizures with a benzodiazepine first line, then **levetiracetam 60 mg/kg IV (max 4500 mg)** as a preferred second-line agent; avoid phenytoin where possible as it may interact with culprit drugs and has been implicated in PRES.
+4. Treat seizures with a benzodiazepine first.
+- Then **levetiracetam 60 mg/kg IV (max 4500 mg)** as a preferred second-line agent.
+- Avoid phenytoin where possible: it may interact with culprit drugs and has been implicated in PRES.
 5. Stop or reduce the culprit drug in discussion with the parent team: hold calcineurin inhibitor or chemotherapy agent and seek specialist advice on substitution.
 6. Correct magnesium and other electrolytes; treat the underlying cause (renal failure, sepsis, eclampsia-equivalent states in adolescents).
 7. Continue maintenance antihypertensives and a short course of antiepileptic therapy, tapered as imaging and EEG allow, per neurology.`,
@@ -142,7 +146,9 @@ Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr
 • Bloods: FBC, U&E, blood gas, CK; normal CSF helps distinguish from GBS.
 • EMG / repetitive stimulation can support the diagnosis (incremental response) but must not delay treatment.`,
     treatment: `1. ABCDE and PICU admission: intubate electively for bulbar failure, weak cough or falling respiratory function — expect prolonged ventilation and wean slowly.
-2. Contact public health / reference center immediately to release antitoxin: for infant botulism give **human botulism immune globulin (BabyBIG) 50 mg/kg IV** as a single dose, infused slowly per product instructions, as early as possible.
+2. Contact public health / reference center immediately to release antitoxin.
+- Infant botulism: **human botulism immune globulin (BabyBIG) 50 mg/kg IV** as a single dose, as early as possible.
+- Infuse slowly per product instructions.
 3. Older children with foodborne or wound botulism receive equine botulinum antitoxin via the reference service — dosing and allergy precautions are product-specific and directed by that service.
 4. Supportive care is the mainstay: ventilation, enteral nutrition (NG feeding once safe), eye care for ptosis, VTE and pressure-area care, physiotherapy.
 5. AVOID aminoglycoside antibiotics and other neuromuscular blockers where possible — they potentiate the toxin's blockade and worsen paralysis.
@@ -184,7 +190,9 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 > Mannitol | **0.5–1 g/kg IV (max 100 g)**
 > 3% saline | **2.5–5 mL/kg IV (max 250 mL)**
 - No response in 30 min: a second dose may be given, as advised.
-4. Intubate if airway, breathing or neurology demands it, with senior anesthetic help: avoid hyperventilation — target PaCO₂ in the normal range for the child's compensated state and avoid abrupt rises or falls, as both aggressive hypercapnia and hypocapnia are harmful.
+4. Intubate if airway, breathing or neurology demands it, with senior anesthetic help.
+- Avoid hyperventilation. Target PaCO₂ in the normal range for the child's compensated state.
+- Avoid abrupt rises or falls: both hypercapnia and hypocapnia are harmful.
 5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral edema.
 6. Treat fever, seizures and pain; avoid bicarbonate, which is associated with cerebral edema risk and is not part of routine DKA care.
 7. After stabilization, CT head to exclude other pathology, and continue hourly neurology in PICU.`,
@@ -203,7 +211,11 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
   "euglycemic-dka-hhs": {
     presentation: `Two hyperglycemic emergencies that are missed because the glucose misleads.
 • Euglycemic DKA: ketoacidosis with glucose under 11 mmol/L — seen with SGLT2 inhibitor use, starvation, pregnancy, vomiting with reduced intake, or partially treated DKA. Ketones and the anion gap tell the truth.
-• Hyperosmolar hyperglycemic state (HHS): severe hyperglycemia, effective osmolality over **320 mOsm/kg**, severe dehydration, minimal ketosis and acidosis (venous pH over 7.30 — ISPAD 2026 aligned the HHS pH cut-off with adult criteria; the 2022 chapter used 7.25 — and bicarbonate over 15 mmol/L), often with altered consciousness.
+• Hyperosmolar hyperglycemic state (HHS), often with altered consciousness:
+- Severe hyperglycemia and severe dehydration
+- Effective osmolality over **320 mOsm/kg**
+- Minimal ketosis and acidosis: venous pH over 7.30, bicarbonate over 15 mmol/L
+- ISPAD 2026 aligned the pH cut-off with adult criteria; the 2022 chapter used 7.25.
 • Mixed DKA / HHS features occur, especially in adolescents with type 2 diabetes and obesity.
 • Both carry high thrombosis risk; HHS dehydration is deeper and evolves over days.`,
     differentials: `• Standard hyperglycemic DKA
@@ -220,7 +232,9 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
     treatment: `1. ABCDE and PICU / HDU referral for both conditions; treat shock with **0.9% saline 10 mL/kg IV** boluses with reassessment (HHS may need repeated boluses — dehydration is often 12–15% of body weight).
 2. Euglycemic DKA: follow the standard DKA pathway (ISPAD) but add dextrose early — start **10% dextrose-containing fluids** alongside insulin so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal.
 3. Euglycemic DKA insulin: **insulin infusion 0.05–0.1 units/kg/h IV** per DKA protocol, continued until ketonemia and acidosis resolve, with glucose maintained using dextrose.
-4. HHS is fluid-first: restore perfusion and dilute glucose with fluids over 24–48 h (ISPAD 2026 allows 0.45–0.9% sodium chloride for HHS rehydration); aim for a gradual fall in osmolality and sodium — rapid shifts risk cerebral edema.
+4. HHS is fluid-first: restore perfusion and dilute glucose with fluids over 24–48 h.
+- ISPAD 2026 allows 0.45–0.9% sodium chloride for HHS rehydration.
+- Aim for a gradual fall in osmolality and sodium: rapid shifts risk cerebral edema.
 5. HHS insulin comes LATER and LOWER: start only after initial fluid resuscitation and when glucose stops falling with fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV** per ISPAD.
 6. Replace potassium early and generously once urine output is established in HHS (losses are large); monitor phosphate, calcium and magnesium.
 7. Hold SGLT2 inhibitors and other culprit drugs; give thromboprophylaxis by age and risk in HDU / PICU, especially in HHS with a central line.
@@ -254,7 +268,9 @@ U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that
 • ECG: sinus tachycardia or atrial fibrillation with rapid response; echocardiogram for ventricular function before and during beta-blockade.
 • Calculate the Burch–Wartofsky score and document it; involve endocrinology immediately.
 • Search for and treat the precipitant: cultures, chest imaging, urinalysis as indicated.`,
-    treatment: `1. ABCDE, PICU and endocrinology: high-flow monitoring, treat hyperthermia with active cooling and **paracetamol 15 mg/kg IV / PO (max 1 g)** — AVOID aspirin, which displaces T4 from binding proteins and worsens free hormone levels.
+    treatment: `1. ABCDE, PICU and endocrinology, with close monitoring.
+- Hyperthermia: active cooling and **paracetamol 15 mg/kg IV / PO (max 1 g)**.
+- AVOID aspirin: it displaces T4 from binding proteins and worsens free hormone levels.
 2. Beta-blocker, with care:
 >> Child | Give
 > Heart failure possible | **Esmolol 50–250 mcg/kg/min**: short-acting and easy to titrate
@@ -283,7 +299,11 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
   },
   "refeeding-syndrome": {
     presentation: `Refeeding syndrome: potentially fatal electrolyte and fluid shifts when feeding is restarted after a period of starvation, as insulin drives phosphate, potassium and magnesium intracellularly.
-• At-risk children: severe malnutrition or faltering growth, anorexia nervosa, prolonged fasting or minimal intake for over 5–10 days, oncology patients, chronic disease with weight loss, post-operative or critically ill children after prolonged nil by mouth.
+• At-risk children:
+- Severe malnutrition or faltering growth, or anorexia nervosa
+- Prolonged fasting or minimal intake for over 5–10 days
+- Oncology patients, or chronic disease with weight loss
+- Post-operative or critically ill children after prolonged nil by mouth
 • Features appear 2–5 days into feeding: weakness, edema, cardiac failure, arrhythmia, respiratory weakness, seizures and encephalopathy.
 • Hypophosphatemia is the hallmark, but potassium and magnesium falls are equally dangerous.
 • Prevention by risk assessment BEFORE feeding is the whole strategy.`,
@@ -298,10 +318,18 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
 • Daily weights, strict fluid balance, and clinical review for edema, tachycardia and respiratory signs.
 • Continue monitoring for at least 5–7 days, and through calorie advancement until electrolytes are stable on full feeds.`,
     treatment: `1. Identify risk and involve dietetics BEFORE feeding starts; correct existing electrolyte deficits first or in parallel — do not start feeds into uncorrected low phosphate, potassium or magnesium.
-2. Give thiamine BEFORE the first feed: **thiamine 2 mg/kg IV / PO (max 100 mg)** daily for at least 5–7 days in high-risk children, plus a balanced multivitamin and trace elements, per ASPEN 2020 and local policy.
-3. Start low and advance slowly: in high-risk children begin at about **10–20 kcal/kg/day** (or roughly 40–50% of goal), advancing by about a third of goal every 1–2 days to reach full feeds over 4–7 days, per dietitian plan.
+2. Give thiamine BEFORE the first feed: **thiamine 2 mg/kg IV / PO (max 100 mg)** daily.
+- High-risk children: for at least 5–7 days.
+- Add a balanced multivitamin and trace elements, per ASPEN 2020 and local policy.
+3. Start low and advance slowly, per dietitian plan:
+- High risk: begin at about **10–20 kcal/kg/day**, or roughly 40–50% of goal.
+- Advance by about a third of goal every 1–2 days.
+- Reach full feeds over 4–7 days.
 4. Replace electrolytes proactively and generously by enteral or IV routes per local ranges and levels: expect ongoing phosphate, potassium and magnesium requirements throughout the first week, not a single correction dose.
-5. If phosphate falls by over **30% from baseline**, or potassium / magnesium fall below range during advancement: reduce calories by about half, replace electrolytes aggressively and recheck in 12 hours before advancing again (ASPEN 2020).
+5. If phosphate falls by over **30% from baseline**, or potassium / magnesium fall below range:
+- Reduce calories by about half.
+- Replace electrolytes aggressively.
+- Recheck in 12 hours before advancing again (ASPEN 2020).
 6. Restrict sodium and fluid modestly in the first days in severely malnourished children to avoid precipitating cardiac failure; monitor for edema and tachycardia.
 7. Feed enterally where possible with a standard feed as directed by dietetics; check glucose regularly as insulin responses normalize.`,
     escalation: `• Symptomatic hypophosphatemia, arrhythmia, cardiac or respiratory failure: stop or halve feeds, PICU / HDU, IV electrolyte replacement and continuous ECG monitoring.

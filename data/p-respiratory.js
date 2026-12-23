@@ -148,7 +148,11 @@ British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. 
 • Microbiology: tracheal aspirate, blood cultures, viral PCR including influenza / RSV.
 • FBC, U&E, LFT, coagulation, CRP/procalcitonin; conservative fluid balance charting is itself a monitor.
 • CT only if it will change management (e.g. surgical focus) and the child is transportable.`,
-    treatment: `1. Lung-protective ventilation: tidal volume **6–8 mL/kg** predicted body weight; go to **4–6 mL/kg** if needed to stay under the pressure limits. Plateau **≤ 28 cmH₂O** (up to 32 with reduced chest-wall compliance), driving pressure **≤ 15 cmH₂O** where measurable.
+    treatment: `1. Lung-protective ventilation:
+>> Setting | Limit
+> Tidal volume | **6–8 mL/kg** predicted body weight ;; **4–6 mL/kg** if needed to stay under the pressure limits
+> Plateau | **≤ 28 cmH₂O**, up to 32 with reduced chest-wall compliance
+> Driving pressure | **≤ 15 cmH₂O** where measurable
 2. PEEP: titrate to oxygenation and compliance, typically **10–15 cmH₂O** in moderate–severe pARDS per PALICC-2 PEEP/FiO₂ tables; avoid derecruitment.
 3. Targets: **SpO₂ 92–97%** in mild/moderate pARDS; in severe pARDS accept **< 92%** once PEEP is optimized, but avoid < 88% and > 97%. Permissive hypercapnia to **pH ≥ 7.20**.
 4. Conservative fluids once resuscitated: aim neutral-to-negative balance; diurese if overloaded, avoid unnecessary boluses.
@@ -266,7 +270,10 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 • CT chest with contrast only for suspected necrosis/abscess, failure to improve, or pre-surgical planning.
 • Re-image if fever persists > 48–72 h after drainage — undrained loculation is the usual cause.`,
     treatment: `1. ABCDE, O₂ to **SpO₂ ≥ 92%**, continuous monitoring; treat sepsis in parallel if present.
-2. IV antibiotics: **ceftriaxone 50 mg/kg IV daily (max 2 g)** or co-amoxiclav per local policy; add **clindamycin 13 mg/kg IV q8h (max 900 mg)** or vancomycin if S. aureus / MRSA or necrotizing disease is suspected — refine with microbiology.
+2. IV antibiotics, refined with microbiology:
+>> When | Give
+> First | **ceftriaxone 50 mg/kg IV daily (max 2 g)** or co-amoxiclav per local policy
+> S. aureus, MRSA or necrotizing disease suspected | Add **clindamycin 13 mg/kg IV q8h (max 900 mg)** or vancomycin
 3. Small, uncomplicated effusion (under 10 mm on ultrasound, child improving): antibiotics and observation, no drain (IDSA/PIDS 2026).
 4. Moderate or large effusion, respiratory compromise or ongoing sepsis: ultrasound-guided **small-bore drain, 12 Fr or less**, with an underwater seal, under sedation or anesthesia with analgesia.
 5. Loculated effusion or empyema:
