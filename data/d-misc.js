@@ -133,7 +133,7 @@ Object.assign(DRUG_CONTENT, {
     dosePerKg: 0.05,
     infusion: `• DKA (ISPAD): start soluble insulin infusion at **0.05 units/kg/h** (range **0.05–0.1 units/kg/h**) AFTER initial fluid resuscitation has begun (typically after the first hour of fluids).
 • **NO insulin bolus in DKA** — boluses increase the risk of cerebral oedema and hypokalaemia.
-• Hyperkalaemia (separate indication): **0.1 units/kg/h** insulin infusion given WITH a dextrose infusion to prevent hypoglycaemia, alongside other potassium-lowering measures.
+• Hyperkalaemia (separate indication): single dose **0.1 units/kg IV (max 5 units)** WITH dextrose 0.5 g/kg (max 25 g), alongside other potassium-lowering measures.
 • Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to ~14–17 mmol/L in DKA rather than stopping insulin.`,
     preparation: `• Standard concentration: 1 unit/mL soluble (regular) insulin in 0.9% saline (e.g. 50 units in 50 mL).
 • Prime the giving set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
@@ -224,7 +224,7 @@ Object.assign(DRUG_CONTENT, {
   },
   "vancomycin": {
     dosePerKg: 15,
-    infusion: `• Serious MRSA / CNS infection: **15 mg/kg/dose q6h** (= **60 mg/kg/day**) IV.
+    infusion: `• Serious MRSA infection: **15 mg/kg/dose q6h** (= **60 mg/kg/day**) IV. Meningitis, pneumonia, endocarditis or bone infection: **20 mg/kg/dose q6h** (1 month–12 years). Max 2.5 g per dose, then by level.
 • Infuse over **at least 1 h** (max rate ~10 mg/min) — faster infusion causes red man syndrome.
 • **AUC-guided monitoring** is the standard: target AUC24/MIC 400–600; check levels and renal function, and involve pharmacy for dose individualisation.`,
     preparation: `• Dilute in 0.9% saline or D5W to ≤ 5 mg/mL peripherally (up to 10 mg/mL centrally if fluid-restricted).

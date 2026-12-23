@@ -97,7 +97,7 @@ Reassess temperature continuously during cooling — overshoot hypothermia is co
 4. Airway: intubate for coma / seizures / airway compromise; use non-depolarising blockade if paralysis needed — avoid succinylcholine if hyperkalaemia / rhabdomyolysis suspected.
 5. Shivering and agitation generate heat — treat with **lorazepam 0.1 mg/kg (max 4 mg) IV** or **diazepam 0.15–0.2 mg/kg (max 10 mg) IV**, titrated.
 6. Fluids: **0.9% saline / balanced crystalloid 10–20 mL/kg IV** boluses for hypotension, then titrate — anticipate rhabdomyolysis and protect kidneys with adequate urine output.
-7. Treat complications: hyperkalaemia per standard protocol, seizures with benzodiazepines, correct hypoglycaemia **dextrose 10% 2–5 mL/kg IV**.
+7. Treat complications: hyperkalaemia per standard protocol, seizures with benzodiazepines, correct hypoglycaemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**.
 8. Do NOT give antipyretics (paracetamol / NSAIDs) — the set point is normal, they do not cool, and they worsen liver injury / coagulopathy. Dantrolene has no role in environmental heat stroke.
 9. Broad-spectrum antibiotics if sepsis remains in the differential after cultures.`,
     escalation: `PICU for all heat stroke — coma, seizures, DIC, renal failure, liver injury or cardiovascular instability.
@@ -273,9 +273,9 @@ Involve the poison centre — both syndromes are clinical diagnoses; drug levels
 3. ABCDE, continuous core temperature; aggressive sedation with benzodiazepines — **lorazepam 0.1 mg/kg (max 4 mg) IV** titrated, or diazepam infusion — sedation reduces muscle activity, heat generation and autonomic surge in both syndromes.
 4. Aggressive cooling for temperature >39 °C: exposure, ice packs, cooled IV fluids and evaporative cooling; target <38.5 °C. Antipyretics do not work.
 5. Fluids: **0.9% saline / balanced crystalloid 10–20 mL/kg IV** then titrate to urine output ≥1–2 mL/kg/h for rhabdomyolysis protection.
-6. Serotonin syndrome antidote: **cyproheptadine 0.25 mg/kg (max 12 mg) PO/NG as a loading dose, then 0.25 mg/kg/day divided every 6 h** — oral only, crush tablets; benefit is adjunctive, never a substitute for sedation and cooling.
+6. Serotonin syndrome antidote: cyproheptadine **0.25 mg/kg/day** PO/NG divided every 6–8 h (max 12 mg/day at 2–6 years, 16 mg/day at 7–14 years); any larger loading dose is a toxicology decision — oral only, crush tablets; benefit is adjunctive, never a substitute for sedation and cooling.
 7. Severe hyperthermia / rigidity unresponsive to benzodiazepines: intubate and paralyse with a NON-depolarising agent (avoid succinylcholine — hyperkalaemia risk); avoid physical restraint, which worsens hyperthermia and lactic acidosis.
-8. NMS-specific, on specialist advice: **dantrolene 1–2.5 mg/kg IV** repeated per response, and / or bromocriptine PO/NG dosed per toxicology / neurology advice; ECT is a last-resort specialist option in refractory NMS.
+8. NMS-specific, on specialist advice: **dantrolene 1–2.5 mg/kg IV** repeated per response (total max 10 mg/kg), and / or bromocriptine PO/NG dosed per toxicology / neurology advice; ECT is a last-resort specialist option in refractory NMS.
 9. Avoid antipsychotics for agitation in serotonin syndrome, and avoid bromocriptine in serotonin syndrome (it is serotonergic). Treat hyperkalaemia and DIC complications as they arise.`,
     escalation: `PICU for temperature >39 °C, rigidity, reduced GCS, rhabdomyolysis, or need for paralysis / ventilation.
 Nephrology for oliguric renal failure from rhabdomyolysis; haematology if DIC develops.
@@ -309,7 +309,7 @@ Check the anaesthetic machine / circuit as a differential only in parallel with 
 2. Call for help, declare MH, contact the national MH hotline / on-call service early for real-time advice.
 3. Dantrolene immediately: **dantrolene 2.5 mg/kg IV** as fast as possible, repeated every 10–15 min titrated to falling EtCO₂, heart rate and rigidity — total requirement may exceed **10 mg/kg**; do not stop early because the first dose seems ineffective.
 4. Active cooling if temperature >38.5 °C: cold IV fluids, ice packs, surface cooling — STOP at 38.5 °C to avoid overshoot.
-5. Treat hyperkalaemia: **calcium gluconate 10% 0.5 mL/kg (max 20 mL) IV** for ECG changes, **insulin 0.1 units/kg IV with dextrose 0.5 g/kg**, and sodium bicarbonate per gas / potassium.
+5. Treat hyperkalaemia: **calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)** for ECG changes, **insulin 0.1 units/kg IV (max 5 units)** with **dextrose 0.5 g/kg (max 25 g)**, and sodium bicarbonate per gas / potassium.
 6. Acidosis and arrhythmias: sodium bicarbonate **1–2 mmol/kg IV** for severe metabolic acidosis; treat arrhythmias per PALS but AVOID calcium channel blockers with dantrolene (hyperkalaemia / myocardial depression interaction).
 7. Protect kidneys: aggressive fluids to urine output ≥2 mL/kg/h; forced alkaline diuresis per MH protocol advice.
 8. After stabilisation: dantrolene maintenance **1 mg/kg IV every 4–6 h** (or infusion per protocol) for at least 24 h — recrudescence occurs in ~25% of cases.

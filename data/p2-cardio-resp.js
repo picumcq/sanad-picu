@@ -96,8 +96,8 @@ D-dimer has limited value in hospitalised PICU children (frequently raised for o
 Image the legs / line site with Doppler ultrasound for the source thrombus, and review CVC position and necessity.`,
     treatment: `1. Oxygen to target saturations, monitoring, senior help; treat obstructive shock physiology — cautious small fluid aliquots only, as excess volume worsens RV dilatation.
 2. Start anticoagulation as soon as PE is strongly suspected, unless there is a major bleeding contraindication — do not wait for imaging in the unstable child.
-3. **Enoxaparin (LMWH) 1 mg/kg subcutaneously every 12 hours** for children **≥ 2 months**; infants **< 2 months: 1.5 mg/kg every 12 hours** — monitor anti-Xa levels (target about **0.5–1.0 units/mL** at 4 hours) per haematology.
-4. Unstable, rapidly changing, or likely to need procedures / thrombolysis: use **unfractionated heparin** instead — loading dose **75 units/kg IV** (max **5000 units**), then infusion **28 units/kg/hour** in infants and **20 units/kg/hour** in children over 1 year, titrated to aPTT / anti-Xa per local protocol.
+3. Enoxaparin (LMWH) subcutaneously every 12 hours by age: under 2 months **1.7 mg/kg**, 2 months to under 6 years **1.3 mg/kg**, 6 years and over **1 mg/kg** — monitor anti-Xa levels (target about **0.5–1.0 units/mL** at 4 hours) per haematology.
+4. Unstable, rapidly changing, or likely to need procedures / thrombolysis: use **unfractionated heparin** instead — loading dose **75 units/kg IV (max 8000 units)** over 10 min (omit after stroke or with high bleeding risk), then infusion **28 units/kg/h** under 1 year and **20 units/kg/h** from 1 year (max initial rate 1650 units/h), titrated to aPTT / anti-Xa per local protocol.
 5. Massive PE with hypotension or arrest: systemic thrombolysis with alteplase per haematology and the local massive-PE protocol, given in PICU with bleeding precautions — dosing regimens vary, so prescribe only against the local protocol (see Pitfalls).
 6. Remove or replace an infected or malpositioned culprit CVC once anticoagulated, with haematology and interventional advice; do not pull a line the child still depends on without a plan.
 7. Continue anticoagulation for at least **3 months** for a provoked PE, with haematology follow-up and thrombophilia work-up as advised.`,
@@ -134,8 +134,8 @@ CT / MRI head if encephalopathy, seizures or focal signs (look for PRES); do not
 Medication and fluid-balance review, and a dialysis / nephrology history where relevant.`,
     treatment: `1. Admit to PICU / HDU, arterial line, continuous monitoring; treat seizures and protect the airway if consciousness is reduced.
 2. Reduce BP in a controlled way: **no more than 25% of the planned reduction in the first 8 hours**, aiming for gradual normalisation over **24–48 hours** — precipitous falls cause cerebral, coronary and renal ischaemia.
-3. First-line IV infusion, choose one and titrate: **nicardipine 0.5–5 mcg/kg/min** IV infusion, starting at the low end.
-4. Alternatives: **labetalol 0.2–1 mg/kg IV** bolus (max **40 mg** per dose) or infusion **0.25–3 mg/kg/hour** (avoid in asthma and decompensated heart failure), or **esmolol** infusion **50–300 mcg/kg/min** after an optional loading dose per local protocol (useful with aortic / coarctation pathology, specialist-led).
+3. First-line IV infusion, choose one and titrate: **nicardipine 0.5–1 mcg/kg/min**, increased every 15–30 min (max 5 mcg/kg/min or 15 mg/h).
+4. Alternatives: **labetalol 0.2–1 mg/kg IV** bolus (max **40 mg** per dose) or infusion **0.4–1 mg/kg/h** (max 3 mg/kg/h) (avoid in asthma and decompensated heart failure), or **esmolol 500 mcg/kg IV** over 1 min then **50–250 mcg/kg/min** (useful with aortic / coarctation pathology, specialist-led).
 5. Intermittent option where infusions are unavailable: **hydralazine 0.1–0.2 mg/kg IV** (max **20 mg** per dose) every 4–6 hours — expect a less predictable response.
 6. Pulmonary oedema / fluid overload: **furosemide 0.5–1 mg/kg IV** (max **40 mg**) and urgent nephrology review for dialysis or ultrafiltration.
 7. Hypertensive urgency (no end-organ damage): oral therapy per nephrology, e.g. isradipine, amlodipine, clonidine or labetalol per local formulary, with slower reduction over days and close follow-up.`,
@@ -210,7 +210,7 @@ Once intubated: expect heavy secretion burden — chart suction frequency, secre
     treatment: `1. Keep the child calm and upright with a parent; give oxygen as tolerated; call anaesthetics, ENT and PICU consultant immediately.
 2. Secure the airway in **theatre** with ENT present: inhalational induction, rigid bronchoscopy to inspect, debride and suction, then intubation — often with a tube **0.5–1 size smaller** than predicted because of subglottic oedema.
 3. Have tracheostomy capability in the room — a difficult or obstructed airway here may not be solvable from above.
-4. Start IV antibiotics immediately after cultures: **vancomycin 15 mg/kg IV** per dose (max **1 g** per dose) every 6 hours for MRSA cover, plus a third-generation cephalosporin such as **ceftriaxone 50 mg/kg IV** once daily (max **2 g**) — refine with microbiology and local policy.
+4. Start IV antibiotics immediately after cultures: **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)** for MRSA cover, plus a third-generation cephalosporin such as **ceftriaxone 50 mg/kg IV** once daily (max **2 g**) — refine with microbiology and local policy.
 5. Nebulised epinephrine and corticosteroids may be tried while theatre is prepared, but a poor response is expected — do not let repeated nebulisers delay the airway.
 6. In PICU: humidified ventilation, frequent suctioning and tube-patency vigilance; a blocked tube from pseudomembrane is the main ongoing risk.
 7. Repeat bronchoscopy may be needed for persistent obstruction or failure to wean; extubate only when secretions thin, an air leak returns and the airway has been re-inspected if in doubt.`,

@@ -95,7 +95,7 @@ Review every potassium source: fluids, feeds, TPN, drugs, transfusions.
 Urine output and renal function to plan definitive potassium removal.`,
     treatment: `1. Stop all potassium intake; continuous ECG monitoring; treat the underlying cause in parallel.
 2. Membrane stabilisation if ECG changes or K **>6.5 mmol/L**: **calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)** over 5–10 min; may repeat once.
-3. Shift potassium intracellularly: **insulin (soluble) 0.1 unit/kg IV (max 10 units)** with **glucose 0.5 g/kg (D10% 5 mL/kg, max 25 g)** over 30 min; monitor glucose hourly for at least 6 h.
+3. Shift potassium intracellularly: **insulin (soluble) 0.1 unit/kg IV (max 5 units)** with **glucose 0.5 g/kg (D10% 5 mL/kg, max 25 g)** over 30 min; monitor glucose hourly for at least 6 h.
 4. **Salbutamol nebulised 2.5 mg (<25 kg) or 5 mg (≥25 kg)**; IV salbutamol is an alternative in PICU with monitoring.
 5. **Sodium bicarbonate 1–2 mmol/kg IV (max 50 mmol)** only if significant metabolic acidosis coexists.
 6. Remove potassium: a potassium binder (patiromer or sodium/calcium polystyrene sulfonate per local formulary), loop diuretic if urine output is preserved.
@@ -243,7 +243,7 @@ Glucose requirement: a glucose infusion rate >8 mg/kg/min to hold normoglycaemia
 Rebound/recurrence pattern and timing relative to feeds, fasting and illness.`,
     treatment: `1. Conscious and safe to swallow: fast-acting oral carbohydrate; recheck in 15 min.
 2. IV treatment: **D10% 5 mL/kg IV (0.5 g/kg, max 250 mL)**; recheck glucose in 15 min and repeat once if still low.
-3. No IV access: **glucagon 0.03 mg/kg IM (max 1 mg)** — ineffective if glycogen stores are empty (starvation, liver failure, glycogen storage disease).
+3. No IV access: **glucagon 0.03 mg/kg IM (max 1 mg)** (about 0.5 mg under 20 kg, 1 mg from 20 kg) — ineffective if glycogen stores are empty (starvation, liver failure, glycogen storage disease).
 4. Follow with a maintenance glucose infusion, typically D10% at maintenance rate; calculate and chart the glucose infusion rate.
 5. Persistent or recurrent hypoglycaemia: escalate the infusion rate/concentration (central access for >12.5% dextrose) and treat the cause — **hydrocortisone 2 mg/kg IV (max 100 mg)** if adrenal insufficiency is possible.
 6. Confirmed hyperinsulinism: diazoxide and octreotide only with endocrinology/metabolic guidance; frequent feeds and uncooked cornstarch are ward measures, not rescue therapy.
@@ -315,8 +315,8 @@ CT/MRI head if coma or focal signs, after stabilisation; EEG for subclinical sei
 Repeat ammonia every 4 h during therapy to judge trajectory, not just the peak.`,
     treatment: `1. Stop protein intake and all feeds — but for **24–48 h maximum**; prolonged protein starvation drives catabolism and worsens ammonia.
 2. Stop catabolism with calories: **D10% (or higher centrally) IV at 1.5× maintenance**, targeting a glucose infusion rate of **8–10 mg/kg/min**; add intralipid for calories on metabolic advice. Add insulin if hyperglycaemia limits delivery.
-3. Nitrogen scavengers IV: **sodium benzoate 250 mg/kg (max 12 g)** and **sodium phenylacetate 250 mg/kg (max 12 g)**, each as a loading dose over 90–120 min, then the same dose of each over 24 h — with metabolic team direction.
-4. **Arginine hydrochloride 200 mg/kg IV (max 12 g)** loading, then 200 mg/kg over 24 h, for urea cycle defects (not in arginase deficiency).
+3. Nitrogen scavengers IV: up to 20 kg, **sodium benzoate 250 mg/kg** and **sodium phenylacetate 250 mg/kg**; over 20 kg, 5.5 g/m² of each. Give as a loading dose over 90–120 min, then the same dose of each over 24 h — with metabolic team direction.
+4. Arginine hydrochloride over 90–120 min, then the same dose over 24 h, for urea cycle defects. CPS or OTC deficiency: **200 mg/kg IV** up to 20 kg, 4 g/m² above. Citrullinaemia or argininosuccinic aciduria: **600 mg/kg IV** up to 20 kg, 12 g/m² above (not in arginase deficiency).
 5. Give **carglumic acid** promptly if NAGS deficiency is known or suspected, per metabolic advice.
 6. Treat cerebral oedema (head up, avoid hypotonic fluids, hypertonic therapy as needed), seizures without valproate, and any precipitating infection.
 7. Reintroduce protein/essential amino acids by 24–48 h with dietetics and the metabolic team, even if by NG essential amino acid mixture.`,

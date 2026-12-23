@@ -2,7 +2,7 @@
 
 Paediatric intensive care at the bedside: 93 pathways, 28 drugs, 133 calculators, 22 scores, an arrest timer and a weight-based emergency sheet. Installs on a phone and works offline.
 
-Live: https://picumcq.github.io/sanad-picu/
+Live: https://sanadpicu.pages.dev/ (mirror: https://picumcq.github.io/sanad-picu/)
 
 **Clinical sign-off is pending.** This is decision support for trained clinicians, not a substitute for a formulary or local protocol. The app lists what was checked, what changed and what still needs review under "What was checked".
 
@@ -16,6 +16,8 @@ No build step. Open `index.html` through any local web server.
 | Pathway text | `data/p-*.js` and `data/p2-*.js` |
 | Drug text | `data/d-*.js` |
 | Dose arithmetic for drugs and the emergency sheet | `data/dosing.js` |
+| Doses and maximums shown in every pathway | `data/limits.js` |
+| Monitor, key numbers, why, next steps | `data/depth-a.js`, `data/depth-b.js` |
 | Scores and calculators | `data/s-*.js`, `data/c-lib-*.js` |
 | The change log shown in the app | `data/revisions.js` |
 | Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams) |

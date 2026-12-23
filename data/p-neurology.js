@@ -21,7 +21,7 @@ Object.assign(PATHWAY_CONTENT, {
     treatment: `1. Neuroprotective RSI and ventilation: avoid hypoxia and hypotension at induction; ventilate to PaCO₂ **35–40 mmHg** — no prophylactic hyperventilation.
 2. Head up 30 degrees, head midline, loose ETT ties, adequate sedation and analgesia; treat pain and agitation.
 3. Maintain SBP above age threshold (avoid any hypotension): roughly **> 70 + (2 × age in years) mmHg** as a minimum guide; use fluids and vasoactives early.
-4. ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV** is an alternative if normotensive and euvolaemic.
+4. ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
 5. Brief hyperventilation only as a bridge for imminent herniation while definitive treatment is arranged.
 6. Seizure prophylaxis for 7 days (e.g. **levetiracetam** or **phenytoin** per local protocol); treat clinical and electrographic seizures promptly.
 7. Maintain normoglycaemia, normothermia, Na 135–145 mmol/L (higher target often used with hypertonic therapy per neurosurgery), platelets and coagulation corrected.
@@ -54,8 +54,8 @@ Object.assign(PATHWAY_CONTENT, {
 • Continuous EEG monitoring once convulsions stop if not waking, paralysed, or on infusion therapy.
 • MRI brain when stabilised in new-onset or refractory status; CT urgently if trauma, focal signs or raised ICP concern.`,
     treatment: `1. At 5 min give first-line benzodiazepine: **lorazepam 0.1 mg/kg IV (max 4 mg)**, or **midazolam 0.2 mg/kg IV/IM/intranasal (max 10 mg)**, or **diazepam 0.2 mg/kg IV (max 10 mg)**; repeat once after 5–10 min if still seizing.
-2. Correct glucose if low: **10% dextrose 2–5 mL/kg IV (max 250 mL)**; correct other electrolytes as results return.
-3. By 20 min give ONE second-line agent: **levetiracetam 60 mg/kg IV (max 4500 mg)**, or **fosphenytoin 20 mg PE/kg IV (max 1500 mg PE)**, or **sodium valproate 20–40 mg/kg IV (max 3000 mg)** — equivalent efficacy in ESETT.
+2. Correct glucose if low: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**; correct other electrolytes as results return.
+3. By 20 min give ONE second-line agent: **levetiracetam 60 mg/kg IV (max 4500 mg)**, or **fosphenytoin 20 mg PE/kg IV (max 1500 mg PE)**, or **sodium valproate 40 mg/kg IV (max 3000 mg)** (avoid under 2 years, in liver or mitochondrial disease) — equivalent efficacy in ESETT.
 4. Call anaesthetics / PICU early — by second-line failure, prepare for RSI and intubation.
 5. Third line: RSI and continuous infusion, e.g. **midazolam infusion** titrated to seizure suppression on continuous EEG, per local protocol.
 6. Treat the cause in parallel: antimicrobials, electrolyte correction, antidotes as indicated.
@@ -91,8 +91,8 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 • EEG to exclude non-convulsive status; LP when safe (no focal signs, no coagulopathy, haemodynamically stable) — never delay antimicrobials for LP.
 • Consider metabolic work-up: plasma amino acids, urine organic acids, especially in infants or recurrent episodes.`,
     treatment: `1. ABCDE: airway protection / intubation if indicated, oxygen to normal saturations, support circulation; treat hypotension promptly.
-2. Correct hypoglycaemia immediately: **10% dextrose 2–5 mL/kg IV (max 250 mL)**, then a glucose infusion to prevent recurrence.
-3. Treat seizures; if opioid toxicity is plausible, give **naloxone 10 mcg/kg IV** titrated to response (full reversal dose **100 mcg/kg, max 2 mg**) per local protocol.
+2. Correct hypoglycaemia immediately: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, then a glucose infusion to prevent recurrence.
+3. Treat seizures; if opioid toxicity is plausible, give **naloxone 1–5 mcg/kg IV (max 100 mcg)** titrated to breathing (full reversal dose **100 mcg/kg, max 2 mg**) per local protocol.
 4. If CNS infection is possible, give age-appropriate empiric antibiotics plus **aciclovir** for encephalitis cover without delay.
 5. Raised ICP signs: head up 30 degrees, hyperosmolar therapy with **3% saline 2–5 mL/kg IV**, urgent imaging and neurosurgical discussion.
 6. Hyperammonaemia: stop protein feeds, give IV glucose to suppress catabolism, seek metabolic advice urgently — ammonia scavengers and dialysis are specialist decisions.
@@ -127,9 +127,9 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • CT before LP only for focal signs, papilloedema or coma — imaging must not delay antibiotics.
 • MRI if encephalitis, abscess or complications suspected; audiology follow-up after bacterial meningitis.`,
     treatment: `1. ABCDE and sepsis resuscitation in parallel; treat shock with **0.9% saline 10 mL/kg IV** boluses with reassessment.
-2. Empiric antibiotics within 1 hour — under 3 months: **cefotaxime 50 mg/kg IV** plus **amoxicillin 50 mg/kg IV** (Listeria cover) per local policy; over 3 months: **ceftriaxone 50 mg/kg IV (max 2 g)** every 12 h (100 mg/kg/day, max 4 g/day) or cefotaxime per local policy.
-3. Add **aciclovir 10 mg/kg IV** (age-adjusted dosing in neonates per local policy) whenever encephalitis / HSV is possible.
-4. Give **dexamethasone 0.15 mg/kg IV (max 10 mg)** with or just before the first antibiotic dose where pneumococcal or Hib meningitis is suspected, per local policy; continue only if confirmed as indicated.
+2. Empiric antibiotics within 1 hour — under 3 months: **cefotaxime 50 mg/kg IV q6–8h** plus **ampicillin 75–100 mg/kg IV q6–8h** (Listeria and group B streptococcus cover; intervals by age); over 3 months: **ceftriaxone 50 mg/kg IV (max 2 g)** every 12 h (100 mg/kg/day, max 4 g/day) plus **vancomycin 20 mg/kg IV q6h (max 2.5 g per dose, then by level)** where resistant pneumococcus is possible.
+3. Add aciclovir IV q8h by age (under 3 months **20 mg/kg**, 3 months to 12 years **10–15 mg/kg**, over 12 years **10 mg/kg**; keep well hydrated, adjust for renal function) whenever encephalitis / HSV is possible.
+4. Give **dexamethasone 0.15 mg/kg IV q6h (max 10 mg)** with or just before the first antibiotic dose where pneumococcal or Hib meningitis is suspected, per local policy; continue only if confirmed as indicated.
 5. Treat seizures, correct hypoglycaemia and electrolytes; manage raised ICP per the TBI / raised ICP principles.
 6. Droplet precautions until 24 h of effective therapy; notify public health and arrange contact prophylaxis for meningococcal / Hib disease.
 7. Narrow therapy on culture / PCR results with microbiology advice; typical bacterial courses are 7–14 days by organism.`,
@@ -268,7 +268,7 @@ Nakagawa TA et al. Guidelines for the determination of brain death in infants an
 • ECG / QTc before and during antipsychotic therapy if used for severe delirium.
 • Daily sedation interruption or target review on the ward round, with a documented weaning plan once infusions exceed 5–7 days.`,
     treatment: `1. Treat pain first: **morphine infusion 10–40 mcg/kg/h IV** (bolus **100 mcg/kg, max 10 mg**) or fentanyl per local protocol; add regular paracetamol and regional techniques where possible.
-2. Sedation: **midazolam infusion 30–120 mcg/kg/h IV** titrated to score is common practice, but minimise benzodiazepines where possible given delirium risk; consider dexmedetomidine or clonidine as adjuncts per local protocol.
+2. Sedation: **midazolam infusion 30–120 mcg/kg/h IV** titrated to score is common practice, but minimise benzodiazepines where possible given delirium risk; prefer **dexmedetomidine 0.2–1 mcg/kg/h** (optional load 0.5–1 mcg/kg over 10 min) where haemodynamics allow; enteral clonidine is an alternative.
 3. Use the lightest effective target, daily interruption / reassessment, early mobilisation, day-night routine, parental presence and sleep protection.
 4. Prevent withdrawal: after ≥ 5 days of infusion, convert to enteral methadone / clonidine or a structured taper per local protocol rather than stopping abruptly; score with WAT-1.
 5. Treat withdrawal when WAT-1 ≥ 3: give rescue opioid / benzodiazepine dose per protocol and slow the taper.

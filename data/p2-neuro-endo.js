@@ -20,9 +20,9 @@ Object.assign(PATHWAY_CONTENT, {
 • Neurosurgery reviews imaging and the shunt; CSF sampling and any shunt tap are by neurosurgery only — do not tap or compress the reservoir yourself.
 • If infection suspected: CSF (via neurosurgery), wound and abdominal ultrasound for pseudocyst as directed.`,
     treatment: `1. ABCDE: airway protection if GCS ≤ 8, neuroprotective ventilation, head up 30 degrees, head midline; treat seizures and correct hypoglycaemia.
-2. Raised ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV** is an alternative if normotensive and euvolaemic.
+2. Raised ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
 3. Urgent neurosurgical referral in every suspected malfunction or infection — definitive treatment is surgical (revision, externalisation or removal), not medical.
-4. Suspected shunt infection: after cultures, start empiric cover for skin and nosocomial organisms per local policy and IDSA ventriculitis guidance, typically **vancomycin 15 mg/kg IV (max 1 g per dose)** plus **cefepime 50 mg/kg IV (max 2 g per dose)** or meropenem as advised by microbiology and neurosurgery.
+4. Suspected shunt infection: after cultures, start empiric cover for skin and nosocomial organisms per local policy and IDSA ventriculitis guidance, typically **vancomycin 20 mg/kg IV q6h (max 2.5 g per dose, then by level)** plus **cefepime 50 mg/kg IV q8h (max 2 g)** or **meropenem 40 mg/kg IV q8h (max 2 g)** as advised by microbiology and neurosurgery.
 5. Do not delay antibiotics for imaging or CSF in a septic child; give analgesia, antipyretics and sepsis resuscitation in parallel.
 6. Keep nil by mouth once surgery is likely; correct coagulation and group and save blood.
 7. Reassess neurology frequently and repeat CT if GCS falls or pupils change while awaiting theatre.`,
@@ -57,7 +57,7 @@ Object.assign(PATHWAY_CONTENT, {
 • LP only after imaging and if infection remains a concern.`,
     treatment: `1. ABCDE: protect airway if needed, treat seizures promptly (see status epilepticus pathway) and check glucose.
 2. Control blood pressure in PICU / HDU with continuous monitoring: reduce mean arterial pressure by about **20–25% in the first few hours**, then normalise gradually over 24–48 h — avoid abrupt falls.
-3. Use a titratable infusion where possible, e.g. **nicardipine infusion 0.5–5 mcg/kg/min IV** or **labetalol infusion 0.25–3 mg/kg/h IV** per local protocol; intermittent **hydralazine 0.1–0.2 mg/kg IV (max 20 mg)** is an alternative per local policy.
+3. Use a titratable infusion where possible, e.g. **nicardipine infusion 0.5–5 mcg/kg/min IV** or **labetalol 0.4–1 mg/kg/h** (max 3 mg/kg/h) per local protocol; intermittent **hydralazine 0.1–0.2 mg/kg IV (max 20 mg)** is an alternative per local policy.
 4. Treat seizures with a benzodiazepine first line, then **levetiracetam 60 mg/kg IV (max 4500 mg)** as a preferred second-line agent; avoid phenytoin where possible as it may interact with culprit drugs and has been implicated in PRES.
 5. Stop or reduce the culprit drug in discussion with the parent team: hold calcineurin inhibitor or chemotherapy agent and seek specialist advice on substitution.
 6. Correct magnesium and other electrolytes; treat the underlying cause (renal failure, sepsis, eclampsia-equivalent states in adolescents).
@@ -168,7 +168,7 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Reassess fluid balance, insulin timing and sodium trajectory with the diabetes / PICU team when deterioration occurs.`,
     treatment: `1. Stop and treat immediately on suspicion: call PICU and the diabetes team; raise the head of the bed to 30 degrees and keep the head midline.
 2. Reduce the IV fluid rate (typically to about two-thirds of the current rate) while cerebral oedema therapy is given, per ISPAD 2026.
-3. Give hyperosmolar therapy at once: **mannitol 0.5–1 g/kg IV** over 10–15 min, or **3% hypertonic saline 2.5–5 mL/kg IV** over 10–15 min — choose per local protocol and availability; a second dose may be given if there is no response within 30 min, as advised.
+3. Give hyperosmolar therapy at once: **mannitol 0.5–1 g/kg IV (max 100 g)** over 10–15 min, or **3% hypertonic saline 2.5–5 mL/kg IV** over 10–15 min — choose per local protocol and availability; a second dose may be given if there is no response within 30 min, as advised.
 4. Intubate if airway, breathing or neurology demands it, with senior anaesthetic help: avoid hyperventilation — target PaCO₂ in the normal range for the child's compensated state and avoid abrupt rises or falls, as both aggressive hypercapnia and hypocapnia are harmful.
 5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral oedema.
 6. Treat fever, seizures and pain; avoid bicarbonate, which is associated with cerebral oedema risk and is not part of routine DKA care.
@@ -240,8 +240,8 @@ U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that
 • Calculate the Burch–Wartofsky score and document it; involve endocrinology immediately.
 • Search for and treat the precipitant: cultures, chest imaging, urinalysis as indicated.`,
     treatment: `1. ABCDE, PICU and endocrinology: high-flow monitoring, treat hyperthermia with active cooling and **paracetamol 15 mg/kg IV / PO (max 1 g)** — AVOID aspirin, which displaces T4 from binding proteins and worsens free hormone levels.
-2. Beta-blockade for adrenergic symptoms with caution: **esmolol infusion** (short-acting and titratable, per local protocol) is preferred if heart failure is possible; **propranolol 0.5–1 mg/kg PO divided every 6 h (max 40 mg per dose)** is the oral alternative — seek cardiology / endocrine advice first if there is decompensated heart failure, where beta-blockade can precipitate collapse.
-3. Give a thionamide FIRST to block new hormone synthesis: **methimazole 0.5–1 mg/kg/day PO / NG divided every 8 h (max 40 mg/day)** per endocrinology (propylthiouracil is generally avoided in children because of hepatotoxicity, except on specialist advice).
+2. Beta-blockade for adrenergic symptoms with caution: **esmolol 50–250 mcg/kg/min** (short-acting and titratable) is preferred if heart failure is possible; **propranolol 0.5 mg/kg PO (max 40 mg)** every 6 h is the oral alternative — seek cardiology / endocrine advice first if there is decompensated heart failure, where beta-blockade can precipitate collapse.
+3. Give a thionamide FIRST to block new hormone synthesis: methimazole **0.4–0.7 mg/kg PO/NG (max 30 mg)** every 6–8 h in storm, directed by endocrinology (usual hyperthyroid dosing is 0.4–0.7 mg/kg per DAY, max 30 mg/day) (propylthiouracil is generally avoided in children because of hepatotoxicity, except on specialist advice).
 4. Give iodine ONLY at least 1 hour AFTER the first thionamide dose (earlier iodine provides substrate for new hormone): saturated potassium iodide solution dosed by endocrinology per local protocol.
 5. Give stress-dose glucocorticoid, e.g. **hydrocortisone** at stress dosing per local endocrine protocol, to block T4 to T3 conversion and cover relative adrenal insufficiency.
 6. Supportive care: IV fluids for dehydration and insensible losses, correct electrolytes and glucose, treat heart failure and arrhythmia with cardiology input, and treat the precipitant (including empiric antibiotics if infection is possible).

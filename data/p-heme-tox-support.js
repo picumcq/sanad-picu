@@ -62,8 +62,8 @@ Define Cairo–Bishop grade to guide dialysis discussion with nephrology.`,
     treatment: `1. Stop nephrotoxins, continuous ECG monitoring, strict input/output; involve oncology and nephrology early.
 2. Hyperhydration: **0.9% saline / balanced crystalloid 2–3 L/m²/day** (no added potassium), aim urine output >2 mL/kg/h; no routine urinary alkalinisation.
 3. Uric acid control — low / intermediate risk: **allopurinol 10 mg/kg/day (max 800 mg/day) PO divided q8h**.
-4. High risk or established TLS: **rasburicase 0.15–0.2 mg/kg IV once** (repeat per uric acid) — avoid in G6PD deficiency (haemolysis / methaemoglobinaemia); blood for uric acid must go on ice after rasburicase.
-5. Hyperkalaemia: **calcium gluconate 10% 0.5 mL/kg (max 20 mL) IV** if ECG changes, **insulin 0.1 units/kg IV with dextrose 0.5 g/kg**, nebulised salbutamol and potassium binders per local protocol.
+4. High risk or established TLS: **rasburicase 0.1–0.2 mg/kg IV once** (round down to a whole 1.5 mg vial) (repeat per uric acid) — avoid in G6PD deficiency (haemolysis / methaemoglobinaemia); blood for uric acid must go on ice after rasburicase.
+5. Hyperkalaemia: **calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)** if ECG changes, **insulin 0.1 units/kg IV (max 5 units)** with **dextrose 0.5 g/kg (max 25 g)**, nebulised salbutamol and potassium binders per local protocol.
 6. Hyperphosphataemia: phosphate restriction, oral phosphate binders; avoid IV calcium unless symptomatic hypocalcaemia (calcium × phosphate precipitation).
 7. Furosemide only for fluid overload with adequate filling — not to force diuresis in hypovolaemia.
 8. Dialysis for refractory hyperkalaemia, hyperphosphataemia with symptomatic hypocalcaemia, volume overload, uraemia or oliguria despite above.`,
@@ -168,12 +168,12 @@ ECG for QRS / QTc in cardiotoxic ingestions; CK if prolonged immobility / agitat
 Targeted drug levels only where they change management (paracetamol, salicylate, iron, lithium, theophylline, digoxin, carboxyhaemoglobin).
 Imaging / endoscopy for caustic or foreign body (button battery) ingestion as indicated.
 Save samples; involve safeguarding in toddler ingestions and psychiatry in deliberate self-harm.`,
-    treatment: `1. ABCDE: protect airway (intubate if GCS ≤8 or airway at risk), high-flow O₂, treat hypoglycaemia **dextrose 10% 2–5 mL/kg IV**, correct hypotension with **0.9% saline 10 mL/kg** boluses.
+    treatment: `1. ABCDE: protect airway (intubate if GCS ≤8 or airway at risk), high-flow O₂, treat hypoglycaemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, correct hypotension with **0.9% saline 10 mL/kg** boluses.
 2. Treat seizures with **lorazepam 0.1 mg/kg (max 4 mg) IV**; avoid phenytoin in most toxic seizures.
 3. Call the national poison centre early for every significant ingestion — advice changes decontamination, antidote and observation decisions.
 4. Decontamination: single-dose **activated charcoal 1 g/kg (max 50 g) PO/NG within 1 h** of a potentially toxic ingestion ONLY if airway is protected / child is alert and cooperative.
 5. No syrup of ipecac. Gastric lavage and whole-bowel irrigation only on poison centre advice for specific indications.
-6. Give specific antidote promptly where indicated (see High-Risk Poisonings) — e.g. **naloxone 0.1 mg/kg (max 2 mg) IV/IM** for opioid toxidrome with respiratory depression.
+6. Give specific antidote promptly where indicated (see High-Risk Poisonings) — e.g. **naloxone 0.1 mg/kg (max 2 mg) IV/IM** for opioid arrest or apnoea; if the child is still breathing or opioid-dependent, titrate **1–5 mcg/kg (max 100 mcg)**.
 7. Enhanced elimination (urinary alkalinisation, multiple-dose charcoal, haemodialysis) only for specific toxins on poison centre / nephrology advice.
 8. Observe for the toxin-specific risk period; continuous ECG monitoring for cardiotoxic agents.`,
     escalation: `PICU for reduced GCS, recurrent seizures, arrhythmia, hypotension, or need for antidote infusion / enhanced elimination.
@@ -318,7 +318,7 @@ Calculate oxygen requirement for the journey plus reserve (at least double expec
 Document observations, infusions and drugs given; confirm receiving unit, bed and estimated arrival time.
 Reassess immediately before departure — if the child has deteriorated, re-stabilise and inform the retrieval team.`,
     treatment: `1. Stabilise before transfer: secure airway, treat pneumothorax, correct hypotension, hypoglycaemia and seizures — do not depart with untreated ABCDE problems.
-2. Sugar: check glucose, treat hypoglycaemia **dextrose 10% 2–5 mL/kg IV**, start maintenance dextrose infusion for infants / at-risk children.
+2. Sugar: check glucose, treat hypoglycaemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, start maintenance dextrose infusion for infants / at-risk children.
 3. Temperature: active warming, hat and warmed fluids; target normothermia (unless post-arrest protocol states otherwise).
 4. Airway / breathing: continuous capnography for intubated children, spare ETT, suction, self-inflating bag and full oxygen reserve.
 5. Blood pressure: secure access ×2, fluid / vasoactive infusions on battery pumps with spare syringes prepared — **epinephrine infusion** running before departure if shock is likely en route.

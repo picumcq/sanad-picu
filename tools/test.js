@@ -38,3 +38,14 @@ ok(o.SCORE_DEFS["misc-crit"].compute({ age_lt21: 1, fever: 1, hospitalised: 1, c
 // max energy
 const e = o.PICUCalc.shockEnergy(80); assert(e.defibSecond <= 200 && e.cardioSecond <= 200);
 console.log("ok:", n, "assertions,", o.PATHWAYS.length, "pathways,", o.DRUGS.length, "drugs,", o.LIB_CALCS.length + 6, "calculators,", o.SCORES.length, "scores");
+// doses and limits: every pathway has rows and notes, every row exists, and a written maximum is never exceeded
+const L = o.LIMITS, amt = t => t.split("–").pop();
+for (const p of o.PATHWAYS) { assert(o.PATH_LIMITS[p.id], "limits " + p.id); for (const k of o.PATH_LIMITS[p.id].split(" ")) assert(L[k], p.id + " " + k); for (const k of ["n", "m", "w", "a"]) assert(o.DEPTH[p.id] && o.DEPTH[p.id][k].length > 60, "depth " + p.id + " " + k); }
+for (const [k, r] of Object.entries(L)) { assert(r[0] && r[1] && r[2] && r[3], k); const cap = r[2].match(/^(\d[\d,.]*) (mg|mcg|g|mL|units|mmol)$/); if (!cap) continue;
+  const x = D.limit(r, 120, 15); if (!x || x.off) continue; const h = x.hits[0], v = D.convert(+amt(h.text).replace(/[^\d.]/g, ""), h.twin.unit, cap[2]); if (v != null) assert(v <= +cap[1].replace(/,/g, "") + 1e-9, k + " " + h.text + " > " + r[2]); }
+ok(D.limit(L.cagl, 120, 15).hits.map(h => h.text), ["3,000 mg", "30 mL"]); ok(D.limit(L.nac, 120, 15).hits.map(h => h.text), ["15,000 mg", "5,000 mg", "10,000 mg"]);
+ok(D.limit(L.insK, 120, 15).hits.map(h => h.text), ["5 units", "25 g"]); ok(D.limit(L.scav, 30, 9), { off: true }); ok(D.limit(L.salbN, 8, 1).hits.map(h => h.text), ["2.5 mg"]);
+// the shared table and the drug and emergency pages agree
+for (const [k, n, i] of [["epiArrest", "Epinephrine IV/IO"], ["amio", "Amiodarone IV/IO"], ["lido", "Lidocaine IV/IO"], ["mag", "Magnesium sulfate"], ["cagl", "Calcium gluconate 10%"], ["adeno1", "Adenosine, 1st"], ["adeno2", "Adenosine, 2nd"], ["epiIM", "Epinephrine IM"], ["d10", "10% dextrose"], ["midS", "Midazolam IM/IN"], ["lora", "Lorazepam IV"], ["leve", "Levetiracetam IV"], ["hts", "3% saline"], ["mann", "Mannitol 20%"]]) {
+  const r = o.RESUS.flatMap(g => g.rows).find(r => r.name === n); assert(r, n); const c = L[k][2].match(/^([\d,.]+) (\w+)/); assert.strictEqual(D.convert(+c[1].replace(/,/g, ""), c[2], r.unit), r.max, n); }
+console.log("doses and limits:", Object.keys(L).length, "rows");

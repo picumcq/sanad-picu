@@ -94,8 +94,8 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 • CXR only if focal signs, asymmetry, subcutaneous emphysema or deterioration — exclude pneumothorax / consolidation.
 • PEF if the child can do it and it does not delay treatment; never delay bronchodilators for tests.
 • Theophylline level if already on aminophylline/theophylline at home.`,
-    treatment: `1. High-flow O₂ to **SpO₂ 94–98%**. Nebulised **salbutamol 2.5 mg (< 5 y) / 5 mg (≥ 5 y)** driven by O₂, plus **ipratropium 250 mcg** nebulised, repeated as needed or continuous nebulisation.
-2. Steroid early: **prednisolone 1–2 mg/kg PO (max 40 mg)** or **methylprednisolone 1 mg/kg IV (max 40 mg)** if vomiting / IV access in place.
+    treatment: `1. High-flow O₂ to **SpO₂ 94–98%**. Nebulised **salbutamol 2.5 mg (< 5 y) / 5 mg (≥ 5 y)** driven by O₂, plus **ipratropium 250–500 mcg** nebulised (500 mcg from 12 y) every 20 min for the first 3 doses. Severe attack: continuous **salbutamol 0.5 mg/kg/h** (max 30 mg/h).
+2. Steroid early: **prednisolone 1–2 mg/kg PO (max 60 mg)** once daily, or **methylprednisolone 2 mg/kg IV (max 80 mg)** load then 2 mg/kg/day divided q6–12h (max 60 mg/day under 12 y, 80 mg/day from 12 y) if vomiting or severe.
 3. **Magnesium sulfate 25–75 mg/kg IV (max 2 g)** over 20 min — give early in severe attacks.
 4. IV salbutamol if poor response: loading **15 mcg/kg IV (max 250 mcg)** over 10 min, then infusion **1–2 mcg/kg/min**, titrated (up to 5 mcg/kg/min in PICU with ECG/K⁺ monitoring).
 5. Aminophylline if still refractory and not already on theophylline: loading **5 mg/kg IV (max 500 mg)** over 20 min, then **1 mg/kg/h** infusion (0.5 mg/kg/h if > 12 y); check levels.
@@ -245,7 +245,7 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 • CT chest with contrast only for suspected necrosis/abscess, failure to improve, or pre-surgical planning.
 • Re-image if fever persists > 48–72 h after drainage — undrained loculation is the usual cause.`,
     treatment: `1. ABCDE, O₂ to **SpO₂ ≥ 92%**, continuous monitoring; treat sepsis in parallel if present.
-2. IV antibiotics: **ceftriaxone 50 mg/kg IV daily (max 2 g)** or co-amoxiclav per local policy; add **clindamycin 10 mg/kg IV q8h (max 600 mg/dose)** or vancomycin if S. aureus / MRSA or necrotising disease is suspected — refine with microbiology.
+2. IV antibiotics: **ceftriaxone 50 mg/kg IV daily (max 2 g)** or co-amoxiclav per local policy; add **clindamycin 13 mg/kg IV q8h (max 900 mg)** or vancomycin if S. aureus / MRSA or necrotising disease is suspected — refine with microbiology.
 3. Small effusion (< 10 mm on ultrasound, child improving): antibiotics and observation alone are reasonable.
 4. Moderate–large effusion, respiratory compromise or persisting sepsis → ultrasound-guided small-bore chest drain (pigtail) with underwater seal, placed under sedation/GA with analgesia.
 5. Loculated empyema: intrapleural fibrinolytic through the drain per local protocol (agent and dose vary by centre — confirm locally rather than improvising), or proceed to VATS if fibrinolysis is unsuitable.
@@ -285,8 +285,8 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
     treatment: `1. Pre-oxygenate 3 min with 100% O₂ by bag-mask (gentle assisted breaths if apnoeic); leave nasal cannula O₂ on during laryngoscopy for apnoeic oxygenation; position head-up/sniffing, suction under the pillow.
 2. Optimise physiology first: fluid bolus **10 mL/kg** if shocked, push-dose epinephrine drawn up (**1 mcg/kg IV (max 10 mcg)** from a labelled 10 mcg/mL dilution, per local protocol) for predicted collapse. 10 mcg/kg is the cardiac ARREST dose — never give it to a child with a pulse.
 3. Premedicate selectively: **atropine 20 mcg/kg IV (min 100 mcg, max 500 mcg)** for infants, bradycardia risk or suxamethonium use.
-4. Induction: **ketamine 1–2 mg/kg IV** (haemodynamically stable choice; bronchodilates) or **fentanyl 1–2 mcg/kg IV** + **propofol 1–2 mg/kg IV** in the stable, euvolaemic child — reduce doses in shock.
-5. Paralyse: **rocuronium 1.2 mg/kg IV** (preferred) or **suxamethonium 1 mg/kg IV in children, 2 mg/kg in infants (max 150 mg)** if no contraindication (hyperkalaemia, burns > 24 h, neuromuscular disease).
+4. Induction: **ketamine 1–2 mg/kg IV (max 150 mg)** (haemodynamically stable choice; bronchodilates) or **fentanyl 1–2 mcg/kg IV (max 100 mcg)** + **propofol 1–2 mg/kg IV** in the stable, euvolaemic child — reduce doses in shock.
+5. Paralyse: **rocuronium 1.2 mg/kg IV (max 100 mg)** (preferred) or **suxamethonium 1 mg/kg IV in children, 2 mg/kg in infants (max 150 mg)** if no contraindication (hyperkalaemia, burns > 24 h, neuromuscular disease).
 6. Intubate at 45–60 s with video laryngoscopy available; confirm with sustained waveform capnography, bilateral air entry and SpO₂; secure the tube and note depth.
 7. Post-intubation: sedation/analgesia infusion, CXR, blood gas at 15–30 min, set lung-protective settings, NG tube, eye and pressure care.
 8. Cannot intubate, cannot oxygenate: supraglottic airway, call ENT/anaesthesia, prepare needle cricothyrotomy in the older child as a last resort — oxygenation, not intubation, is the goal.`,
@@ -320,7 +320,7 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 • Echo in any ventilated or hypoxaemic infant: pulmonary hypertension and right heart strain change management and ECMO candidacy.
 • Continuous apnoea / SpO₂ monitoring for ALL admitted young infants, even if currently well between episodes.`,
     treatment: `1. Admit, isolate (droplet precautions), continuous apnoea and saturation monitoring; minimal handling — handling provokes paroxysms and apnoea.
-2. Macrolide early: **azithromycin 10 mg/kg PO/IV on day 1 (max 500 mg), then 5 mg/kg daily on days 2–5 (max 250 mg)** — preferred in neonates (erythromycin carries pyloric stenosis risk). Antibiotics limit transmission; they do not shorten established paroxysmal illness.
+2. Macrolide early: under 6 months, **azithromycin 10 mg/kg PO/IV** once daily for all 5 days; from 6 months, **10 mg/kg (max 500 mg)** on day 1, then **5 mg/kg (max 250 mg)** daily on days 2–5. Azithromycin is preferred in neonates (erythromycin carries pyloric stenosis risk). Antibiotics limit transmission; they do not shorten established paroxysmal illness.
 3. Supportive respiratory care: O₂, HFNC or CPAP for apnoea/hypoxaemia; suction only when needed, gently.
 4. Intubate and ventilate for recurrent apnoea, exhaustion or refractory hypoxaemia; expect labile pulmonary hypertension — avoid hypoxia, acidosis and agitation, consider inhaled nitric oxide for documented pulmonary hypertension.
 5. Hyperleukocytosis with cardiorespiratory compromise (typically **WBC > 50 × 10⁹/L and rising, or > 70–100 × 10⁹/L**): urgent haematology/PICU discussion for exchange transfusion or leukapheresis — do not wait for collapse. (Thresholds are consensus-based, not trial-derived.)

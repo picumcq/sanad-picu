@@ -118,7 +118,19 @@
     return y <= 5 ? 2 * y + 8 : 3 * y + 7;
   }
   function sbpFloor(y) { if (y == null) return null; if (y < 1 / 12) return 60; if (y < 1) return 70; if (y < 10) return Math.round(70 + 2 * y); return 90; }
-  var api = { scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor };
+  // One row of the doses-and-limits table: the dose text, its written maximum and who the row is for.
+  function limit(row, weight, age) {
+    var d = row[1], cap = /^\d[\d,.]* (mg|mcg|g|mL|units|mmol)$/.test(row[2]) ? row[2] : null, who = row[4] || {};
+    if (!(weight > 0) || /J\/kg/.test(d)) return null;
+    if ((who.maxW && weight > who.maxW) || (who.minAge != null && age != null && age < who.minAge) || (who.maxAge != null && age != null && age >= who.maxAge)) return { off: true };
+    if (cap && !/max \d/.test(d.split("/kg")[1] || "")) {
+      if (/\(min /.test(d)) d = d.replace(/\((min [^)]*)\)/, "($1, max " + cap + ")");
+      else { var u = d.match(/(mcg|mg|g|mL|units|mmol)\/kg/), t = d.match(/^[^(]*\/kg[^(]*\([\d.]+ (mcg|mg|g|mL)\/kg\)/); d = t && u && t[1] !== u[1] ? d.replace(/\/kg\)/, "/kg, max " + cap + ")") : d.replace("/kg", "/kg (max " + cap + ")"); }
+    }
+    var hits = scan(d, weight); if (!hits.length) return null;
+    return { hits: hits.filter(function (h, i) { return i === 0 || h.twin.unit !== hits[0].twin.unit || /^\s*\(max/.test(d.slice(h.end)); }) };
+  }
+  var api = { limit: limit, scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor };
   g.Dose = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -59,7 +59,7 @@ Reassess fluid responsiveness and overload signs after every bolus.`,
 2. Fluid boluses **10–20 mL/kg** balanced crystalloid, reassessing after each; up to **40–60 mL/kg in the first hour** where intensive care is available and there are no signs of overload.
 3. Fluid-refractory shock → start vasoactive infusion peripherally or via IO while central access is secured.
 4. Cold shock: **epinephrine 0.05–0.3 mcg/kg/min**. Warm shock: **norepinephrine 0.05–0.3 mcg/kg/min**. Titrate to perfusion, capillary refill and MAP.
-5. Catecholamine-resistant shock: **hydrocortisone** stress dose (approximately **50–75 mg/m²/day** divided 6-hourly) is widely used — SSC 2026 found insufficient evidence to recommend for or against it in refractory shock; give it where adrenal insufficiency is suspected.
+5. Catecholamine-resistant shock: SSC 2026 found insufficient evidence for or against hydrocortisone. Give it where adrenal insufficiency is suspected or proven: **hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h.
 6. Correct glucose, ionised calcium and potassium; transfuse if haemoglobin is low with ongoing poor oxygen delivery per local threshold.
 7. Source control early — drain collections, remove infected lines, surgical review where indicated.`,
     escalation: `Any child needing vasoactives → PICU; inform the consultant at recognition, not after deterioration.
@@ -170,7 +170,7 @@ Continuous ST and rhythm monitoring; document rate, AV relationship and response
     treatment: `1. Reduce drivers: treat fever, pain and agitation; minimise catecholamine infusions as far as output allows.
 2. Correct electrolytes: keep **potassium ≥ 4 mmol/L** and **magnesium** in the high-normal range — **magnesium sulfate 25–50 mg/kg IV** (max **2 g**) over 30–60 min.
 3. Active cooling to normothermia, or mild hypothermia to about **35–36 °C** per unit protocol, slows JET and buys control.
-4. **Amiodarone 5 mg/kg IV** (max **300 mg**) over 30–60 min, followed by an infusion per local protocol — first-line drug for JET.
+4. **Amiodarone 5 mg/kg IV** (max **300 mg**) over 30–60 min, then infusion **5–15 mcg/kg/min** (total max 15 mg/kg/day or 2.2 g/day) — first-line drug for JET.
 5. Alternatives / adjuncts per cardiology: **esmolol** infusion or procainamide; oral/IV beta-blockade once output is secure.
 6. Overdrive or paired pacing via temporary wires to restore AV synchrony and suppress the junctional focus.
 7. If the child is haemodynamically unstable from any tachyarrhythmia, do not delay synchronised cardioversion (see SVT pathway).`,
@@ -241,9 +241,9 @@ Adenosine response is itself diagnostic: termination suggests AV-node-dependent 
     treatment: `1. ABCDE, monitoring, IV access. Unstable at any point → go straight to step 5.
 2. Stable: vagal manoeuvres first — modified Valsalva in older children; ice-cold water to the face (diving reflex) in infants.
 3. **Adenosine 0.1 mg/kg IV** (max **6 mg**) rapid push with fast flush, arm raised; record a continuous strip.
-4. If no response: **adenosine 0.2 mg/kg IV** (max **12 mg**); a further dose and expert help if still in SVT.
+4. If no response: **adenosine 0.2 mg/kg IV** (max **12 mg**); a third dose of **0.3 mg/kg (max 12 mg)** and expert help if still in SVT.
 5. Unstable: **synchronised cardioversion 0.5–1 J/kg** under sedation if it does not delay the shock; if unsuccessful, **2 J/kg**.
-6. Recurrent / refractory: **amiodarone 5 mg/kg IV** (max **300 mg**) over 20–60 min, or procainamide or sotalol per cardiology (2025 AHA/AAP options for refractory SVT) — do not stack agents without electrophysiology advice.
+6. Recurrent / refractory: **amiodarone 5 mg/kg IV** (max **300 mg**) over 20–60 min, then **5–15 mcg/kg/min**, or procainamide **15 mg/kg IV** over 30–60 min, or sotalol per cardiology (2025 AHA/AAP options for refractory SVT) — do not stack agents without electrophysiology advice.
 7. After conversion: 12-lead ECG, correct electrolytes, cardiology review for prophylaxis and WPW risk assessment.`,
     escalation: `Any unstable SVT → resuscitation team and cardiology immediately.
 Failure of two adenosine doses or immediate recurrence → cardiology / electrophysiology before further drug stacking.
@@ -417,7 +417,7 @@ Gas with lactate, glucose, ionised calcium; blood culture and septic screen — 
 CXR — heart size and lung fields (e.g. "egg on side" in transposition, pulmonary oedema in obstructed TAPVC).
 Continuous temperature, ECG and saturation monitoring; prostaglandin causes apnoea — airway equipment at the bedside.`,
     treatment: `1. ABCDE, oxygen titrated to the lesion once known — before diagnosis, avoid both profound hypoxia and indiscriminate 100% oxygen in a shocked neonate.
-2. Start **prostaglandin E1 (alprostadil) 0.01–0.05 mcg/kg/min** IV infusion — use the higher end when the duct has already closed or saturations / perfusion are critically poor, then wean to the lowest effective dose once the duct is open.
+2. Start **prostaglandin E1 (alprostadil)** as an IV infusion: **0.05–0.1 mcg/kg/min** when the duct is closing or closed or perfusion is critically poor (up to 0.2 mcg/kg/min if needed), **0.01–0.05 mcg/kg/min** when it is known to be open, then wean to the lowest effective dose once the duct is open.
 3. Anticipate apnoea: have intubation equipment ready; electively intubate for transport, apnoea, or higher-dose infusions per local policy.
 4. Expect prostaglandin side effects: apnoea, fever, flushing, hypotension — treat fever by dose review before assuming sepsis alone.
 5. Correct acidosis, hypoglycaemia and hypocalcaemia; cautious **10 mL/kg** fluid aliquots for poor perfusion, reassessing — systemic duct lesions flood easily once the duct opens.

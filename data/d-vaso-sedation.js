@@ -110,7 +110,7 @@ Hyperglycaemia, hyperlactataemia, hypokalaemia.
 Extravasation necrosis; dosing/concentration errors are the main real-world harm.`,
     source: `DailyMed: EPINEPHRINE injection, 1 mg/10 mL (0.1 mg/mL) prefilled syringe — US FDA product label, Henry Schein, Inc., label updated 2026. Arrest dosing as stated follows AHA PALS.` },
   "adenosine": { dosePerKg: 0.1,
-    infusion: `For SVT: first dose **0.1 mg/kg rapid IV push, max 6 mg**; if ineffective, second dose **0.2 mg/kg rapid IV push, max 12 mg** (AHA PALS).
+    infusion: `For SVT: first dose **0.1 mg/kg rapid IV push, max 6 mg**; if ineffective, second dose **0.2 mg/kg rapid IV push, max 12 mg**; third dose **0.3 mg/kg, max 12 mg** (AHA PALS; Harriet Lane 2026).
 Give as fast as possible into the vein closest to the heart, immediately followed by a rapid saline flush and limb elevation — the half-life is under 10 seconds.
 Record a continuous ECG/rhythm strip during administration; have resuscitation equipment ready.
 Not an infusion drug; do not give by slow push or it will be metabolised before reaching the heart.`,
@@ -128,7 +128,7 @@ Bronchospasm; may unmask pre-excitation. Effects usually resolve within seconds.
     infusion: `**5 mg/kg per dose, max 300 mg/dose; max 15 mg/kg/day.**
 In VF / pulseless VT: give as an IV/IO push during CPR (after the third shock per PALS); may repeat up to 3 doses in total, later doses max 150 mg.
 For perfusing tachyarrhythmias (e.g. SVT/VT with pulses): give the same dose slowly **over 20–60 min** to avoid hypotension, with cardiology/consultant input.
-A maintenance infusion may follow per consultant/cardiology (dose per local protocol); monitor ECG, BP and QTc throughout.`,
+A maintenance infusion of 5–15 mcg/kg/min may follow with cardiology; monitor ECG, BP and QTc throughout.`,
     preparation: `Standard ampoules **150 mg/3 mL (50 mg/mL)**; dilute in 5% dextrose (not 0.9% sodium chloride for infusion, per product literature) to a concentration per local chart.
 Central access preferred for infusions (phlebitis peripherally); use an in-line filter where local policy requires.
 Incompatible with many drugs in the same line — check before co-infusion.`,

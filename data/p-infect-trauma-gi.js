@@ -22,7 +22,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Thresholds (AAP 2021): abnormal markers include temperature > 38.5°C, procalcitonin > 0.5 ng/mL, CRP > 20 mg/L, ANC > 4,000–5,200/mm³ depending on assay used locally.`,
     treatment: `1. ABCDE, continuous monitoring, IV access, blood culture and urine obtained before antibiotics if this does not delay them.
 2. Ill-appearing or 8–21 days: full work-up including LP (if stable) and empiric IV antibiotics plus admission.
-3. 8–21 days: **ampicillin** plus **gentamicin** or **ceftazidime**, dosed per neonatal formulary — not ceftriaxone.
+3. 8–21 days: **ampicillin 50 mg/kg IV q8h** (75–100 mg/kg q6–8h if meningitis is possible) plus **gentamicin 4 mg/kg IV q24h** or **ceftazidime 50 mg/kg IV q8h** (q12h in the first week), intervals per neonatal formulary — not ceftriaxone.
 4. 22–28 days: **ceftriaxone 50 mg/kg IV** if CSF is normal; ampicillin plus ceftazidime if CSF is abnormal. 29–60 days: **ceftriaxone 50 mg/kg IV** if urinalysis is positive. Ceftriaxone is contraindicated in neonates with hyperbilirubinaemia or IV calcium.
 5. Add **acyclovir 20 mg/kg IV q8h (max dose per renal function)** if HSV is suspected — vesicles, seizures, hepatitis, or ill neonate without source.
 6. Well-appearing 29–60 days with normal markers and negative urinalysis may be managed without LP/antibiotics under close follow-up per AAP shared decision-making; any abnormal marker changes the pathway.
@@ -59,7 +59,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 • Apply CDC case criteria but do not wait for all criteria or desquamation to treat.`,
     treatment: `1. ABCDE, high-flow oxygen, large-bore access, treat as septic shock with balanced crystalloid boluses and early vasoactive support per sepsis pathway.
 2. **Source control immediately**: remove tampon / foreign body, drain abscesses, urgent surgical exploration and debridement for suspected necrotising fasciitis.
-3. Empiric cover: **vancomycin 15 mg/kg IV q6h (max 1 g/dose, level-guided)** plus **ceftriaxone 50 mg/kg IV (max 2 g)** or an anti-staphylococcal beta-lactam per local MRSA risk.
+3. Empiric cover: **vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)** plus **ceftriaxone 50 mg/kg IV (max 2 g)** or an anti-staphylococcal beta-lactam per local MRSA risk.
 4. Add **clindamycin 13 mg/kg IV q8h (max 900 mg/dose)** from the start — it suppresses toxin production and is a core part of TSS therapy.
 5. Confirmed Group A streptococcal TSS: **penicillin G per local dosing** plus clindamycin once susceptibilities allow de-escalation.
 6. Consider **IVIG 2 g/kg IV as a single dose (max per local protocol)** in streptococcal TSS with refractory shock, and in staphylococcal TSS not responding to fluids, antibiotics and source control — evidence is limited, discuss with PICU / infectious diseases.
@@ -97,7 +97,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 • Rising ferritin with falling platelets / fibrinogen raises concern for macrophage activation.`,
     treatment: `1. ABCDE, monitoring, cautious small fluid boluses with reassessment; start vasoactive support early for cardiogenic / mixed shock rather than repeated large boluses.
 2. Give empiric antibiotics until bacterial sepsis / TSS is reasonably excluded.
-3. First-line immunomodulation: **IVIG 2 g/kg IV as a single dose (max 100 g)** — give slowly with cardiac monitoring, and consider splitting or slowing further in ventricular dysfunction.
+3. First-line immunomodulation: **IVIG 2 g/kg IV (max 100 g)** as a single dose — give slowly with cardiac monitoring, and consider splitting or slowing further in ventricular dysfunction.
 4. Add **methylprednisolone 1–2 mg/kg/day IV divided q12h (max 60 mg/day)** for moderate–severe disease; pulse dosing **10–30 mg/kg IV daily (max 1 g)** for life-threatening or refractory disease, per rheumatology / cardiology.
 5. Antiplatelet: **aspirin 3–5 mg/kg PO daily (max 81 mg)** until platelets and coronaries normalise, typically at least 4 weeks, if no bleeding risk.
 6. Anticoagulation: therapeutic **enoxaparin per weight-based local protocol** for coronary aneurysm (z-score ≥ 10), documented thrombosis, or moderate–severe ventricular dysfunction (EF < 35%); prophylactic dosing for lesser risk per cardiology.
@@ -135,7 +135,7 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
     treatment: `1. ABCDE, treat shock, check and correct glucose immediately; give empiric antibiotics if bacterial sepsis cannot be excluded.
 2. Severe malaria: **artesunate 2.4 mg/kg IV at 0, 12 and 24 h, then daily (max dose per preparation)** — for children < 20 kg WHO recommends **3 mg/kg/dose**; do not delay for a confirmatory film if suspicion is high, and involve infectious diseases / tropical specialists.
 3. Continue artesunate until the child can swallow, then complete a full oral artemisinin-combination course per specialist advice; monitor for post-artesunate delayed haemolysis.
-4. Malaria supportive care: treat hypoglycaemia with **dextrose 10% 5 mL/kg IV**, correct severe anaemia by transfusion on clinical grounds, manage seizures, avoid overhydration — pulmonary oedema is a recognised complication.
+4. Malaria supportive care: treat hypoglycaemia with **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, correct severe anaemia by transfusion on clinical grounds, manage seizures, avoid overhydration — pulmonary oedema is a recognised complication.
 5. Severe dengue shock: careful crystalloid titration — **balanced crystalloid 10–20 mL/kg IV over 1 h** for compensated shock, reassess and repeat or step up per WHO algorithm; use smaller, slower boluses in profound shock. Crystalloids are preferred over colloids at all severities (WHO 2025); a passive leg raise can help judge fluid responsiveness in shock.
 6. Dengue: as haematocrit falls and perfusion improves in reabsorption, stop fluids — continued infusion causes overload; transfuse for clinically significant bleeding, not for a platelet number alone, and avoid prophylactic platelet transfusion.
 7. Avoid NSAIDs and intramuscular injections in dengue (bleeding risk); use paracetamol within safe weight-based limits, mindful of hepatic dysfunction.`,
@@ -321,10 +321,10 @@ Narang SK et al. Abusive Head Trauma in Infants and Children. Pediatrics. 2020 (
 • Metabolic work-up in infants and indeterminate cases, guided by the transplant / metabolic centre (ammonia, amino acids, acylcarnitine, urine organic acids).
 • Avoid sedative confounders when grading encephalopathy; EEG / neuroimaging if seizures or focal signs.`,
     treatment: `1. Admit to PICU, contact the regional liver / transplant centre immediately, and manage ABCDE with neuroprotective care if encephalopathy is present.
-2. Correct and prevent hypoglycaemia: **dextrose 10% 2–5 mL/kg IV** for hypoglycaemia, then a glucose-containing maintenance infusion titrated to frequent glucose checks.
+2. Correct and prevent hypoglycaemia: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)** for hypoglycaemia, then a glucose-containing maintenance infusion titrated to frequent glucose checks.
 3. Give **vitamin K 1–10 mg IV (weight / age-based per local protocol)** once; do not repeatedly correct INR with plasma unless there is bleeding or a procedure — INR is a prognostic marker and unnecessary correction obscures it.
 4. Paracetamol-induced ALF: **N-acetylcysteine IV per the standard 3-bag / local protocol** without delay. For non-paracetamol ALF, NAC may be considered on transplant-centre advice — paediatric evidence is weaker than in adults; document the discussion.
-5. Treat raised intracranial pressure: head-up 30°, avoid hypercapnia and hyponatraemia, **hypertonic saline or mannitol 0.5–1 g/kg IV (max per local protocol)** for surges, and discuss ICP monitoring / neuroimaging with the centre.
+5. Treat raised intracranial pressure: head-up 30°, avoid hypercapnia and hyponatraemia, **3% saline 2–5 mL/kg IV (max 250 mL)** or **mannitol 0.5–1 g/kg IV (max 100 g)** for surges, and discuss ICP monitoring / neuroimaging with the centre.
 6. Broad infection surveillance with a low threshold for empiric antibiotics and antifungals on specialist advice; treat sepsis aggressively.
 7. Supportive care: correct electrolytes (especially potassium, phosphate, magnesium), treat renal failure (early continuous renal replacement for hyperammonaemia / fluid overload per centre advice), avoid hepatotoxic and sedating drugs, and give PPI cover for stress ulceration.`,
     escalation: `• Same-day referral to a paediatric liver transplant centre for every PALF case; apply King's College Criteria as an aid, recognising they perform less well in children and must not delay referral.

@@ -3,6 +3,206 @@ var REVISIONS = [
  {
   "kind": "correction",
   "ids": [
+   "pertussis"
+  ],
+  "title": "Azithromycin course under 6 months",
+  "was": "10 mg/kg on day 1 then 5 mg/kg for every age",
+  "now": "Under 6 months: 10 mg/kg daily for all 5 days. From 6 months: 10 mg/kg (max 500 mg), then 5 mg/kg (max 250 mg)",
+  "src": "Harriet Lane Handbook, 24th ed. (2026); Red Book 2024"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "hyperammonemia"
+  ],
+  "title": "Ammonia scavenger limits",
+  "was": "250 mg/kg of each, max 12 g; arginine 200 mg/kg for all",
+  "now": "250 mg/kg up to 20 kg and 5.5 g/m² of each above 20 kg; arginine 600 mg/kg in citrullinaemia or argininosuccinic aciduria",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "meningitis",
+   "vp-shunt-emergencies"
+  ],
+  "title": "Vancomycin in meningitis",
+  "was": "Missing from meningitis; 15 mg/kg, max 1 g in shunt infection",
+  "now": "20 mg/kg every 6 h, then by level",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "serotonin-nms"
+  ],
+  "title": "Cyproheptadine maximum",
+  "was": "Loading dose up to 12 mg",
+  "now": "0.25 mg/kg/day; max 12 mg/day at 2–6 years, 16 mg/day at 7–14 years",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "hypertensive-emergency",
+   "pres"
+  ],
+  "title": "Labetalol infusion start",
+  "was": "0.25–3 mg/kg/h",
+  "now": "0.4–1 mg/kg/h, max 3 mg/kg/h",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "hyperkalemia",
+   "tumor-lysis",
+   "malignant-hyperthermia",
+   "insulin"
+  ],
+  "title": "Insulin maximum in high potassium",
+  "was": "10 units, or no maximum",
+  "now": "0.1 units/kg, max 5 units, with dextrose 0.5 g/kg",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "tumor-lysis",
+   "malignant-hyperthermia"
+  ],
+  "title": "Calcium gluconate made the same everywhere",
+  "was": "0.5 mL/kg, max 20 mL",
+  "now": "60 mg/kg (0.6 mL/kg of 10%), max 3 g",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "pulmonary-embolism"
+  ],
+  "title": "Heparin and enoxaparin by age",
+  "was": "Heparin load max 5000 units; enoxaparin 1.5 mg/kg under 2 months, 1 mg/kg above",
+  "now": "Heparin load max 8000 units; enoxaparin 1.7, 1.3 and 1 mg/kg by age, then by anti-Xa",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "svt",
+   "adenosine"
+  ],
+  "title": "Third adenosine dose added",
+  "was": "Two doses only",
+  "now": "0.3 mg/kg, max 12 mg, if still in SVT",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "postop-jet",
+   "svt",
+   "amiodarone"
+  ],
+  "title": "Amiodarone infusion range added",
+  "was": "Per local protocol",
+  "now": "5–15 mcg/kg/min; total max 15 mg/kg/day or 2.2 g/day",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "status-asthmaticus"
+  ],
+  "title": "Asthma doses and steroid limits",
+  "was": "Prednisolone max 40 mg; no continuous nebuliser dose",
+  "now": "Prednisolone max 60 mg; methylprednisolone 2 mg/kg load, max 80 mg; continuous salbutamol 0.5 mg/kg/h, max 30 mg/h",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), asthma table"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "thyroid-storm"
+  ],
+  "title": "Methimazole in storm",
+  "was": "0.5–1 mg/kg/day, max 40 mg/day",
+  "now": "0.4–0.7 mg/kg (max 30 mg) every 6–8 h in storm",
+  "src": "Rogers’ Handbook of Pediatric Intensive Care, 6th ed."
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "febrile-neutropenia",
+   "toxic-shock",
+   "bacterial-tracheitis",
+   "vancomycin"
+  ],
+  "title": "Vancomycin and piperacillin-tazobactam limits",
+  "was": "Vancomycin max 1 g; piperacillin 80 mg/kg for all",
+  "now": "Vancomycin max 2.5 g per dose, by level; piperacillin 100 mg/kg every 6 h above 9 months, max 4 g",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "pneumonia-empyema"
+  ],
+  "title": "Clindamycin made the same everywhere",
+  "was": "10 mg/kg, max 600 mg",
+  "now": "13 mg/kg every 8 h, max 900 mg",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "status-epilepticus",
+   "encephalopathy-coma",
+   "heat-stroke",
+   "acute-liver-failure",
+   "poisoned-child",
+   "transport",
+   "dengue-malaria",
+   "dextrose"
+  ],
+  "title": "Dextrose bolus made the same everywhere",
+  "was": "2–5 mL/kg, several pages without a maximum",
+  "now": "10% dextrose 5 mL/kg (0.5 g/kg), max 250 mL",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "duct-dependent"
+  ],
+  "title": "Alprostadil starting dose by duct state",
+  "was": "0.01–0.05 mcg/kg/min for all",
+  "now": "0.05–0.1 mcg/kg/min when closing or closed; 0.01–0.05 when open",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "meningitis"
+  ],
+  "title": "Aciclovir by age",
+  "was": "10 mg/kg for all",
+  "now": "20 mg/kg under 3 months, 10–15 mg/kg to 12 years, 10 mg/kg above",
+  "src": "Harriet Lane Handbook, 24th ed. (2026)"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "encephalopathy-coma",
+   "poisoned-child"
+  ],
+  "title": "Titrated naloxone dose",
+  "was": "10 mcg/kg",
+  "now": "1–5 mcg/kg, max 100 mcg; full dose 0.1 mg/kg, max 2 mg, for apnoea or arrest",
+  "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
+ },
+ {
+  "kind": "correction",
+  "ids": [
    "peds-stroke"
   ],
   "title": "Facial palsy sign was reversed",

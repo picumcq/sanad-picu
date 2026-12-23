@@ -43,7 +43,7 @@ main { display: block; max-width: 1080px; margin: 0 auto; padding: 20px max(16px
 #tabs a[aria-current] .ic { stroke-width: 2.3; } #tabs a:active { background: var(--sunk); }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
 .brand b { font-size: 1.125rem; letter-spacing: -.02em; }
-.mark { width: 30px; height: 30px; flex: none; } .mark rect { fill: var(--acc); } .mark path { fill: none; stroke: var(--on-acc); stroke-width: 2.4; stroke-linecap: round; } .mark circle { fill: var(--on-acc); }
+.mark { width: 30px; height: 30px; flex: none; }
 .pt { display: flex; align-items: center; gap: 8px; min-height: 40px; margin-left: auto; padding: 0 14px 0 10px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); white-space: nowrap; }
 .pt i { width: 8px; height: 22px; border-radius: 3px; background: var(--z); box-shadow: 0 0 0 1px rgb(0 0 0 / .25); } .pt i.nz { display: none; }
 .pt span { color: var(--ink2); font-size: .875rem; } .pt b { font-weight: 650; }
@@ -109,6 +109,9 @@ section { margin-top: 28px; } section > h2 { display: flex; align-items: center;
 .steps + .pts, .pts + .steps { margin-top: 14px; }
 strong, .steps b, .pts b { font-weight: 650; }
 .dose { display: inline-block; padding: 0 7px; border-radius: 6px; background: var(--acc-soft); color: var(--acc); font-weight: 650; font-variant-numeric: tabular-nums; line-height: 1.55; } .dose i { font-style: normal; font-weight: 500; font-size: .8125rem; margin-left: 5px; } .dose.cap { background: var(--amb-soft); color: var(--amb); }
+.lim { margin-top: 12px; border-top: 1px solid var(--line); } .lim li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; padding: 11px 0; border-bottom: 1px solid var(--line); overflow-wrap: break-word; } .lim b { font-weight: 650; } .lim small { display: block; color: var(--ink2); font-size: .8125rem; } .lim .mx { font-weight: 600; } .lim .mx i { font-style: normal; font-weight: 500; color: var(--ink2); } .lim .off { font-style: normal; color: var(--ink2); font-size: .875rem; }
+@media (min-width: 600px) { .lim li { grid-template-columns: 30% minmax(0, 1fr) 25%; gap: 14px; } }
+.po { display: none; }
 .ask { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 10px 14px; margin: 12px 0 18px; border-radius: 12px; background: var(--acc-soft); color: var(--acc); text-align: left; } .ask b { font-weight: 650; }
 .src { display: grid; gap: 10px; font-size: .875rem; color: var(--ink2); overflow-wrap: anywhere; } .src a { padding: 4px 0; }
 .rev { margin-top: 20px; } summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 550; color: var(--acc); } summary::after { content: "+"; margin-left: 8px; font-weight: 400; font-size: 1.25rem; } [open] > summary::after { content: "–"; } summary::-webkit-details-marker { display: none; }
@@ -174,6 +177,9 @@ dialog { width: min(560px, 100vw); max-width: none; max-height: 92dvh; padding: 
 }
 @media (max-width: 959px) { .score .tw .res { position: sticky; bottom: calc(var(--tabs) + var(--sb) + 8px); box-shadow: 0 6px 24px rgb(0 0 0 / .16); max-height: 38dvh; overflow-y: auto; } }
 @media print {
-  :root { --bg: #fff; --surface: #fff; --ink: #000; --ink2: #333; --line: #bbb; --acc: #000; --sunk: #eee; } @page { margin: 10mm; }
+  :root { --bg: #fff; --surface: #fff; --ink: #000; --ink2: #333; --line: #bbb; --acc: #000; --sunk: #eee; } @page { margin: 9mm; }
   .skip, #side, #top, #tabs, #toast, .btn, .ib, .toc, .foot { display: none !important; } #shell, .path { display: block; } main { padding: 0; max-width: none; } body { font-size: 10pt; } a { color: inherit; text-decoration: none; } section { margin-top: 8pt; break-inside: avoid; } th, td { padding: 3pt 6pt 3pt 0; } .tape i, .dose { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .v-sheet h1 { font-size: 15pt; } .v-sheet .sheet { font-size: 8.5pt; line-height: 1.25; } .v-sheet .tape, .v-sheet .sign a { display: none; } .v-sheet .who { margin-top: 2pt; font-size: 10pt; } .v-sheet .who b { font-size: 14pt; } .v-sheet .po { display: inline; } .v-sheet .fill { display: inline-block; min-width: 46mm; margin-left: 8mm; border-bottom: .6pt solid #777; font-size: 8pt; }
+  .v-sheet .equip { grid-template-columns: repeat(6, 1fr); gap: 4pt 8pt; margin-top: 6pt; padding: 5pt 0; border-block: .6pt solid #777; } .v-sheet .equip dt { font-size: 7.5pt; } .v-sheet .equip dd { font-size: 9pt; }
+  .v-sheet .tables { columns: 2; column-gap: 7mm; margin-top: 4pt; } .v-sheet section { margin: 0 0 7pt; } .v-sheet h2 { font-size: 10.5pt; margin: 0 0 1pt; } .v-sheet table { font-size: 9.5pt; } .v-sheet th, .v-sheet td { padding: 3.5pt 5pt 3.5pt 0; } .v-sheet thead th { font-size: 7.5pt; padding: 1pt 0; } .v-sheet td small, .v-sheet th small { font-size: 7.5pt; } .v-sheet .small, .v-sheet .sign { font-size: 7.5pt; margin-top: 4pt; padding: 0; border: 0; }
 }
