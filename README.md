@@ -18,7 +18,7 @@ No build step. Open `index.html` through any local web server.
 | Dose arithmetic for drugs and the emergency sheet | `data/dosing.js` |
 | Scores and calculators | `data/s-*.js`, `data/c-lib-*.js` |
 | The change log shown in the app | `data/revisions.js` |
-| Figures | `js/figures.js` |
+| Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams) |
 
 Before publishing:
 
