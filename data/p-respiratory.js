@@ -329,10 +329,12 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 5. Paralyze:
 >> Drug | Dose
 > Rocuronium, preferred | **1.2 mg/kg IV (max 100 mg)**
-> [0-1] Suxamethonium, infant | **2 mg/kg IV (max 150 mg)**
-> [1-] Suxamethonium, child | **1 mg/kg IV (max 150 mg)**
+> [0-2] Suxamethonium, under 2 years | **2 mg/kg IV (max 150 mg)**
+> [2-] Suxamethonium, from 2 years | **1 mg/kg IV (max 150 mg)**
+> Vecuronium, if neither is at hand | **0.15–0.2 mg/kg IV (max 10 mg)**, wait 1–3 min
 - No suxamethonium with high K⁺, burns over 24 h old, or neuromuscular disease.
-6. Intubate at 45–60 s with video laryngoscopy available; confirm with sustained waveform capnography, bilateral air entry and SpO₂; secure the tube and note depth.
+- Cisatracurium and atracurium are too slow here. See Paralytic agents.
+6. Intubate at 45–60 s, later after vecuronium, with video laryngoscopy available; confirm with sustained waveform capnography, bilateral air entry and SpO₂; secure the tube and note depth.
 7. Post-intubation: sedation/analgesia infusion, CXR, blood gas at 15–30 min, set lung-protective settings, NG tube, eye and pressure care.
 8. Cannot intubate, cannot oxygenate: supraglottic airway, call ENT/anesthesia, prepare needle cricothyrotomy in the older child as a last resort — oxygenation, not intubation, is the goal.`,
     escalation: `• Two failed attempts → change something (operator, blade, position, tube size) and use a supraglottic airway to oxygenate between attempts; call the most experienced airway operator and ENT.
@@ -344,8 +346,41 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 • No capnography or disbelieving it: "no trace = wrong place" until proven otherwise.
 • Rocuronium without a reversal / ongoing sedation plan; paralyzed but awake is a real harm — sedate first, always.
 • Ventilating a severe metabolic acidosis at "normal" rates after intubation — match their pre-intubation minute ventilation.`,
+    extra: [["agents", "Paralytic agents", `Give the induction drug first: a paralyzed child can be awake.
+### For rapid intubation
+>> Drug | Dose, onset and duration
+> **Rocuronium**, first choice | 1.2 mg/kg IV (max 100 mg) ;; Works in 30–90 s, lasts 30–45 min, longer in infants
+> [0-2] **Suxamethonium**, under 2 years | 2 mg/kg IV (max 150 mg) ;; Works in 30–60 s, lasts 4–6 min
+> [2-] **Suxamethonium**, from 2 years | 1 mg/kg IV (max 150 mg) ;; Works in 30–60 s, lasts 4–6 min
+> **Suxamethonium**, no IV line | 3–4 mg/kg IM (max 150 mg) ;; Works in 3–4 min, lasts 10–30 min
+> **Vecuronium**, if neither is at hand | 0.15–0.2 mg/kg IV (max 10 mg) ;; Works in 1–3 min, lasts 30–40 min or more
+### Too slow for rapid intubation
+For a planned, fasted intubation, or to stay paralyzed afterward.
+>> Drug | Dose, onset and duration
+> [0.0833-2] **Cisatracurium**, 1–23 months | 0.15 mg/kg IV ;; Works in about 2 min, lasts 45 min
+> [2-] **Cisatracurium**, from 2 years | 0.1–0.15 mg/kg IV ;; Works in 2–3 min, lasts 30 min or more
+> [0.0833-2] **Atracurium**, 1 month to 2 years | 0.3–0.4 mg/kg IV over 1 min ;; Works in 2–3 min, lasts 35–45 min
+> [2-] **Atracurium**, from 2 years | 0.4–0.5 mg/kg IV over 1 min ;; Works in 2–3 min, lasts 35–45 min
+### Which one
+>> Child | Choose
+> **High K⁺, burn, crush, spinal cord injury, muscle disease, past malignant hyperthermia** | Rocuronium ;; **Never suxamethonium**
+> **Kidney or liver failure** | Rocuronium once is fine, but it lasts longer ;; Cisatracurium to stay paralyzed
+> **Asthma or unstable BP** | Not atracurium: it releases histamine
+> **Myasthenia or weak muscles** | Call anesthesia first ;; Small dose, watch the twitches
+> **Difficult airway expected** | Think again before any paralysis ;; Sugammadex counted and ready
+> **Seizures** | Paralysis hides them: EEG as soon as possible
+### Reversal
+>> After | Give
+> **Rocuronium**, cannot intubate | Sugammadex 16 mg/kg IV (max 1,000 mg), about 3 min after the dose ;; It does not replace the airway plan
+> **Rocuronium or vecuronium**, deep block | Sugammadex 4 mg/kg IV
+> **Rocuronium or vecuronium**, twitches back | Sugammadex 2 mg/kg IV
+> **Cisatracurium or atracurium** | Neostigmine with atropine, only once twitches are back
+> **Suxamethonium** | Nothing reverses it. Wait 4–6 min
+- The US label does not advise rocuronium for rapid intubation in children. The dose here is from the Harriet Lane Handbook and is common practice.`]],
     sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.
-Peri-arrest bolus epinephrine practices amongst pediatric resuscitation experts. Resusc Plus. 2022. PMID: 35072126. (Usual first dose 1 mcg/kg, from a 10 mcg/mL syringe; expert survey.)`
+Peri-arrest bolus epinephrine practices amongst pediatric resuscitation experts. Resusc Plus. 2022. PMID: 35072126. (Usual first dose 1 mcg/kg, from a 10 mcg/mL syringe; expert survey.)
+Harriet Lane Handbook, 2026: Table 1.2, rapid sequence intubation medications (rocuronium, suxamethonium, vecuronium).
+US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022; onset and duration are from adults), rocuronium (Sagent, 2026).`
   },
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunized or born to unimmunized mothers.

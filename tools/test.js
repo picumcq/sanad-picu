@@ -194,4 +194,5 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert(o.PATHWAY_CONTENT["neonatal-jaundice"].extra.length >= 6 && o.SCORE_DEFS["bind-m"].items.length === 4);
   assert(!/calcForm\(by\(CALCS, "pd-fill"/.test(require("fs").readFileSync(__dirname + "/../js/app.js", "utf8")));
 }
+{ const r = o.PATHWAY_CONTENT["rsi-airway"], x = r.extra[0][2]; for (const d of ["Rocuronium", "Suxamethonium", "Vecuronium", "Cisatracurium", "Atracurium", "Sugammadex", "Neostigmine"]) assert(x.includes(d), d); assert(/\[0-2\] Suxamethonium, under 2 years \| \*\*2 mg/.test(r.treatment)); }
 console.log("total:", n, "assertions");
