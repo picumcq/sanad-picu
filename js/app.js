@@ -269,8 +269,7 @@
     if (x.resp) { if (w && ST.age == null) calc += ask("<b>Add the age</b> for the right dose."); var rr = RESP.rows(w, ST.age, x.resp); calc += rr.length ? rr.map(function (r) { return '<div class="db"><h3>' + r.n + '</h3><p class="big">' + r.dose + '</p><p class="how">' + r.how + "</p>" + (r.mix ? "<p>" + rich(r.mix) + "</p>" : "") + '<p class="muted small">' + rich(r.note) + "</p></div>"; }).join("") : '<div class="db"><p class="big">Not for this age</p><p class="how">Used in preterm and young infants.</p></div>'; }
     (x.bolus || []).forEach(function (r, i) {
       if (young(r)) { calc += '<div class="db"><h3>' + esc(r.name) + '</h3><p class="how"><strong>' + r.from[1] + "</strong></p></div>"; return; }
-      var a = w ? amount(r, r.d, w) : null, u = r.unitName || r.unit;
-      calc += '<div class="db" data-b="' + i + '"><h3>' + esc(r.name) + '</h3><p class="big num">' + (a ? a.main : r.d + " " + u + "/kg") + (a && a.vol ? '<span class="vol">' + a.vol + "</span>" : "") + '</p><p class="how">' + bolusHow(r, r.d, a) + "</p>" + (r.lo != null ? '<label class="rng"><span>Dose <b class="num">' + r.d + "</b> " + u + '/kg</span><input type="range" min="' + r.lo + '" max="' + r.hi + '" step="' + step(r.lo, r.hi, r.d) + '" value="' + r.d + '" data-r="' + i + '"></label>' : "") + "</div>";
+      calc += doseCard(r, i);
     });
     if (x.inf) { var f = x.inf, units = f.unit.indexOf("units") === 0;
       calc += '<div class="db inf"><h3>Infusion</h3><p class="big num" id="inf-out"></p><p class="how" id="inf-how"></p><label class="rng"><span>Rate <b class="num" id="inf-d">' + f.start + "</b> " + f.unit + '</span><input type="range" id="inf-r" min="' + f.lo + '" max="' + f.hi + '" step="' + step(f.lo, f.hi, f.start) + '" value="' + f.start + '"></label><label class="conc">Syringe strength<span class="unit"><input id="inf-c" inputmode="decimal" value="' + f.concs[0] + '"><b>' + (units ? "units/mL" : "mg/mL") + "</b></span></label>" + (f.concs.length > 1 ? '<div class="seg">' + f.concs.map(function (k) { return '<button data-act="conc" data-c="' + k + '">' + k + "</button>"; }).join("") + "</div>" : "") + '<p class="muted small">Read the strength off your own syringe label.' + (f.note ? " " + esc(f.note) : "") + "</p></div>"; }
@@ -283,12 +282,33 @@
     for (var k = 3; k > -6; k--) for (var i = 0; i < 3; i++) { var s = [5, 2, 1][i] * Math.pow(10, k), ok = [mid - lo, hi - lo].every(function (x) { var q = x / s; return Math.abs(q - Math.round(q)) < 1e-6; }); if (ok && (hi - lo) / s >= 8) return +s.toPrecision(1); }
     return "any";
   }
-  function bolusHow(r, per, a) { return [a ? per + " " + (r.unitName || r.unit) + "/kg × " + Dose.num(ST.weight) + " kg" : "", r.conc ? (a ? "Drawn from " : "Uses ") + esc(r.concName) : "", a && a.b.capped ? '<strong class="cp">Capped at the maximum dose</strong>' : a && a.b.floored ? '<strong class="cp">Raised to the minimum dose</strong>' : r.max ? "Max " + Dose.pretty(r.max, r.unit).text : r.adult && ST.weight >= 40 ? '<strong class="cp">Check the adult maximum</strong>' : "", r.note ? esc(r.note) : ""].filter(Boolean).map(function (s) { return s.replace(/\.$/, ""); }).join(". ") + "."; }
+  // One dose, worked out: what to give, what to draw up, and the sum between them.
+  function doseCard(r, i) {
+    var st = r.steps || [r.lo, r.d, r.hi].filter(function (v, k, l) { return v != null && l.indexOf(v) === k; }), u = r.unitName || r.unit;
+    return '<div class="db dc" data-b="' + i + '" data-d="' + r.d + '" data-c="' + (r.conc || "") + '"><h3>' + esc(r.name) + "</h3>" +
+      (st.length > 1 ? '<div class="seg" role="group" aria-label="Dose per kg">' + st.map(function (v) { return '<button type="button" data-dose="' + v + '"><span><b class="num">' + v + "</b> " + u + "/kg</span></button>"; }).join("") + "</div>" : "") +
+      '<div class="dv" aria-live="polite"></div>' +
+      (r.concs ? '<p class="lab">Strength on your label</p><div class="cs" role="group" aria-label="Strength">' + r.concs.map(function (c) { return '<button type="button" data-conc="' + c[0] + '"><span>' + esc(c[1]) + '</span><b class="num"></b></button>'; }).join("") + '<label><span>' + (r.concs.length ? "Other" : "Type it") + '</span><span class="unit"><input inputmode="decimal" autocomplete="off" placeholder="–" aria-label="Other strength, ' + u + ' per mL"><i>' + u + "/mL</i></span></label></div>" : "") + "</div>";
+  }
+  function volText(ml) { return Dose.num(ml) + " mL"; }
+  function doseFill(box, r) {
+    var w = ST.weight, d = +box.dataset.d, c = +box.dataset.c || null, u = r.unitName || r.unit, a = w ? Dose.bolus(r, d, w) : null, main = a ? Dose.pretty(a.amount, r.unit).text + (r.unitName ? " PE" : "") : d + " " + u + "/kg", ml = a && c ? a.amount / c : null, ml0 = r.unit === "mL", only = ml0 || !r.concs && !r.conc;
+    var cap = a && (a.capped ? '<strong class="cp">Capped at the maximum, ' + main + "</strong>" : a.floored ? '<strong class="cp">Raised to the minimum, ' + main + "</strong>" : ""), label = r.concs && c ? (r.concs.find(function (x) { return x[0] === c; }) || [0, Dose.num(c) + " " + u + "/mL"])[1] : r.concName;
+    var sum = a ? '<b>' + d + " " + u + "/kg</b> × <b>" + Dose.num(w) + " kg</b>" + (cap ? " = " + Dose.num(d * w) + " " + u : "") + (ml != null ? cap ? "; " + main + " ÷ <b>" + Dose.num(c) + " " + u + "/mL</b>" : " ÷ <b>" + Dose.num(c) + " " + u + "/mL</b>" : "") : "Set a weight to work it out.";
+    $(".dv", box).innerHTML = '<div class="dg' + (only ? " one" : "") + '"><p><small>' + (ml0 ? "Volume" : "Dose") + '</small><b class="num">' + main + "</b><small>to give</small></p>" + (only ? "" : '<p class="v"><small>Volume</small><b class="num">' + (ml != null ? volText(ml) : "–") + "</b><small>" + (ml != null ? "of " + esc(label) : !a ? "set a weight" : "choose a strength") + "</small></p>") + '</div><p class="sum num">' + sum + "</p>" +
+      '<p class="how">' + [cap || (r.max ? "Max " + Dose.pretty(r.max, r.unit).text : r.adult && w >= 40 ? '<strong class="cp">Check the adult maximum</strong>' : ""), ml != null && ml < 0.1 ? '<strong class="cp">Too small to draw up safely. Dilute first</strong>' : "", r.note ? esc(r.note) : ""].filter(Boolean).map(function (s) { return s.replace(/\.$/, "") + "."; }).join(" ") + "</p>";
+    $$("[data-dose]", box).forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.dose === d); });
+    $$("[data-conc]", box).forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.conc === c); $("b", b).textContent = a ? volText(a.amount / +b.dataset.conc) : ""; });
+  }
   function wireDrug(id) {
     var x = DOSING[id], w = ST.weight;
-    $$("[data-r]").forEach(function (i) { i.addEventListener("input", function () { var r = x.bolus[+i.dataset.r], box = i.closest(".db"), a = w ? amount(r, +i.value, w) : null; $(".rng b", box).textContent = +i.value; $(".big", box).innerHTML = a ? a.main + (a.vol ? '<span class="vol">' + a.vol + "</span>" : "") : +i.value + " " + (r.unitName || r.unit) + "/kg"; $(".how", box).innerHTML = bolusHow(r, +i.value, a); }); });
+    $$(".dc").forEach(function (box) {
+      var r = x.bolus[+box.dataset.b], o = $(".cs input", box); doseFill(box, r);
+      box.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.dose) box.dataset.d = b.dataset.dose; else if (b.dataset.conc) { box.dataset.c = b.dataset.conc; o.value = ""; } doseFill(box, r); });
+      if (o) o.addEventListener("input", function () { var v = readNum(o.value); o.setAttribute("aria-invalid", v != null && !(v > 0)); box.dataset.c = v > 0 ? v : o.value.trim() ? "" : r.conc || ""; doseFill(box, r); });
+    });
     if (!x.inf) return; var f = x.inf, u = f.unit.split("/")[0];
-    function go() { var d = +$("#inf-r").value, c = readNum($("#inf-c").value); $("#inf-d").textContent = +d.toPrecision(3); $$(".seg button").forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.c === c); }); var ml = Dose.rate(d, f.unit, w, c); $("#inf-out").textContent = !w ? "Set a weight" : !(c > 0) ? "Enter the strength" : Dose.num(ml) + " mL/h"; $("#inf-how").textContent = w && c > 0 ? Dose.num(d * w) + " " + u + "/" + f.unit.split("/")[2] + " for " + Dose.num(w) + " kg." + (ml < 0.5 ? " Very slow pump rate. A weaker syringe is safer." : "") : ""; }
+    function go() { var d = +$("#inf-r").value, c = readNum($("#inf-c").value); $("#inf-d").textContent = +d.toPrecision(3); $$(".inf .seg button").forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.c === c); }); var ml = Dose.rate(d, f.unit, w, c); $("#inf-out").textContent = !w ? "Set a weight" : !(c > 0) ? "Enter the strength" : Dose.num(ml) + " mL/h"; $("#inf-how").textContent = w && c > 0 ? Dose.num(d * w) + " " + u + "/" + f.unit.split("/")[2] + " for " + Dose.num(w) + " kg." + (ml < 0.5 ? " Very slow pump rate. A weaker syringe is safer." : "") : ""; }
     $("#inf-r").addEventListener("input", go); $("#inf-c").addEventListener("input", go); go();
   }
   function tools(tab) {
