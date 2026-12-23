@@ -88,4 +88,8 @@ ok([rd(20, 6, "Magnesium"), rd(60, 15, "Magnesium"), rd(90, 17, "Magnesium"), rd
 assert(/\*\*4\.8 mL\*\*.*20–24 mg\/h/.test(RM(20, 6, "Aminoph").mix)); ok([rd(20, 6, "Glyco"), rd(12, 2, "Epinephrine neb"), rd(12, 2, "Racemic"), rd(3, 0.2, "Racemic"), rd(20, 6, "Racemic"), rd(30, 9, "Dexamethasone, c"), rd(50, 14, "Methylpred"), rd(20, 6, "Prednis")], ["0.08–0.2 mg", "2.5–5 mL", "0.5 mL (max)", "0.15–0.3 mL", "0.5 mL", "16 mg (max)", "80 mg (max)", "40 mg a day"]);
 ok([rd(1.5, 0.02, "Caffeine"), rd(6, 0.6, "Sildenafil"), rd(20, 6, "Sildenafil"), rd(30, 9, "Sildenafil"), RM(20, 6, "Caffeine")], ["30 mg", "1.5 mg", "10 mg", "20 mg", null]);
 for (const x of [[null, null], [null, 3], [10, null], [0.5, 0], [200, 21]]) for (const g of o.RESP.list(...x)) for (const r of g.rows) assert(!/NaN|undefined|Infinity/.test(JSON.stringify(r)) && r.dose && r.note, x + r.n);
+// respiratory drug pages read their dose from the calculator
+const rp = o.DRUGS.filter(d => o.DOSING[d.id].resp); ok(rp.length, 19);
+for (const d of rp) { ok(o.RESP.rows(3, 0.1, o.DOSING[d.id].resp).length, o.DOSING[d.id].resp.length); const c = o.DRUG_CONTENT[d.id]; for (const k of ["infusion", "preparation", "renal", "contraindications", "sideEffects", "source"]) assert(c[k] && !/undefined/.test(c[k]), d.id + k); }
+for (const g of o.RESP.list(3, 0.1)) for (const r of g.rows) assert(o.DRUG_CONTENT[o.RESP.pages[r.n]], "page for " + r.n);
 console.log("total:", n, "assertions");
