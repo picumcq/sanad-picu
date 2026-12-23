@@ -57,7 +57,7 @@ for (const [k, n, i] of [["epiArrest", "Epinephrine IV/IO"], ["amio", "Amiodaron
 console.log("doses and limits:", Object.keys(L).length, "rows");
 
 // toxicology: calculators, caps and the worked example of a 1.8 mg naloxone response
-const K = (id, v) => o.LIB_CALCS.find(c => c.id === id).compute(v), txt = r => r.headline.join(" ") + " " + r.lines.join(" ");
+const K = (id, v) => o.LIB_CALCS.concat(o.CORE_CALCS).find(c => c.id === id).compute(v), txt = r => r.headline.join(" ") + " " + r.lines.join(" ");
 ok(K("naloxone-infusion", { d: 1.8, c: 0.04 }).headline, ["Start", "1.2 mg/h"]);
 ok([[4, 150], [4, 149], [8, 75], [12, 37], [3, 500], [30, 90]].map(x => K("paracetamol-line", { t: x[0], c: x[1], u: "mg" }).headline[0]), ["On or above the line", "Below the line", "On or above the line", "Below the line", "Too early", "Outside the line"]);
 ok(K("paracetamol-line", { t: 4, c: 1000, u: "um" }).headline[0], "On or above the line");
@@ -92,4 +92,17 @@ for (const x of [[null, null], [null, 3], [10, null], [0.5, 0], [200, 21]]) for 
 const rp = o.DRUGS.filter(d => o.DOSING[d.id].resp); ok(rp.length, 19);
 for (const d of rp) { ok(o.RESP.rows(3, 0.1, o.DOSING[d.id].resp).length, o.DOSING[d.id].resp.length); const c = o.DRUG_CONTENT[d.id]; for (const k of ["infusion", "preparation", "renal", "contraindications", "sideEffects", "source"]) assert(c[k] && !/undefined/.test(c[k]), d.id + k); }
 for (const g of o.RESP.list(3, 0.1)) for (const r of g.rows) assert(o.DRUG_CONTENT[o.RESP.pages[r.n]], "page for " + r.n);
+// equipment: bands from the printed table, line lengths at the formula edges
+const EQ = (w, a, h, k) => o.EQUIP.list(w, a, h).groups.flatMap(g => g.rows).find(r => r.n === k), ed = (...x) => EQ(...x).dose;
+ok([[1.5, 0], [3.4, 0.01], [7, 0.5], [10, 1], [14, 3], [22, 5], [30, 8], [45, 13], [60, 17]].map(x => ["Central line", "Chest tube", "NG or OG tube", "Urinary catheter"].map(k => parseInt(ed(...x, null, k)))), [[3, 10, 5, 6], [3, 10, 5, 6], [4, 12, 8, 8], [4, 16, 10, 8], [4, 16, 10, 8], [5, 20, 12, 8], [5, 20, 12, 8], [7, 28, 14, 10], [7, 28, 14, 12]]);
+ok([50, 100, 101, 170].map(h => ed(12, 2, h, "Neck line length")), ["4 cm", "9 cm", "8.1 cm", "15 cm"]); ok([ed(12, 2, null, "Neck line length"), ed(10, 1, null, "Femoral line length"), ed(2, 0, null, "Femoral line length"), ed(40, 12, null, "Femoral line length")], ["Add height", "12.6 cm", "Measure", "Measure"]);
+ok([ed(3, 0, 50, "Umbilical artery, high"), ed(3, 0, 50, "Umbilical vein"), EQ(12, 2, 90, "Umbilical vein")], ["18 cm", "10 cm", null]); ok([ed(2.5, 0, null, "Intraosseous needle"), ed(20, 6, null, "Intraosseous needle"), ed(40, 12, null, "Intraosseous needle")], ["18 G manual", "15 mm or 25 mm", "25 mm or 45 mm"]);
+ok([ed(12, 2.5, 90, "Suction catheter"), ed(3.4, 0.01, 50, "Tracheal tube"), o.EQUIP.list(30, 1, null).far], ["8 Fr", "3.5 uncuffed", "About 1 year"]);
+for (const x of [[null, 0], [null, 3], [0.5, 0], [10, null], [200, 21], [3, 0.2], [40, 11]]) for (const g of o.EQUIP.list(...x).groups) for (const r of g.rows) assert(r.dose && !/NaN|undefined|Infinity|null/.test(JSON.stringify(r)), x + r.n);
+// coma scale: wording by age, tube, swollen eyes
+const G = v => K("pgcs", Object.assign({ age: null, k: "", t: "n", e: "", vi: "", vc: "", g: "", mi: "", mc: "" }, v));
+ok([G({ age: 1, e: 3, vi: 4, mi: 5 }).headline[1], G({ age: 5, e: 4, vc: 5, mc: 6 }).headline[1], G({ age: 5, k: "i", e: 1, vi: 1, mi: 1 }).headline[1]], ["12 / 15", "15 / 15", "3 / 15"]); ok([G({ age: 1, e: 3, vc: 4, mc: 5 }), G({ age: 5, e: 3, mc: 5 })], [null, null]);
+ok([G({ age: 5, t: "t", e: 3, mc: 5 }).headline[1], G({ age: 5, t: "t", e: 1, mc: 1 }).headline[1], G({ e: "C", vc: 4, mc: 5 }).headline[1]], ["8T / 10", "2T / 10", "No total"]); assert(/E3 VT M5/.test(txt(G({ age: 5, t: "t", e: 3, mc: 5 }))) && !/Severe|Moderate/.test(txt(G({ age: 5, t: "t", e: 3, mc: 5 }))) && /12 \/ 15/.test(txt(G({ age: 5, t: "t", e: 3, mc: 5, g: 4 }))));
+// everyday drugs carry a ceiling, a page and a source
+for (const id of ["paracetamol", "ibuprofen", "ondansetron", "diphenhydramine", "naloxone", "flumazenil"]) { for (const b of o.DOSING[id].bolus) assert(b.max && b.d > 0 && (b.lo == null || b.lo <= b.d && b.d <= b.hi), id); for (const k of ["infusion", "preparation", "renal", "contraindications", "sideEffects", "source"]) assert(o.DRUG_CONTENT[id][k], id + k); }
 console.log("total:", n, "assertions");

@@ -53,7 +53,7 @@
   /* ---------- ETT size & depth ---------- */
   // Age-based (children >1 y): uncuffed ID = 4 + age/4 (Cole); cuffed ID = 3.5 + age/4 (Khine)
   // Oral depth (cm) ≈ 12 + age/2  (≈ 3 × ID)
-  // Neonatal / infant weight bands (uncuffed): <1 kg 2.5 · 1–2 kg 3.0 · 2–3 kg 3.5 · >3 kg 3.5–4.0
+  // Neonatal / infant weight bands (uncuffed): <1 kg 2.5 · 1–2 kg 3.0 · 2–3 kg 3.5 · >3 kg 3.5
   function ettByAge(ageYears) {
     if (ageYears == null || isNaN(ageYears) || ageYears < 1) return null;
     var uncuffed = 4 + ageYears / 4;
@@ -67,7 +67,7 @@
     if (w < 1) return { id: "2.5", depthCm: 7 };
     if (w < 2) return { id: "3.0", depthCm: 8 };
     if (w < 3) return { id: "3.5", depthCm: 9 };
-    if (w < 4) return { id: "3.5–4.0", depthCm: 10 };
+    if (w < 4) return { id: "3.5", depthCm: 10 };
     return null; // older infants/children: use age formula
   }
 

@@ -194,7 +194,7 @@ const CALC_GROUPS = [
 ];
 
 const CALCULATORS = [
-  { id: "pgcs",    group: "neuro",         name: "Pediatric GCS",            blurb: "Eye + verbal (pediatric) + motor, with severity band" },
+  { id: "pgcs",    group: "neuro",         name: "Glasgow Coma Scale (GCS)",            blurb: "Eye + verbal (pediatric) + motor, with severity band" },
   { id: "fluids",  group: "fluids",        name: "Maintenance Fluids (Holliday–Segar)", blurb: "mL/day and mL/h from weight (4-2-1)" },
   { id: "abg",     group: "acidbase",      name: "ABG Interpreter + Anion Gap", blurb: "Primary disorder, compensation check, corrected AG" },
   { id: "energy",  group: "resuscitation", name: "Defibrillation & Cardioversion Energy", blurb: "Joules by weight (PALS)" },

@@ -2,12 +2,28 @@
 /* Six everyday calculators in the same shape as the library ones, built on PICUCalc. */
 (function () {
   var C = window.PICUCalc, D = window.Dose, has = function (x) { return x != null && !isNaN(x); };
+  function inf(v) { return v.k ? v.k === "i" : v.age != null && v.age < 2; }
   window.CORE_CALCS = [
-    { id: "pgcs", group: "neuro", name: "Paediatric GCS", blurb: "Eye, verbal and motor with severity band", formula: "Eye (1–4) + verbal (1–5) + motor (1–6)", source: "Teasdale G, Jennett B. Lancet. 1974;2:81-84; verbal scale modified for infants. PALS Provider Manual.",
-      fields: [{ id: "e", label: "Eye opening", type: "select", options: [[4, "Spontaneous (4)"], [3, "To voice (3)"], [2, "To pain (2)"], [1, "None (1)"]], def: 4 },
-        { id: "v", label: "Verbal (infant equivalent)", type: "select", options: [[5, "Oriented, or coos and babbles (5)"], [4, "Confused, or irritable cry (4)"], [3, "Words, or cries to pain (3)"], [2, "Sounds, or moans to pain (2)"], [1, "None (1)"]], def: 5 },
-        { id: "m", label: "Motor", type: "select", options: [[6, "Obeys, or normal movement (6)"], [5, "Localises or withdraws to touch (5)"], [4, "Withdraws to pain (4)"], [3, "Abnormal flexion (3)"], [2, "Extension (2)"], [1, "None (1)"]], def: 6 }],
-      compute: function (v) { var n = C.gcsTotal(+v.e, +v.v, +v.m); return { headline: ["GCS", n + " / 15"], lines: [C.gcsBand(n), "Record it as E" + v.e + " V" + v.v + " M" + v.m + "."] }; } },
+    { id: "pgcs", group: "neuro", duo: true, live: true, name: "Glasgow Coma Scale (GCS)", blurb: "Infant or child wording by age, with a tube or without", formula: "Eye (1–4) + verbal (1–5) + motor (1–6). Under 2 years the infant wording is used; change it for a child who has no words. With a tube, verbal is written T and the total is eye + motor, out of 10.",
+      source: "Harriet Lane Handbook, 2026: Table 1.9, coma scales.\nTeasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet. 1974;2:81-84.\nTatman A, Warren A, Williams A, Powell JE, Whitehouse W. Development of a modified paediatric coma scale in intensive care clinical practice. Arch Dis Child. 1997;77(6):519-521. DOI: 10.1136/adc.77.6.519. PMID: 9496188.\nKirkham FJ, Newton CR, Whitehouse W. Paediatric coma scales. Dev Med Child Neurol. 2008;50:267-274.\nMeredith W, Rutledge R, Fakhry SM, et al. The conundrum of the Glasgow Coma Scale in intubated patients. J Trauma. 1998;44(5):839-844. DOI: 10.1097/00005373-199805000-00016. PMID: 9603086.",
+      fields: [{ id: "age", label: "Age (years)", prefill: "age", opt: true }, { id: "k", label: "Wording", type: "select", options: [["", "By age"], ["i", "Infant, no words yet"], ["c", "Child with words"]], def: "" },
+        { id: "t", label: "Airway", type: "select", tap: 2, options: [["n", "No tube"], ["t", "Tube or trach"]], def: "n" },
+        { id: "e", label: "Eye opening", type: "select", tap: 1, options: [[4, "Spontaneous"], [3, "To speech"], [2, "To pain"], [1, "None"], ["C", "Swollen shut"]] },
+        { id: "vi", label: "Verbal, infant", type: "select", tap: 1, options: [[5, "Coos or babbles"], [4, "Irritable cry"], [3, "Cries to pain"], [2, "Moans to pain"], [1, "None"]], show: function (v) { return v.t !== "t" && inf(v); } },
+        { id: "vc", label: "Verbal", type: "select", tap: 1, options: [[5, "Oriented"], [4, "Confused"], [3, "Inappropriate words"], [2, "Sounds only"], [1, "None"]], show: function (v) { return v.t !== "t" && !inf(v); } },
+        { id: "g", label: "Grimace (optional, replaces verbal)", type: "select", tap: 1, options: [[5, "Normal face and mouth movement"], [4, "Less than usual, or only to touch"], [3, "Vigorous grimace to pain"], [2, "Mild grimace to pain"], [1, "None"]], show: function (v) { return v.t === "t"; } },
+        { id: "mi", label: "Motor, infant", type: "select", tap: 1, options: [[6, "Normal, spontaneous"], [5, "Withdraws to touch"], [4, "Withdraws to pain"], [3, "Abnormal flexion"], [2, "Abnormal extension"], [1, "None"]], show: function (v) { return inf(v); } },
+        { id: "mc", label: "Motor", type: "select", tap: 1, options: [[6, "Follows commands"], [5, "Localises pain"], [4, "Withdraws to pain"], [3, "Abnormal flexion"], [2, "Abnormal extension"], [1, "None"]], show: function (v) { return !inf(v); } }],
+      compute: function (v) {
+        var i = inf(v), T = v.t === "t", m = +(i ? v.mi : v.mc), s = T ? null : +(i ? v.vi : v.vc), e = v.e === "C" ? null : +v.e, L = [];
+        if (!v.e || !m || (!T && !s)) return null;
+        L.push("Write: **E" + (v.e === "C" ? "C" : e) + " V" + (T ? "T" : s) + " M" + m + "**" + (i ? ", infant scale." : "."));
+        if (e == null) return { headline: ["GCS", "No total"], lines: L.concat("Eyes swollen shut cannot be scored, so give the parts and no total.", "Follow the motor score.") };
+        if (!T) { var n = C.gcsTotal(e, s, m); return { headline: ["GCS", n + " / 15"], lines: [C.gcsBand(n)].concat(L) }; }
+        if (+v.g) L.push("With grimace " + v.g + ": **" + (e + m + +v.g) + " / 15** on the modified paediatric scale. Label it as grimace, not GCS.");
+        var x = Math.max(1, Math.min(5, Math.round(-0.3756 + 0.5713 * m + 0.4233 * e)));
+        L.push("Never report this as a GCS out of 15: the tube, not the brain, stops the voice.", "Follow the motor score, and note sedation and muscle relaxant beside it.", "If a severity score needs a number, the estimate is about " + (e + m + x) + ". It comes from adult trauma data.");
+        return { headline: ["GCS with a tube", (e + m) + "T / 10"], lines: L }; } },
     { id: "fluids", group: "fluids", name: "Maintenance fluids (Holliday–Segar)", blurb: "Daily volume and hourly rate from weight", formula: "100 mL/kg for the first 10 kg, 50 for the next 10, then 20 per kg, per day", source: "Holliday MA, Segar WE. Pediatrics. 1957;19:823-832.",
       fields: [{ id: "w", label: "Weight (kg)", step: "0.1", prefill: "weight" }],
       compute: function (v) { if (!has(v.w)) return null; var r = C.hollidaySegar(v.w); return { headline: ["Maintenance", r.mlHr + " mL/h"], lines: [r.mlDay.toLocaleString("en-US") + " mL per day.", "4-2-1 rule gives " + C.fourTwoOne(v.w) + " mL/h.", "Two-thirds rate: " + D.num(r.mlHr * 2 / 3) + " mL/h, often used when ADH is high (lung or brain disease, after surgery).", "Use isotonic fluid. Cap by your unit’s adult maximum."] }; } },
