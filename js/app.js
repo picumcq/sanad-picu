@@ -43,7 +43,7 @@
   }
   function lead(s) { return s.replace(/^([A-Z][^:<.]{2,34}):\s/, "<b>$1:</b> "); }
   // Lines under a step: ">> head | head", "> [age or kg range] label | item ;; item", "- point". A row outside this child's range is dimmed and shows no amount.
-  function fits(tag) { var m = tag && tag.match(/^([\d.]+)-([\d.]*)(kg)?$/), v = m && (m[3] ? ST.weight : ST.age); return !m || v == null || !(v >= 0) ? null : v >= +m[1] - 1e-6 && (!m[2] || v < +m[2] - 1e-6); }
+  function fits(tag) { if (tag && tag.indexOf(" ") > 0) { var all = tag.split(" ").map(fits); return all.indexOf(false) > -1 ? false : all.indexOf(null) > -1 ? null : true; } var m = tag && tag.match(/^([\d.]+)-([\d.]*)(kg)?$/), v = m && (m[3] ? ST.weight : ST.age); return !m || v == null || !(v >= 0) ? null : v >= +m[1] - 1e-6 && (!m[2] || v < +m[2] - 1e-6); }
   function sub(lines, dose) {
     var out = "", rows = [], pts = [], heads = null;
     function flush() {
@@ -54,7 +54,7 @@
       if (l.slice(0, 2) === "- ") { if (rows.length) flush(); pts.push("<li>" + rich(l.slice(2), dose) + "</li>"); return; }
       if (pts.length) flush();
       if (l.slice(0, 2) === ">>") { heads = l.slice(2).split("|").map(function (x) { return x.trim(); }); return; }
-      var m = l.match(/^>\s*(?:\[([\d.]+-[\d.]*(?:kg)?)\]\s*)?(.*)/), c = m[2].split("|").map(function (x) { return x.trim(); }), ok = fits(m[1]);
+      var m = l.match(/^>\s*(?:\[([\d.]+-[\d. kg-]*)\]\s*)?(.*)/), c = m[2].split("|").map(function (x) { return x.trim(); }), ok = fits(m[1]);
       rows.push("<tr" + (ok == null ? "" : ok ? ' class="me"' : ' class="no"') + '><th scope="row">' + rich(c[0]) + (ok ? "<em>This child</em>" : "") + "</th>" + c.slice(1).map(function (x) { return "<td>" + x.split(";;").map(function (y) { return "<div>" + rich(y.trim(), dose && ok !== false) + "</div>"; }).join("") + "</td>"; }).join("") + "</tr>");
     });
     flush(); return out;
@@ -62,9 +62,11 @@
   function prose(text, o) {
     o = o || {}; var html = "", open = "", n = 0, heads = [];
     function to(tag) { if (open === tag) return; if (open) html += open === "table" ? "</tbody></table></div>" : "</" + open + ">"; open = tag; if (tag) html += "<" + tag + (tag === "ol" ? ' class="steps"' : tag === "ul" ? ' class="pts"' : "") + ">"; }
-    var L = String(text || "").split("\n"), SUB = /^(>|- )/;
+    var L = String(text || "").split("\n"), SUB = /^(>|- )/, held = false; // "---" ends a step, so the table after it stands alone
     L.forEach(function (l, at) {
-      l = l.trim(); if (!l || SUB.test(l)) return; var m, kids = []; for (var k = at + 1; k < L.length && SUB.test(L[k].trim()); k++) kids.push(L[k].trim()); kids = kids.length ? sub(kids, o.dose) : "";
+      l = l.trim(); if (!l) return; if (l === "---") { held = false; return; } var m, kids = [];
+      if (SUB.test(l)) { if (!held) { for (var j = at; j < L.length && SUB.test(L[j].trim()); j++) kids.push(L[j].trim()); held = true; to(""); html += sub(kids, o.dose); } return; }
+      held = !/^(### |\|)/.test(l); for (var k = at + 1; k < L.length && SUB.test(L[k].trim()); k++) kids.push(L[k].trim()); kids = kids.length ? sub(kids, o.dose) : "";
       if (/^\|.*\|$/.test(l)) { var cells = l.slice(1, -1).split("|").map(function (x) { return rich(x.trim(), o.dose); }), first = open !== "table"; to("table"); if (first) html = html.replace(/<table>$/, '<div class="tb"><table>') + "<thead>"; html += "<tr>" + cells.map(function (x, i) { if (first) heads[i] = l.slice(1, -1).split("|")[i].trim(); return first ? '<th scope="col">' + x + "</th>" : i ? '<td data-h="' + esc(heads[i] || "") + '">' + x + "</td>" : '<th scope="row">' + x + "</th>"; }).join("") + "</tr>" + (first ? "</thead><tbody>" : ""); return; }
       if (/^### /.test(l)) { to(""); n = 0; html += "<h3>" + esc(l.slice(4)) + "</h3>"; return; }
       if ((m = l.match(/^(\d+)\.\s+(.*)/))) { to("ol"); n++; html += '<li><button class="sn" data-act="step" aria-pressed="false" aria-label="Mark step ' + n + ' done"><span>' + m[1] + "</span>" + ic("check") + "</button><div>" + lead(rich(m[2], o.dose)) + kids + "</div></li>"; }

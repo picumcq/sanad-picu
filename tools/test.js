@@ -137,4 +137,13 @@ for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id]; let cols = 0;
 { const x = o.DOSING.hydroxocobalamin.bolus[0]; assert(o.Dose.bolus(x, x.d, 90).amount === 5000, "hydroxocobalamin max"); const g = o.DOSING.immunoglobulin.bolus[0]; assert(o.Dose.bolus(g, g.d, 80).amount === 100, "IVIG max"); }
 // a name declared twice in app.js silently replaces the first (it once wiped the sheet's sign-off line)
 { const c = {}; for (const m of require("fs").readFileSync(__dirname + "/../js/app.js", "utf8").matchAll(/^  (?:var|function) ([A-Za-z_]\w*)/gm)) { assert(!c[m[1]], "declared twice: " + m[1]); c[m[1]] = 1; } }
+// drug pages use the same tables
+for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols = 0; for (const l of String(o.DRUG_CONTENT[id][k] || "").split("\n")) {
+    if (/^• (>|-|#|\|)/.test(l)) assert(false, id + " bulleted table row: " + l);
+    if (l.startsWith(">>")) cols = l.split("|").length;
+    else if (l.startsWith("> ")) { assert(l.split("|").length === cols, id + " columns: " + l); for (const m of l.matchAll(/(?:\[|\s)([\d.]+)-([\d.]+)(?:kg)?(?=[\]\s])/g)) assert(+m[1] < +m[2], id + " range: " + l); }
+    else cols = 0; } }
+{ const c = o.LIB_CALCS.concat(o.CALCULATORS).find(x => x.id === "partial-exchange"); assert(/^4[67] mL$/.test(c.compute({ w: 3, band: "85", hi: 70, ht: 57 }).headline[1].replace(/\D*(\d+).*/, "$1 mL")), "partial exchange"); assert(c.compute({ w: 3, band: "85", hi: 50, ht: 55 }).headline[1] === "Not needed", "partial exchange guard"); }
+// Safari ignores CSS columns in print, which pushed the emergency sheet to a second page
+{ const css = require("fs").readFileSync(__dirname + "/../css/app.css", "utf8"); assert(!/\.v-sheet \.tables \{[^}]*columns: 2/.test(css), "sheet must print with a grid"); }
 console.log("total:", n, "assertions");

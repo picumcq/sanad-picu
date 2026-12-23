@@ -78,7 +78,8 @@ Object.assign(DRUG_CONTENT, {
   },
   "calcium-gluconate": {
     dosePerKg: 60,
-    infusion: `• Dose: **60 mg/kg IV** (range **50–100 mg/kg**) = **0.6 mL/kg of 10% calcium gluconate**, max **3 g per dose**.
+    infusion: `• Dose: **60 mg/kg IV** (max 3 g), which is **0.6 mL/kg** of the 10% solution.
+- Range 50–100 mg/kg.
 • Give SLOWLY IV over 30–60 min for hypocalcemia; over 10–20 min in symptomatic / emergency situations, with continuous ECG monitoring.
 • Stop or slow the infusion if bradycardia develops.`,
     preparation: `• 10% calcium gluconate = 100 mg/mL (0.465 mEq/mL elemental calcium). Dilute in 0.9% saline or D5W.
@@ -96,7 +97,8 @@ Object.assign(DRUG_CONTENT, {
   },
   "sodium-bicarbonate": {
     dosePerKg: 1,
-    infusion: `• Dose: **1 mEq/kg IV** (in neonates and small infants **0.5 mEq/kg** is often used).
+    infusion: `• Dose: **1 mEq/kg IV**.
+- Newborn or small infant: 0.5 mEq/kg is often used.
 • Give over 30–60 min for metabolic acidosis; faster only in arrest / life-threatening hyperkalemia per resuscitation guidance.
 • Use only with adequate ventilation — bicarbonate generates CO₂ that must be exhaled. Recheck blood gas and potassium after the dose.`,
     preparation: `• 8.4% solution = 1 mEq/mL; dilute 1:1 with sterile water or D5W in neonates to give 4.2% (0.5 mEq/mL) and to reduce osmolarity.
@@ -133,7 +135,7 @@ Object.assign(DRUG_CONTENT, {
     dosePerKg: 0.05,
     infusion: `• DKA (ISPAD): start soluble insulin infusion at **0.05 units/kg/h** (range **0.05–0.1 units/kg/h**) AFTER initial fluid resuscitation has begun (typically after the first hour of fluids).
 • **NO insulin bolus in DKA** — boluses increase the risk of cerebral edema and hypokalemia.
-• Hyperkalemia (separate indication): single dose **0.1 units/kg IV (max 5 units)** WITH dextrose 0.5 g/kg (max 25 g), alongside other potassium-lowering measures.
+• High K⁺ is a separate use: one dose of **0.1 units/kg IV (max 5 units)** with dextrose 0.5 g/kg (max 25 g).
 • Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to ~14–17 mmol/L in DKA rather than stopping insulin.`,
     preparation: `• Standard concentration: 1 unit/mL soluble (regular) insulin in 0.9% saline (e.g. 50 units in 50 mL).
 • Prime the giving set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
@@ -152,7 +154,8 @@ Object.assign(DRUG_CONTENT, {
     dosePerKg: 2,
     infusion: `• Stress / adrenal crisis bolus: **2 mg/kg IV**, max **100 mg**.
 • Then **1 mg/kg q6h** IV, or **50–75 mg/m²/day** divided q6h, weaned as the child recovers.
-• Indications: adrenal crisis / known adrenal insufficiency under stress, and catecholamine-resistant septic shock (the Surviving Sepsis Campaign Children 2026 update found insufficient evidence to recommend for or against hydrocortisone in catecholamine-resistant shock; it remains widely used in this setting).`,
+• Use it for adrenal crisis, for known adrenal insufficiency under stress, and in catecholamine-resistant septic shock.
+- Septic shock: common practice, but the 2026 Surviving Sepsis update found too little evidence to advise for or against.`,
     preparation: `• Reconstitute the powder vial with the supplied diluent or water for injection; may be given IV push over a few minutes or as a short infusion diluted in 0.9% saline or D5W.
 • Do not delay the bolus in suspected adrenal crisis to wait for a cortisol level — draw blood first only if it causes no delay.
 • Compatible with most PICU infusions; give via a separate syringe/lumen where possible.`,
@@ -186,9 +189,11 @@ Object.assign(DRUG_CONTENT, {
   },
   "salbutamol": {
     dosePerKg: 15,
-    infusion: `• IV loading dose: **15 mcg/kg over 10 min**.
-• IV infusion: **1–5 mcg/kg/min**, titrated to response with continuous ECG, blood pressure and potassium monitoring (PICU only).
-• Nebulized: **0.15 mg/kg per dose** (min **2.5 mg**, max **5 mg**), or continuous nebulization at **0.5 mg/kg/h** in severe asthma.
+    infusion: `>> Route | Dose
+> IV load, over 10 min | **15 mcg/kg**
+> IV infusion, PICU only | **1–5 mcg/kg/min**, with ECG, BP and K⁺
+> Nebulized | **0.15 mg/kg**, min 2.5 mg, max 5 mg
+> Nebulized without a break | **0.5 mg/kg/h** in severe asthma
 • Wean the IV infusion as air entry improves and switch to intermittent nebulizers / MDI with spacer.`,
     preparation: `• IV: dilute in 0.9% saline or D5W to a standard PICU concentration and infuse via pump on a dedicated lumen; never IV push except the timed 10 min loading dose.
 • Nebulized: drive with oxygen at 6–8 L/min; may be combined with ipratropium in acute severe asthma.
@@ -205,9 +210,10 @@ Object.assign(DRUG_CONTENT, {
   },
   "ceftriaxone": {
     dosePerKg: 50,
-    infusion: `• Standard dose: **50 mg/kg/dose** IV.
-• Meningitis / CNS infection: **50 mg/kg q12h** (= 100 mg/kg/day).
-• Other serious infections: **50–75 mg/kg once daily**.
+    infusion: `>> Infection | Dose
+> Standard | **50 mg/kg** IV
+> Meningitis or CNS | **50 mg/kg q12h**, 100 mg/kg/day
+> Other serious | **50–75 mg/kg once daily**
 • Max **2 g per dose** (max **4 g/day** for CNS infection). Give IV over 30 min, or IM if no IV access.`,
     preparation: `• Reconstitute and dilute in 0.9% saline or D5W; infuse over 30 min.
 • Do NOT mix or co-infuse with calcium-containing solutions (including calcium-containing TPN and Ringer's) — precipitation risk; flush lines between drugs, especially in neonates.
@@ -224,7 +230,10 @@ Object.assign(DRUG_CONTENT, {
   },
   "vancomycin": {
     dosePerKg: 15,
-    infusion: `• Serious MRSA infection: **15 mg/kg/dose q6h** (= **60 mg/kg/day**) IV. Meningitis, pneumonia, endocarditis or bone infection: **20 mg/kg/dose q6h** (1 month–12 years). Max 2.5 g per dose, then by level.
+    infusion: `>> Infection | IV every 6 h
+> Serious MRSA | **15 mg/kg**, 60 mg/kg/day
+> Meningitis, pneumonia, heart valve or bone, 1 month–12 years | **20 mg/kg**
+- Max 2.5 g per dose, then by level.
 • Infuse over **at least 1 h** (max rate ~10 mg/min) — faster infusion causes red man syndrome.
 • **AUC-guided monitoring** is the standard: target AUC24/MIC 400–600; check levels and renal function, and involve pharmacy for dose individualization.`,
     preparation: `• Dilute in 0.9% saline or D5W to ≤ 5 mg/mL peripherally (up to 10 mg/mL centrally if fluid-restricted).
@@ -242,14 +251,19 @@ Object.assign(DRUG_CONTENT, {
   },
   "meropenem": {
     dosePerKg: 20,
-    infusion: `• Standard dose: **20 mg/kg/dose q8h** IV, max **1 g per dose**.
-• CNS infection or severe sepsis: **40 mg/kg/dose q8h**, max **2 g per dose**.
+    infusion: `>> Infection | Dose
+> Standard | **20 mg/kg q8h** IV (max 1 g per dose)
+> CNS or severe sepsis | **40 mg/kg q8h** IV (max 2 g per dose)
 • Give as an IV infusion over 15–30 min; extended infusion (over 3 h) is used for less-susceptible organisms per local antimicrobial policy.`,
     preparation: `• Reconstitute and dilute in 0.9% saline or D5W; use promptly after preparation (limited stability, especially in dextrose).
 • Do not mix with other drugs in the same syringe or bag.
 • Review need daily — meropenem is a restricted broad-spectrum agent; de-escalate on culture results.`,
     renal: `• Renal dose adjustment IS required.
-• In renal impairment reduce the dose and/or extend the interval stepwise with falling creatinine clearance (e.g. give the standard unit dose q12h at CrCl 26–50, half dose q12h at CrCl 10–25, half dose q24h at CrCl < 10 — confirm with pharmacy / local formulary).
+• Kidney failure: confirm with pharmacy. An example:
+>> CrCl, mL/min | Give
+> 26–50 | Usual dose every 12 h
+> 10–25 | Half the dose every 12 h
+> Under 10 | Half the dose every 24 h
 • Dose after hemodialysis on dialysis days.`,
     contraindications: `• Severe immediate hypersensitivity to carbapenems; caution with prior anaphylaxis to penicillins/cephalosporins (cross-reactivity is low but real).
 • Caution in seizure disorders and CNS lesions (dose-related seizure risk, higher in renal failure).

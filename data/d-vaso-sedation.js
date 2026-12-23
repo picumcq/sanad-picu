@@ -18,7 +18,11 @@ Hyperglycemia, hyperlactatemia (beta-2 effect — do not misread as worsening sh
 Extravasation causes tissue necrosis; splanchnic and digital ischemia at high/prolonged doses.`,
     source: `DailyMed: EPINEPHRINE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2026.` },
   "norepinephrine": { dosePerKg: 0.1,
-    infusion: `Start **0.1 mcg/kg/min**; usual range **0.05–1 mcg/kg/min**, occasionally up to **2 mcg/kg/min** per consultant, titrated to age-appropriate MAP and perfusion.
+    infusion: `Titrate to MAP for age and to perfusion:
+>> Phase | Rate
+> Start | **0.1 mcg/kg/min**
+> Usual | **0.05–1 mcg/kg/min**
+> Highest, with the consultant | **2 mcg/kg/min**
 Predominantly alpha-1 vasoconstriction with modest beta-1 inotropy — first-line vasopressor for fluid-refractory warm/distributive (e.g. septic) shock.
 Central access preferred; dilute peripheral infusion via a large proximal vein is acceptable short-term with close site monitoring.`,
     preparation: `Standardized concentration commonly **0.05–0.1 mg/mL** (e.g. 5–10 mg in 100 mL, or per local standardized chart) in 5% dextrose or 0.9% sodium chloride.
@@ -98,7 +102,10 @@ Bradycardia, hypertension; rebound hypotension if stopped abruptly after prolong
     infusion: `In cardiac arrest: **0.01 mg/kg IV/IO (0.1 mL/kg of 0.1 mg/mL = 1:10,000 solution), max 1 mg**, repeated every **3–5 min** during CPR (AHA PALS).
 Give as early as possible in non-shockable rhythms; follow with a flush and continue high-quality CPR.
 Endotracheal dosing is unreliable and not recommended when IV/IO access is available (if used, 0.1 mg/kg of 1 mg/mL per PALS).
-For anaphylaxis the first-line route is IM (0.01 mg/kg of 1 mg/mL, max 0.5 mg) — IV boluses are for arrest/peri-arrest and consultant-directed use only; small titrated IV boluses (e.g. 1 mcg/kg) may be used by experts for peri-arrest hypotension.`,
+Not in arrest:
+>> Use | Dose
+> Anaphylaxis, first line | IM **0.01 mg/kg** of 1 mg/mL (max 0.5 mg)
+> Falling BP before arrest | Small IV boluses, about 1 mcg/kg, by experts only`,
     preparation: `Use the **0.1 mg/mL (1:10,000)** prefilled syringe / ampoule for IV/IO arrest dosing: dose volume = **0.1 mL/kg**.
 Do not confuse with the **1 mg/mL (1:1,000)** ampoule used for IM anaphylaxis and nebulization — a tenfold error is a classic harm; check concentration out loud before drawing up.
 Draw up and label at the start of every resuscitation.`,
@@ -110,7 +117,11 @@ Hyperglycemia, hyperlactatemia, hypokalemia.
 Extravasation necrosis; dosing/concentration errors are the main real-world harm.`,
     source: `DailyMed: EPINEPHRINE injection, 1 mg/10 mL (0.1 mg/mL) prefilled syringe — US FDA product label, Henry Schein, Inc., label updated 2026. Arrest dosing as stated follows AHA PALS.` },
   "adenosine": { dosePerKg: 0.1,
-    infusion: `For SVT: first dose **0.1 mg/kg rapid IV push, max 6 mg**; if ineffective, second dose **0.2 mg/kg rapid IV push, max 12 mg**; third dose **0.3 mg/kg, max 12 mg** (AHA PALS; Harriet Lane 2026).
+    infusion: `SVT, each as a rapid IV push (AHA PALS; Harriet Lane 2026):
+>> Dose | Amount
+> First | **0.1 mg/kg, max 6 mg**
+> Second | **0.2 mg/kg, max 12 mg**
+> Third | **0.3 mg/kg, max 12 mg**
 Give as fast as possible into the vein closest to the heart, immediately followed by a rapid saline flush and limb elevation — the half-life is under 10 seconds.
 Record a continuous ECG/rhythm strip during administration; have resuscitation equipment ready.
 Not an infusion drug; do not give by slow push or it will be metabolized before reaching the heart.`,
@@ -142,8 +153,9 @@ With longer use: thyroid dysfunction, hepatic injury, pulmonary toxicity, cornea
 Phlebitis peripherally; extravasation injury.`,
     source: `DailyMed: AMIODARONE HYDROCHLORIDE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2025. Pediatric arrest dosing as stated follows AHA PALS.` },
   "fentanyl": { dosePerKg: 1,
-    infusion: `Bolus **1 mcg/kg** IV (range **0.5–2 mcg/kg**), given slowly; repeat/titrate to effect.
-Infusion **1–3 mcg/kg/h**, up to **5 mcg/kg/h** for deep analgesia/sedation in the ventilated child.
+    infusion: `>> Route | Dose
+> Bolus, slowly | **1 mcg/kg** IV, range 0.5–2 ;; Repeat to effect
+> Infusion | **1–3 mcg/kg/h** ;; Up to 5 mcg/kg/h for deep sedation on the ventilator
 Preferred opioid in hemodynamic instability and raised ICP (minimal histamine release).
 Tolerance and dependence develop within days — plan weaning after prolonged use (typically > 5 days).`,
     preparation: `Standard ampoules **100 mcg/2 mL (50 mcg/mL)**; for infusion commonly diluted to a standardized concentration per local chart (e.g. 1000 mcg in 50 mL = 20 mcg/mL) in 0.9% sodium chloride or 5% dextrose.
@@ -158,11 +170,16 @@ Bradycardia and mild hypotension, nausea/vomiting, ileus, urinary retention.
 Tolerance, dependence and withdrawal with prolonged infusion.`,
     source: `DailyMed: FENTANYL CITRATE injection — US FDA product label, Hospira, Inc.` },
   "midazolam": { dosePerKg: 0.1,
-    infusion: `Bolus **0.1 mg/kg** IV (range **0.05–0.1 mg/kg**, max commonly 5 mg/dose in PICU practice per local policy), repeated/titrated to effect.
-Infusion **0.05–0.2 mg/kg/h**, titrated to a validated sedation score; use the lowest effective rate.
+    infusion: `>> Route | Dose
+> Bolus | **0.1 mg/kg** IV, range 0.05–0.1 ;; Max commonly 5 mg a dose, per local policy
+> Infusion | **0.05–0.2 mg/kg/h** to a sedation score, lowest rate that works
 Accumulates with prolonged infusion (context-sensitive half-life lengthens) — daily review, consider sedation holds/weaning per unit protocol, and expect delayed waking after long infusions.
 Also used IV/buccal/intranasal for seizures per local status epilepticus protocol (separate dosing).`,
-    preparation: `Standard ampoules commonly **5 mg/5 mL (1 mg/mL)** or 10 mg/2 mL (5 mg/mL) — check which concentration is in hand; for infusion dilute to a standardized concentration per local chart in 0.9% sodium chloride or 5% dextrose.
+    preparation: `Check the strength in your hand:
+>> Ampoule | Strength
+> 5 mg in 5 mL | **1 mg/mL**
+> 10 mg in 2 mL | 5 mg/mL
+- Infusion: dilute to your unit’s standard strength in 0.9% sodium chloride or 5% dextrose.
 High-alert controlled drug — independent double-check.
 Flumazenil is rarely appropriate in PICU (seizure/withdrawal risk) — reversal is by stopping the drug and supporting the airway, per consultant.`,
     renal: `**Caution: the active metabolite (1-hydroxymidazolam glucuronide) accumulates in renal failure**, causing prolonged sedation — reduce infusion rate, review daily, and expect delayed waking.
@@ -174,11 +191,13 @@ Paradoxical agitation, tolerance, dependence and benzodiazepine withdrawal (agit
 Prolonged sedation from metabolite accumulation in renal/hepatic failure.`,
     source: `DailyMed: MIDAZOLAM injection — US FDA product label, Hospira, Inc., revised 2024.` },
   "morphine": { dosePerKg: 0.1,
-    infusion: `Bolus **0.1 mg/kg** IV (range 0.05–0.1 mg/kg in the opioid-naive or unstable child), repeated/titrated to effect.
-Infusion **10–30 mcg/kg/h (0.01–0.03 mg/kg/h)** for analgesia/sedation in the ventilated child.
+    infusion: `>> Route | Dose
+> Bolus | **0.1 mg/kg** IV ;; 0.05–0.1 mg/kg if opioid-naive or unstable. Repeat to effect
+> Infusion | **10–30 mcg/kg/h** (0.01–0.03 mg/kg/h)
 Oral/enteral morphine is used for weaning and step-down analgesia per unit protocol.
 Plan tapering after prolonged use to avoid withdrawal (monitor with a validated withdrawal score).`,
-    preparation: `Standard ampoules commonly **10 mg/mL** (also 1 mg/mL presentations exist) — check concentration carefully; for infusion dilute to a standardized concentration per local chart (e.g. 50 mg in 50 mL = 1 mg/mL) in 0.9% sodium chloride or 5% dextrose.
+    preparation: `Check the strength: ampoules are commonly **10 mg/mL**, and 1 mg/mL also exists.
+- Infusion: dilute to your unit’s standard strength in 0.9% sodium chloride or 5% dextrose. For example, 50 mg in 50 mL is 1 mg/mL.
 High-alert controlled drug — independent double-check of dose and pump settings.
 Have naloxone available for a non-ventilated child receiving boluses.`,
     renal: `**Reduce the dose in renal impairment** — the active metabolite morphine-6-glucuronide (M6G) accumulates and causes prolonged sedation and respiratory depression.
@@ -190,9 +209,11 @@ Hypotension and bradycardia (histamine release, worse with rapid bolus).
 Tolerance, dependence and withdrawal with prolonged use; metabolite accumulation in renal failure.`,
     source: `DailyMed: MORPHINE SULFATE injection — US FDA product label, Hospira, Inc., revised 2021.` },
   "ketamine": { dosePerKg: 1.5,
-    infusion: `IV bolus **1.5 mg/kg** for RSI / procedural sedation (range **1–2 mg/kg IV**); IM dose 4–5 mg/kg when IV access is unavailable (per local procedural sedation protocol).
-Sedation/analgesia infusion: commonly **0.1–0.5 mg/kg/h** as an adjunct in the ventilated child (per consultant/local protocol).
-Bronchodilation infusion in severe asthma: loading 0.5–1 mg/kg followed by **0.5–2 mg/kg/h** per consultant/local protocol, with benzodiazepine cover for emergence phenomena.
+    infusion: `>> Use | Dose
+> RSI or procedure, IV | **1.5 mg/kg**, range 1–2
+> No IV access, IM | 4–5 mg/kg, per procedural sedation protocol
+> Sedation on the ventilator | **0.1–0.5 mg/kg/h**, added to another drug
+> Severe asthma | Load 0.5–1 mg/kg ;; Then **0.5–2 mg/kg/h**, with a benzodiazepine for emergence
 Dissociative agent: maintains airway reflexes and blood pressure better than most sedatives, but apnea still occurs — full monitoring and airway skills are mandatory.`,
     preparation: `Standard ampoules commonly **10 mg/mL** or **50 mg/mL** — check the concentration; the 50 mg/mL vial is a recognized source of tenfold errors.
 For infusion dilute to a standardized concentration per local chart in 0.9% sodium chloride or 5% dextrose.
@@ -207,13 +228,24 @@ Laryngospasm and apnea (uncommon but real), transient nystagmus, vomiting.
 Hypertension and tachycardia; may cause hypotension in the catecholamine-depleted critically ill child (direct myocardial depression unmasked).`,
     source: `DailyMed: KETALAR (ketamine hydrochloride) injection — US FDA product label, Henry Schein, Inc. (repackaged label), label updated 2026.` },
   "rocuronium": { dosePerKg: 1.2,
-    infusion: `RSI dose **1.2 mg/kg** IV (onset ~60 s). Standard intubation dose **0.6 mg/kg** IV (onset 1–2 min). Duration 30–60 min, longer in infants and in hepatic/renal impairment.
-Infusion **0.3–0.6 mg/kg/h**, titrated to train-of-four (aim 1–2 twitches) and clinical need; use the lowest rate, with daily review — prolonged blockade needs adequate sedation/analgesia first (paralysis masks pain and seizures).
-Redose boluses 0.15–0.3 mg/kg as required per local practice.`,
+    infusion: `>> Use | Dose
+> RSI | **1.2 mg/kg** IV, works in about 60 s
+> Standard intubation | **0.6 mg/kg** IV, works in 1–2 min
+> Repeat bolus | 0.15–0.3 mg/kg, per local practice
+> Infusion | **0.3–0.6 mg/kg/h**, to 1–2 twitches
+- One dose lasts 30–60 min, longer in infants and in liver or kidney failure.
+- Sedate and treat pain first: paralysis hides pain and seizures. Use the lowest rate and review it daily.`,
     preparation: `Standard ampoules **50 mg/5 mL (10 mg/mL)**; for infusion dilute to a standardized concentration per local chart (e.g. 200 mg in 100 mL) in 0.9% sodium chloride or 5% dextrose.
 Store refrigerated per product literature; label clearly as a neuromuscular blocker (a never-event risk if given to a non-ventilated patient).
-**Reversal: sugammadex** — 2 mg/kg for moderate block, 4 mg/kg for deep block, **16 mg/kg for immediate reversal** of an RSI dose (per product literature/consultant). Neostigmine only reverses shallow block.`,
-    renal: `No adjustment for a single intubating dose. Rocuronium is mainly hepatically/biliary cleared, but clearance falls and duration prolongs in renal (and hepatic) failure — extend infusion intervals, use train-of-four monitoring, and prefer the low end of the infusion range.`,
+**Reversal with sugammadex**, per product literature or consultant:
+>> Block | Dose
+> Moderate | 2 mg/kg
+> Deep | 4 mg/kg
+> At once, after an RSI dose | **16 mg/kg**
+- Neostigmine reverses only a shallow block.`,
+    renal: `One intubating dose: no change.
+- Kidney or liver failure slows clearance and the block lasts longer.
+- Infusion: stay at the low end, stretch the intervals and follow the train-of-four.`,
     contraindications: `Known hypersensitivity to rocuronium or other aminosteroid blockers; no absolute contraindication for RSI in a child who needs a secured airway.
 Cautions: difficult airway where waking the child is the rescue plan (consider sugammadex availability), burns/denervation states, neuromuscular disease, hepatic or renal impairment (prolonged block).`,
     sideEffects: `Prolonged paralysis (especially with infusions, organ failure, steroids and aminoglycosides — critical illness myopathy risk).
