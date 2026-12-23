@@ -160,4 +160,16 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
 { const c = o.LIB_CALCS.concat(o.CALCULATORS).find(x => x.id === "partial-exchange"); assert(/^4[67] mL$/.test(c.compute({ w: 3, band: "85", hi: 70, ht: 57 }).headline[1].replace(/\D*(\d+).*/, "$1 mL")), "partial exchange"); assert(c.compute({ w: 3, band: "85", hi: 50, ht: 55 }).headline[1] === "Not needed", "partial exchange guard"); }
 // Safari ignores CSS columns in print, which pushed the emergency sheet to a second page
 { const css = require("fs").readFileSync(__dirname + "/../css/app.css", "utf8"); assert(!/\.v-sheet \.tables \{[^}]*columns: 2/.test(css), "sheet must print with a grid"); }
+// Peritoneal dialysis calculator, checked by hand.
+(function () {
+  const pd = o.LIB_CALCS.find(c => c.id === "pd-fill"), go = v => pd.compute(Object.assign({ fi: 10, dw: 40, dr: 10, hr: 24, glu: "2.5" }, v)), tx = r => r.lines.join(" ");
+  let r = go({ w: 4, age: 0.1, dose: 10, k: 3.6, uf: 240 });
+  assert(r.headline[1] === "40 mL" && /24 cycles/.test(tx(r)) && /add 4 mmol/.test(tx(r)) && /about 50 mL/.test(tx(r)) && /By hand/.test(tx(r)) && /31–32/.test(tx(r)), "pd newborn");
+  r = go({ w: 70, age: 15, dose: 40, k: 6.8 }); assert(r.headline[1] === "2000 mL" && /none in the bag/.test(tx(r)) && /give drugs now/.test(tx(r)) && /40–42/.test(tx(r)), "pd teen cap");
+  r = go({ w: 10, age: 1, dose: 45 }); assert(/below 800/.test(tx(r)) && /rarely needed/.test(tx(r)), "pd infant ceiling");
+  assert(pd.compute({ w: 4 }) === null && /longer than the day/.test(go({ w: 4, dose: 10, hr: 0.5 }).headline[1]), "pd empty");
+  const app = require("fs").readFileSync(require("path").join(__dirname, "../js/app.js"), "utf8");
+  ["SYSTEMS", "PATHWAYS", "DRUGS", "CALC_GROUPS", "SCORES"].forEach(k => assert(app.indexOf("sortBy(" + k + ",") > -1, k + " sorted"));
+  assert(app.indexOf("cats.sort(az)") > -1 && app.indexOf("sortBy(CORE_CALCS.concat(LIB_CALCS)") > -1, "groups and tools sorted");
+})();
 console.log("total:", n, "assertions");

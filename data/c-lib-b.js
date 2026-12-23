@@ -367,18 +367,6 @@
         if (v.unit === "mgdl") return { headline: ["Creatinine", r(v.value * 88.4, 0) + " micromol/L"], lines: [r(v.value, 2) + " mg/dL = " + r(v.value * 88.4, 0) + " micromol/L."] };
         return { headline: ["Creatinine", r(v.value / 88.4, 2) + " mg/dL"], lines: [r(v.value, 0) + " micromol/L = " + r(v.value / 88.4, 2) + " mg/dL."] };
       } },
-    { id: "pd-fill", group: "renal", name: "Peritoneal Dialysis Fill Volume", blurb: "PD fill volume per exchange from weight and a mL/kg dose.",
-      formula: "Fill volume (mL) = weight (kg) x fill dose (mL/kg)",
-      source: "Method note: pediatric peritoneal dialysis fill volumes are practice-based (start 10-20 mL/kg, increase as tolerated); no single originating paper - follow local PD protocol.",
-      fields: [
-        { id: "weight", label: "Weight (kg)", step: "0.1", prefill: "weight" },
-        { id: "dose", label: "Fill dose", type: "select", options: [["10", "10 mL/kg"], ["20", "20 mL/kg"], ["30", "30 mL/kg"], ["40", "40 mL/kg"]], def: "20" }
-      ],
-      compute: function (v) {
-        if (v.weight == null) return null;
-        var vol = v.weight * Number(v.dose || "20");
-        return { headline: ["Fill volume per exchange", r(vol, 0) + " mL"], lines: ["Start low in new catheters, respiratory compromise or recent abdominal surgery, and increase as tolerated; monitor for leaks, pain and respiratory distress."] };
-      } },
     { id: "crrt-dose", group: "renal", name: "CRRT Effluent Dose & Blood Flow", blurb: "Total effluent rate for a mL/kg/h dose, with the usual blood flow range.",
       formula: "Effluent (mL/h) = dose (mL/kg/h) x weight (kg); blood flow = 3-5 mL/kg/min x weight",
       source: "Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury guideline. Kidney Int Suppl. 2012;2(1):1-138 (effluent dose 20-25 mL/kg/h); CRRT blood flow is practice-based per local protocol.",
