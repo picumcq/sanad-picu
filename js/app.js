@@ -2,9 +2,10 @@
 (function () {
   /* ---------- State ---------- */
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var main = $("#main"), ST = { weight: null, age: null, ga: null, at: null, pins: [], recent: [] };
+  var main = $("#main"), ST = { weight: null, age: null, ga: null, ht: null, sex: null, at: null, pins: [], recent: [], use: {} };
+  function forget() { ST.weight = ST.age = ST.ga = ST.ht = ST.sex = ST.at = null; }
   try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(APP.store) || "{}")); } catch (e) {}
-  if (ST.at && Date.now() - ST.at > APP.patientHours * 36e5) { ST.weight = ST.age = ST.ga = ST.at = null; }
+  if (ST.at && Date.now() - ST.at > APP.patientHours * 36e5) forget();
   function save() { try { localStorage.setItem(APP.store, JSON.stringify(ST)); } catch (e) {} }
   save();
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -19,6 +20,7 @@
 
   /* ---------- Icons ---------- */
   var IC = {
+    star: "M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900-4.300-4.100 5.900-.8z", lock: "M7 11V8a5 5 0 0 1 10 0v3M6 11h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z",
     home: "M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z", list: "M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01", pill: "M10.5 20.5a5 5 0 0 1-7-7l7-7a5 5 0 0 1 7 7zM7 10l7 7", calc: "M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8.500 7h7M8.500 12h.01M12 12h.01M15.500 12h.01M8.500 16h.01M12 16h.01M15.500 16h.01", pulse: "M3 12h4l2.500-7 5 14 2.500-7h4", search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4", pin: "M12 17v4M8 3h8l-1 6 3 4v1H6v-1l3-4z", back: "M15 5l-7 7 7 7", go: "M9 5l7 7-7 7", x: "M6 6l12 12M18 6L6 18", sheet: "M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8.500 12h7M8.500 16h5", check: "M5 12.500l4.500 4.500L19 7.500", book: "M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10", figure: "M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4", kid: "M12 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21v-7a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v7",
     respiratory: "M12 3v9M12 9c-2 0-3 1.500-3 3.500V17c0 2-1.500 3-3.500 3S3 18.500 3 16.500C3 12 5 7 7.500 7 9 7 9 8.500 9 10M12 9c2 0 3 1.500 3 3.500V17c0 2 1.500 3 3.500 3s2.500-1.500 2.500-3.500C21 12 19 7 16.500 7 15 7 15 8.500 15 10", cardiovascular: "M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z", neurology: "M12 5a3 3 0 0 0-5.500 1.500A3.500 3.500 0 0 0 4.500 12 3.500 3.500 0 0 0 7 18a3 3 0 0 0 5 1zM12 5a3 3 0 0 1 5.500 1.500 3.500 3.500 0 0 1 2 5.500 3.500 3.500 0 0 1-2.500 6 3 3 0 0 1-5 1z", renal: "M12 3.500s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z", endocrine: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.500 15h9", infectious: "M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 7V3M12 21v-4M7 12H3M21 12h-4M8.500 8.500L5.500 5.500M18.500 18.500l-3-3M15.500 8.500l3-3M5.500 18.500l3-3", trauma: "M9 3h6v6h6v6h-6v6H9v-6H3V9h6z", gi: "M9 3v5c0 2-4 3-4 7a5 5 0 0 0 5 5c6 0 9-4 9-9a4 4 0 0 0-7-2.500", hemeonc: "M7 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM16 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM16.500 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6z", toxicology: "M9 3h6v4l2 3v10a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V10l2-3zM10 13l4 4M14 13l-4 4", surgery: "M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11zM12 9v7M10 10.500h4M10 13h4", wave: "M3 17c2 0 2-10 5-10s3 10 5 10 2-6 4-6 2 6 4 6", support: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 15.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM5.700 5.700l3.800 3.800M14.500 14.500l3.800 3.800M18.300 5.700l-3.800 3.800M9.500 14.500l-3.800 3.800"
   };
@@ -91,19 +93,36 @@
       return "<" + tag + (tap ? ' type="button" data-act="zone" data-w="' + mid + '" aria-label="' + z[0] + " zone, " + mid + ' kg"' : "") + ' class="' + (on ? "on" : "") + '" style="--z:' + HUE[z[0]] + '"><i></i>' + (tap || on ? "<em>" + (tap ? z[0] : Dose.num(w) + " kg") + "</em>" : "") + "</" + tag + ">";
     }).join("") + "</div>";
   }
-  function openPatient() {
+  // Wristband card: the strap takes the length-tape colour of the weight.
+  function bsa(p) { return p.weight && p.ht ? Math.sqrt(p.weight * p.ht / 3600) : null; }
+  function band(p, sheet) {
+    var z = Dose.zone(p.weight), any = p.weight || p.age != null, m = p === ST ? pma() : null, b = bsa(p), a = ageText(p.age).split(" ");
+    var st = [["Weight", p.weight ? Dose.num(p.weight) : "", "kg", "pw"], ["Age", a[0], a[1] || "", "pa"], ["Height", p.ht ? Dose.num(p.ht) : "", "cm", "pht"], ["BSA", b ? b.toFixed(2) : "", "m²", p.weight ? "pht" : "pw"]];
+    var sub = !any ? "Add weight and age once. Every dose and formula fills in." : [m != null && ST.ga < 37 ? Math.floor(m + 0.02) + " weeks PMA" : "", p.sex ? (p.sex === "m" ? "Male" : "Female") : "", z ? z + " on the length tape" : ""].filter(Boolean).join(" · ") || (p.weight ? "Doses follow this weight" : "Add a weight for doses");
+    return '<div class="band' + (z ? "" : " nz") + '" style="--z:' + (HUE[z] || "var(--sunk)") + '"><div class="strap" aria-hidden="true"><i></i><i></i><i></i></div><div class="bb"><div class="bh"><span class="av">' + ic("kid") + "</span><div><b>" + (any ? "This child" : "No patient yet") + "</b><span>" + sub + "</span></div></div><" + (sheet ? "div" : 'div role="group" aria-label="Patient numbers"') + ' class="st">' + st.map(function (x) { var v = x[1] ? '<b class="num">' + x[1] + "<i>" + x[2] + "</i></b>" : '<b class="no">' + (sheet || x[0] === "BSA" ? "–" : "Add") + "</b>"; return sheet ? "<div><small>" + x[0] + "</small>" + v + "</div>" : '<button data-act="patient" data-to="' + x[3] + '"><small>' + x[0] + "</small>" + v + "</button>"; }).join("") + "</div></div></div>";
+  }
+  function openPatient(to) {
     var d = $("#patient"), a = ST.age, u = a == null || a >= 2 ? "y" : a < 60 / 365 ? "d" : "m", k = { y: 1, m: 12, d: 365 }[u];
-    d.innerHTML = '<form method="dialog"><header><h2 id="pt-h">This child</h2><button class="ib" value="x" aria-label="Close">' + ic("x") + '</button></header><div class="two"><label>Weight<span class="unit"><input id="pw" inputmode="decimal" autocomplete="off" placeholder="0" value="' + (ST.weight || "") + '"><b>kg</b></span></label><label>Age<span class="unit"><input id="pa" inputmode="decimal" autocomplete="off" placeholder="0" value="' + (a == null ? "" : u === "d" ? Math.round(a * 365) : Dose.num(a * k)) + '"><select id="pu" aria-label="Age unit">' + [["y", "years"], ["m", "months"], ["d", "days"]].map(function (o) { return '<option value="' + o[0] + '"' + (u === o[0] ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + '</select></span></label></div><label class="ga" id="gaw"' + (a != null && a < 1 ? "" : " hidden") + '>Born early? Weeks at birth (optional)<span class="unit"><input id="pg" inputmode="decimal" autocomplete="off" placeholder="40" value="' + (ST.ga == null ? "" : ST.ga) + '"><b>weeks</b></span></label><p id="perr" class="err" role="alert"></p><button type="button" class="link" data-act="est">Estimate weight from age</button><p class="lab">No weight? Tap the length-tape colour.</p>' + tape(ST.weight, true) + '<div class="row2"><button type="button" class="btn" data-act="psave">Use for all doses</button><button type="button" class="btn ghost" data-act="pclear">Clear</button></div><p class="muted small">Stays on this device only and is forgotten after ' + APP.patientHours + " hours.</p></form>";
-    if (!d.open) d.showModal();
+    function f(id, lab, v, unit) { return '<label class="pr"><span>' + lab + '</span><input id="' + id + '" inputmode="decimal" autocomplete="off" placeholder="–" value="' + v + '">' + unit + "</label>"; }
+    d.innerHTML = '<form method="dialog"><header><h2 id="pt-h">Patient</h2><button class="ib" value="x" aria-label="Close">' + ic("x") + '</button></header><div id="pcard"></div><div class="pg">' + f("pw", "Weight", ST.weight || "", "<em>kg</em>") + '</div><p class="hint">Measured weight is best. <button type="button" class="link" data-act="est">Estimate from age</button></p><p class="lab">No scale? Tap the length-tape colour.</p>' + tape(ST.weight, true) +
+      '<div class="pg">' + f("pa", "Age", a == null ? "" : u === "d" ? Math.round(a * 365) : Dose.num(a * k), '<select id="pu" aria-label="Age unit">' + [["y", "years"], ["m", "months"], ["d", "days"]].map(function (o) { return '<option value="' + o[0] + '"' + (u === o[0] ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + "</select>") + f("pht", "Height or length", ST.ht || "", "<em>cm</em>") +
+      '<div class="seg" role="group" aria-label="Sex">' + [["m", "Male"], ["f", "Female"]].map(function (s) { return '<button type="button" data-act="sex" data-s="' + s[0] + '" aria-pressed="' + (ST.sex === s[0]) + '">' + s[1] + "</button>"; }).join("") + '</div></div><div class="pg" id="gaw"' + (a != null && a < 1 ? "" : " hidden") + ">" + f("pg", "Weeks at birth", ST.ga == null ? "" : ST.ga, "<em>weeks</em>") + '</div><p class="hint">Height and sex are optional. They fill BSA, kidney and energy formulas.</p><div class="pfoot"><p id="perr" class="err" role="alert"></p><div class="row2"><button type="button" class="btn" data-act="psave">Use for all doses</button><button type="button" class="btn ghost" data-act="pclear">Clear</button></div><p class="muted small keep">' + ic("lock") + "Numbers only. Stays on this device, forgotten after " + APP.patientHours + " hours.</p></div></form>";
+    preview(); if (!d.open) d.showModal(); if (to && $("#" + to)) { $("#" + to).focus(); $("#" + to).select(); }
+  }
+  function pSex() { var s = $('#patient [data-act="sex"][aria-pressed="true"]'); return s ? s.dataset.s : null; }
+  function preview() {
+    function ok(v, lo, hi) { return v != null && v >= lo && v <= hi ? v : null; }
+    var w = ok(readNum($("#pw").value), 0.4, 200); $("#pcard").innerHTML = band({ weight: w, age: ok(pAge(), 0, 21), ht: ok(readNum($("#pht").value), 20, 220), sex: pSex() }, true);
+    var z = Dose.zone(w); $$("#patient .tape button").forEach(function (b, i) { b.classList.toggle("on", Dose.ZONES[i][0] === z); });
   }
   function readNum(v) { v = String(v).trim().replace(",", ".").replace(/[٠-٩]/g, function (c) { return "٠١٢٣٤٥٦٧٨٩".indexOf(c); }).replace("٫", "."); if (v === "") return null; return /^-?\d*\.?\d+$/.test(v) || /^-?\d+\.$/.test(v) ? parseFloat(v) : NaN; }
   function pAge() { var a = readNum($("#pa").value); return a == null || isNaN(a) ? a : a / { y: 1, m: 12, d: 365 }[$("#pu").value]; }
   function gaShow() { var a = pAge(); $("#gaw").hidden = !(a != null && a < 1); }
   function savePatient() {
-    var w = readNum($("#pw").value), a = pAge(), g = a != null && a < 1 ? readNum($("#pg").value) : null, e = "";
-    if (w != null && !(w >= 0.4 && w <= 200)) e = "Enter a weight between 0.4 and 200 kg."; else if (a != null && !(a >= 0 && a <= 21)) e = "Enter an age between 0 and 21 years."; else if (g != null && !(g >= 22 && g <= 43)) e = "Enter 22 to 43 weeks at birth, or leave it empty."; else if (w == null && a == null) e = "Enter a weight, or tap a colour.";
+    var w = readNum($("#pw").value), a = pAge(), g = a != null && a < 1 ? readNum($("#pg").value) : null, l = readNum($("#pht").value), e = "";
+    if (w != null && !(w >= 0.4 && w <= 200)) e = "Enter a weight between 0.4 and 200 kg."; else if (a != null && !(a >= 0 && a <= 21)) e = "Enter an age between 0 and 21 years."; else if (g != null && !(g >= 22 && g <= 43)) e = "Enter 22 to 43 weeks at birth, or leave it empty."; else if (l != null && !(l >= 20 && l <= 220)) e = "Enter a height between 20 and 220 cm, or leave it empty."; else if (w == null && a == null) e = "Enter a weight, or tap a colour.";
     if (e) { $("#perr").textContent = e; return; }
-    ST.weight = w; ST.age = a; ST.ga = g; ST.at = Date.now(); save(); $("#patient").close(); chrome(); route(true); toast(w ? "Doses now use " + Dose.num(w) + " kg" : "Age saved");
+    ST.weight = w; ST.age = a; ST.ga = g; ST.ht = l; ST.sex = pSex(); ST.at = Date.now(); save(); $("#patient").close(); chrome(); route(true); toast(w ? "Doses now use " + Dose.num(w) + " kg" : "Age saved");
   }
 
   /* ---------- Chrome ---------- */
@@ -122,7 +141,7 @@
 
   /* ---------- Shared pieces ---------- */
   function row(href, title, sub, right, icon) { return '<li><a class="r" href="' + href + '">' + (icon ? ic(icon) : "") + "<span><b>" + esc(title) + "</b>" + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (right || "") + ic("go", "go") + "</a></li>"; }
-  function pinBtn() { var h = location.hash, on = ST.pins.indexOf(h) > -1; return '<button class="ib" data-act="pin" aria-pressed="' + on + '" aria-label="' + (on ? "Unpin" : "Pin to home") + '">' + ic("pin") + "</button>"; }
+  function pinBtn() { var h = location.hash, on = ST.pins.indexOf(h) > -1; return '<button class="ib" data-act="pin" aria-pressed="' + on + '" aria-label="' + (on ? "Remove from favorites" : "Add to favorites") + '">' + ic("star") + "</button>"; }
   /* ---------- Normal range and ventilator start for this child ---------- */
   function cells(c) { return '<dl class="quick">' + c.map(function (q) { return "<div><dt>" + q[0] + '</dt><dd class="num">' + q[1] + "</dd><dd>" + q[2] + "</dd></div>"; }).join("") + "</dl>"; }
   function vitalCells() {
@@ -171,12 +190,11 @@
 
   /* ---------- Views ---------- */
   function home() {
-    var stars = PATHWAYS.filter(function (p) { return p.star; }), pins = ST.pins.map(function (h) { return INDEX.find(function (x) { return x.h === h; }); }).filter(Boolean), rec = ST.recent.filter(function (h) { return ST.pins.indexOf(h) < 0; }).slice(0, 5).map(function (h) { return INDEX.find(function (x) { return x.h === h; }); }).filter(Boolean);
+    var stars = PATHWAYS.filter(function (p) { return p.star; }), rec = ST.recent.filter(function (h) { return ST.pins.indexOf(h) < 0; }).slice(0, 5).map(function (h) { return INDEX.find(function (x) { return x.h === h; }); }).filter(Boolean);
     var first = ["septic-shock", "status-epilepticus", "status-asthmaticus", "rsi-airway", "dka", "severe-tbi", "svt", "hyperkalemia"];
     return '<div class="home"><h1 class="vh">' + APP.name + '</h1><button class="hero-s" data-act="search">' + ic("search") + "<span>Search a diagnosis, drug or score</span></button>" +
-      '<section class="kid">' + (ST.weight ? '<div class="kid-h"><div><b class="num">' + Dose.num(ST.weight) + " kg</b>" + (ST.age != null ? "<span>" + who() + "</span>" : "") + '</div><button class="link" data-act="patient">Change</button></div>' + tape(ST.weight) + quick() + (ST.age != null ? '<h3 class="qh"><a href="#/vitals">Normal range for this age</a></h3>' + vitalCells() : "") : '<div class="kid-h"><div><b>Who are you treating?</b><span>Set a weight once. Every dose follows it.</span></div><button class="btn" data-act="patient">Set weight</button></div>' + tape(null)) + "</section>" +
+      '<div class="hc">' + band(ST) + (ST.weight || ST.age != null ? "" : '<p class="lab">No scale? Tap the length-tape colour.</p>') + (ST.weight ? "" : tape(null, true)) + (ST.weight ? quick() : "") + (ST.age != null ? '<h3 class="qh"><a href="#/vitals">Normal range for this age</a></h3>' + vitalCells() : "") + "</div>" + favBlock() +
       '<div class="now"><a class="act red" href="#/arrest">' + ic("pulse") + "<b>" + (CodeBlue.running() ? "Arrest running" : "Arrest timer") + '</b><span>Clock, energies, record</span></a><a class="act" href="#/sheet">' + ic("sheet") + "<b>Emergency sheet</b><span>Drugs, tube, joules in one place</span></a>" + '<a class="act v" href="#/pathway/vent-cmv">' + ic("wave") + "<b>Ventilator settings</b><span>First settings by disease</span></a></div>" +
-      (pins.length ? "<section><h2>Pinned</h2><ul class=\"rows\">" + pins.map(function (x) { return row(x.h, x.t, "", "", KI[x.k]); }).join("") + "</ul></section>" : "") +
       '<section><h2>First ten minutes</h2><ul class="tiles">' + first.map(function (id) { var p = by(PATHWAYS, id); return '<li><a href="#/pathway/' + id + '">' + ic(p.system) + "<b>" + esc(TILE[id] || short(p.title)) + "</b></a></li>"; }).join("") + "</ul></section>" +
       (rec.length ? '<section><h2>Recent</h2><ul class="rows">' + rec.map(function (x) { return row(x.h, x.t, "", "", KI[x.k]); }).join("") + "</ul></section>" : "") +
       '<section><h2>Browse by system</h2><ul class="rows cols">' + SYSTEMS.map(function (s) { var n = PATHWAYS.filter(function (p) { return p.system === s.id || (p.also || []).indexOf(s.id) > -1; }).length; return row("#/pathways/" + s.id, s.name, "", '<em class="num">' + n + "</em>", s.id); }).join("") + "</ul></section>" + SIGN + '<p class="foot"><a href="#/figures">Figures</a><a href="#/evidence">What was checked</a><span>Version ' + APP.version + "</span></p></div>";
@@ -246,18 +264,55 @@
   }
   function tools(tab) {
     var sc = tab === "scores";
-    return '<h1>Tools</h1><div class="seg wide"><a href="#/tools"' + (sc ? "" : ' aria-current="true"') + ">Calculators</a><a href=\"#/tools/scores\"" + (sc ? ' aria-current="true"' : "") + ">Scores and criteria</a></div>" + (sc ? [["score", "Scores"], ["criteria", "Diagnostic criteria"]].map(function (k) { return "<section><h2>" + k[1] + '</h2><ul class="rows cols">' + SCORES.filter(function (s) { return s.kind === k[0]; }).map(function (s) { return row("#/score/" + s.id, s.name); }).join("") + "</ul></section>"; }).join("") : '<label class="filter">' + ic("search") + '<input id="cf" type="search" placeholder="Filter ' + CALCS.length + ' calculators" autocomplete="off" aria-label="Filter calculators"></label><div id="cl">' + calcList("") + "</div>");
+    return '<h1>Tools</h1><div class="seg wide"><a href="#/tools"' + (sc ? "" : ' aria-current="true"') + ">Calculators</a><a href=\"#/tools/scores\"" + (sc ? ' aria-current="true"' : "") + ">Scores and criteria</a></div>" + (sc ? [["score", "Scores"], ["criteria", "Diagnostic criteria"]].map(function (k) { return "<section><h2>" + k[1] + '</h2><ul class="rows cols">' + SCORES.filter(function (s) { return s.kind === k[0]; }).map(function (s) { return row("#/score/" + s.id, s.name); }).join("") + "</ul></section>"; }).join("") : (ST.pins.some(isTool) ? favBlock(true) : "") + '<label class="filter">' + ic("search") + '<input id="cf" type="search" placeholder="Filter ' + CALCS.length + ' calculators" autocomplete="off" aria-label="Filter calculators"></label><div id="cl">' + calcList("") + "</div>");
   }
   function calcList(q) {
     var w = plain(q).split(/\s+/).filter(Boolean), n = 0, h = CALC_GROUPS.map(function (g) { var l = CALCS.filter(function (c) { var t = plain(c.name + " " + c.blurb + " " + alias(c.id)); return c.group === g.id && w.every(function (x) { return t.indexOf(x) > -1; }); }); n += l.length; return l.length ? "<section><h2>" + esc(g.name) + '</h2><ul class="rows cols">' + l.map(function (c) { return row("#/calc/" + c.id, c.name, c.blurb); }).join("") + "</ul></section>" : ""; }).join("");
     return n ? h : '<p class="empty">No calculator matches “' + esc(q) + "”.</p>";
   }
   function clean(s) { return String(s).replace(/^PREREQUISITE: |^EXAMINATION: |^Organ system: /, "").replace(/^./, function (c) { return c.toUpperCase(); }); }
+  // What the patient card already answers in a formula.
+  function known(f) {
+    if (f.prefill === "weight") return ST.weight || null; if (f.prefill === "age") return ST.age != null ? +ST.age.toFixed(2) : null;
+    if (f.type !== "select" && /^(Height|Length) \(cm\)/.test(f.label)) return ST.ht; if (f.id === "sex" && f.type === "select") return ST.sex; return null;
+  }
+  // Answer for a favourite tile, only when the card holds every input.
+  function live(c) {
+    var v = {}; for (var i = 0; i < c.fields.length; i++) { var k = known(c.fields[i]); if (k == null) return ""; v[c.fields[i].id] = k; }
+    try { var r = c.compute(v), h = r && r.headline && String(r.headline[1]); return h && h.length <= 22 && !/NaN|Infinity|undefined/.test(h) && h !== Dose.num(ST.weight) + " kg" ? h : ""; } catch (e) { return ""; }
+  }
+  function need(c) {
+    var m = c.fields.filter(function (f) { return known(f) == null && f.def == null && f.type !== "select"; }).map(function (f) { return f.label.replace(/\s*[(,].*$/, ""); });
+    return m.length && m.length < 4 && m.join().length < 44 ? "Needs " + m.join(", ").replace(/^[A-Z](?=[a-z])/, function (x) { return x.toLowerCase(); }) : c.blurb;
+  }
+  var START = ["fluids", "bsa", "vis", "oi", "anion-gap"].map(function (x) { return "#/calc/" + x; }), isTool = function (h) { return /^#\/(calc|score)\//.test(h); };
+  function entry(h) { return INDEX.find(function (x) { return x.h === h; }); }
+  function formulas() {
+    var fav = ST.pins.filter(isTool), used = Object.keys(ST.use).filter(function (h) { return isTool(h) && ST.use[h] > 1; }).sort(function (a, b) { return ST.use[b] - ST.use[a]; }), l = fav.slice();
+    used.concat(fav.length ? [] : START).forEach(function (h) { if (l.length < 5 && l.indexOf(h) < 0) l.push(h); });
+    return l.filter(entry);
+  }
+  function favTiles() {
+    return '<ul class="fav">' + formulas().map(function (h) { var x = entry(h), c = x.k === "Calculator" && by(CALCS, h.split("/")[2]), v = c ? live(c) : "", on = ST.pins.indexOf(h) > -1; return '<li><a href="' + h + '">' + (on ? ic("star", "on") : "") + "<b>" + esc(x.t.replace(/\s*\([^)]*\)$/, "")) + "</b>" + (v ? '<span class="num">' + esc(v) + "</span>" : "<small>" + esc(c ? need(c) : "Score") + "</small>") + "</a></li>"; }).join("") + '<li><button data-act="favs">' + ic("star") + "<b>Choose favorites</b></button></li></ul>";
+  }
+  function favBlock(tools) {
+    var other = ST.pins.filter(function (h) { return !isTool(h); }).map(entry).filter(Boolean), mine = ST.pins.some(isTool);
+    return '<section class="favs"><h2>Favorites</h2>' + (mine ? "" : '<p class="muted small">Common formulas for now. The ones you open often move here, or choose your own.</p>') + favTiles() + (other.length && !tools ? '<ul class="rows">' + other.map(function (x) { return row(x.h, x.t, "", "", KI[x.k]); }).join("") + "</ul>" : "") + "</section>";
+  }
+  function favList(q) {
+    var w = plain(q).split(/\s+/).filter(Boolean), l = INDEX.filter(function (x) { var on = ST.pins.indexOf(x.h) > -1; return w.length ? isTool(x.h) && w.every(function (s) { return (x.pt + " " + x.pa).indexOf(s) > -1; }) : isTool(x.h) || on; });
+    l = l.filter(function (x) { return ST.pins.indexOf(x.h) > -1; }).concat(l.filter(function (x) { return ST.pins.indexOf(x.h) < 0; }));
+    return l.length ? l.map(function (x) { return '<li><button data-act="fav" data-h="' + x.h + '" aria-pressed="' + (ST.pins.indexOf(x.h) > -1) + '">' + ic("star") + "<span>" + esc(x.t) + "</span><small>" + x.k + "</small></button></li>"; }).join("") : '<li class="empty">No formula matches “' + esc(q) + "”.</li>";
+  }
+  function openFavs() {
+    var d = $("#favs"); d.innerHTML = '<form method="dialog"><header><h2 id="fv-h">Choose favorites</h2><button class="btn" value="x">Done</button></header><label class="filter">' + ic("search") + '<input id="fq" type="search" placeholder="Find a formula or score" autocomplete="off" aria-label="Find a formula or score"></label></form><ul id="fl">' + favList("") + "</ul>";
+    d.onclose = function () { route(true); }; if (!d.open) d.showModal();
+  }
   function calc(id) {
     var c = by(CALCS, id); if (!c) return missing();
     return '<article class="tool"><header class="ph"><div><a class="crumb" href="#/tools">' + esc(by(CALC_GROUPS, c.group).name) + "</a><h1>" + esc(c.name) + '</h1><p class="muted">' + esc(c.blurb) + "</p></div>" + pinBtn() + '</header><div class="tw"><form class="fields" onsubmit="return false">' + c.fields.map(function (f) {
-      var v = f.prefill === "weight" && ST.weight ? ST.weight : f.prefill === "age" && ST.age != null ? +ST.age.toFixed(2) : f.def != null ? f.def : "";
-      if (f.type === "select") return "<label>" + esc(f.label) + '<select data-f="' + f.id + '">' + f.options.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (String(o[0]) === String(f.def) ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>";
+      var k = known(f), v = k != null ? k : f.def != null ? f.def : "";
+      if (f.type === "select") return "<label>" + esc(f.label) + '<select data-f="' + f.id + '">' + f.options.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (String(o[0]) === String(v) ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>";
       return "<label>" + esc(f.label) + '<input data-f="' + f.id + '" inputmode="decimal" autocomplete="off" value="' + esc(v) + '">' + (f.hint ? "<small>" + esc(f.hint) + "</small>" : "") + "</label>";
     }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div><section class="sec"><h2>Formula</h2><p>' + esc(c.formula) + '</p></section><section class="sec sources"><h2>Source</h2>' + sources(c.source) + "</section>" + SIGN + "</article>";
   }
@@ -320,6 +375,7 @@
     if (v === "drug" && by(DRUGS, id)) wireDrug(id); if (v === "calc" && by(CALCS, id)) wireCalc(id); if (v === "score" && by(SCORES, id)) wireScore(id);
     var cf = $("#cf"); if (cf) cf.addEventListener("input", function () { $("#cl").innerHTML = calcList(cf.value); });
     if (["pathway", "drug", "calc", "score"].indexOf(v) > -1 && INDEX.some(function (x) { return x.h === h; })) { ST.recent = [h].concat(ST.recent.filter(function (x) { return x !== h; })).slice(0, 8); save(); }
+    if (!keep && h !== prev && isTool(h) && entry(h)) { ST.use[h] = (ST.use[h] || 0) + 1; save(); }
     var h1 = $("h1", main); document.title = (h1 && v ? h1.textContent + " · " : "") + APP.name + " PICU";
     chrome(); spy();
     if (keep) window.scrollTo(0, y); else { window.scrollTo(0, route.back ? pos[h] || 0 : 0); if (prev !== null) main.focus({ preventScroll: true }); }
@@ -337,19 +393,22 @@
     var cb = e.target.closest("[data-cb]"); if (cb) return CodeBlue.act(cb.dataset.cb);
     var a = e.target.closest("[data-act]"); if (!a) { if (e.target.tagName === "DIALOG") e.target.close(); var l = e.target.closest("#search a"); if (l) $("#search").close(); return; }
     var t = a.dataset.act;
-    if (t === "search") openSearch(); else if (t === "patient") openPatient(); else if (t === "psave") savePatient();
-    else if (t === "pclear") { ST.weight = ST.age = ST.ga = ST.at = null; save(); $("#patient").close(); chrome(); route(true); }
-    else if (t === "zone") { $("#pw").value = a.dataset.w; $$("#patient .tape button").forEach(function (b) { b.classList.toggle("on", b === a); }); $("#perr").textContent = ""; }
-    else if (t === "est") { var y = pAge(), w = y == null || isNaN(y) ? null : Dose.weightFromAge(y); if (w) { $("#pw").value = Dose.num(w); $("#perr").textContent = "Estimate from age. Weigh the child when you can."; } else $("#perr").textContent = "Enter an age up to 12 years first."; }
+    if (t === "search") openSearch(); else if (t === "patient") openPatient(a.dataset.to); else if (t === "favs") openFavs();
+    else if (t === "fav") { var fh = a.dataset.h, fi = ST.pins.indexOf(fh); if (fi > -1) ST.pins.splice(fi, 1); else ST.pins.push(fh); save(); a.setAttribute("aria-pressed", fi < 0); }
+    else if (t === "sex") { var was = a.getAttribute("aria-pressed") === "true"; $$('#patient [data-act="sex"]').forEach(function (b) { b.setAttribute("aria-pressed", b === a && !was); }); preview(); }
+    else if (t === "psave") savePatient();
+    else if (t === "pclear") { forget(); save(); $("#patient").close(); chrome(); route(true); }
+    else if (t === "zone") { if (!$("#patient").open) openPatient(); $("#pw").value = a.dataset.w; $("#perr").textContent = ""; preview(); }
+    else if (t === "est") { var y = pAge(), w = y == null || isNaN(y) ? null : Dose.weightFromAge(y); if (w) { $("#pw").value = Dose.num(w); preview(); $("#perr").textContent = "Estimate from age. Weigh the child when you can."; } else $("#perr").textContent = "Enter an age up to 12 years first."; }
     else if (t === "back") { if (prev && history.length > 1 && route.n > 1) { route.back = true; history.back(); } else location.hash = "#/"; }
-    else if (t === "pin") { var h = location.hash, i = ST.pins.indexOf(h); if (i > -1) ST.pins.splice(i, 1); else ST.pins.unshift(h); save(); a.setAttribute("aria-pressed", i < 0); a.setAttribute("aria-label", i < 0 ? "Unpin" : "Pin to home"); toast(i < 0 ? "Pinned to home" : "Unpinned"); }
+    else if (t === "pin") { var h = location.hash, i = ST.pins.indexOf(h); if (i > -1) ST.pins.splice(i, 1); else ST.pins.unshift(h); save(); a.setAttribute("aria-pressed", i < 0); a.setAttribute("aria-label", i < 0 ? "Remove from favorites" : "Add to favorites"); toast(i < 0 ? "Added to favorites" : "Removed from favorites"); }
     else if (t === "step") { var on = a.getAttribute("aria-pressed") !== "true"; a.setAttribute("aria-pressed", on); a.closest("li").classList.toggle("done", on); }
     else if (t === "jump") { var s = $("#s-" + a.dataset.to); window.scrollTo({ top: s.getBoundingClientRect().top + window.scrollY - ($(".toc").getBoundingClientRect().height + $("#top").getBoundingClientRect().height + 12) * (innerWidth < 960 ? 1 : 0) - (innerWidth < 960 ? 0 : 72), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
     else if (t === "conc") { $("#inf-c").value = a.dataset.c; $("#inf-c").dispatchEvent(new Event("input")); }
     else if (t === "print") window.print(); else if (t === "reload") location.reload();
   });
-  document.addEventListener("input", function (e) { if (e.target.id === "sq") results(e.target.value); if (e.target.id === "pa" || e.target.id === "pu") gaShow(); });
-  document.addEventListener("submit", function (e) { if (e.submitter && e.submitter.value === "x") return; e.preventDefault(); if (e.target.closest("#search")) { var l = $("#sr a.on"); if (l) { $("#search").close(); location.hash = l.getAttribute("href"); } } else if (e.target.closest("#patient")) savePatient(); });
+  document.addEventListener("input", function (e) { if (e.target.id === "sq") results(e.target.value); if (e.target.id === "pa" || e.target.id === "pu") gaShow(); if (e.target.closest("#patient")) preview(); if (e.target.id === "fq") $("#fl").innerHTML = favList(e.target.value); });
+  document.addEventListener("submit", function (e) { if (e.submitter && e.submitter.value === "x" && !(e.target.closest("#favs") && document.activeElement.id === "fq")) return; e.preventDefault(); if (e.target.closest("#search")) { var l = $("#sr a.on"); if (l) { $("#search").close(); location.hash = l.getAttribute("href"); } } else if (e.target.closest("#patient")) savePatient(); });
   document.addEventListener("keydown", function (e) {
     var typing = /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
     if ((e.key === "/" && !typing) || ((e.metaKey || e.ctrlKey) && e.key === "k")) { e.preventDefault(); openSearch(); }
