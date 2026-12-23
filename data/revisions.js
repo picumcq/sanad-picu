@@ -452,5 +452,15 @@ var REVISIONS = [
   "was": "NICE NG51, ERC 2021, IDSA/ATS 2007, a merged Guillain-Barré title",
   "now": "NICE NG254 (2025), ERC 2025, ATS/IDSA 2019, Leonhard 2019",
   "src": "PubMed and NICE"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "ckrt"
+  ],
+  "title": "Heparin on the CKRT page",
+  "was": "The dose table showed the clot-treatment infusion, 20–28 units/kg/h",
+  "now": "Circuit heparin, 10–20 units/kg/h, adjusted to ACT 180–220 s or aPTT about 1.5 × normal",
+  "src": "Target: Pediatric Nephrology 8th ed. Rate: usual practice"
  }
 ];

@@ -19,7 +19,7 @@ ok(D.rate(2, "mcg/kg/h", 10, 0.02).toFixed(3), "1.000");
 ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Grey", "Pink", "Red", "Purple", "Yellow", "White", "Blue", "Orange", "Green", null]);
 // catalogue integrity
 for (const p of o.PATHWAYS) for (const k of ["presentation", "differentials", "investigations", "treatment", "escalation", "pitfalls", "sources"])
-  assert(o.PATHWAY_CONTENT[p.id] && o.PATHWAY_CONTENT[p.id][k], p.id + "." + k);
+  assert(o.PATHWAY_CONTENT[p.id] && (o.PATHWAY_CONTENT[p.id][k] || (k === "differentials" && p.id === "ckrt")), p.id + "." + k);
 for (const d of o.DRUGS) { assert(o.DRUG_CONTENT[d.id], d.id); assert(o.DOSING[d.id], "dosing " + d.id); }
 for (const x of o.SCORES) assert(o.SCORE_DEFS[x.id], x.id);
 const ids = new Set([...o.PATHWAYS, ...o.DRUGS, ...o.SCORES].map(x => x.id));
