@@ -195,4 +195,10 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert(!/calcForm\(by\(CALCS, "pd-fill"/.test(require("fs").readFileSync(__dirname + "/../js/app.js", "utf8")));
 }
 { const r = o.PATHWAY_CONTENT["rsi-airway"], x = r.extra[0][2]; for (const d of ["Rocuronium", "Suxamethonium", "Vecuronium", "Cisatracurium", "Atracurium", "Sugammadex", "Neostigmine"]) assert(x.includes(d), d); assert(/\[0-2\] Suxamethonium, under 2 years \| \*\*2 mg/.test(r.treatment)); }
+{ // post-operative chapters
+  const P = ["postop-general", "postop-neurosurgery", "tracheostomy-care"]; assert.equal(o.PATHWAYS.filter(p => p.system === "postop").length, 3);
+  for (const id of P) { const c = o.PATHWAY_CONTENT[id]; assert(c && c.extra.length >= 7 && c.sources.length > 500, id); for (const k of o.PATH_LIMITS[id].split(" ")) assert(o.LIMITS[k], k); assert.equal(new Set(c.extra.map(x => x[0])).size, c.extra.length); }
+  const t = o.PATHWAY_CONTENT["tracheostomy-care"].extra.map(x => x[2]).join(" "); for (const w of ["Björk", "Starplasty", "Percutaneous", "maturation", "Do not take the tube out"]) assert(t.includes(w), w);
+  assert.equal(o.FIGURES.filter(f => f.ids.includes("tracheostomy-care")).length, 4);
+}
 console.log("total:", n, "assertions");

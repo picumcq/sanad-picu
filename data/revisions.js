@@ -1,5 +1,6 @@
 "use strict";
 var REVISIONS = [
+ {"kind": "update", "ids": ["postop-general", "postop-neurosurgery", "tracheostomy-care"], "title": "Post-operative Care section", "was": "Only heart surgery was covered", "now": "Three chapters: general surgery, neurosurgery with drains and sodium disorders, and tracheostomy with the surgical approaches and the emergency steps", "src": "Named under each page; points without a published source are labeled usual practice"},
  {"kind": "update", "ids": ["rsi-airway"], "title": "Paralytic agents", "was": "Rocuronium and suxamethonium only", "now": "Adds vecuronium, cisatracurium and atracurium, onset and duration, which one to choose, and reversal", "src": "Harriet Lane Handbook 2026, Table 1.2; FDA labels"},
  {"kind": "correction", "ids": ["rsi-airway"], "title": "Suxamethonium age limit", "was": "2 mg/kg under 1 year, then 1 mg/kg", "now": "2 mg/kg under 2 years, then 1 mg/kg, the same as the drug page", "src": "Harriet Lane Handbook 2026, Table 1.2"},
  {"kind": "update", "ids": ["neonatal-jaundice", "bind-m"], "title": "Newborn jaundice", "was": "Not covered", "now": "A chapter, an hour-by-hour bilirubin chart with next steps, and the BIND-M score", "src": "AAP 2022 (PMID 35927462), hourly lines compared with PediTools; Am Fam Physician 2023; J Perinatol 2012 for birth before 35 weeks"},
