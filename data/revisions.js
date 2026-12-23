@@ -1,6 +1,6 @@
 "use strict";
 var REVISIONS = [
- {"kind": "update", "ids": ["postop-approach", "op-norwood", "op-tof"], "title": "Post Cardiac Surgery section", "was": "Two pages inside Cardiovascular", "now": "A section of its own: arrival, bleeding, pacing, arrest and 20 operations", "src": "Critical Heart Disease in Infants and Children, 3rd ed.; targets that are common practice are labelled so"},
+ {"kind": "update", "ids": ["postop-approach", "op-norwood", "op-tof"], "title": "Post Cardiac Surgery section", "was": "Two pages inside Cardiovascular", "now": "A section of its own: arrival, bleeding, pacing, arrest and 20 operations", "src": "Critical Heart Disease in Infants and Children, 3rd ed.; targets that are common practice are labeled so"},
  {"kind": "update", "ids": ["ecmo-vv", "ecmo-va"], "title": "ECMO split into VV and VA", "was": "One page for referral only", "now": "Two chapters with settings, targets and troubleshooting", "src": "ELSO Red Book; J Thorac Dis 2019;11(Suppl 14):S1698-S1707"},
  {"kind": "update", "ids": ["vent-cmv", "vent-trouble", "hfov"], "title": "Ventilation chapters", "was": "Settings were spread over disease pages", "now": "Starting settings by disease, troubleshooting and HFOV", "src": "PALICC-2 2023; HFOV frequency by weight is general teaching"},
  {"kind": "update", "ids": ["ckrt", "aki-crrt"], "title": "Kidney injury and CKRT", "was": "One combined page", "now": "Separate chapters, with a CKRT calculator and a guide to choose the mode", "src": "KDIGO 2012; Pediatric Critical Care Medicine, Springer"},
@@ -10,7 +10,7 @@ var REVISIONS = [
  {"kind": "update", "ids": ["preterm-picu"], "title": "Preterm and newborn", "was": "Weight and age only", "now": "Weeks at birth can be entered; a newborn page and dose tool were added", "src": "European RDS guideline 2025 update (PMID 41802129); Harriet Lane Handbook 2026"},
  {"kind": "correction", "ids": ["leukostasis"], "title": "Hydroxyurea in leukostasis", "was": "20–30 mg/kg once daily", "now": "50–60 mg/kg/day in 2–3 doses, set by oncology", "src": "J Clin Med 2024 (PMC11728391), adult AML data; ERN PaedCan AML document"},
  {"kind": "update", "ids": ["transfusion", "dic", "trauma-survey"], "title": "Blood product volumes and maximums", "was": "Plasma 10–15, platelets 10–15 mL/kg, no source for the limits", "now": "Plasma 15–20 mL/kg; platelets 10–20 mL/kg or 1 pack from 15 kg; cryoprecipitate up to 2 pools; red cells 1 unit at a time if not bleeding", "src": "BSH guideline 2016 (PMID 27861734); TAXI 2018 and TAXI-CAB 2022 for when to give"},
- {"kind": "update", "ids": ["severe-tbi", "dka"], "title": "Maximums for 3% saline and mannitol", "was": "250 mL and 100 g, marked as usual practice", "now": "Same limits, now sourced; some hospitals stop mannitol at 50 g", "src": "TREKK paediatric DKA algorithm 2023"},
+ {"kind": "update", "ids": ["severe-tbi", "dka"], "title": "Maximums for 3% saline and mannitol", "was": "250 mL and 100 g, marked as usual practice", "now": "Same limits, now sourced; some hospitals stop mannitol at 50 g", "src": "TREKK pediatric DKA algorithm 2023"},
  {"kind": "update", "ids": ["rsi-airway"], "title": "Push-dose epinephrine", "was": "1 mcg/kg, max 10 mcg, no source", "now": "Same dose, now sourced; the evidence is expert practice, not trials", "src": "Resuscitation Plus 2022 (PMID 35072126)"},
  {
   "kind": "correction",
@@ -29,7 +29,7 @@ var REVISIONS = [
   ],
   "title": "Ammonia scavenger limits",
   "was": "250 mg/kg of each, max 12 g; arginine 200 mg/kg for all",
-  "now": "250 mg/kg up to 20 kg and 5.5 g/m² of each above 20 kg; arginine 600 mg/kg in citrullinaemia or argininosuccinic aciduria",
+  "now": "250 mg/kg up to 20 kg and 5.5 g/m² of each above 20 kg; arginine 600 mg/kg in citrullinemia or argininosuccinic aciduria",
   "src": "Harriet Lane Handbook, 24th ed. (2026)"
  },
  {
@@ -127,7 +127,7 @@ var REVISIONS = [
    "status-asthmaticus"
   ],
   "title": "Asthma doses and steroid limits",
-  "was": "Prednisolone max 40 mg; no continuous nebuliser dose",
+  "was": "Prednisolone max 40 mg; no continuous nebulizer dose",
   "now": "Prednisolone max 60 mg; methylprednisolone 2 mg/kg load, max 80 mg; continuous salbutamol 0.5 mg/kg/h, max 30 mg/h",
   "src": "Harriet Lane Handbook, 24th ed. (2026), asthma table"
  },
@@ -196,7 +196,7 @@ var REVISIONS = [
   "ids": [
    "meningitis"
   ],
-  "title": "Aciclovir by age",
+  "title": "Acyclovir by age",
   "was": "10 mg/kg for all",
   "now": "20 mg/kg under 3 months, 10–15 mg/kg to 12 years, 10 mg/kg above",
   "src": "Harriet Lane Handbook, 24th ed. (2026)"
@@ -209,7 +209,7 @@ var REVISIONS = [
   ],
   "title": "Titrated naloxone dose",
   "was": "10 mcg/kg",
-  "now": "1–5 mcg/kg, max 100 mcg; full dose 0.1 mg/kg, max 2 mg, for apnoea or arrest",
+  "now": "1–5 mcg/kg, max 100 mcg; full dose 0.1 mg/kg, max 2 mg, for apnea or arrest",
   "src": "Harriet Lane Handbook, 24th ed. (2026), Table 1.1"
  },
  {
@@ -300,7 +300,7 @@ var REVISIONS = [
   ],
   "title": "Prone positioning strength of advice",
   "was": "Listed as a standard step for OI ≥16",
-  "now": "May be considered in refractory hypoxaemia; insufficient evidence for or against",
+  "now": "May be considered in refractory hypoxemia; insufficient evidence for or against",
   "src": "PALICC-2, 2023"
  },
  {
@@ -394,7 +394,7 @@ var REVISIONS = [
   ],
   "title": "Kawasaki aspirin, infliximab and IVIG resistance",
   "was": "Aspirin 80–100 mg/kg/day; infliximab 5 mg/kg",
-  "now": "Aspirin 30–50 mg/kg/day or 80–100 by centre; infliximab 10 mg/kg; resistance defined at ≥36 h",
+  "now": "Aspirin 30–50 mg/kg/day or 80–100 by center; infliximab 10 mg/kg; resistance defined at ≥36 h",
   "src": "AHA Scientific Statement 2024 (Jone et al.)"
  },
  {
@@ -427,7 +427,7 @@ var REVISIONS = [
   "title": "Needle decompression site",
   "was": "4th–5th space called preferred",
   "now": "Both sites given equally; sources differ",
-  "src": "PFCCS; Paediatric critical care manual"
+  "src": "PFCCS; Pediatric critical care manual"
  },
  {
   "kind": "update",
@@ -437,7 +437,7 @@ var REVISIONS = [
   "title": "Prazosin interval",
   "was": "Every 6 h",
   "now": "Repeat at 3 h by response, then 6-hourly",
-  "src": "Paediatric critical care manual (library)"
+  "src": "Pediatric critical care manual (library)"
  },
  {
   "kind": "reference",
@@ -502,5 +502,112 @@ var REVISIONS = [
   "was": "Above 4 kg, the computed dose on this page stopped at 10 mg. The total of 10 mg/kg was read as a fixed 10 mg",
   "now": "The full 1–2.5 mg/kg is shown, for example 20–50 mg at 20 kg",
   "src": "Fault in our calculator, not a change in the reference"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "thyroid-storm"
+  ],
+  "title": "Methimazole dose in thyroid storm",
+  "was": "0.4–0.7 mg/kg every 6–8 h. Propylthiouracil allowed on specialist advice",
+  "now": "0.4–0.7 mg/kg per DAY in 3 doses, max 30 mg/day; up to 1 mg/kg/day in severe disease with endocrinology. No propylthiouracil",
+  "src": "European Thyroid Association 2022; Harriet Lane 2026"
+ },
+ {
+  "kind": "correction",
+  "ids": [
+   "hyperammonemia"
+  ],
+  "title": "Levocarnitine limit",
+  "was": "3 g/day for every route",
+  "now": "300 mg/kg per day in total; the 3 g limit is for a day of oral treatment",
+  "src": "FDA label"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "pneumonia-empyema"
+  ],
+  "title": "First treatment for empyema",
+  "was": "Fibrinolysis or VATS by local expertise",
+  "now": "Small drain plus alteplase first; surgery if that fails or is unsuitable",
+  "src": "IDSA/PIDS 2026, from its published summary"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "pertussis"
+  ],
+  "title": "Macrolide-resistant pertussis",
+  "was": "Macrolide only",
+  "now": "Second choices by age when a macrolide fails, and white cells of 30 and rising count as severe",
+  "src": "Expert consensus 2024"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "hlh-mas"
+  ],
+  "title": "When to start treatment in HLH and MAS",
+  "was": "Wait for the specialist work-up",
+  "now": "Steroid, anakinra and/or IVIG early if the child is getting worse fast",
+  "src": "EULAR/ACR 2022; Critical Care Medicine 2022"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "necrotizing-enterocolitis"
+  ],
+  "title": "First operation in extremely low birth weight",
+  "was": "Surgery or drain",
+  "now": "Laparotomy is probably better when NEC is likely",
+  "src": "Randomized trial, Annals of Surgery 2021"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "scorpion-envenomation",
+   "snake-bite",
+   "tetanus"
+  ],
+  "title": "Strength of evidence in toxin disease",
+  "was": "Antivenom, premedication and magnesium stated without their limits",
+  "now": "Each step says how strong the proof is",
+  "src": "BMJ 2022; Lancet Infectious Diseases 2025; trials and reviews 2020–2025"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "chylothorax",
+   "postop-lcos"
+  ],
+  "title": "Octreotide and levosimendan rates",
+  "was": "Rates left to the unit",
+  "now": "Starting rate, steps and top rate",
+  "src": "J Paediatr Child Health 2018; Cochrane 2024; Critical Care 2019"
+ },
+ {
+  "kind": "update",
+  "ids": [
+   "meningitis",
+   "transfusion",
+   "status-epilepticus"
+  ],
+  "title": "Crowded steps are now tables",
+  "was": "Ages and doses inside long sentences",
+  "now": "More than 80 steps across the pathways have a small table or short points; the row for this child is marked",
+  "src": "Layout only: every computed dose was compared before and after"
+ },
+ {
+  "kind": "reference",
+  "ids": [
+   "transport",
+   "hypertensive-emergency",
+   "vp-shunt-emergencies"
+  ],
+  "title": "Older pathways",
+  "was": "Newest source before 2018",
+  "now": "28 pathways have newer guidelines, trials or reviews. Several were read as abstracts only",
+  "src": "PubMed, December 2026"
  }
 ];

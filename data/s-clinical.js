@@ -2,18 +2,18 @@
 Object.assign(SCORE_DEFS, {
 
   "pews": {
-    formula: `Brighton PEWS = Behaviour (0–3) + Cardiovascular (0–3) + Respiratory (0–3) + 2 if nebulised bronchodilator used + 2 if persistent vomiting post-operatively. Total 0–13.`,
-    note: `Score against age-appropriate ranges. Heart rate at rest (approx.): <1 yr 110–150, 1–2 yr 100–150, 2–6 yr 95–140, 6–12 yr 80–120, >12 yr 70–110 /min. Respiratory rate (approx.): <1 yr 30–40, 1–2 yr 25–35, 2–6 yr 25–30, 6–12 yr 20–25, >12 yr 15–20 /min. Cardiovascular: score 3 = tachycardia ≥20 above upper limit, bradycardia, or capillary refill ≥5 s / mottled-grey core. Respiratory: score 3 = rate ≥20 above upper limit, marked recession/grunting, or FiO2 ≥0.6 / ≥8 L/min oxygen to keep saturations ≥92%. Add 2 for continuous or frequent nebulised bronchodilator, and 2 for persistent post-operative vomiting. Escalate per local PEWS policy; this is the original Brighton score: Monaghan A, Paediatr Nurs 2005;17(1):32-35 (doi:10.7748/paed2005.02.17.1.32.c964; PMID 15751446).`,
+    formula: `Brighton PEWS = Behavior (0–3) + Cardiovascular (0–3) + Respiratory (0–3) + 2 if nebulized bronchodilator used + 2 if persistent vomiting post-operatively. Total 0–13.`,
+    note: `Score against age-appropriate ranges. Heart rate at rest (approx.): <1 yr 110–150, 1–2 yr 100–150, 2–6 yr 95–140, 6–12 yr 80–120, >12 yr 70–110 /min. Respiratory rate (approx.): <1 yr 30–40, 1–2 yr 25–35, 2–6 yr 25–30, 6–12 yr 20–25, >12 yr 15–20 /min. Cardiovascular: score 3 = tachycardia ≥20 above upper limit, bradycardia, or capillary refill ≥5 s / mottled-grey core. Respiratory: score 3 = rate ≥20 above upper limit, marked recession/grunting, or FiO2 ≥0.6 / ≥8 L/min oxygen to keep saturations ≥92%. Add 2 for continuous or frequent nebulized bronchodilator, and 2 for persistent post-operative vomiting. Escalate per local PEWS policy; this is the original Brighton score: Monaghan A, Paediatr Nurs 2005;17(1):32-35 (doi:10.7748/paed2005.02.17.1.32.c964; PMID 15751446).`,
     max: 13,
     resultLabel: "PEWS total",
     items: [
-      { id: "behaviour", label: "Behaviour", type: "select",
+      { id: "behavior", label: "Behavior", type: "select",
         options: [[0, "Playing / appropriate (0)"], [1, "Sleeping (1)"], [2, "Irritable (2)"], [3, "Lethargic / confused, or reduced response to pain (3)"]] },
-      { id: "cardiovascular", label: "Cardiovascular (heart rate, capillary refill, colour)", type: "select",
-        options: [[0, "Pink, or capillary refill 1–2 s, heart rate in normal range (0)"], [1, "Pale, or capillary refill 3 s, or heart rate 10 above normal (1)"], [2, "Grey, or capillary refill 4 s, or heart rate 20 above normal (2)"], [3, "Grey and mottled, or capillary refill ≥5 s, or heart rate ≥30 above normal, or bradycardia (3)"]] },
+      { id: "cardiovascular", label: "Cardiovascular (heart rate, capillary refill, color)", type: "select",
+        options: [[0, "Pink, or capillary refill 1–2 s, heart rate in normal range (0)"], [1, "Pale, or capillary refill 3 s, or heart rate 10 above normal (1)"], [2, "Gray, or capillary refill 4 s, or heart rate 20 above normal (2)"], [3, "Gray and mottled, or capillary refill ≥5 s, or heart rate ≥30 above normal, or bradycardia (3)"]] },
       { id: "respiratory", label: "Respiratory (rate, work of breathing, oxygen need)", type: "select",
         options: [[0, "Normal rate, no recession (0)"], [1, "Rate 10 above normal, or mild recession / accessory muscle use, or FiO2 0.3 / 4 L/min oxygen (1)"], [2, "Rate 20 above normal, or moderate recession, or FiO2 0.4 / 6 L/min oxygen (2)"], [3, "Rate ≥30 above normal, or severe recession / grunting, or FiO2 ≥0.5 / ≥8 L/min oxygen (3)"]] },
-      { id: "nebuliser", label: "Nebulised bronchodilator in use (continuous or frequent)", type: "select",
+      { id: "nebulizer", label: "Nebulized bronchodilator in use (continuous or frequent)", type: "select",
         options: [[0, "No (0)"], [2, "Yes (2)"]] },
       { id: "vomiting", label: "Persistent vomiting following surgery", type: "select",
         options: [[0, "No (0)"], [2, "Yes (2)"]] }
@@ -28,7 +28,7 @@ Object.assign(SCORE_DEFS, {
 
   "westley": {
     formula: `Westley croup score = stridor + retractions + air entry + cyanosis + level of consciousness. Total 0–17.`,
-    note: `Westley et al., Am J Dis Child 1978;132(5):484-487 (doi:10.1001/archpedi.1978.02120300044008; PMID 347921). For viral croup (laryngotracheitis). Score the child undisturbed where possible — agitation worsens stridor, retractions and cyanosis scores. A score ≥6 needs senior review and continuous monitoring; do not delay nebulised epinephrine or dexamethasone while scoring.`,
+    note: `Westley et al., Am J Dis Child 1978;132(5):484-487 (doi:10.1001/archpedi.1978.02120300044008; PMID 347921). For viral croup (laryngotracheitis). Score the child undisturbed where possible — agitation worsens stridor, retractions and cyanosis scores. A score ≥6 needs senior review and continuous monitoring; do not delay nebulized epinephrine or dexamethasone while scoring.`,
     max: 17,
     resultLabel: "Westley score",
     items: [
@@ -45,9 +45,9 @@ Object.assign(SCORE_DEFS, {
     ],
     bands: [
       [0, 2, "Mild croup — barking cough, no stridor at rest; supportive care, consider single-dose dexamethasone."],
-      [3, 5, "Moderate croup — stridor at rest and retractions; dexamethasone, observe, nebulised epinephrine if not settling."],
-      [6, 11, "Severe croup — marked obstruction; nebulised epinephrine, senior / PICU review, prepare for possible intubation in theatre."],
-      [12, 17, "Impending respiratory failure — emergency: senior anaesthetic / ENT / PICU presence, prepare for definitive airway."]
+      [3, 5, "Moderate croup — stridor at rest and retractions; dexamethasone, observe, nebulized epinephrine if not settling."],
+      [6, 11, "Severe croup — marked obstruction; nebulized epinephrine, senior / PICU review, prepare for possible intubation in the OR."],
+      [12, 17, "Impending respiratory failure — emergency: senior anesthetic / ENT / PICU presence, prepare for definitive airway."]
     ]
   },
 
@@ -71,7 +71,7 @@ Object.assign(SCORE_DEFS, {
     bands: [
       [0, 3, "Mild exacerbation — bronchodilator, consider discharge planning once sustained."],
       [4, 7, "Moderate exacerbation — repeated bronchodilator ± ipratropium, systemic corticosteroid, observe."],
-      [8, 12, "Severe exacerbation — continuous nebulisation, magnesium, senior / PICU review; prepare for escalation."]
+      [8, 12, "Severe exacerbation — continuous nebulization, magnesium, senior / PICU review; prepare for escalation."]
     ]
   },
 
@@ -105,11 +105,11 @@ Object.assign(SCORE_DEFS, {
       { id: "eye", label: "Eye response", type: "select",
         options: [[4, "Eyes open, tracks or blinks to command (4)"], [3, "Eyes open but does not track (3)"], [2, "Eyes closed, opens to loud voice (2)"], [1, "Eyes closed, opens to pain (1)"], [0, "Eyes remain closed to pain (0)"]] },
       { id: "motor", label: "Motor response", type: "select",
-        options: [[4, "Thumbs up / fist / peace sign to command (4)"], [3, "Localises to pain (3)"], [2, "Flexion response to pain (2)"], [1, "Extension response to pain (1)"], [0, "No response to pain, or generalised myoclonus status (0)"]] },
+        options: [[4, "Thumbs up / fist / peace sign to command (4)"], [3, "Localizes to pain (3)"], [2, "Flexion response to pain (2)"], [1, "Extension response to pain (1)"], [0, "No response to pain, or generalized myoclonus status (0)"]] },
       { id: "brainstem", label: "Brainstem reflexes", type: "select",
         options: [[4, "Pupil and corneal reflexes present (4)"], [3, "One pupil wide and fixed (3)"], [2, "Pupil or corneal reflexes absent (2)"], [1, "Pupil and corneal reflexes absent (1)"], [0, "Pupil, corneal and cough reflexes absent (0)"]] },
       { id: "respiration", label: "Respiration", type: "select",
-        options: [[4, "Not intubated, regular breathing pattern (4)"], [3, "Not intubated, Cheyne–Stokes breathing (3)"], [2, "Not intubated, irregular breathing (2)"], [1, "Intubated, breathes above the ventilator rate (1)"], [0, "Intubated, breathes at ventilator rate, or apnoea (0)"]] }
+        options: [[4, "Not intubated, regular breathing pattern (4)"], [3, "Not intubated, Cheyne–Stokes breathing (3)"], [2, "Not intubated, irregular breathing (2)"], [1, "Intubated, breathes above the ventilator rate (1)"], [0, "Intubated, breathes at ventilator rate, or apnea (0)"]] }
     ],
     bands: [
       [13, 16, "Relatively preserved responses — continue neuro-observations and treat the underlying cause."],
@@ -163,7 +163,7 @@ Object.assign(SCORE_DEFS, {
         options: [[0, "Content, relaxed (0)"], [1, "Reassured by occasional touching / hugging / talking, distractible (1)"], [2, "Difficult to console or comfort (2)"]] }
     ],
     bands: [
-      [0, 0, "Comfortable — no pain behaviour observed."],
+      [0, 0, "Comfortable — no pain behavior observed."],
       [1, 3, "Mild pain / discomfort — non-pharmacological measures, consider simple analgesia."],
       [4, 6, "Moderate pain — give analgesia and re-score after it takes effect."],
       [7, 10, "Severe pain — prompt analgesia, senior review if not settling, look for a cause."]
@@ -171,7 +171,7 @@ Object.assign(SCORE_DEFS, {
   },
 
   "capd": {
-    formula: `CAPD (Cornell Assessment of Pediatric Delirium, Traube 2014): 8 items. Items 1–4 are positive behaviours scored Never = 4 → Always = 0. Items 5–8 are negative behaviours, reverse-scored (Never = 0 → Always = 4). Total 0–32; ≥9 = delirium present.`,
+    formula: `CAPD (Cornell Assessment of Pediatric Delirium, Traube 2014): 8 items. Items 1–4 are positive behaviors scored Never = 4 → Always = 0. Items 5–8 are negative behaviors, reverse-scored (Never = 0 → Always = 4). Total 0–32; ≥9 = delirium present.`,
     note: `Traube et al., Crit Care Med 2014;42(3):656-663 (doi:10.1097/CCM.0b013e3182a66b76; PMID 24145848). Score over the whole shift / observation period, with input from the bedside nurse and parents — a single snapshot under-scores. Items 1–4 below show their final points directly. Items 5–8 are entered on the same Never→Always scale and are REVERSED by the calculator (so for items 5–8, Never counts 0 and Always counts 4). Developmental anchor points matter in infants — judge against the child's baseline, and ask the parents. Validated from 0–21 years, including developmentally delayed children.`,
     resultLabel: "CAPD total",
     items: [
@@ -208,7 +208,7 @@ Object.assign(SCORE_DEFS, {
         "Items 5–8 after reversal: " + ((4 - v.restless) + (4 - v.inconsolable) + (4 - v.underactive) + (4 - v.slowresponse)) + " points."
       ];
       var verdict = total >= 9
-        ? "CAPD ≥9 — delirium present. Start the delirium bundle: treat causes (pain, sepsis, electrolytes, drugs), day–night routine, mobilise, family presence, review anticholinergics / benzodiazepines."
+        ? "CAPD ≥9 — delirium present. Start the delirium bundle: treat causes (pain, sepsis, electrolytes, drugs), day–night routine, mobilize, family presence, review anticholinergics / benzodiazepines."
         : "CAPD <9 — delirium not detected on this assessment. Keep screening each shift; hypoactive delirium is easy to miss.";
       return { total: total, max: 32, lines: lines, verdict: verdict };
     }
@@ -223,7 +223,7 @@ Object.assign(SCORE_DEFS, {
       { id: "stools", label: "Loose / watery stools in the last 12 h", type: "check" },
       { id: "vomiting", label: "Vomiting, retching or gagging in the last 12 h", type: "check" },
       { id: "temperature", label: "Temperature >37.8 °C in the last 12 h", type: "check" },
-      { id: "state", label: "State behaviour: SBS ≥ +1 (restless / agitated) pre-stimulus, or difficult to rouse", type: "check" },
+      { id: "state", label: "State behavior: SBS ≥ +1 (restless / agitated) pre-stimulus, or difficult to rouse", type: "check" },
       { id: "tremors", label: "Tremors (any, spontaneous or on stimulus)", type: "check" },
       { id: "sweating", label: "Sweating observed", type: "check" },
       { id: "movements", label: "Uncoordinated or repetitive movements (head turning, leg / arm flailing, torso arching)", type: "check" },
@@ -241,7 +241,7 @@ Object.assign(SCORE_DEFS, {
 
   "pards-sev": {
     formula: `PALICC-2 (2023) oxygenation indices: OI = mean airway pressure × FiO2 × 100 / PaO2 · OSI = mean airway pressure × FiO2 × 100 / SpO2 · P/F = PaO2 / FiO2 · S/F = SpO2 / FiO2 (FiO2 as a fraction).`,
-    note: `Emeriaud et al. (PALICC-2), Pediatr Crit Care Med 2023;24(2):143-168 (doi:10.1097/PCC.0000000000003147; PMID 36661420). Enter FiO2 as a percentage (21–100). PaO2 is optional — without it, OSI and S/F are used. OSI and S/F are only valid when SpO2 ≤97%; above that the oxyhaemoglobin curve is flat and the indices underestimate severity. PARDS oxygenation severity is graded on invasive ventilation with PEEP ≥5 cmH2O. On full-face NIV CPAP/BiPAP ≥5 cmH2O, P/F ≤300 or S/F ≤264 defines possible (at-risk) PARDS. HFNC and other support do not meet PALICC-2 oxygenation criteria — indices are shown for information only. Always interpret with imaging (new infiltrate/s) and the absence of cardiac failure / fluid overload as the full explanation.`,
+    note: `Emeriaud et al. (PALICC-2), Pediatr Crit Care Med 2023;24(2):143-168 (doi:10.1097/PCC.0000000000003147; PMID 36661420). Enter FiO2 as a percentage (21–100). PaO2 is optional — without it, OSI and S/F are used. OSI and S/F are only valid when SpO2 ≤97%; above that the oxyhemoglobin curve is flat and the indices underestimate severity. PARDS oxygenation severity is graded on invasive ventilation with PEEP ≥5 cmH2O. On full-face NIV CPAP/BiPAP ≥5 cmH2O, P/F ≤300 or S/F ≤264 defines possible (at-risk) PARDS. HFNC and other support do not meet PALICC-2 oxygenation criteria — indices are shown for information only. Always interpret with imaging (new infiltrate/s) and the absence of cardiac failure / fluid overload as the full explanation.`,
     resultLabel: "Oxygenation indices",
     items: [
       { id: "support", label: "Respiratory support type", type: "select",

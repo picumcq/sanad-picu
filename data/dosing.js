@@ -37,14 +37,14 @@ var DOSING = {
   "hypertonic-saline": { bolus: [{ name: "Raised ICP, 3% saline", unit: "mL", d: 3, lo: 2, hi: 5, max: 250, note: "Over 10–20 min." }] },
   "calcium-gluconate": { bolus: [{ name: "Emergency dose", unit: "mg", d: 60, lo: 50, hi: 100, max: 3000, conc: 100, concName: "10% (100 mg/mL)", note: "Over 10–20 min with ECG; 30–60 min if stable." }] },
   "sodium-bicarbonate": { bolus: [{ name: "Single dose", unit: "mEq", d: 1, lo: 0.5, hi: 1, max: 50, conc: 1, concName: "8.4% (1 mEq/mL)", note: "Dilute 1:1 for neonates. Flush after calcium." }] },
-  "dextrose": { bolus: [{ name: "Hypoglycaemia, 10% dextrose", unit: "mL", d: 5, lo: 2, hi: 5, max: 250, note: "Recheck glucose in 15 min." }] },
+  "dextrose": { bolus: [{ name: "Hypoglycemia, 10% dextrose", unit: "mL", d: 5, lo: 2, hi: 5, max: 250, note: "Recheck glucose in 15 min." }] },
   "insulin": { bolus: [{ name: "High potassium, once", unit: "units", d: 0.1, max: 5, note: "With dextrose 0.5 g/kg (max 25 g). Glucose every 30–60 min for 6 h. Not for DKA." }], inf: { unit: "units/kg/h", lo: 0.05, hi: 0.1, start: 0.05, concs: [1], note: "DKA: start at least 1 h after fluids. No bolus." } },
   "hydrocortisone": { bolus: [
     { name: "Stress dose", unit: "mg", d: 2, max: 100, conc: 50, concName: "50 mg/mL (check vial)" },
     { name: "Then every 6 h", unit: "mg", d: 1, max: 50, conc: 50, concName: "50 mg/mL (check vial)" }] },
   "magnesium": { bolus: [{ name: "Asthma, torsades, low Mg", unit: "mg", d: 50, lo: 25, hi: 75, max: 2000, conc: 60, concName: "after dilution to 60 mg/mL or less", note: "Over 20–30 min with BP monitoring." }] },
   "salbutamol": { bolus: [
-    { name: "Nebulised", unit: "mg", d: 0.15, min: 2.5, max: 5 },
+    { name: "Nebulized", unit: "mg", d: 0.15, min: 2.5, max: 5 },
     { name: "IV load", unit: "mcg", d: 15, max: 250, note: "Over 10 min." }],
     inf: { unit: "mcg/kg/min", lo: 1, hi: 5, start: 1, concs: [0.2, 1] } },
   "ceftriaxone": { bolus: [{ name: "Per dose (every 12 h for meningitis)", unit: "mg", d: 50, max: 2000, note: "Over 30 min. Not with IV calcium." }] },

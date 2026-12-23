@@ -1,6 +1,6 @@
 # Sanad PICU
 
-Paediatric intensive care at the bedside: 93 pathways, 28 drugs, 133 calculators, 22 scores, an arrest timer and a weight-based emergency sheet. Installs on a phone and works offline.
+Pediatric intensive care at the bedside: 144 pathways, 165 drugs, 154 calculators, 22 scores, an arrest timer and a weight-based emergency sheet. Installs on a phone and works offline.
 
 Live: https://sanadpicu.pages.dev/ (mirror: https://picumcq.github.io/sanad-picu/)
 
@@ -13,7 +13,7 @@ No build step. Open `index.html` through any local web server.
 | To change | Edit |
 | --- | --- |
 | The app name | `js/config.js`, then `<title>` and meta tags in `index.html`, and `manifest.webmanifest` |
-| Pathway text | `data/p-*.js` and `data/p2-*.js` |
+| Pathway text | `data/p-*.js`, `data/p2-*.js` and `data/n-*.js`. Under a step, `- ` is a point, `>> A \| B` a table heading and `> [age range] A \| B` a table row |
 | Drug text | `data/d-*.js` |
 | Dose arithmetic for drugs and the emergency sheet | `data/dosing.js` |
 | Doses and maximums shown in every pathway | `data/limits.js` |

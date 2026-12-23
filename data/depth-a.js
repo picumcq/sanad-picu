@@ -13,8 +13,8 @@ A normal PaCO₂ in a child who was breathing fast is a warning. It means the pu
 Low SpO₂ that barely improves with oxygen is shunt: it needs pressure (PEEP), not more FiO₂.`,
 a: `Set a clear failure plan when you start support: who is called, at what FiO₂, and by what time.
 Wean FiO₂ to 0.4 or less first, then flow or pressure. Restart feeds once work of breathing is stable.` },
-"bronchiolitis": { n: `Peak illness is day 3–5. Highest risk: under 6 weeks, born before 32 weeks, chronic lung disease, haemodynamic heart disease, neuromuscular disease, immunodeficiency.
-Apnoea may be the only sign in young or preterm infants.
+"bronchiolitis": { n: `Peak illness is day 3–5. Highest risk: under 6 weeks, born before 32 weeks, chronic lung disease, hemodynamic heart disease, neuromuscular disease, immunodeficiency.
+Apnea may be the only sign in young or preterm infants.
 HFNC 2 L/kg/min; most responders show lower heart and respiratory rates within 60–90 min.`,
 m: `Continuous SpO₂ and heart rate on respiratory support; feeds and wet nappies charted.
 Aim for SpO₂ 90–92% or above. Do not chase higher numbers in an infant who is otherwise improving.
@@ -34,17 +34,17 @@ m: `Work of breathing, air entry and mental state every 15–20 min in the first
 ECG, potassium every 4–6 h, lactate and glucose during IV or continuous beta-agonists.
 On the ventilator watch the flow trace: expiratory flow must reach zero before the next breath. Measure auto-PEEP with an expiratory hold.
 BP during magnesium.`,
-w: `Bronchospasm, oedema and mucus plugs trap gas. The child breathes near total lung capacity, so every breath costs more and the diaphragm is flat.
+w: `Bronchospasm, edema and mucus plugs trap gas. The child breathes near total lung capacity, so every breath costs more and the diaphragm is flat.
 Trapped gas squeezes venous return. Positive pressure after intubation removes the last preload, which explains the sudden hypotension.
 Rising lactate on high-dose salbutamol is usually drug effect. More salbutamol then makes the breathlessness worse.`,
-a: `Step down in reverse order of what was added: stop IV agents first, then space nebulisers from hourly to 2-, 3- and 4-hourly.
+a: `Step down in reverse order of what was added: stop IV agents first, then space nebulizers from hourly to 2-, 3- and 4-hourly.
 Steroid for 3–5 days in total; no taper is needed for a short course.
 Before home: inhaler technique with spacer, a daily preventer, a written action plan and review within 48 h. Any PICU admission marks a high-risk child.` },
 "pards": { n: `Invasive ventilation, OI: mild 4 to below 16; severe 16 or more. OSI: mild 5 to below 12; severe 12 or more (PALICC-2). NIV: full face mask with CPAP 5 or more and P/F 300 or less or S/F 250 or less.
 Plateau 28 cmH₂O or less, driving pressure 15 cmH₂O or less.
 Bedside check: tidal volume in mL per kg of predicted, not actual, body weight.`,
 m: `Severity (OI or OSI) at 4 h, then at least daily.
-SpO₂ 92–97% in mild to moderate disease; 88–92% is accepted in severe disease with optimised PEEP.
+SpO₂ 92–97% in mild to moderate disease; 88–92% is accepted in severe disease with optimized PEEP.
 pH above 7.20 with permissive hypercapnia, unless there is raised ICP, severe pulmonary hypertension or ventricular failure.
 Daily fluid balance; aim to avoid a cumulative overload above 10%.`,
 w: `Damaged capillaries leak protein-rich fluid that inactivates surfactant. Aerated lung shrinks to a "baby lung" that is easily overstretched.
@@ -56,17 +56,17 @@ Extubation readiness is tested daily once FiO₂ is 0.5 or less and PEEP is low.
 "upper-airway": { n: `Westley croup score: 2 or less mild, 3–7 moderate, 8–11 severe, 12 or more impending failure.
 Croup: 6 months–3 years, barking cough, low fever. Epiglottitis: drooling, toxic, no cough, sits forward.
 Tube size: 0.5–1 mm smaller than predicted.`,
-m: `Watch stridor at rest, recession, alertness and colour. SpO₂ falls late.
-After nebulised epinephrine observe at least 2–4 h for return of symptoms.
+m: `Watch stridor at rest, recession, alertness and color. SpO₂ falls late.
+After nebulized epinephrine observe at least 2–4 h for return of symptoms.
 Once intubated, test for a leak around the tube each day.`,
-w: `Resistance rises with the fourth power of the radius: 1 mm of oedema in a 4 mm airway cuts its area by about three-quarters.
+w: `Resistance rises with the fourth power of the radius: 1 mm of edema in a 4 mm airway cuts its area by about three-quarters.
 Crying makes flow turbulent and raises the resistance further. Leaving the child on a parent's lap is treatment.
-Dexamethasone works for 36–72 h; nebulised epinephrine only buys 2 h.`,
+Dexamethasone works for 36–72 h; nebulized epinephrine only buys 2 h.`,
 a: `Croup is usually extubated in 3–5 days, epiglottitis in 24–48 h, once afebrile with a leak.
-Recurrent, prolonged or very early croup (under 6 months) needs airway endoscopy for subglottic stenosis or haemangioma.
+Recurrent, prolonged or very early croup (under 6 months) needs airway endoscopy for subglottic stenosis or hemangioma.
 Hib epiglottitis: check vaccines and arrange contact prophylaxis.` },
 "foreign-body": { n: `Peak age 1–3 years; nuts and seeds are the most common. About 1 in 4 have a normal chest X-ray, because most objects are radiolucent.
-Button battery in the oesophagus: removal within 2 h.
+Button battery in the esophagus: removal within 2 h.
 Choking, conscious infant: 5 back blows then 5 chest thrusts. From 1 year: back blows and abdominal thrusts.`,
 m: `Keep an effective cough going: do not interfere with it.
 Compare air entry on both sides; repeat after any movement or coughing because the object can shift.
@@ -84,8 +84,8 @@ m: `Temperature curve, FiO₂, drain output and swing; CRP every 48 h.
 Ultrasound is better than CT to follow fluid and loculations. CT is for abscess, necrosis or surgical planning.
 Expect fever to last up to a week even with good drainage; the trend and comfort matter more.`,
 w: `The effusion passes from thin exudate to fibrin septa to a thick peel over 1–2 weeks. Fibrinolytics work in the middle stage.
-Necrotising pneumonia follows clot in lung vessels. S. aureus producing PVL and pneumococcus are typical; avoid adding holes to a necrotic lung.
-Haemolysis, low platelets and kidney injury with pneumococcus means haemolytic uraemic syndrome.`,
+Necrotizing pneumonia follows clot in lung vessels. S. aureus producing PVL and pneumococcus are typical; avoid adding holes to a necrotic lung.
+Hemolysis, low platelets and kidney injury with pneumococcus means hemolytic uremic syndrome.`,
 a: `Remove the drain when output is below 1–2 mL/kg/day and the child is improving.
 Total antibiotics are usually 2–4 weeks, guided by response.
 Chest X-ray at 4–6 weeks; almost all children recover normal lungs, unlike adults. Test immunity if disease is recurrent or unusual.` },
@@ -104,7 +104,7 @@ Record the view, the blade, the tube size and the number of attempts for the nex
 "pertussis": { n: `White count above 30 × 10⁹/L with rising heart rate is high risk; above 50–100 × 10⁹/L with pulmonary hypertension is often fatal.
 Most deaths are under 3 months of age.
 Infectious from the onset of catarrh to 5 days after starting an effective macrolide, or 21 days untreated.`,
-m: `Record each spell: length, colour, heart rate, lowest SpO₂ and how it ended.
+m: `Record each spell: length, color, heart rate, lowest SpO₂ and how it ended.
 White count every 6–12 h while rising. Echocardiogram for unexplained tachycardia above 180/min or rising oxygen need.
 Watch for seizures, low sodium and low glucose.`,
 w: `Toxin releases lymphocytes from tissue into blood. The cells plug small lung vessels, so the infant dies of pulmonary hypertension rather than pneumonia.
@@ -115,10 +115,10 @@ Treat household and close contacts regardless of vaccine status; notify public h
 In the first month of life warn parents about pyloric stenosis after macrolides. Vaccinate in pregnancy and complete the infant's schedule.` },
 "tension-pneumothorax": { n: `Needle: 2nd intercostal space mid-clavicular, or 4th–5th space anterior axillary line. Drain: 4th–5th space, just anterior to the mid-axillary line.
 Drain size guide: about 4 × tracheal tube size.
-Haemothorax for theatre: 15–20 mL/kg at once, or 3–4 mL/kg/h.`,
+Hemothorax for the OR: 15–20 mL/kg at once, or 3–4 mL/kg/h.`,
 m: `Bubbling = air leak; swinging = drain is patent and in the chest. No swing: kinked, blocked or lung fully up.
 Never clamp a bubbling drain.
-Repeat X-ray after insertion and any change. Watch for re-expansion oedema if a large collection was drained fast.`,
+Repeat X-ray after insertion and any change. Watch for re-expansion edema if a large collection was drained fast.`,
 w: `A one-way leak raises pleural pressure until the great veins are squeezed. Output falls before the oxygen does.
 Tracheal shift and distended neck veins are late and often absent in small or bleeding children.
 In a ventilated child every breath adds air, so collapse is a matter of minutes.`,
@@ -131,7 +131,7 @@ m: `Thick secretions block tubes: watch for sudden high pressure, poor tidal vol
 Humidify well, suction often, and keep a spare tube and suction catheter at the bedside.
 Look for toxic shock: rash, hypotension, vomiting.`,
 w: `A virus damages the mucosa, bacteria invade, and sheets of membrane peel into the lumen.
-That is why nebulised epinephrine and steroids give little relief, the main clue that it is not simple croup.`,
+That is why nebulized epinephrine and steroids give little relief, the main clue that it is not simple croup.`,
 a: `Bronchoscopy both confirms the diagnosis and clears membranes; repeat if ventilation worsens.
 Extubate when afebrile, secretions thin and a leak is present. Antibiotics total 10–14 days.
 Subglottic stenosis is an uncommon late complication: review persistent stridor.` },
@@ -163,9 +163,9 @@ Antibiotics: within 1 h in shock, within 3 h when sepsis is possible but there i
 Vasoactive-Inotropic Score above 15–20 marks severe shock.`,
 m: `Capillary refill, pulse volume and warmth to choose therapy; lactate every 1–2 h until it is falling.
 MAP between the 5th and 50th centile for age, or higher, is a reasonable goal.
-Glucose, ionised calcium and potassium every 2–4 h. Repeated echo beats a single central venous pressure.`,
+Glucose, ionized calcium and potassium every 2–4 h. Repeated echo beats a single central venous pressure.`,
 w: `Children, especially young ones, often have myocardial depression with high resistance, so epinephrine suits cold shock. Vasodilated shock behaves like the adult form and suits norepinephrine.
-Capillary leak continues for 24–48 h; fluid given later mostly becomes oedema.
+Capillary leak continues for 24–48 h; fluid given later mostly becomes edema.
 Fluid above what improves output raises the risk of ventilation, kidney injury and death.`,
 a: `Source control as soon as safe, ideally within 6–12 h: drain, debride, remove the line.
 Narrow antibiotics at 48 h with cultures; many courses are 7 days.
@@ -173,7 +173,7 @@ Start removing fluid once vasoactives are falling. Stress steroid is weaned when
 Low threshold for ECMO discussion if lactate is rising on two high-dose vasoactives.` },
 "cardiogenic-shock": { n: `Clues: gallop, large liver, big heart on X-ray, worse after a fluid bolus.
 Myocarditis: troponin and BNP raised, low voltages, ST change, block or ventricular ectopy.
-Ejection fraction below 30% with lactate above 4 mmol/L: talk to an ECMO centre now.`,
+Ejection fraction below 30% with lactate above 4 mmol/L: talk to an ECMO center now.`,
 m: `Continuous ECG with defibrillation pads ready. Arterial line; central venous saturation above 60–65%.
 Lactate every 2–4 h, urine, liver size, and echo at least daily.
 Potassium 4–5 mmol/L and magnesium above 0.8 mmol/L to reduce arrhythmia.`,
@@ -187,9 +187,9 @@ No sport for 3–6 months after myocarditis. Screen the family in dilated cardio
 Signs: lactate rising by 0.75 mmol/L/h or more, AV oxygen difference above 30%, core–toe gap above 7 °C, urine below 1 mL/kg/h.
 Cardiac index below 2–2.2 L/min/m².`,
 m: `Heart rate and rhythm with A-V synchrony, filling pressures, mixed venous saturation, lactate every 1–2 h.
-Ionised calcium above 1.1–1.2 mmol/L in neonates, whose myocytes depend on extracellular calcium.
+Ionized calcium above 1.1–1.2 mmol/L in neonates, whose myocytes depend on extracellular calcium.
 Drain output: more than 5–10 mL/kg/h, or sudden cessation with rising filling pressure, means the surgeon at the bedside.`,
-w: `Bypass, clamp ischaemia and reperfusion leave a stiff, stunned muscle while systemic and pulmonary resistance rise.
+w: `Bypass, clamp ischemia and reperfusion leave a stiff, stunned muscle while systemic and pulmonary resistance rise.
 Milrinone helps because it relaxes, vasodilates and adds contractility without much rise in oxygen use. It clears slowly in kidney injury.
 Always look for a residual lesion: medicine cannot fix a gradient or a shunt.`,
 a: `Not improving by 12–24 h: echo, then catheter or CT to exclude a residual lesion.
@@ -200,7 +200,7 @@ Usual window: first 72 h, mostly 24 h. Risk: infants, VSD, Fallot and AVSD repai
 Atrial wire ECG makes the diagnosis in seconds.`,
 m: `Continuous atrial and surface trace. Watch for loss of the 'a' wave and cannon waves on the central venous trace.
 Core temperature 35–36 °C, avoiding shivering. BP during amiodarone.
-Potassium 4–5 mmol/L, magnesium high-normal, ionised calcium normal.`,
+Potassium 4–5 mmol/L, magnesium high-normal, ionized calcium normal.`,
 w: `Injury or stretch near the His bundle makes it fire on its own. It is automatic, so cardioversion and adenosine do not stop it.
 Output falls from rate and from loss of atrial kick, which is up to a third of filling in a stiff ventricle.
 Every catecholamine feeds it. Reducing epinephrine is part of treatment.`,
@@ -216,13 +216,13 @@ On octreotide watch glucose, gut perfusion, heart rate and liver enzymes.`,
 w: `The thoracic duct carries fat, protein and T cells. It leaks when cut, or when venous pressure is too high for it to empty.
 Loss means malnutrition, infection and clotting, not just fluid.
 Medium-chain fats enter the portal vein directly, so they reduce lymph flow while still feeding the child.`,
-a: `Typical ladder: low-fat MCT feed for 5–7 days, then nil by mouth with parenteral nutrition and octreotide, then lymphatic imaging with embolisation or duct ligation at about 2–4 weeks.
+a: `Typical ladder: low-fat MCT feed for 5–7 days, then nil by mouth with parenteral nutrition and octreotide, then lymphatic imaging with embolization or duct ligation at about 2–4 weeks.
 Treat any obstruction or raised right heart pressure first.
 Continue the low-fat diet about 6 weeks after the leak stops.` },
 "svt": { n: `Infant above 220/min, child above 180/min, fixed rate, absent or abnormal P waves, sudden start and stop.
 Success of adenosine is about 80–95% when given fast into a large proximal vein.
-Synchronised shock: 0.5–1 J/kg, then 2 J/kg.`,
-m: `Run a 12-lead before, and a continuous strip during, every manoeuvre: the strip is the diagnosis.
+Synchronized shock: 0.5–1 J/kg, then 2 J/kg.`,
+m: `Run a 12-lead before, and a continuous strip during, every maneuver: the strip is the diagnosis.
 In long-standing SVT check liver, gas, lactate and echo for tachycardia-induced failure.
 Repeat the 12-lead in sinus rhythm to look for a delta wave.`,
 w: `Most childhood SVT is a re-entry loop using the AV node. A brief AV block breaks it; if atrial flutter waves appear instead, the node was only a passenger.
@@ -252,7 +252,7 @@ Say the time since the last epinephrine aloud every minute.`,
 w: `Most childhood arrests start with hypoxia or shock, so ventilation matters as much as compressions.
 Coronary flow happens only in diastole. Every pause drops it to zero and it takes several compressions to rebuild.
 Early epinephrine in non-shockable rhythms, within 5 min, improves survival.`,
-a: `Reversible causes: hypoxia, hypovolaemia, hydrogen ion, high or low potassium, hypothermia; tension, tamponade, toxins, thrombosis.
+a: `Reversible causes: hypoxia, hypovolemia, hydrogen ion, high or low potassium, hypothermia; tension, tamponade, toxins, thrombosis.
 ECMO-CPR: consider early for in-hospital arrest with a reversible cause, especially cardiac patients.
 Offer the family the choice to be present with a dedicated staff member. Hold a team debrief the same day.` },
 "post-rosc": { n: `SpO₂ 94–99%, PaCO₂ 35–45 mmHg, or the child's own baseline.
@@ -269,7 +269,7 @@ Search for the cause: rhythm, structure, metabolic, genetic, toxic; in sudden un
 Plan rehabilitation from day 1.` },
 "ph-crisis": { n: `Crisis: pulmonary pressure close to or above systemic, falling output, falling SpO₂ if there is a shunt.
 Pulmonary hypertension: mean pulmonary pressure above 20 mmHg. On echo a flat septum and a high TR jet support it.
-Methaemoglobin below 3–5% on nitric oxide.`,
+Methemoglobin below 3–5% on nitric oxide.`,
 m: `Aim for pH 7.35–7.45 or slightly above, PaCO₂ 35–40 mmHg, high SpO₂, normal temperature and calm.
 Watch central venous pressure and diastolic BP: right coronary perfusion depends on systemic pressure.
 Pre-oxygenate and pre-sedate before suction and any procedure.`,
@@ -277,25 +277,25 @@ w: `Hypoxia, acidosis, pain and cold tighten pulmonary arterioles. The thin righ
 That spiral ends in arrest within minutes, so prevention is stronger than any drug.
 High lung volume and collapse both raise resistance; aim for normal functional residual capacity.`,
 a: `Never stop nitric oxide or a prostacyclin suddenly. Reduce in steps to 1 ppm, with sildenafil cover if rebound has happened.
-If the crisis breaks through: atrial septostomy or ECMO in a specialist centre.
+If the crisis breaks through: atrial septostomy or ECMO in a specialist center.
 Look for the reason: residual lesion, pulmonary vein stenosis, airway disease, thrombus.` },
 "duct-dependent": { n: `Collapse typically at 3–14 days of life. Hyperoxia test: PaO₂ below 100–150 mmHg in 100% oxygen suggests a cyanotic lesion.
 Pre- to post-ductal difference above 3% SpO₂, or arm–leg systolic gap above 20 mmHg, is abnormal.
-Apnoea on prostaglandin in about 10–12%, mostly in the first hours and at higher dose.`,
+Apnea on prostaglandin in about 10–12%, mostly in the first hours and at higher dose.`,
 m: `Balanced single-ventricle circulation: SpO₂ 75–85%, PaCO₂ 40–45 mmHg, lactate falling.
 Femoral pulses, urine, gut signs and BP after starting; side effects are fever, flushing and low BP.
 Two secure lines for prostaglandin. Never let the infusion stop.`,
-w: `Three patterns: duct supplies the lungs (blue), duct supplies the body (shocked and grey), or mixing depends on it (transposition).
+w: `Three patterns: duct supplies the lungs (blue), duct supplies the body (shocked and gray), or mixing depends on it (transposition).
 In systemic lesions extra oxygen drops lung resistance and steals flow from the body. High SpO₂ with rising lactate means over-circulation.
 Transposition with an intact septum needs an urgent balloon septostomy, even with an open duct.`,
 a: `Treat for sepsis at the same time until proved otherwise.
-Intubate for transport if there is apnoea, a high dose or a long journey.
-Clear plan with the cardiac centre: diagnosis by echo, timing, limits and family transport.` },
+Intubate for transport if there is apnea, a high dose or a long journey.
+Clear plan with the cardiac center: diagnosis by echo, timing, limits and family transport.` },
 "kawasaki": { n: `Fever 5 days or more with 4 of 5: eyes, lips and mouth, rash, hands and feet, node 1.5 cm or more.
 Coronary z-score: 2–2.5 dilation, 2.5–5 small, 5–10 medium, 10 or more (or 8 mm or more) giant.
 Resistance: fever 36 h or more after the end of IVIG, in 10–20%.`,
 m: `Echo at diagnosis, 1–2 weeks and 4–6 weeks; twice a week if z-score is above 2.5 and growing.
-Haemoglobin 2–5 days after IVIG for haemolysis (blood groups A, B, AB). ESR is falsely high after IVIG: follow CRP.
+Hemoglobin 2–5 days after IVIG for hemolysis (blood groups A, B, AB). ESR is falsely high after IVIG: follow CRP.
 BP and lactate: Kawasaki shock can look like toxic shock.`,
 w: `Inflammation of medium arteries destroys the elastic wall, which then widens over weeks 2–6.
 IVIG within 10 days lowers aneurysm risk from about 25% to about 4%.
@@ -313,7 +313,7 @@ w: `Once the sac is tight, filling is fixed and output depends only on heart rat
 Positive pressure and vasodilators remove the last preload. Keep the child breathing on their own until drained if you can.
 Removing even a small amount restores output, because the pressure–volume curve is steep.`,
 a: `Send fluid for cells, culture, protein, cytology and TB tests as the history suggests.
-Causes: post-operative, infection, malignancy, uraemia, autoimmune, central line erosion in neonates.
+Causes: post-operative, infection, malignancy, uremia, autoimmune, central line erosion in neonates.
 Post-pericardiotomy syndrome at 1–6 weeks: fever, pain and effusion.` },
 "pulmonary-embolism": { n: `Massive: hypotension or arrest. Submassive: normal BP with right ventricular strain or raised troponin/BNP.
 Most children have a risk factor; a central line is the main one.
@@ -326,7 +326,7 @@ Large fluid boluses over-stretch the right ventricle; norepinephrine supports it
 D-dimer is poorly validated in children. Do not use it to exclude PE when suspicion is real.`,
 a: `Collapsing child: thrombolysis, catheter or surgical removal, or ECMO, decided together within minutes.
 Treat about 3 months if the trigger has gone, longer if it persists or is unprovoked.
-Thrombophilia testing after the acute phase, guided by haematology.` },
+Thrombophilia testing after the acute phase, guided by hematology.` },
 "hypertensive-emergency": { n: `Emergency = severe BP (usually well above stage 2) with organ injury: brain, eye, heart, kidney. Urgency = same BP without injury.
 First 8 h: lower by no more than 25% of the planned fall. Reach the goal, about the 95th centile, over 24–48 h.
 Cuff bladder: width at least 40% of arm circumference.`,
@@ -344,7 +344,7 @@ PaCO₂ 35–40 mmHg; 30–35 only as a short bridge in herniation.
 Keep sodium below 160 mmol/L with repeated hypertonic saline.`,
 m: `Pupils and ICP hourly; arterial BP zeroed at the ear when CPP is calculated.
 Avoid SpO₂ below 90% or systolic BP below 70 + 2 × age, even once.
-Temperature below 38 °C, glucose 4–10 mmol/L, haemoglobin above 70 g/L, sodium every 4–6 h on osmotherapy.
+Temperature below 38 °C, glucose 4–10 mmol/L, hemoglobin above 70 g/L, sodium every 4–6 h on osmotherapy.
 EEG if GCS is lower than the scan explains: silent seizures are common in infants.`,
 w: `The skull is a closed box. Once CSF and venous blood have been squeezed out, a few mL more swelling causes a steep rise in pressure.
 Secondary injury from hypoxia, low BP, fever and seizures is the part we can prevent.
@@ -356,12 +356,12 @@ Steroids are harmful in TBI. Ask whether the history explains the injury.` },
 Benzodiazepine: two full doses in total, counting those given before arrival.
 Second-line drugs stop about half of episodes, with no clear winner.`,
 m: `Glucose at once; sodium, calcium, magnesium, drug levels.
-Continuous EEG if the child is not waking 30–60 min after movements stop, or is paralysed.
+Continuous EEG if the child is not waking 30–60 min after movements stop, or is paralyzed.
 Watch breathing after the second benzodiazepine, and BP during phenytoin, barbiturate and propofol.`,
 w: `As a seizure goes on, GABA receptors move inside the cell and NMDA receptors move to the surface. Benzodiazepines lose power by the minute, which is why late or small doses fail.
 After 30 min BP and glucose fall while demand stays high: the brain starts to injure itself.
 Under-dosing is the commonest treatment error.`,
-a: `Anaesthetic phase: midazolam infusion titrated to EEG for 24–48 h, then slow wean over 12–24 h; add ketamine, barbiturate or ketogenic diet if it breaks through.
+a: `Anesthetic phase: midazolam infusion titrated to EEG for 24–48 h, then slow wean over 12–24 h; add ketamine, barbiturate or ketogenic diet if it breaks through.
 Look for the cause: missed doses, fever, CNS infection, autoimmune, metabolic, toxic, structural.
 Under 2 years or drug-resistant: pyridoxine trial. Give a home rescue plan.` },
 "encephalopathy-coma": { n: `GCS 8 or less, falling by 2 or more, or no gag: protect the airway.
@@ -373,28 +373,28 @@ Delay lumbar puncture if GCS is below 9–12 or falling, or there are focal sign
 w: `Coma needs failure of both hemispheres or of the brainstem arousal system.
 Equal reactive pupils with coma suggest a metabolic or toxic cause; a fixed dilated pupil suggests compression.
 A normal CT does not exclude raised ICP, encephalitis, stroke or status.`,
-a: `Always cover the treatable: hypoglycaemia, sepsis, HSV, seizures, opioid, raised ICP, metabolic crisis.
+a: `Always cover the treatable: hypoglycemia, sepsis, HSV, seizures, opioid, raised ICP, metabolic crisis.
 Take the critical sample before correcting glucose if it does not delay care.
 Next tests: MRI, CSF with HSV PCR and autoimmune panel, toxicology, ammonia, lactate, amino and organic acids.` },
 "meningitis": { n: `Bacterial CSF: neutrophils, protein above 1 g/L, glucose below 0.4 of blood glucose. Partly treated CSF can mislead; send PCR.
 Duration guide: meningococcus 7, Hib 10, pneumococcus 10–14, GBS 14 or more, Gram-negative 21 days.
-HSV encephalitis: aciclovir 14–21 days.`,
+HSV encephalitis: acyclovir 14–21 days.`,
 m: `GCS and pupils hourly for 24 h; head circumference in infants.
 Sodium every 6–12 h: SIADH, salt loss and DI all occur. Restrict fluid only for proven SIADH, never in shock.
-Creatinine and hydration on aciclovir with vancomycin.`,
-w: `Bacterial killing releases cell-wall products that drive inflammation, oedema and vasculitis. Dexamethasone aims at that burst, so it helps only with or before the first antibiotic.
+Creatinine and hydration on acyclovir with vancomycin.`,
+w: `Bacterial killing releases cell-wall products that drive inflammation, edema and vasculitis. Dexamethasone aims at that burst, so it helps only with or before the first antibiotic.
 Infarcts follow inflamed arteries, which explains seizures and focal signs after day 2–3.
-HSV destroys temporal lobes. Every hour of delay in aciclovir costs function.`,
+HSV destroys temporal lobes. Every hour of delay in acyclovir costs function.`,
 a: `Image and repeat LP if there is no response at 48 h, a resistant pneumococcus or a neonatal Gram-negative infection.
 Hearing test before discharge or within 4 weeks: cochlear ossification can be fast.
 Contact prophylaxis and notification for meningococcus and Hib.` },
 "peds-stroke": { n: `Pediatric NIHSS on arrival and hourly. Imaging goal within 1 h.
-Thrombectomy may be possible up to 6–24 h in large-vessel occlusion, in a specialised centre.
-Treat BP in ischaemic stroke only if well above the 95th centile or for thrombolysis.`,
+Thrombectomy may be possible up to 6–24 h in large-vessel occlusion, in a specialized center.
+Treat BP in ischemic stroke only if well above the 95th centile or for thrombolysis.`,
 m: `Neuro checks every 15 min for 2 h, then hourly for 24 h.
 SpO₂ above 94%, temperature below 37.5 °C, glucose 4–10 mmol/L, head flat unless ICP is raised.
 Large middle cerebral infarct: swelling peaks at day 2–4; call neurosurgery early for possible craniectomy.`,
-w: `About half of childhood strokes are ischaemic, half haemorrhagic. Main causes: arteriopathy, heart disease, sickle cell disease, dissection, infection and clotting disorders.
+w: `About half of childhood strokes are ischemic, half hemorrhagic. Main causes: arteriopathy, heart disease, sickle cell disease, dissection, infection and clotting disorders.
 The penumbra is kept alive by collateral flow, so avoid hypotension and hyperventilation.
 Mimics are common: migraine, post-ictal weakness, functional, demyelination. MRI with diffusion sorts them.`,
 a: `Sickle cell stroke: exchange transfusion first, not thrombolysis.
@@ -413,16 +413,16 @@ a: `IVIG or plasma exchange, not both in sequence; steroids do not help.
 A sensory level, early bladder loss or brisk reflexes: MRI spine now, think of cord compression or myelitis.
 Most children walk again by 6 months. Relapse beyond 8 weeks suggests CIDP.` },
 "brain-death-pathway": { n: `Prerequisites: known irreversible cause, temperature above 35–36 °C, normal BP for age, no sedative, relaxant or severe metabolic disturbance.
-Apnoea test: start PaCO₂ 35–45 mmHg; positive if 60 mmHg or more and at least 20 mmHg above baseline, with no breath.
+Apnea test: start PaCO₂ 35–45 mmHg; positive if 60 mmHg or more and at least 20 mmHg above baseline, with no breath.
 Follow the Saudi SCOT protocol for intervals and examiners by age.`,
-m: `During the apnoea test: SpO₂ above 85%, BP above the low limit. Stop and use an ancillary test if either fails.
+m: `During the apnea test: SpO₂ above 85%, BP above the low limit. Stop and use an ancillary test if either fails.
 Allow 24 h or more after arrest or severe injury before the first examination.
 Record exact times, gases, temperature and names.`,
-w: `Rising ICP above arterial pressure stops brain flow. The brainstem fails from top to bottom, giving a surge and then vasodilatation and DI.
+w: `Rising ICP above arterial pressure stops brain flow. The brainstem fails from top to bottom, giving a surge and then vasodilation and DI.
 Spinal reflexes can persist and do not contradict the diagnosis. Explain this to the family beforehand.
 Confounders to exclude: cooling, barbiturate, high cervical injury, Guillain–Barré, locked-in state.`,
 a: `Speak of "death", not "brain death with life support". Keep the same words across the team.
-Refer to the organ donation centre early, separately from the clinical team's discussion.
+Refer to the organ donation center early, separately from the clinical team's discussion.
 Donor care: MAP by age, urine 0.5–3 mL/kg/h, sodium 130–150 mmol/L, lung-protective ventilation.` },
 "sedation-delirium": { n: `COMFORT-B 11–17 is usually light sedation; above 17 under-sedated. State Behavioral Scale goal: 0 to −1.
 Withdrawal risk rises after 5 days of opioid or benzodiazepine, or total midazolam above about 60 mg/kg.
@@ -450,7 +450,7 @@ Infection: remove the shunt, external drain, IV antibiotics, new shunt when CSF 
 External drain: level at the ear, hourly volume, no sudden position change while open.` },
 "pres": { n: `Seizure in about three-quarters, plus headache, confusion and visual loss.
 Lower BP by no more than 25% in the first hours.
-MRI: vasogenic oedema in the parieto-occipital white matter; it can also be frontal, brainstem or cerebellar.`,
+MRI: vasogenic edema in the parieto-occipital white matter; it can also be frontal, brainstem or cerebellar.`,
 m: `BP every 5–15 min while titrating. Neuro checks hourly.
 EEG if awakening is slow. Magnesium and renal function.
 Drug levels of tacrolimus or ciclosporin; toxicity can occur at "normal" levels.`,
@@ -463,13 +463,13 @@ Antiseizure treatment is usually short; stop when the trigger and imaging have c
 "status-dystonicus": { n: `Dystonia Severity Action Plan: grade 1 sits comfortably; 2 irritable; 3 cannot lie; 4 early metabolic change; 5 full decompensation.
 CK above 1000 IU/L, fever and dark urine mark danger.
 Triggers are found in most: infection, pain, drug change, device failure.`,
-m: `CK, potassium, creatinine and urine colour every 6–12 h.
+m: `CK, potassium, creatinine and urine color every 6–12 h.
 Temperature, airway, swallow, sleep. Record hours of sleep: sleep stops dystonia.
 Check baclofen pump volume and alarms, and brain stimulator battery.`,
 w: `Uncontrolled co-contraction makes heat, breaks muscle and exhausts the child. Then pain feeds the dystonia.
 Common causes: dystonic cerebral palsy, genetic and metabolic disease (Wilson, PKAN).
 Metoclopramide and antipsychotics can start it. An acute drug reaction responds to an anticholinergic within minutes.`,
-a: `Steps: treat trigger; clonidine and sleep; IV dexmedetomidine or midazolam; then anaesthesia with ventilation.
+a: `Steps: treat trigger; clonidine and sleep; IV dexmedetomidine or midazolam; then anesthesia with ventilation.
 Refractory: urgent deep brain stimulation or intrathecal baclofen.
 Never stop baclofen suddenly. Leave with a written crisis plan.` },
 "botulism": { n: `Infant botulism: usually 6 weeks–6 months. Constipation, then weak cry, poor suck, ptosis, sluggish pupils, floppy.

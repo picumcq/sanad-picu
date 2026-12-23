@@ -274,3 +274,13 @@ dialog { width: min(560px, 100vw); max-width: none; max-height: 92dvh; padding: 
 .dg b.lg { font-size: 1.25rem; }
 .chips button { flex: none; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: .9375rem; } .chips button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); } li[hidden], section[hidden] { display: none; }
 h1 + .filter { margin-top: 14px; }
+/* A small table inside a step: who it is for on the left, what to give on the right. */
+.rx { width: 100%; margin-top: 10px; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); line-height: 1.4; }
+.rx th, .rx td { padding: 10px 12px; text-align: left; vertical-align: top; border: 0; border-top: 1px solid var(--line); width: auto; min-width: 0; max-width: none; overflow-wrap: break-word; white-space: normal; background: none; }
+.rx thead th { border-top: 0; padding: 7px 12px; font-size: .8125rem; font-weight: 600; color: var(--ink2); background: var(--sunk); } .rx th:first-child { width: 36%; overflow-wrap: normal; } .rx3 th { width: auto; overflow-wrap: normal; }
+.rx tbody th { font-weight: 600; } .rx td > div + div { margin-top: 6px; } .rx th em { display: table; margin-top: 4px; padding: 1px 8px; border-radius: 9px; background: var(--acc); color: var(--on-acc); font-size: .75rem; font-weight: 600; font-style: normal; }
+.rx .me > * { background: var(--acc-soft); } .rx .no > *, .rx .no strong { color: var(--ink2); font-weight: 400; }
+.steps .pts, .pts .pts { margin-top: 10px; gap: 6px; } .steps .pts > li { display: block; } .rx + .pts { margin-top: 10px; }
+@media (max-width: 480px) { .rx th, .rx td { padding: 9px 10px; } .rx tbody { font-size: .9375rem; } .rx3 th, .rx3 td { padding: 9px 8px; } }
+@media (max-width: 360px) { .steps .rx { width: calc(100% + 44px); margin-left: -44px; } }
+@media print { .rx { break-inside: avoid; } }

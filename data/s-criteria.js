@@ -9,9 +9,9 @@ Object.assign(SCORE_DEFS, {
       { id: "conjunctivitis", label: "Bilateral non-exudative conjunctival injection", type: "check" },
       { id: "rash", label: "Polymorphous rash", type: "check" },
       { id: "oral", label: "Oral mucosal changes (red / cracked lips, strawberry tongue, oropharyngeal erythema)", type: "check" },
-      { id: "extremity", label: "Extremity changes (erythema / oedema of hands and feet, later periungual desquamation)", type: "check" },
+      { id: "extremity", label: "Extremity changes (erythema / edema of hands and feet, later periungual desquamation)", type: "check" },
       { id: "lymph", label: "Cervical lymphadenopathy ≥ 1.5 cm (usually unilateral)", type: "check" },
-      { id: "anaemia", label: "Supplemental lab: anaemia for age", type: "check" },
+      { id: "anemia", label: "Supplemental lab: anemia for age", type: "check" },
       { id: "leukocytosis", label: "Supplemental lab: leukocytosis (WBC ≥ 15 × 10⁹/L)", type: "check" },
       { id: "thrombocytosis", label: "Supplemental lab: thrombocytosis after day 7 (platelets ≥ 450 × 10⁹/L)", type: "check" },
       { id: "alt", label: "Supplemental lab: raised ALT", type: "check" },
@@ -21,7 +21,7 @@ Object.assign(SCORE_DEFS, {
     ],
     compute: function (v) {
       var features = (v.conjunctivitis ? 1 : 0) + (v.rash ? 1 : 0) + (v.oral ? 1 : 0) + (v.extremity ? 1 : 0) + (v.lymph ? 1 : 0);
-      var labs = (v.anaemia ? 1 : 0) + (v.leukocytosis ? 1 : 0) + (v.thrombocytosis ? 1 : 0) + (v.alt ? 1 : 0) + (v.albumin_low ? 1 : 0) + (v.pyuria ? 1 : 0);
+      var labs = (v.anemia ? 1 : 0) + (v.leukocytosis ? 1 : 0) + (v.thrombocytosis ? 1 : 0) + (v.alt ? 1 : 0) + (v.albumin_low ? 1 : 0) + (v.pyuria ? 1 : 0);
       var lines = ["Principal features present: " + features + " of 5.", "Supplemental laboratory criteria present: " + labs + " of 6."];
       var verdict;
       if (!v.fever5) {
@@ -44,17 +44,17 @@ Object.assign(SCORE_DEFS, {
     }
   },
   "misc-crit": {
-    formula: `Age < 21 y + fever + severe illness requiring hospitalisation + ≥ 2 organ systems + laboratory inflammation + SARS-CoV-2 link + no alternative diagnosis — CDC MIS-C case definition (2023).`,
-    note: `CSTE/CDC MIS-C surveillance case definition, effective 1 Jan 2023 (CDC, cdc.gov/mis/hcp/case-definition-reporting). All core elements must be present together with involvement of at least 2 organ systems. CRP ≥ 3.0 mg/dL (30 mg/L) is the laboratory inflammation threshold in the 2023 definition. SARS-CoV-2 link: positive PCR, antigen or serology, or exposure within 60 days before hospitalisation.`,
+    formula: `Age < 21 y + fever + severe illness requiring hospitalization + ≥ 2 organ systems + laboratory inflammation + SARS-CoV-2 link + no alternative diagnosis — CDC MIS-C case definition (2023).`,
+    note: `CSTE/CDC MIS-C surveillance case definition, effective 1 Jan 2023 (CDC, cdc.gov/mis/hcp/case-definition-reporting). All core elements must be present together with involvement of at least 2 organ systems. CRP ≥ 3.0 mg/dL (30 mg/L) is the laboratory inflammation threshold in the 2023 definition. SARS-CoV-2 link: positive PCR, antigen or serology, or exposure within 60 days before hospitalization.`,
     items: [
       { id: "age_lt21", label: "Age < 21 years", type: "check" },
       { id: "fever", label: "Fever ≥ 38.0 °C (documented or subjective)", type: "check" },
-      { id: "hospitalised", label: "Illness severe enough to require hospitalisation", type: "check" },
+      { id: "hospitalized", label: "Illness severe enough to require hospitalization", type: "check" },
       { id: "sys_cardiac", label: "Organ system: cardiac (e.g. raised troponin / BNP, ventricular dysfunction, coronary changes, arrhythmia)", type: "check" },
       { id: "sys_mucocut", label: "Organ system: mucocutaneous (rash, conjunctivitis, mucosal changes, extremity changes)", type: "check" },
       { id: "sys_shock", label: "Organ system: shock / hypotension", type: "check" },
-      { id: "sys_gi", label: "Organ system: gastrointestinal (abdominal pain, vomiting, diarrhoea, hepatitis, ileus)", type: "check" },
-      { id: "sys_haem", label: "Organ system: haematologic (platelets < 150 or absolute lymphocytes < 1.0 ×10⁹/L)", type: "check" },
+      { id: "sys_gi", label: "Organ system: gastrointestinal (abdominal pain, vomiting, diarrhea, hepatitis, ileus)", type: "check" },
+      { id: "sys_haem", label: "Organ system: hematologic (platelets < 150 or absolute lymphocytes < 1.0 ×10⁹/L)", type: "check" },
       { id: "crp_high", label: "Laboratory evidence of inflammation: CRP ≥ 3.0 mg/dL (30 mg/L)", type: "check" },
       { id: "sars_link", label: "SARS-CoV-2 link: positive PCR / antigen / serology, or exposure within 60 days", type: "check" },
       { id: "no_alt_dx", label: "No alternative plausible diagnosis", type: "check" }
@@ -64,7 +64,7 @@ Object.assign(SCORE_DEFS, {
       var missing = [];
       if (!v.age_lt21) missing.push("age < 21 years");
       if (!v.fever) missing.push("fever ≥ 38.0 °C");
-      if (!v.hospitalised) missing.push("illness severe enough for hospitalisation");
+      if (!v.hospitalized) missing.push("illness severe enough for hospitalization");
       if (!v.crp_high) missing.push("CRP ≥ 3.0 mg/dL");
       if (!v.sars_link) missing.push("SARS-CoV-2 link");
       if (!v.no_alt_dx) missing.push("exclusion of an alternative plausible diagnosis");
@@ -87,21 +87,21 @@ Object.assign(SCORE_DEFS, {
     items: [
       { id: "fever", label: "Fever", type: "check" },
       { id: "splenomegaly", label: "Splenomegaly", type: "check" },
-      { id: "cytopenias", label: "Cytopenias affecting ≥ 2 lineages (haemoglobin < 90 g/L, platelets < 100 × 10⁹/L, neutrophils < 1.0 × 10⁹/L; haemoglobin < 100 g/L in infants < 4 weeks)", type: "check" },
+      { id: "cytopenias", label: "Cytopenias affecting ≥ 2 lineages (hemoglobin < 90 g/L, platelets < 100 × 10⁹/L, neutrophils < 1.0 × 10⁹/L; hemoglobin < 100 g/L in infants < 4 weeks)", type: "check" },
       { id: "trig_fibrinogen", label: "Hypertriglyceridemia (fasting ≥ 3.0 mmol/L) and / or hypofibrinogenemia (≤ 1.5 g/L)", type: "check" },
-      { id: "haemophagocytosis", label: "Haemophagocytosis in bone marrow, spleen or lymph nodes (no evidence of malignancy)", type: "check" },
+      { id: "hemophagocytosis", label: "Hemophagocytosis in bone marrow, spleen or lymph nodes (no evidence of malignancy)", type: "check" },
       { id: "nk_low", label: "Low or absent NK-cell activity", type: "check" },
       { id: "ferritin", label: "Ferritin ≥ 500 µg/L", type: "check" },
       { id: "scd25", label: "Soluble CD25 (soluble IL-2 receptor) raised (≥ 2400 U/mL)", type: "check" }
     ],
     compute: function (v) {
-      var ids = ["fever", "splenomegaly", "cytopenias", "trig_fibrinogen", "haemophagocytosis", "nk_low", "ferritin", "scd25"];
+      var ids = ["fever", "splenomegaly", "cytopenias", "trig_fibrinogen", "hemophagocytosis", "nk_low", "ferritin", "scd25"];
       var n = 0;
       for (var i = 0; i < ids.length; i++) { if (v[ids[i]]) n++; }
       var lines = ["Criteria present: " + n + " of 8 (≥ 5 required)."];
       var verdict;
       if (n >= 5) {
-        verdict = "HLH-2004 criteria MET — ≥ 5 of 8 criteria. Urgent haematology involvement; look for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
+        verdict = "HLH-2004 criteria MET — ≥ 5 of 8 criteria. Urgent hematology involvement; look for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
       } else {
         verdict = "HLH-2004 criteria NOT yet met — fewer than 5 of 8 criteria documented.";
         lines.push("HLH can evolve: repeat ferritin, blood counts, fibrinogen and triglycerides, and pursue pending NK activity / sCD25 and marrow examination if suspicion remains high.");
@@ -191,7 +191,7 @@ Object.assign(SCORE_DEFS, {
       var lines = ["Total ISTH score: " + total + " of 8."];
       var verdict;
       if (total >= 5) {
-        verdict = "Score ≥ 5 — compatible with OVERT DIC. Repeat the score daily and treat the underlying cause; involve haematology.";
+        verdict = "Score ≥ 5 — compatible with OVERT DIC. Repeat the score daily and treat the underlying cause; involve hematology.";
       } else {
         verdict = "Score < 5 — not overt DIC at present (suggestive of non-overt DIC if the clinical picture fits). Repeat the score in 1–2 days.";
         lines.push("A rising trend matters more than a single value — trend platelets, PT, fibrinogen and D-dimer.");
@@ -201,7 +201,7 @@ Object.assign(SCORE_DEFS, {
   },
   "cairo-bishop": {
     formula: `Laboratory TLS: ≥ 2 metabolic abnormalities within 3 days before to 7 days after starting chemotherapy. Clinical TLS: laboratory TLS + ≥ 1 clinical feature — Cairo–Bishop.`,
-    note: `Cairo–Bishop definition of tumour lysis syndrome: Cairo & Bishop, Br J Haematol 2004;127(1):3-11 (doi:10.1111/j.1365-2141.2004.05094.x; PMID 15384972). Each laboratory abnormality counts either at the stated absolute threshold or as a 25% change from baseline. Clinical TLS is graded 1–5 by the most severe clinical feature (creatinine rise, arrhythmia, seizure). Phosphate threshold shown is the paediatric value (≥ 6.5 mg/dL / 2.1 mmol/L); the adult phosphate threshold is ≥ 4.5 mg/dL.`,
+    note: `Cairo–Bishop definition of tumour lysis syndrome: Cairo & Bishop, Br J Haematol 2004;127(1):3-11 (doi:10.1111/j.1365-2141.2004.05094.x; PMID 15384972). Each laboratory abnormality counts either at the stated absolute threshold or as a 25% change from baseline. Clinical TLS is graded 1–5 by the most severe clinical feature (creatinine rise, arrhythmia, seizure). Phosphate threshold shown is the pediatric value (≥ 6.5 mg/dL / 2.1 mmol/L); the adult phosphate threshold is ≥ 4.5 mg/dL.`,
     items: [
       { id: "uric_acid", label: "LAB: uric acid ≥ 8 mg/dL (476 µmol/L) or 25% increase from baseline", type: "check" },
       { id: "potassium", label: "LAB: potassium ≥ 6.0 mmol/L or 25% increase from baseline", type: "check" },
@@ -217,26 +217,26 @@ Object.assign(SCORE_DEFS, {
       var lines = ["Laboratory abnormalities: " + lab + " of 4 (≥ 2 required). Clinical features: " + clinical + " of 3."];
       var verdict;
       if (lab >= 2 && clinical >= 1) {
-        verdict = "CLINICAL tumour lysis syndrome — laboratory TLS plus ≥ 1 clinical feature (Cairo–Bishop).";
+        verdict = "CLINICAL tumor lysis syndrome — laboratory TLS plus ≥ 1 clinical feature (Cairo–Bishop).";
         lines.push("Grade clinical TLS 1–5 by the worst feature: creatinine 1.5× ULN = grade 1, rising multiples grade higher; non-life-threatening arrhythmia / single brief seizure grade 2–3, life-threatening arrhythmia or prolonged / repeated seizures grade 4, death grade 5.");
         lines.push("Escalate: aggressive hydration, rasburicase / allopurinol per pathway, continuous cardiac monitoring, and early nephrology involvement for kidney replacement therapy thresholds.");
       } else if (lab >= 2) {
-        verdict = "LABORATORY tumour lysis syndrome — ≥ 2 metabolic abnormalities in the Cairo–Bishop window, without a clinical feature yet.";
-        lines.push("Maximise prevention / treatment now (hydration, urate-lowering therapy, electrolyte correction) and monitor closely for a clinical feature, which would upgrade this to clinical TLS.");
+        verdict = "LABORATORY tumor lysis syndrome — ≥ 2 metabolic abnormalities in the Cairo–Bishop window, without a clinical feature yet.";
+        lines.push("Maximize prevention / treatment now (hydration, urate-lowering therapy, electrolyte correction) and monitor closely for a clinical feature, which would upgrade this to clinical TLS.");
       } else {
-        verdict = "Tumour lysis syndrome NOT met — fewer than 2 laboratory abnormalities documented in the window from 3 days before to 7 days after chemotherapy.";
+        verdict = "Tumor lysis syndrome NOT met — fewer than 2 laboratory abnormalities documented in the window from 3 days before to 7 days after chemotherapy.";
         lines.push("Continue TLS prophylaxis and scheduled electrolyte monitoring in at-risk patients; a single abnormality still needs correction in its own right (especially potassium).");
       }
       return { total: lab, max: 4, lines: lines, verdict: verdict };
     }
   },
   "brain-death-crit": {
-    formula: `Prerequisites all met + complete brainstem examination + apnoea test + two examinations by different attending physicians — paediatric brain death (death by neurologic criteria).`,
+    formula: `Prerequisites all met + complete brainstem examination + apnea test + two examinations by different attending physicians — pediatric brain death (death by neurologic criteria).`,
     note: `Based on Nakagawa et al., Pediatrics 2011;128(3):e720-e740 (doi:10.1542/peds.2011-1511; PMID 21873704), updated by Greer et al., Neurology 2023;101(24):1112-1132 (doi:10.1212/WNL.0000000000207740; PMID 37821233) (AAN/AAP/CNS/SCCM consensus guideline on brain death / death by neurologic criteria). Observation periods between examinations (2011): 24 h for term neonates to 30 days of age, and 12 h for infants and children > 30 days to 18 years. The Saudi SCOT national protocol uses the same intervals. The 2023 consensus standardises prerequisites, examination and apnoea testing across ages — follow your institution's current policy and local law. Ancillary testing is used only when parts of the examination or apnoea test cannot be completed safely. This checklist supports, and never replaces, the formal institutional declaration process.`,
     items: [
       { id: "normothermia", label: "PREREQUISITE: normothermia — core temperature ≥ 36 °C", type: "check" },
       { id: "normotension", label: "PREREQUISITE: normotension — systolic / mean arterial pressure appropriate for age (no untreated hypotension)", type: "check" },
-      { id: "drugs_excluded", label: "PREREQUISITE: sedative, anaesthetic and neuromuscular-blocking drug effects excluded or cleared (adequate time / levels, train-of-four if a paralytic was used)", type: "check" },
+      { id: "drugs_excluded", label: "PREREQUISITE: sedative, anesthetic and neuromuscular-blocking drug effects excluded or cleared (adequate time / levels, train-of-four if a paralytic was used)", type: "check" },
       { id: "metabolic_corrected", label: "PREREQUISITE: severe electrolyte, acid–base, endocrine and metabolic derangements corrected", type: "check" },
       { id: "irreversible_cause", label: "PREREQUISITE: irreversible cause of coma established, with neuroimaging / history consistent with the examination", type: "check" },
       { id: "coma", label: "EXAMINATION: coma — no response to central painful stimulation (no motor response other than spinal reflexes)", type: "check" },
@@ -245,7 +245,7 @@ Object.assign(SCORE_DEFS, {
       { id: "oculo", label: "EXAMINATION: absent oculocephalic and oculovestibular (cold caloric) reflexes", type: "check" },
       { id: "gag_cough", label: "EXAMINATION: absent gag and cough reflexes", type: "check" },
       { id: "no_spont_resp", label: "EXAMINATION: no spontaneous respiratory effort", type: "check" },
-      { id: "apnoea", label: "APNOEA TEST: performed with no respirations observed, and PaCO2 ≥ 60 mmHg and ≥ 20 mmHg above the pre-test baseline (with normal pH strategy per institutional policy)", type: "check" },
+      { id: "apnea", label: "APNEA TEST: performed with no respirations observed, and PaCO2 ≥ 60 mmHg and ≥ 20 mmHg above the pre-test baseline (with normal pH strategy per institutional policy)", type: "check" },
       { id: "two_exams", label: "Two examinations by two different attending physicians, separated by the required observation period (24 h: term neonates to 30 days; 12 h: > 30 days to 18 years)", type: "check" }
     ],
     compute: function (v) {
@@ -261,7 +261,7 @@ Object.assign(SCORE_DEFS, {
         oculo: "absent oculocephalic / oculovestibular reflexes",
         gag_cough: "absent gag / cough reflexes",
         no_spont_resp: "no spontaneous respiratory effort",
-        apnoea: "apnoea test meeting the PaCO2 criteria",
+        apnea: "apnea test meeting the PaCO2 criteria",
         two_exams: "two examinations by different attending physicians with the required observation period"
       };
       var ids = Object.keys(labels);
@@ -270,11 +270,11 @@ Object.assign(SCORE_DEFS, {
       var lines = ["Checklist items complete: " + (ids.length - missing.length) + " of " + ids.length + "."];
       var verdict;
       if (missing.length === 0) {
-        verdict = "Criteria FULFILLED — all prerequisites, the complete brainstem examination, the apnoea test and the two-examiner requirement are documented. Brain death may be declared following the institutional process; the time of death is the time the apnoea-test blood gas result was obtained (or the second examination, per local policy).";
+        verdict = "Criteria FULFILLED — all prerequisites, the complete brainstem examination, the apnea test and the two-examiner requirement are documented. Brain death may be declared following the institutional process; the time of death is the time the apnea-test blood gas result was obtained (or the second examination, per local policy).";
       } else {
         verdict = "Criteria NOT fulfilled — brain death cannot be declared on this checklist.";
         lines.push("Missing / incomplete: " + missing.join("; ") + ".");
-        lines.push("Do not proceed to declaration until every prerequisite is corrected and the full examination and apnoea test are complete; if a component cannot be completed safely, use ancillary testing per institutional policy.");
+        lines.push("Do not proceed to declaration until every prerequisite is corrected and the full examination and apnea test are complete; if a component cannot be completed safely, use ancillary testing per institutional policy.");
       }
       return { total: ids.length - missing.length, max: ids.length, lines: lines, verdict: verdict };
     }

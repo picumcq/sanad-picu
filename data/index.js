@@ -172,7 +172,7 @@ const DRUGS = [
   { id: "insulin",          name: "Insulin (infusion)",          category: "Endocrine",         highAlert: true,  dosePerKg: null, doseUnit: "units/kg/h", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
   { id: "hydrocortisone",   name: "Hydrocortisone",              category: "Endocrine",         highAlert: false, dosePerKg: null, doseUnit: "mg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
   { id: "magnesium",        name: "Magnesium Sulfate",           category: "Electrolytes & Antidotes", highAlert: true, dosePerKg: null, doseUnit: "mg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
-  { id: "salbutamol",       name: "Salbutamol (IV / nebulised)", category: "Respiratory",       highAlert: true,  dosePerKg: null, doseUnit: "mcg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
+  { id: "salbutamol",       name: "Salbutamol (IV / nebulized)", category: "Respiratory",       highAlert: true,  dosePerKg: null, doseUnit: "mcg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
   { id: "ceftriaxone",      name: "Ceftriaxone",                 category: "Antimicrobials",    highAlert: false, dosePerKg: null, doseUnit: "mg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
   { id: "vancomycin",       name: "Vancomycin",                  category: "Antimicrobials",    highAlert: true,  dosePerKg: null, doseUnit: "mg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null },
   { id: "meropenem",        name: "Meropenem",                   category: "Antimicrobials",    highAlert: false, dosePerKg: null, doseUnit: "mg/kg", infusion: null, preparation: null, renal: null, contraindications: null, sideEffects: null }
@@ -234,7 +234,7 @@ const SCORES = [
 
 /* ---------- Shared UI strings ---------- */
 const DISCLAIMER =
-  "Educational decision support only. This app does not replace clinical judgement " +
+  "Educational decision support only. This app does not replace clinical judgment " +
   "or local protocols. Always verify doses, contraindications and allergies against " +
   "your local formulary before prescribing.";
 

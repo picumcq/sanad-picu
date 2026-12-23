@@ -65,9 +65,9 @@
         if (v.target == null || v.measured == null || v.weight == null) return null;
         var f = Number(v.factor || "0.6");
         var mmol = (v.target - v.measured) * f * v.weight;
-        return { headline: ["Na+ required", r(mmol, 0) + " mmol"], lines: ["TBW = " + r(f * v.weight, 1) + " L (factor " + f + " x " + r(v.weight, 2) + " kg).", "Correct over 24-48 h, not as a bolus; limit the rise in chronic hyponatraemia and recheck Na+ frequently."] };
+        return { headline: ["Na+ required", r(mmol, 0) + " mmol"], lines: ["TBW = " + r(f * v.weight, 1) + " L (factor " + f + " x " + r(v.weight, 2) + " kg).", "Correct over 24-48 h, not as a bolus; limit the rise in chronic hyponatremia and recheck Na+ frequently."] };
       } },
-    { id: "free-water-deficit", group: "fluids", name: "Free Water Deficit", blurb: "Litres of free water needed to normalise hypernatraemia.",
+    { id: "free-water-deficit", group: "fluids", name: "Free Water Deficit", blurb: "Liters of free water needed to normalize hypernatremia.",
       formula: "Free water deficit (L) = weight (kg) x TBW factor x (serum Na / 140 - 1)",
       source: "Adrogue HJ, Madias NE. Hypernatremia. N Engl J Med. 2000;342(20):1493-1499.",
       fields: [
@@ -78,11 +78,11 @@
       compute: function (v) {
         if (v.weight == null || v.na == null) return null;
         var f = Number(v.factor || "0.6");
-        var litres = v.weight * f * (v.na / 140 - 1);
-        return { headline: ["Free water deficit", r(litres, 2) + " L"], lines: ["TBW = " + r(f * v.weight, 1) + " L. Deficit = TBW x (Na/140 - 1).", "Replace slowly: aim to lower Na+ by no more than about 10-12 mmol/L per 24 h in chronic hypernatraemia; add maintenance and ongoing losses."] };
+        var liters = v.weight * f * (v.na / 140 - 1);
+        return { headline: ["Free water deficit", r(liters, 2) + " L"], lines: ["TBW = " + r(f * v.weight, 1) + " L. Deficit = TBW x (Na/140 - 1).", "Replace slowly: aim to lower Na+ by no more than about 10-12 mmol/L per 24 h in chronic hypernatremia; add maintenance and ongoing losses."] };
       } },
-    { id: "na-adrogue", group: "fluids", name: "Adrogue-Madias Sodium Change", blurb: "Predicted change in serum Na+ per litre of infusate, and for a planned volume.",
-      formula: "Change in serum Na per litre = (infusate Na - serum Na) / (TBW + 1); TBW = weight x TBW factor",
+    { id: "na-adrogue", group: "fluids", name: "Adrogue-Madias Sodium Change", blurb: "Predicted change in serum Na+ per liter of infusate, and for a planned volume.",
+      formula: "Change in serum Na per liter = (infusate Na - serum Na) / (TBW + 1); TBW = weight x TBW factor",
       source: "Adrogue HJ, Madias NE. Hyponatremia. N Engl J Med. 2000;342(21):1581-1589.",
       fields: [
         { id: "na", label: "Serum Na+ (mmol/L)", step: "1" },
@@ -98,9 +98,9 @@
         var tbw = f * v.weight;
         var perL = (inf - v.na) / (tbw + 1);
         var total = perL * v.volume;
-        return { headline: ["Expected change in Na+", (total >= 0 ? "+" : "") + r(total, 1) + " mmol/L"], lines: ["TBW = " + r(tbw, 1) + " L. Change per litre infusate: " + (perL >= 0 ? "+" : "") + r(perL, 2) + " mmol/L.", "Safety: limit the rise to no more than 8-10 mmol/L in 24 h in chronic hyponatraemia (osmotic demyelination risk); recheck Na+ frequently - the formula assumes no ongoing losses."] };
+        return { headline: ["Expected change in Na+", (total >= 0 ? "+" : "") + r(total, 1) + " mmol/L"], lines: ["TBW = " + r(tbw, 1) + " L. Change per liter infusate: " + (perL >= 0 ? "+" : "") + r(perL, 2) + " mmol/L.", "Safety: limit the rise to no more than 8-10 mmol/L in 24 h in chronic hyponatremia (osmotic demyelination risk); recheck Na+ frequently - the formula assumes no ongoing losses."] };
       } },
-    { id: "corrected-na-glucose", group: "fluids", name: "Corrected Sodium for Glucose", blurb: "Corrected Na+ in hyperglycaemia by the Katz (1.6) and Hillier (2.4) factors.",
+    { id: "corrected-na-glucose", group: "fluids", name: "Corrected Sodium for Glucose", blurb: "Corrected Na+ in hyperglycemia by the Katz (1.6) and Hillier (2.4) factors.",
       formula: "Corrected Na = measured Na + factor x (glucose mg/dL - 100) / 100, factor 1.6 (Katz) or 2.4 (Hillier)",
       source: "Katz MA. Hyperglycemia-induced hyponatremia: calculation of expected serum sodium depression. Am J Med. 1973;54(2):289-290; Hillier TA et al. Hyponatremia: evaluating the correction factor for hyperglycemia. Am J Med. 1999;106(4):399-403.",
       fields: [
@@ -113,7 +113,7 @@
         var g = (v.unit === "mmol") ? v.glucose * 18 : v.glucose;
         var katz = v.na + 1.6 * (g - 100) / 100;
         var hillier = v.na + 2.4 * (g - 100) / 100;
-        return { headline: ["Corrected Na+ (Katz 1.6)", r(katz, 1) + " mmol/L"], lines: ["Glucose used: " + r(g, 0) + " mg/dL.", "Corrected Na+ (Hillier 2.4): " + r(hillier, 1) + " mmol/L. Hillier fits severe hyperglycaemia better; Katz is the traditional factor."] };
+        return { headline: ["Corrected Na+ (Katz 1.6)", r(katz, 1) + " mmol/L"], lines: ["Glucose used: " + r(g, 0) + " mg/dL.", "Corrected Na+ (Hillier 2.4): " + r(hillier, 1) + " mmol/L. Hillier fits severe hyperglycemia better; Katz is the traditional factor."] };
       } },
     { id: "serum-osmolarity", group: "fluids", name: "Calculated Serum Osmolarity", blurb: "Calculated serum osmolarity from Na+, glucose and BUN/urea.",
       formula: "mg/dL: 2 x Na + glucose/18 + BUN/2.8. mmol/L: 2 x Na + glucose + urea",
@@ -169,9 +169,9 @@
         if (v.weight == null) return null;
         var dose = Number(v.dose || "10");
         var vol = v.weight * dose;
-        return { headline: ["Bolus volume", r(vol, 0) + " mL"], lines: ["Reassess perfusion, breath sounds and liver size after every bolus.", "Caution: use smaller (5 mL/kg) boluses with senior review in cardiogenic shock, severe malnutrition, severe anaemia or neonates, per clinician judgement."] };
+        return { headline: ["Bolus volume", r(vol, 0) + " mL"], lines: ["Reassess perfusion, breath sounds and liver size after every bolus.", "Caution: use smaller (5 mL/kg) boluses with senior review in cardiogenic shock, severe malnutrition, severe anemia or neonates, per clinician judgment."] };
       } },
-    { id: "tbw", group: "fluids", name: "Total Body Water", blurb: "Total body water in litres by age band, with an extracellular estimate.",
+    { id: "tbw", group: "fluids", name: "Total Body Water", blurb: "Total body water in liters by age band, with an extracellular estimate.",
       formula: "TBW (L) = weight (kg) x age-band factor",
       source: "Friis-Hansen B. Body water compartments in children: changes during growth and related changes in body composition. Pediatrics. 1961;28:169-181.",
       fields: [
@@ -208,7 +208,7 @@
       } },
     { id: "bicarb-deficit", group: "fluids", name: "Bicarbonate Deficit", blurb: "Bicarbonate required to reach a target HCO3- in severe metabolic acidosis.",
       formula: "HCO3- deficit (mEq) = 0.3 x weight (kg) x (target HCO3- - actual HCO3-)",
-      source: "Method note: bicarbonate deficit uses an apparent distribution space of approx. 0.3 x body weight - empirical approximation; use only with senior decision-making in severe acidaemia.",
+      source: "Method note: bicarbonate deficit uses an apparent distribution space of approx. 0.3 x body weight - empirical approximation; use only with senior decision-making in severe acidemia.",
       fields: [
         { id: "weight", label: "Weight (kg)", step: "0.1", prefill: "weight" },
         { id: "actual", label: "Actual HCO3- (mmol/L)", step: "0.5" },
@@ -265,21 +265,21 @@
         var egfr = 0.413 * v.height / scrMg;
         return { headline: ["eGFR (bedside CKiD)", r(egfr, 1) + " mL/min/1.73 m2"], lines: ["Creatinine used: " + r(scrMg, 2) + " mg/dL. Validated in children with CKD using enzymatic creatinine; unreliable when creatinine is changing rapidly (AKI)."] };
       } },
-    { id: "crcl-measured", group: "renal", name: "Measured Creatinine Clearance", blurb: "Timed urine collection creatinine clearance, optionally normalised to 1.73 m2.",
-      formula: "CrCl (mL/min) = (urine Cr x urine volume mL) / (serum Cr x collection minutes); normalised = CrCl x 1.73 / BSA",
+    { id: "crcl-measured", group: "renal", name: "Measured Creatinine Clearance", blurb: "Timed urine collection creatinine clearance, optionally normalized to 1.73 m2.",
+      formula: "CrCl (mL/min) = (urine Cr x urine volume mL) / (serum Cr x collection minutes); normalized = CrCl x 1.73 / BSA",
       source: "Method note: measured creatinine clearance = urine Cr x urine flow / plasma Cr - definitional clearance formula (timed collection).",
       fields: [
         { id: "ucr", label: "Urine creatinine", step: "0.1" },
         { id: "volume", label: "Urine volume (mL)", step: "10" },
         { id: "scr", label: "Serum creatinine (same units as urine)", step: "0.01" },
         { id: "minutes", label: "Collection time (minutes)", step: "1" },
-        { id: "bsa", label: "BSA (m2) - optional", step: "0.01", hint: "Enter to get the 1.73 m2-normalised value" }
+        { id: "bsa", label: "BSA (m2) - optional", step: "0.01", hint: "Enter to get the 1.73 m2-normalized value" }
       ],
       compute: function (v) {
         if (v.ucr == null || v.volume == null || v.scr == null || v.minutes == null || v.scr === 0 || v.minutes === 0) return null;
         var crcl = (v.ucr * v.volume) / (v.scr * v.minutes);
         var lines = ["Urine and serum creatinine must be in the same units - the units cancel in the ratio."];
-        if (v.bsa != null && v.bsa !== 0) lines.push("Normalised to 1.73 m2: " + r(crcl * 1.73 / v.bsa, 1) + " mL/min/1.73 m2.");
+        if (v.bsa != null && v.bsa !== 0) lines.push("Normalized to 1.73 m2: " + r(crcl * 1.73 / v.bsa, 1) + " mL/min/1.73 m2.");
         lines.push("Incomplete collections underestimate clearance - check collection completeness.");
         return { headline: ["Creatinine clearance", r(crcl, 1) + " mL/min"], lines: lines };
       } },
@@ -323,7 +323,7 @@
         var ratio = v.uprot / v.ucr;
         return { headline: ["UPCR", r(ratio, 2) + " mg/mg"], lines: ["Equivalent: " + r(ratio * 113, 0) + " mg/mmol (mg/mg x 113).", "Normal in children over 2 years: <0.2 mg/mg. Nephrotic range: 2 mg/mg or more. Use a first morning sample where possible."] };
       } },
-    { id: "ttcg", group: "renal", name: "Transtubular K+ Gradient (TTKG)", blurb: "TTKG for assessing renal K+ handling in hyperkalaemia or hypokalaemia.",
+    { id: "ttcg", group: "renal", name: "Transtubular K+ Gradient (TTKG)", blurb: "TTKG for assessing renal K+ handling in hyperkalemia or hypokalemia.",
       formula: "TTKG = (urine K / serum K) / (urine osmolality / serum osmolality)",
       source: "Ethier JH et al. The transtubular potassium concentration gradient: a novel method for the evaluation of renal potassium handling. Am J Med. 1990 - citation as originally given; TTKG validity is contested in later literature.",
       fields: [
@@ -339,7 +339,7 @@
         var lines = ["Valid only if urine osmolality exceeds serum osmolality and urine Na+ is above 25 mmol/L."];
         if (v.uosm <= v.sosm) lines.push("Validity check: urine osmolality is NOT above serum osmolality - TTKG is not valid here.");
         if (v.una != null && v.una <= 25) lines.push("Validity check: urine Na+ is 25 mmol/L or less - TTKG is not valid here.");
-        lines.push("In hyperkalaemia a low TTKG (roughly <7) suggests hypoaldosteronism or aldosterone resistance; a high TTKG suggests appropriate renal K+ excretion.");
+        lines.push("In hyperkalemia a low TTKG (roughly <7) suggests hypoaldosteronism or aldosterone resistance; a high TTKG suggests appropriate renal K+ excretion.");
         return { headline: ["TTKG", r(ttkg, 1)], lines: lines };
       } },
     { id: "urine-ag", group: "renal", name: "Urine Anion Gap", blurb: "Urine anion gap to help separate renal tubular acidosis from GI bicarbonate loss.",
@@ -353,7 +353,7 @@
       compute: function (v) {
         if (v.una == null || v.uk == null || v.ucl == null) return null;
         var gap = (v.una + v.uk) - v.ucl;
-        return { headline: ["Urine anion gap", r(gap, 0) + " mmol/L"], lines: ["A positive gap in a normal-anion-gap metabolic acidosis suggests renal tubular acidosis (low urinary ammonium).", "A negative gap suggests GI bicarbonate loss (e.g. diarrhoea), where ammonium excretion is appropriately high."] };
+        return { headline: ["Urine anion gap", r(gap, 0) + " mmol/L"], lines: ["A positive gap in a normal-anion-gap metabolic acidosis suggests renal tubular acidosis (low urinary ammonium).", "A negative gap suggests GI bicarbonate loss (e.g. diarrhea), where ammonium excretion is appropriately high."] };
       } },
     { id: "cr-converter", group: "renal", name: "Creatinine Unit Converter", blurb: "Convert creatinine between micromol/L and mg/dL.",
       formula: "mg/dL = micromol/L / 88.4; micromol/L = mg/dL x 88.4",
@@ -369,7 +369,7 @@
       } },
     { id: "pd-fill", group: "renal", name: "Peritoneal Dialysis Fill Volume", blurb: "PD fill volume per exchange from weight and a mL/kg dose.",
       formula: "Fill volume (mL) = weight (kg) x fill dose (mL/kg)",
-      source: "Method note: paediatric peritoneal dialysis fill volumes are practice-based (start 10-20 mL/kg, increase as tolerated); no single originating paper - follow local PD protocol.",
+      source: "Method note: pediatric peritoneal dialysis fill volumes are practice-based (start 10-20 mL/kg, increase as tolerated); no single originating paper - follow local PD protocol.",
       fields: [
         { id: "weight", label: "Weight (kg)", step: "0.1", prefill: "weight" },
         { id: "dose", label: "Fill dose", type: "select", options: [["10", "10 mL/kg"], ["20", "20 mL/kg"], ["30", "30 mL/kg"], ["40", "40 mL/kg"]], def: "20" }
@@ -417,7 +417,7 @@
         if (v.na == null || v.cl == null || v.hco3 == null) return null;
         var ag = v.na - (v.cl + v.hco3);
         var lines = ["Normal anion gap is roughly 8-16 mmol/L (lab-dependent, without K+)."];
-        if (v.albumin != null) lines.push("Albumin-corrected AG: " + r(ag + 0.25 * (40 - v.albumin), 1) + " mmol/L. Hypoalbuminaemia lowers the measured gap - always correct in critical illness.");
+        if (v.albumin != null) lines.push("Albumin-corrected AG: " + r(ag + 0.25 * (40 - v.albumin), 1) + " mmol/L. Hypoalbuminemia lowers the measured gap - always correct in critical illness.");
         return { headline: ["Anion gap", r(ag, 1) + " mmol/L"], lines: lines };
       } },
     { id: "delta-ratio", group: "acidbase", name: "Delta Ratio", blurb: "Delta ratio to detect mixed metabolic disorders behind a high anion gap acidosis.",
@@ -430,8 +430,8 @@
       compute: function (v) {
         if (v.ag == null || v.hco3 == null || v.hco3 === 24) return null;
         var ratio = (v.ag - 12) / (24 - v.hco3);
-        var band = ratio < 0.4 ? "Below 0.4: hyperchloraemic (normal gap) component predominates." : ratio < 0.8 ? "0.4-0.8: combined high-gap and normal-gap metabolic acidosis." : ratio <= 2 ? "0.8-2: pure high anion gap metabolic acidosis pattern." : "Above 2: added metabolic alkalosis (or a compensated chronic respiratory acidosis).";
-        return { headline: ["Delta ratio", r(ratio, 2)], lines: [band, "Bands: <0.4 hyperchloraemic component; 0.4-0.8 combined HAGMA + NAGMA; 0.8-2 pure HAGMA; >2 added metabolic alkalosis."] };
+        var band = ratio < 0.4 ? "Below 0.4: hyperchloremic (normal gap) component predominates." : ratio < 0.8 ? "0.4-0.8: combined high-gap and normal-gap metabolic acidosis." : ratio <= 2 ? "0.8-2: pure high anion gap metabolic acidosis pattern." : "Above 2: added metabolic alkalosis (or a compensated chronic respiratory acidosis).";
+        return { headline: ["Delta ratio", r(ratio, 2)], lines: [band, "Bands: <0.4 hyperchloremic component; 0.4-0.8 combined HAGMA + NAGMA; 0.8-2 pure HAGMA; >2 added metabolic alkalosis."] };
       } },
     { id: "winters", group: "acidbase", name: "Winter's Formula", blurb: "Expected respiratory compensation for a metabolic acidosis.",
       formula: "Expected PaCO2 = 1.5 x HCO3 + 8 +/- 2 mmHg",
@@ -479,7 +479,7 @@
       compute: function (v) {
         if (v.ph == null || v.hco3 == null) return null;
         var be = 0.9287 * (v.hco3 - 24.4 + 14.83 * (v.ph - 7.4));
-        return { headline: ["Base excess", r(be, 1) + " mmol/L"], lines: ["Normal base excess is roughly -2 to +2 mmol/L. A negative value is a base deficit; use the analyser-reported value where available (haemoglobin affects the full equation)."] };
+        return { headline: ["Base excess", r(be, 1) + " mmol/L"], lines: ["Normal base excess is roughly -2 to +2 mmol/L. A negative value is a base deficit; use the analyzer-reported value where available (hemoglobin affects the full equation)."] };
       } },
     { id: "corrected-bicarb", group: "acidbase", name: "Corrected Bicarbonate", blurb: "Bicarbonate corrected for the anion gap, to unmask a hidden metabolic alkalosis.",
       formula: "Corrected HCO3 = measured HCO3 + (AG - 12)",
@@ -506,7 +506,7 @@
       compute: function (v) {
         if (v.na == null || v.k == null || v.cl == null || v.lactate == null) return null;
         var sid = (v.na + v.k) - (v.cl + v.lactate);
-        return { headline: ["Apparent SID", r(sid, 1) + " mmol/L"], lines: ["Normal apparent SID is roughly 40-42 mmol/L.", sid < 38 ? "A low SID narrows the strong ion difference and produces a metabolic acidosis (Stewart model) - look for hyperchloraemia or unmeasured anions." : "SID is not reduced by this calculation."] };
+        return { headline: ["Apparent SID", r(sid, 1) + " mmol/L"], lines: ["Normal apparent SID is roughly 40-42 mmol/L.", sid < 38 ? "A low SID narrows the strong ion difference and produces a metabolic acidosis (Stewart model) - look for hyperchloremia or unmeasured anions." : "SID is not reduced by this calculation."] };
       } },
     { id: "lactate-clearance", group: "acidbase", name: "Lactate Clearance", blurb: "Percentage lactate clearance between two measurements.",
       formula: "Clearance (%) = (initial lactate - later lactate) / initial lactate x 100",
@@ -522,7 +522,7 @@
         var lines = ["Clearance over " + (v.hours == null ? "the interval" : r(v.hours, 1) + " h") + ": lactate " + r(v.initial, 1) + " to " + r(v.later, 1) + " mmol/L.", clr < 0 ? "Negative clearance: the lactate is rising - escalate assessment of perfusion and source control." : "Falling lactate supports improving perfusion, but interpret with the whole clinical picture."];
         return { headline: ["Lactate clearance", r(clr, 1) + "%"], lines: lines };
       } },
-    { id: "na-cl-diff", group: "acidbase", name: "Sodium-Chloride Difference", blurb: "Na - Cl difference as a quick screen for hyperchloraemic acidosis.",
+    { id: "na-cl-diff", group: "acidbase", name: "Sodium-Chloride Difference", blurb: "Na - Cl difference as a quick screen for hyperchloremic acidosis.",
       formula: "Na - Cl difference = serum Na (mmol/L) - serum Cl (mmol/L)",
       source: "Method note: Na-Cl difference is an arithmetic descriptor within the Stewart strong-ion framework: Stewart PA. Can J Physiol Pharmacol. 1983;61(12):1444-1461.",
       fields: [
@@ -532,7 +532,7 @@
       compute: function (v) {
         if (v.na == null || v.cl == null) return null;
         var diff = v.na - v.cl;
-        return { headline: ["Na - Cl difference", r(diff, 0) + " mmol/L"], lines: ["Normal Na - Cl difference is roughly 32-38 mmol/L.", diff < 32 ? "A low difference fits a hyperchloraemic acidosis pattern - review chloride load from fluids (e.g. 0.9% saline) and renal function." : "Difference is not narrowed by this calculation."] };
+        return { headline: ["Na - Cl difference", r(diff, 0) + " mmol/L"], lines: ["Normal Na - Cl difference is roughly 32-38 mmol/L.", diff < 32 ? "A low difference fits a hyperchloremic acidosis pattern - review chloride load from fluids (e.g. 0.9% saline) and renal function." : "Difference is not narrowed by this calculation."] };
       } },
     /* ================= NEURO & SEDATION ================= */
     { id: "cpp-calc", group: "neuro", name: "Cerebral Perfusion Pressure", blurb: "CPP from MAP and ICP, checked against the Brain Trauma Foundation minimum.",
@@ -546,7 +546,7 @@
       compute: function (v) {
         if (v.map == null || v.icp == null) return null;
         var cpp = v.map - v.icp;
-        var lines = ["Brain Trauma Foundation 2019: treat to a minimum CPP of 40 mmHg in paediatric severe TBI.", "Common targets are 40-50 mmHg, up to about 60 mmHg in adolescents, titrated to age and autoregulation - follow local/neurosurgical guidance."];
+        var lines = ["Brain Trauma Foundation 2019: treat to a minimum CPP of 40 mmHg in pediatric severe TBI.", "Common targets are 40-50 mmHg, up to about 60 mmHg in adolescents, titrated to age and autoregulation - follow local/neurosurgical guidance."];
         lines.push(cpp < 40 ? "Verdict: CPP is BELOW the 40 mmHg minimum - escalate (raise MAP and/or lower ICP) and inform neurosurgery/senior team." : "Verdict: CPP meets the 40 mmHg minimum.");
         if (v.age != null) lines.push("Age entered: " + r(v.age, 1) + " years - younger children sit at the lower end of the target range.");
         return { headline: ["CPP", r(cpp, 0) + " mmHg"], lines: lines };
@@ -577,7 +577,7 @@
       } },
     { id: "hts-volume", group: "neuro", name: "Hypertonic (3%) Saline Volume", blurb: "Volume of 3% saline for a chosen mL/kg dose, with the predicted Na+ rise.",
       formula: "Volume (mL) = dose (mL/kg) x weight (kg); expected Na rise by Adrogue-Madias with TBW = weight x 0.6",
-      source: "Method note: 3% saline contains 513 mmol/L Na+ - pharmaceutical concentration fact; hypertonic saline use in hyponatraemia: Adrogue HJ, Madias NE. N Engl J Med. 2000;342(21):1581-1589.",
+      source: "Method note: 3% saline contains 513 mmol/L Na+ - pharmaceutical concentration fact; hypertonic saline use in hyponatremia: Adrogue HJ, Madias NE. N Engl J Med. 2000;342(21):1581-1589.",
       fields: [
         { id: "weight", label: "Weight (kg)", step: "0.1", prefill: "weight" },
         { id: "dose", label: "Dose", type: "select", options: [["2", "2 mL/kg"], ["3", "3 mL/kg"], ["5", "5 mL/kg"]], def: "3" },
@@ -588,7 +588,7 @@
         var vol = Number(v.dose || "3") * v.weight;
         var tbw = v.weight * 0.6;
         var rise = (513 - v.na) / (tbw + 1) * (vol / 1000);
-        return { headline: ["3% saline volume", r(vol, 0) + " mL"], lines: ["Expected Na+ rise (Adrogue-Madias, TBW = weight x 0.6 = " + r(tbw, 1) + " L): about +" + r(rise, 1) + " mmol/L.", "Recheck Na+ after the bolus; avoid overly rapid correction in chronic hyponatraemia."] };
+        return { headline: ["3% saline volume", r(vol, 0) + " mL"], lines: ["Expected Na+ rise (Adrogue-Madias, TBW = weight x 0.6 = " + r(tbw, 1) + " L): about +" + r(rise, 1) + " mmol/L.", "Recheck Na+ after the bolus; avoid overly rapid correction in chronic hyponatremia."] };
       } },
     { id: "na-trend-dka", group: "neuro", name: "Corrected Na+ in DKA (Trend)", blurb: "Katz-corrected Na+ in DKA - track its trend as glucose falls.",
       formula: "Corrected Na = measured Na + 1.6 x (glucose mg/dL - 100) / 100 (Katz)",
@@ -602,7 +602,7 @@
         if (v.na == null || v.glucose == null) return null;
         var g = (v.unit === "mmol") ? v.glucose * 18 : v.glucose;
         var corr = v.na + 1.6 * (g - 100) / 100;
-        return { headline: ["Corrected Na+ (Katz)", r(corr, 1) + " mmol/L"], lines: ["During DKA therapy the corrected Na+ should rise as glucose falls.", "A falling corrected Na+ is a cerebral-oedema risk marker (ISPAD) - escalate monitoring and discuss with the senior team."] };
+        return { headline: ["Corrected Na+ (Katz)", r(corr, 1) + " mmol/L"], lines: ["During DKA therapy the corrected Na+ should rise as glucose falls.", "A falling corrected Na+ is a cerebral-edema risk marker (ISPAD) - escalate monitoring and discuss with the senior team."] };
       } },
     { id: "osmolar-gap-neuro", group: "neuro", name: "Osmolar Gap (Mannitol Monitoring)", blurb: "Osmolar gap during mannitol therapy - a rising gap suggests mannitol accumulation.",
       formula: "Gap = measured osmolality - (2 x Na + glucose/18 + BUN/2.8), all in mg/dL-based units",
@@ -617,7 +617,7 @@
         if (v.measured == null || v.na == null || v.glucose == null || v.bun == null) return null;
         var calc = 2 * v.na + v.glucose / 18 + v.bun / 2.8;
         var gap = v.measured - calc;
-        return { headline: ["Osmolar gap", r(gap, 0) + " mOsm/kg"], lines: ["Calculated osmolarity: " + r(calc, 0) + " mOsm/kg.", "A gap above about 10-20 during mannitol therapy suggests mannitol accumulation (risk of renal failure and rebound oedema) - hold further mannitol and discuss with the senior/neurosurgical team."] };
+        return { headline: ["Osmolar gap", r(gap, 0) + " mOsm/kg"], lines: ["Calculated osmolarity: " + r(calc, 0) + " mOsm/kg.", "A gap above about 10-20 during mannitol therapy suggests mannitol accumulation (risk of renal failure and rebound edema) - hold further mannitol and discuss with the senior/neurosurgical team."] };
       } }
   ];
 

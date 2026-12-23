@@ -40,7 +40,7 @@ for (const c of o.LIB_CALCS) { const v = {}; let k = 0; for (const f of c.fields
 assert.deepStrictEqual(bad, []);
 // scores: PALICC-2 and Phoenix thresholds
 const ph = o.SCORE_DEFS.phoenix.compute; ok(ph({ resp: 1, vaso: 1, lactate: 0, age: 4, map: 60, gcs: 0 }).total, 2);
-ok(o.SCORE_DEFS["misc-crit"].compute({ age_lt21: 1, fever: 1, hospitalised: 1, crp_high: 1, sars_link: 1, no_alt_dx: 1, sys_gi: 1, sys_haem: 1 }).total, 2);
+ok(o.SCORE_DEFS["misc-crit"].compute({ age_lt21: 1, fever: 1, hospitalized: 1, crp_high: 1, sars_link: 1, no_alt_dx: 1, sys_gi: 1, sys_haem: 1 }).total, 2);
 // max energy
 const e = o.PICUCalc.shockEnergy(80); assert(e.defibSecond <= 200 && e.cardioSecond <= 200);
 console.log("ok:", n, "assertions,", o.PATHWAYS.length, "pathways,", o.DRUGS.length, "drugs,", o.LIB_CALCS.length + 6, "calculators,", o.SCORES.length, "scores");
@@ -127,4 +127,14 @@ for (const d of o.DRUGS) { const c = o.DRUG_CONTENT[d.id], x = o.DOSING[d.id]; a
 const DD = (id, i, w) => o.Dose.bolus(o.DOSING[id].bolus[i], o.DOSING[id].bolus[i].d, w);
 ok([DD("sugammadex", 2, 10).amount, DD("sugammadex", 2, 80).amount, DD("heparin", 0, 120).amount, DD("valproate", 0, 80).amount, DD("etomidate", 0, 70).amount, DD("lorazepam", 0, 45).amount, DD("enoxaparin", 1, 10).amount, DD("esmolol", 0, 10).volume, DD("calcium-chloride", 0, 10).volume], [160, 1000, 8000, 3000, 20, 4, 13, 0.5, 2]);
 ok([o.Dose.rate(5, "mcg/kg/min", 10, 0.1), +o.Dose.rate(0.05, "mcg/kg/min", 3, 0.01).toFixed(3), +o.Dose.rate(0.5, "mcg/kg/h", 10, 0.004).toFixed(3), o.Dose.rate(28, "units/kg/h", 5, 100)], [30, 0.9, 1.25, 1.4]);
+// tables under steps: every row has the columns its heading names, and an age or weight range reads low to high
+for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id]; let cols = 0;
+  for (const l of [c.treatment, c.escalation, o.DEPTH[p.id].n].join("\n").split("\n")) {
+    if (l.startsWith(">>")) cols = l.split("|").length;
+    else if (l.startsWith("> ")) { assert(l.split("|").length === cols, p.id + " columns: " + l); const m = l.match(/\[([\d.]+)-([\d.]*)(kg)?\]/); if (m && m[2]) assert(+m[1] < +m[2], p.id + " range: " + l); }
+    else cols = 0; } }
+// the new antidotes stop at their maximum
+{ const x = o.DOSING.hydroxocobalamin.bolus[0]; assert(o.Dose.bolus(x, x.d, 90).amount === 5000, "hydroxocobalamin max"); const g = o.DOSING.immunoglobulin.bolus[0]; assert(o.Dose.bolus(g, g.d, 80).amount === 100, "IVIG max"); }
+// a name declared twice in app.js silently replaces the first (it once wiped the sheet's sign-off line)
+{ const c = {}; for (const m of require("fs").readFileSync(__dirname + "/../js/app.js", "utf8").matchAll(/^  (?:var|function) ([A-Za-z_]\w*)/gm)) { assert(!c[m[1]], "declared twice: " + m[1]); c[m[1]] = 1; } }
 console.log("total:", n, "assertions");

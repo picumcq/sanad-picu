@@ -235,7 +235,7 @@ Object.assign(SCORE_DEFS, {
       { id: "recovery", label: "Recovery from surgery / procedure", type: "select",
         options: [[0, "None"], [1, "Recovery after a non-cardiac procedure"], [2, "Recovery after cardiac surgery without bypass"], [3, "Recovery after cardiac surgery with bypass"]] },
       { id: "diag", label: "Diagnosis group", type: "select",
-        hint: "Low-risk: asthma, bronchiolitis, croup, obstructive sleep apnoea, diabetic ketoacidosis, seizure disorder. High-risk: spontaneous cerebral haemorrhage, cardiomyopathy / myocarditis, hypoplastic left heart syndrome, neurodegenerative disorder, necrotising enterocolitis. Very-high-risk: cardiac arrest before admission, severe combined immunodeficiency, leukaemia / lymphoma after first induction, bone marrow transplant recipient, liver failure.",
+        hint: "Low-risk: asthma, bronchiolitis, croup, obstructive sleep apnea, diabetic ketoacidosis, seizure disorder. High-risk: spontaneous cerebral hemorrhage, cardiomyopathy / myocarditis, hypoplastic left heart syndrome, neurodegenerative disorder, necrotizing enterocolitis. Very-high-risk: cardiac arrest before admission, severe combined immunodeficiency, leukemia / lymphoma after first induction, bone marrow transplant recipient, liver failure.",
         options: [[0, "None of the listed diagnoses"], [1, "Low-risk diagnosis"], [2, "High-risk diagnosis"], [3, "Very-high-risk diagnosis"]] }
     ],
     compute: function (v) {

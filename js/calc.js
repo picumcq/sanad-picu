@@ -150,7 +150,7 @@
       out.steps.push(agNote);
       if (agUsed > 16 && hco3 < 24) {
         out.deltaRatio = round((agUsed - 12) / (24 - hco3), 2);
-        out.steps.push("Delta ratio " + out.deltaRatio + " (<0.4 hyperchloraemic component · 0.4–0.8 combined HAGMA + NAGMA · 0.8–2 pure HAGMA · >2 additional metabolic alkalosis / chronic respiratory acidosis).");
+        out.steps.push("Delta ratio " + out.deltaRatio + " (<0.4 hyperchloremic component · 0.4–0.8 combined HAGMA + NAGMA · 0.8–2 pure HAGMA · >2 additional metabolic alkalosis / chronic respiratory acidosis).");
       }
     } else {
       out.steps.push("Add Na⁺ and Cl⁻ to calculate the anion gap.");

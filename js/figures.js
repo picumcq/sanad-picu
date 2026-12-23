@@ -1,5 +1,5 @@
 "use strict";
-/* Original line figures, drawn for this app. Colours come from CSS so they follow light and dark mode.
+/* Original line figures, drawn for this app. Colors come from CSS so they follow light and dark mode.
    Every number shown restates the pathway text of the page it sits on. */
 var FIGURES = (function () {
   function t(x, y, s, c, a) { return '<text x="' + x + '" y="' + y + '" class="' + (c || "ft") + '"' + (a ? ' text-anchor="' + a + '"' : "") + ">" + s + "</text>"; }
@@ -69,11 +69,11 @@ var FIGURES = (function () {
     o += arrow(cx1, 390, cx1, 404) + box(L, 404, W, 42, ["Shock 4–10 J/kg", "not above adult dose"], "fb-d") + bolt(L + 9, 416) + arrow(cx1, 446, cx1, 460) + box(L, 460, W, 42, ["CPR 2 min", "Amiodarone or lidocaine"]);
     o += arrow(cx2, 170, cx2, 184) + box(R, 184, W, 32, ["Epinephrine now"], "fb-a") + arrow(cx2, 216, cx2, 230) + box(R, 230, W, 58, ["CPR 2 min", "Repeat every 3–5 min", "Airway, capnography"]) + arrow(cx2, 288, cx2, 302) + box(R, 302, W, 42, ["CPR 2 min", "Treat reversible causes"]) + arrow(cx2, 344, cx2, 358);
     o += '<rect x="' + R + '" y="358" width="' + W + '" height="144" rx="8" class="fb-s"/>' + t(R + 14, 382, "Every 2 minutes", "ftb"); [["Check the rhythm"], ["Swap the compressor"], ["Shockable: go left"], ["Not shockable: CPR"], ["Pulse: post-arrest care"]].forEach(function (l, i) { o += '<circle cx="' + (R + 17) + '" cy="' + (399.5 + i * 21) + '" r="2.5" class="fdot-a"/>' + t(R + 27, 404 + i * 21, l[0]); });
-    return svg(506, o, "Paediatric cardiac arrest: the shockable branch gives shocks at 2 then 4 joules per kilogram, epinephrine after the second shock and amiodarone or lidocaine after the third. The non-shockable branch gives epinephrine immediately.");
+    return svg(506, o, "Pediatric cardiac arrest: the shockable branch gives shocks at 2 then 4 joules per kilogram, epinephrine after the second shock and amiodarone or lidocaine after the third. The non-shockable branch gives epinephrine immediately.");
   })();
 
   var status = (function () {
-    var rows = [[0, "Stabilise", ["Airway, O₂, glucose, IV access", "Note the start time"], "var(--ink2)"], [5, "Benzodiazepine", ["Lorazepam 0.1 mg/kg IV, or", "midazolam 0.2 mg/kg IM or IN", "Repeat once after 5–10 min"], "var(--acc)"], [20, "One second-line agent", ["Levetiracetam 60 mg/kg, or", "fosphenytoin 20 mg PE/kg, or", "valproate 20–40 mg/kg"], "var(--acc)"], [40, "Refractory", ["RSI, midazolam infusion,", "continuous EEG"], "var(--red)"]];
+    var rows = [[0, "Stabilize", ["Airway, O₂, glucose, IV access", "Note the start time"], "var(--ink2)"], [5, "Benzodiazepine", ["Lorazepam 0.1 mg/kg IV, or", "midazolam 0.2 mg/kg IM or IN", "Repeat once after 5–10 min"], "var(--acc)"], [20, "One second-line agent", ["Levetiracetam 60 mg/kg, or", "fosphenytoin 20 mg PE/kg, or", "valproate 20–40 mg/kg"], "var(--acc)"], [40, "Refractory", ["RSI, midazolam infusion,", "continuous EEG"], "var(--red)"]];
     var o = p("M32 34V328", "faxis");
     rows.forEach(function (r, i) {
       var y = 34 + i * 98, a = r[0] / 60 * 2 * Math.PI, x2 = 32 + 21 * Math.sin(a), y2 = y - 21 * Math.cos(a), k;
@@ -82,7 +82,7 @@ var FIGURES = (function () {
       o += '<path d="M32 ' + y + "L" + x2.toFixed(1) + " " + y2.toFixed(1) + '" class="fl2"/><circle cx="32" cy="' + y + '" r="2.500" class="fink"/>';
       o += t(76, y - 15, r[0] + " min", "fts") + t(76, y + 3, r[1], "ftb"); r[2].forEach(function (l, n) { o += t(76, y + 20 + n * 16, l); });
     });
-    return svg(382, o, "Status epilepticus timeline: stabilise at 0 minutes, benzodiazepine at 5, second-line agent at 20, anaesthesia by 40 minutes.");
+    return svg(382, o, "Status epilepticus timeline: stabilize at 0 minutes, benzodiazepine at 5, second-line agent at 20, anesthesia by 40 minutes.");
   })();
 
   var pards = (function () {
@@ -120,7 +120,7 @@ var FIGURES = (function () {
       if (n > 1) o += '<path d="M20 24C12 26 5 32 5 41C12 42 20 36 26 28Z" fill="#c7695e" stroke="#8e1f19" stroke-width="1.200"/><path d="M26 6C24 16 18 24 13 31" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 6C24 16 18 24 13 31M12 23L12.500 32L21 30" stroke="#b3261e" stroke-width="2.600" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
       return o + "</g>";
     }
-    var rows = [["Every child", ["Head up 30°, midline, loose ties", "PaCO₂ 35–40 mmHg, no hypoxia", "SBP above 70 + 2 × age", "Sedate, no pain, no fever"]], ["ICP crisis", ["3% saline 2–5 mL/kg, or mannitol", "0.25–1 g/kg if euvolaemic", "Repeat CT, call neurosurgery"]], ["Herniating now", ["Brief hyperventilation as a bridge", "Hyperosmolar dose at once", "Theatre, EVD or decompression"]]], o = "";
+    var rows = [["Every child", ["Head up 30°, midline, loose ties", "PaCO₂ 35–40 mmHg, no hypoxia", "SBP above 70 + 2 × age", "Sedate, no pain, no fever"]], ["ICP crisis", ["3% saline 2–5 mL/kg, or mannitol", "0.25–1 g/kg if euvolemic", "Repeat CT, call neurosurgery"]], ["Herniating now", ["Brief hyperventilation as a bridge", "Hyperosmolar dose at once", "OR, EVD or decompression"]]], o = "";
     rows.forEach(function (r, i) { var y = i * 124; if (i) o += p("M4 " + (y - 2) + "H356", "fgl"); o += brain(y + 54, i) + t(126, y + 24, r[0], "ftb" + (i === 2 ? " fr" : "")); r[1].forEach(function (l, k) { o += t(126, y + 44 + k * 18, l); }); });
     return svg(366, o, "Three stages of raised intracranial pressure, each with a coronal brain section. Baseline care; an ICP crisis with a bleed and midline shift, treated with hyperosmolar therapy; and uncal herniation, treated with brief hyperventilation and surgery.");
   })();
@@ -130,14 +130,14 @@ var FIGURES = (function () {
     function vessel(ro, ri, c, low) { var o = '<circle r="' + ro + '" fill="#e8b3a6" stroke="#a9584b" stroke-width="1.300"/><circle r="' + ri + '" fill="' + (low ? "#fbeeea" : c) + '" stroke="#a9584b"/>'; if (low) o += '<path d="M' + -ri * 0.9 + " " + ri * 0.44 + "A" + ri + " " + ri + " 0 0 0 " + ri * 0.9 + " " + ri * 0.44 + 'Z" fill="' + c + '"/>'; return o; }
     function heart(f, k) { return '<g transform="scale(' + k + ')"><path d="' + hp + '" fill="' + f + '" stroke="#7d2420" stroke-width="1.300"/><path d="M-3 -13C-4 -22 4 -26 8 -20M7 -16C10 -24 16 -23 15 -16" stroke="#7d2420" stroke-width="3.500" fill="none"/><path d="M0 -8C4 2 4 10 2 18M3 2C8 4 11 8 12 11" stroke="#f3c1b6" stroke-width="1.300" fill="none"/></g>'; }
     var pic = [vessel(22, 6, "#a3221b"), vessel(24, 20, "#d8433b"), heart("#b98a86", 1.12) + '<path d="M-27 -8q-5 8 0 16M27 -8q5 8 0 16" class="fl"/>', '<circle r="27" fill="#d9b13b" opacity=".45" stroke="#8a6a12"/>' + heart("#c8483f", 0.78) + '<path d="M-37 0h8M37 0h-8M-32 -3l4 3l-4 3M32 -3l-4 3l4 3" class="fd2"/>', vessel(22, 16, "#c8322a", true)];
-    var rows = [["Cold septic", "Squeezed vessels", "Cool, slow refill, narrow pulse", "Epinephrine"], ["Warm septic", "Open vessels", "Flash refill, bounding wide pulse", "Norepinephrine"], ["Cardiogenic", "Weak pump", "Cool, big liver, gallop", "Milrinone ± epinephrine"], ["Obstructive", "Squeezed heart", "Cool, high JVP, pulsus paradoxus", "Relieve the cause"], ["Hypovolaemic", "Empty tank", "Cool, dry, weak narrow pulse", "Volume or blood"]], o = "";
+    var rows = [["Cold septic", "Squeezed vessels", "Cool, slow refill, narrow pulse", "Epinephrine"], ["Warm septic", "Open vessels", "Flash refill, bounding wide pulse", "Norepinephrine"], ["Cardiogenic", "Weak pump", "Cool, big liver, gallop", "Milrinone ± epinephrine"], ["Obstructive", "Squeezed heart", "Cool, high JVP, pulsus paradoxus", "Relieve the cause"], ["Hypovolemic", "Empty tank", "Cool, dry, weak narrow pulse", "Volume or blood"]], o = "";
     rows.forEach(function (r, i) { var y = i * 76; if (i) o += p("M4 " + y + "H356", "fgl"); o += '<g transform="translate(42 ' + (y + 38) + ')">' + pic[i] + "</g>" + t(92, y + 23, r[0], "ftb") + t(354, y + 23, r[1], "fts", "end") + t(92, y + 42, r[2]) + t(92, y + 62, r[3], "ftb fg"); });
-    return svg(382, o, "Shock phenotypes at the bedside, with the mechanism drawn, the signs, and the first treatment, for cold septic, warm septic, cardiogenic, obstructive and hypovolaemic shock.");
+    return svg(382, o, "Shock phenotypes at the bedside, with the mechanism drawn, the signs, and the first treatment, for cold septic, warm septic, cardiogenic, obstructive and hypovolemic shock.");
   })();
 
   var capno = (function () {
     function wave(kind) { return function (m) { var x = (m % 600) / 600; if (kind === "flat") return m < 1300 ? Math.max(0, (0.35 - Math.floor(m / 600) * 0.15) * (x > 0.25 && x < 0.6 ? 1 : 0)) : 0; if (x < 0.2 || x > 0.8) return 0; var u = (x - 0.2) / 0.6; if (kind === "shark") return Math.min(1, Math.pow(u, 0.75)) * (u > 0.97 ? (1 - u) / 0.03 : 1); var top = u < 0.1 ? u / 0.1 * 0.9 : u > 0.94 ? (1 - u) / 0.06 : 0.9 + 0.1 * u; return kind === "rosc" ? top * (m < 1200 ? 0.28 : 0.95) : top; }; }
-    var s = strips([["Normal", "square, flat plateau", wave("n"), 38, 76, "Tube in trachea, good ventilation."], ["Shark fin", "sloping plateau", wave("shark"), 38, 76, "Bronchospasm or a partly blocked tube."], ["Lost trace", "falls to zero", wave("flat"), 60, 76, "Oesophageal, displaced or disconnected: act now."], ["Sudden rise in CPR", "possible ROSC", wave("rosc"), 38, 76, "Finish the cycle, then check for a pulse."]], true);
+    var s = strips([["Normal", "square, flat plateau", wave("n"), 38, 76, "Tube in trachea, good ventilation."], ["Shark fin", "sloping plateau", wave("shark"), 38, 76, "Bronchospasm or a partly blocked tube."], ["Lost trace", "falls to zero", wave("flat"), 60, 76, "Esophageal, displaced or disconnected: act now."], ["Sudden rise in CPR", "possible ROSC", wave("rosc"), 38, 76, "Finish the cycle, then check for a pulse."]], true);
     return svg(s[1], s[0], "Four capnography traces: normal, shark fin in bronchospasm, loss of trace when the tube is out, and a sudden rise during CPR suggesting return of circulation.", "11 0 338");
   })();
 
@@ -166,7 +166,7 @@ var FIGURES = (function () {
     var c24 = 150 * Math.pow(0.5, 5);
     o += p("M" + x(4) + " " + y(150) + "L" + x(24) + " " + y(c24) + "V20H" + x(4) + "Z", "fz2l") + p("M" + x(4) + " " + y(150) + "L" + x(24) + " " + y(c24), "fd");
     o += t(x(14.4), y(110), "Treat with acetylcysteine", "ftb", "middle") + t(x(9), y(9), "Below the line", "ft", "middle") + t(194, 268, "Hours since a single ingestion", "fts", "middle") + t(6, 12, "Paracetamol level, mg/L (µg/mL)", "fts");
-    return svg(276, o, "Paracetamol treatment nomogram: the treatment line starts at 150 milligrams per litre at 4 hours and halves every 4 hours to 4.7 at 24 hours.");
+    return svg(276, o, "Paracetamol treatment nomogram: the treatment line starts at 150 milligrams per liter at 4 hours and halves every 4 hours to 4.7 at 24 hours.");
   })();
 
   var A = "AHA/AAP PALS 2025", list = {
@@ -179,12 +179,12 @@ var FIGURES = (function () {
     icp: ["Raised ICP, step by step", icp, ["severe-tbi", "vp-shunt-emergencies"], ""],
     shock: ["Which shock is this?", shock, ["undifferentiated-shock", "septic-shock", "cardiogenic-shock"], "Green: where treatment starts. Phenotypes overlap and change; echo settles it."],
     svt: ["Fast rhythms", svt, ["svt"], "Synthetic traces for pattern recognition."],
-    jet: ["Recognising JET", jetf, ["postop-jet"], "Synthetic traces."],
+    jet: ["Recognizing JET", jetf, ["postop-jet"], "Synthetic traces."],
     block: ["Slow rhythms", block, ["bradycardia-block"], "Synthetic traces."],
     kecg: ["ECG as potassium rises", kecg, ["hyperkalemia", "tumor-lysis"], "Synthetic traces. ECG changes do not track the level reliably."],
     capno: ["Reading capnography", capno, ["rsi-airway", "status-asthmaticus"], "Synthetic traces."],
     burns: ["Surface area by age", ART.burns, ["burns"], "Front and back together, %. The child’s palm with fingers is about 1%. The calculator uses the exact Lund–Browder chart."],
-    ecmo: ["VV and VA ECMO", ART.ecmo, ["ecmo"], "Blue, blood low in oxygen. Red, blood leaving the oxygenator. Cannula sites vary with age and centre."],
+    ecmo: ["VV and VA ECMO", ART.ecmo, ["ecmo"], "Blue, blood low in oxygen. Red, blood leaving the oxygenator. Cannula sites vary with age and center."],
     rumack: ["Paracetamol treatment line", rumack, ["paracetamol-poisoning"], "150 mg/L line at 4 h. Not valid for staggered or unknown-time ingestion."]
   };
   return Object.keys(list).map(function (k) { var f = list[k]; return { id: k, title: f[0], svg: f[1], ids: f[2], note: f[3] }; });

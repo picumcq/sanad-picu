@@ -27,7 +27,7 @@
       if (v.mapaw == null || v.fio2 == null || v.spo2 == null) return null;
       var osi = v.mapaw * v.fio2 * 100 / v.spo2;
       var lines = [(osi >= 12 ? "Severe pARDS range (OSI ≥12)." : osi >= 5 ? "Mild/moderate pARDS range (OSI 5 to <12)." : "Below the pARDS oxygenation threshold (OSI <5)."), "PALICC-2, on invasive ventilation; grade at least 4 h after diagnosis."];
-      if (v.spo2 > 97) lines.push("Warning: OSI is valid only when SpO₂ ≤97% — above this the oxyhaemoglobin curve is flat.");
+      if (v.spo2 > 97) lines.push("Warning: OSI is valid only when SpO₂ ≤97% — above this the oxyhemoglobin curve is flat.");
       return { headline: ["OSI", osi.toFixed(1)], lines: lines };
     } },
   { id: "pf-ratio", group: "respiratory", name: "P/F Ratio (PaO₂/FiO₂)", blurb: "Oxygenation ratio from arterial gas",
@@ -87,11 +87,11 @@
       var pao2alv = v.fio2 * (v.patm - 47) - v.paco2 / 0.8;
       return { headline: ["PAO₂", pao2alv.toFixed(1) + " mmHg"], lines: ["Assumes PH₂O 47 mmHg and respiratory quotient R 0.8."] };
     } },
-  { id: "cao2", group: "respiratory", name: "Arterial Oxygen Content (CaO₂)", blurb: "Oxygen carried per decilitre of arterial blood",
+  { id: "cao2", group: "respiratory", name: "Arterial Oxygen Content (CaO₂)", blurb: "Oxygen carried per deciliter of arterial blood",
     formula: "CaO₂ = 1.34 × Hb × SaO₂ (fraction) + 0.003 × PaO₂",
     source: "Method note: CaO2 = 1.34 x Hb x SaO2 + 0.003 x PaO2; 1.34 mL/g is the Hufner constant and 0.003 the solubility coefficient - definitional physiology constants, see West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Philadelphia: Wolters Kluwer; 2021.",
     fields: [
-      { id: "hb", label: "Haemoglobin (g/dL)", step: "0.1" },
+      { id: "hb", label: "Hemoglobin (g/dL)", step: "0.1" },
       { id: "sao2", label: "SaO₂ (%)", step: "0.1" },
       { id: "pao2", label: "PaO₂ (mmHg)", step: "1" }
     ],
@@ -104,7 +104,7 @@
     formula: "DO₂I = CI × CaO₂ × 10, with CaO₂ = 1.34 × Hb × SaO₂ + 0.003 × PaO₂",
     source: "Method note: oxygen delivery = CaO2 x cardiac index (Fick principle, Fick 1870); see West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Philadelphia: Wolters Kluwer; 2021.",
     fields: [
-      { id: "hb", label: "Haemoglobin (g/dL)", step: "0.1" },
+      { id: "hb", label: "Hemoglobin (g/dL)", step: "0.1" },
       { id: "sao2", label: "SaO₂ (%)", step: "0.1" },
       { id: "pao2", label: "PaO₂ (mmHg)", step: "1" },
       { id: "ci", label: "Cardiac index (L/min/m²)", step: "0.1" }
@@ -119,7 +119,7 @@
     formula: "VO₂I = CI × (CaO₂ − CvO₂) × 10; O₂ER = (CaO₂ − CvO₂) ÷ CaO₂ × 100%",
     source: "Method note: Fick principle (Fick, 1870) applied to arterial and mixed venous oxygen contents; see West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Philadelphia: Wolters Kluwer; 2021.",
     fields: [
-      { id: "hb", label: "Haemoglobin (g/dL)", step: "0.1" },
+      { id: "hb", label: "Hemoglobin (g/dL)", step: "0.1" },
       { id: "sao2", label: "SaO₂ (%)", step: "0.1" },
       { id: "pao2", label: "PaO₂ (mmHg)", step: "1" },
       { id: "svo2", label: "SvO₂ (%)", step: "0.1" },
@@ -269,7 +269,7 @@
     compute: function (v) {
       if (v.spo2 == null || v.fio2 == null || v.rr == null) return null;
       var rox = (v.spo2 / v.fio2) / v.rr;
-      return { headline: ["ROX index", rox.toFixed(2)], lines: ["In adults on HFNC, ROX ≥4.88 at 12 h was reassuring (lower intubation risk).", "Caution: paediatric evidence is limited — do not use adult thresholds alone to decide escalation in children."] };
+      return { headline: ["ROX index", rox.toFixed(2)], lines: ["In adults on HFNC, ROX ≥4.88 at 12 h was reassuring (lower intubation risk).", "Caution: pediatric evidence is limited — do not use adult thresholds alone to decide escalation in children."] };
     } },
   { id: "etco2-gap", group: "respiratory", name: "PaCO₂–EtCO₂ Gradient", blurb: "Arterial to end-tidal CO₂ difference",
     formula: "Gradient = PaCO₂ − EtCO₂",
@@ -321,9 +321,9 @@
     compute: function (v) {
       if (v.hr == null || v.sbp == null) return null;
       var si = v.hr / v.sbp;
-      return { headline: ["Shock index", si.toFixed(2)], lines: ["Higher values suggest haemodynamic compromise; interpret against age-appropriate norms (see SIPA for children)."] };
+      return { headline: ["Shock index", si.toFixed(2)], lines: ["Higher values suggest hemodynamic compromise; interpret against age-appropriate norms (see SIPA for children)."] };
     } },
-  { id: "sipa", group: "cardiovascular", name: "SIPA (Age-Adjusted Shock Index)", blurb: "Paediatric shock index compared with age cutoffs",
+  { id: "sipa", group: "cardiovascular", name: "SIPA (Age-Adjusted Shock Index)", blurb: "Pediatric shock index compared with age cutoffs",
     formula: "SI = HR ÷ SBP, compared with SIPA cutoff for age",
     source: "Acker SN et al. Pediatric specific shock index accurately identifies severely injured children. J Pediatr Surg. 2015;50(2):331-334.",
     fields: [
@@ -339,7 +339,7 @@
       else if (v.age > 6 && v.age <= 12) cutoff = 1.0;
       else if (v.age > 12) cutoff = 0.9;
       if (cutoff == null) return { headline: ["Shock index", si.toFixed(2)], lines: ["No validated SIPA cutoff below 4 years of age — report the shock index alone and interpret clinically."] };
-      var verdict = si > cutoff ? "Above the SIPA cutoff (" + cutoff + ") — elevated, associated with worse outcome in paediatric trauma." : "At or below the SIPA cutoff (" + cutoff + ").";
+      var verdict = si > cutoff ? "Above the SIPA cutoff (" + cutoff + ") — elevated, associated with worse outcome in pediatric trauma." : "At or below the SIPA cutoff (" + cutoff + ").";
       return { headline: ["Shock index", si.toFixed(2)], lines: [verdict, "SIPA cutoffs (Acker 2015): 4–6 y 1.22 · 7–12 y 1.0 · >12 y 0.9."] };
     } },
   { id: "qtc-bazett", group: "cardiovascular", name: "QTc — Bazett", blurb: "Corrected QT by the Bazett formula",
@@ -382,7 +382,7 @@
     } },
   { id: "svri", group: "cardiovascular", name: "SVR Index (SVRI)", blurb: "Indexed systemic vascular resistance",
     formula: "SVRI = (MAP − CVP) × 80 ÷ CI",
-    source: "Method note: SVRI = 80 x (MAP - CVP) / cardiac index - definitional haemodynamic formula (80 converts to dyn.s/cm5).",
+    source: "Method note: SVRI = 80 x (MAP - CVP) / cardiac index - definitional hemodynamic formula (80 converts to dyn.s/cm5).",
     fields: [
       { id: "map", label: "MAP (mmHg)", step: "1" },
       { id: "cvp", label: "CVP (mmHg)", step: "1" },
@@ -395,7 +395,7 @@
     } },
   { id: "pvri", group: "cardiovascular", name: "PVR Index (PVRI)", blurb: "Indexed pulmonary vascular resistance",
     formula: "PVRI = (mPAP − PAWP) ÷ CI",
-    source: "Method note: PVRI = 80 x (mean PAP - PAOP) / cardiac index; result in dyn.s/cm5/m2 (Wood units x 80) - definitional haemodynamic formula.",
+    source: "Method note: PVRI = 80 x (mean PAP - PAOP) / cardiac index; result in dyn.s/cm5/m2 (Wood units x 80) - definitional hemodynamic formula.",
     fields: [
       { id: "mpap", label: "Mean pulmonary artery pressure (mmHg)", step: "1" },
       { id: "pawp", label: "PA wedge pressure / left atrial pressure (mmHg)", step: "1" },
@@ -470,7 +470,7 @@
     } },
   { id: "shortening-fraction", group: "cardiovascular", name: "Shortening Fraction (Echo)", blurb: "Left ventricular shortening fraction from M-mode dimensions",
     formula: "SF = (LVIDd − LVIDs) ÷ LVIDd × 100%",
-    source: "Method note: shortening fraction = (LVIDd - LVIDs) / LVIDd - definitional echocardiographic measurement; normal range per American Society of Echocardiography paediatric guidance.",
+    source: "Method note: shortening fraction = (LVIDd - LVIDs) / LVIDd - definitional echocardiographic measurement; normal range per American Society of Echocardiography pediatric guidance.",
     fields: [
       { id: "lvidd", label: "LVIDd (cm)", step: "0.01" },
       { id: "lvids", label: "LVIDs (cm)", step: "0.01" }
@@ -598,7 +598,7 @@
       if (v.pct == null) return null;
       return { headline: [v.pct + "% solution", (v.pct * 10) + " mg/mL"], lines: ["Equivalent to " + (v.pct * 10) + " g/L."] };
     } },
-  { id: "rule-of-six", group: "infusions", name: "Rule of Six", blurb: "Classic paediatric infusion preparation shortcut",
+  { id: "rule-of-six", group: "infusions", name: "Rule of Six", blurb: "Classic pediatric infusion preparation shortcut",
     formula: "mcg/kg/min drugs: 6 × weight × dose = mg in 100 mL, then mL/h = dose numerically; mg/kg/h drugs: 0.6 × weight × dose = mg in 100 mL",
     source: "Method note: the 'rule of six' (6 x weight in kg = mg of drug in 50 mL, run at 1 mL/h = 1 unit dose) is a historical bedside preparation convention; no primary paper - verify concentration against local formulary.",
     fields: [
@@ -612,7 +612,7 @@
       var lines = ["Add " + mg.toFixed(1) + " mg to 100 mL; then the rate in mL/h equals the dose in mcg/kg/min numerically."];
       if (v.dose2 != null) lines.push("For a mg/kg/h drug at " + v.dose2 + " mg/kg/h: add " + (0.6 * v.weight * v.dose2).toFixed(1) + " mg to 100 mL; then mL/h equals the dose numerically.");
       else lines.push("For mg/kg/h drugs the multiplier is 0.6 × weight × dose (mg per 100 mL).");
-      lines.push("Verify with a standard concentration and local policy — many centres now prefer standardised concentrations over the rule of six.");
+      lines.push("Verify with a standard concentration and local policy — many centers now prefer standardized concentrations over the rule of six.");
       return { headline: ["Amount to add", mg.toFixed(1) + " mg per 100 mL"], lines: lines };
     } },
   { id: "conc-builder", group: "infusions", name: "Concentration Builder", blurb: "Concentration from an amount in a volume",
@@ -737,7 +737,7 @@
     ],
     compute: function (v) {
       if (v.tdd == null) return null;
-      return { headline: ["ISF", (100 / v.tdd).toFixed(1) + " mmol/L per unit"], lines: ["ISF = " + (1800 / v.tdd).toFixed(0) + " mg/dL per unit (1800 rule).", "Verify against the child's actual response and local diabetes-team guidance — paediatric ISF is individualised."] };
+      return { headline: ["ISF", (100 / v.tdd).toFixed(1) + " mmol/L per unit"], lines: ["ISF = " + (1800 / v.tdd).toFixed(0) + " mg/dL per unit (1800 rule).", "Verify against the child's actual response and local diabetes-team guidance — pediatric ISF is individualized."] };
     } },
   { id: "carb-ratio", group: "infusions", name: "Insulin-to-Carb Ratio (ICR)", blurb: "Grams of carbohydrate covered by 1 unit of insulin",
     formula: "ICR = 500 ÷ TDD (grams per unit)",
@@ -747,7 +747,7 @@
     ],
     compute: function (v) {
       if (v.tdd == null) return null;
-      return { headline: ["ICR", "1 unit per " + (500 / v.tdd).toFixed(0) + " g carbohydrate"], lines: ["500 rule. Some centres use the 450 or 300 rule in younger children — follow the child's diabetes-team plan."] };
+      return { headline: ["ICR", "1 unit per " + (500 / v.tdd).toFixed(0) + " g carbohydrate"], lines: ["500 rule. Some centers use the 450 or 300 rule in younger children — follow the child's diabetes-team plan."] };
     } }
   ];
   global.LIB_CALCS = (global.LIB_CALCS || []).concat(ENTRIES);
