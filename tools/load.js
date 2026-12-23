@@ -2,7 +2,7 @@
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const root = path.join(__dirname, "..");
 const html = fs.existsSync(root + "/index.html") ? fs.readFileSync(root + "/index.html", "utf8") : "";
-let files = [...html.matchAll(/<script src="((?:data|js)\/[^"]+)"/g)].map(m => m[1]).filter(f => !/app\.js|codeblue|js\/vent\.js/.test(f));
+let files = [...html.matchAll(/<script src="((?:data|js)\/[^"]+)"/g)].map(m => m[1]).filter(f => !/app\.js|codeblue/.test(f));
 if (!files.length) files = ["data/index.js", ...fs.readdirSync(root + "/data").filter(f => /^[pdsc].?-/.test(f) || f === "revisions.js").map(f => "data/" + f), "js/calc.js", "js/dose.js"];
 const ctx = { console }; ctx.window = ctx; vm.createContext(ctx);
 const src = files.map(f => fs.readFileSync(path.join(root, f), "utf8").replace(/^\s*"use strict";/m, "")).join("\n;\n") +
