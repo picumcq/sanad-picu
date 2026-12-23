@@ -4,7 +4,7 @@ Pediatric intensive care at the bedside: 144 pathways, 165 drugs, 155 calculator
 
 Live: https://sanadpicu.pages.dev/ (mirror: https://picumcq.github.io/sanad-picu/)
 
-**Clinical sign-off is pending.** This is decision support for trained clinicians, not a substitute for a formulary or local protocol. The app lists what was checked, what changed and what still needs review under "What was checked".
+**Clinical sign-off is pending.** This is decision support for trained clinicians, not a substitute for a formulary or local protocol. The app lists what was checked, what changed and what still needs review on the page `#/evidence`, which is not linked from the menus.
 
 ## Editing
 

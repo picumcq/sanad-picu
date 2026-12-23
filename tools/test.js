@@ -201,4 +201,5 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   const t = o.PATHWAY_CONTENT["tracheostomy-care"].extra.map(x => x[2]).join(" "); for (const w of ["Björk", "Starplasty", "Percutaneous", "maturation", "Do not take the tube out"]) assert(t.includes(w), w);
   assert.equal(o.FIGURES.filter(f => f.ids.includes("tracheostomy-care")).length, 4);
 }
+{ const a = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"); assert(!/href="#\/evidence"/.test(a) && !/Changed in this edition/.test(a) && !/sign-off is still/.test(a)); } // hidden at the owner's request
 console.log("total:", n, "assertions");
