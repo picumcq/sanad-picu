@@ -28,7 +28,7 @@ Repeat echo at **1–2 weeks** and **4–6 weeks** if normal; more often and car
 7. Large or giant aneurysms: add anticoagulation (heparin / warfarin or LMWH) plus antiplatelet therapy, directed by cardiology — do not start this without their plan.`,
     escalation: `All suspected cases → paediatrics with urgent cardiology review; shock, myocardial dysfunction or aneurysms → PICU / cardiac centre.
 Refractory disease (fever persisting or returning ≥ 36 h after the end of IVIG): **second dose IVIG 2 g/kg**, or **infliximab 10 mg/kg IV** over 2 h, or corticosteroids — choice and sequencing are specialist-led.
-High-risk or shocked children: **methylprednisolone pulse 30 mg/kg IV** (max **1 g**) once daily for 1–3 days, or a longer prednisolone course per the RAISE-style regimen, per specialist advice.
+High-risk or shocked children: **methylprednisolone pulse 30 mg/kg IV** (max **1 g**) once daily for 3–5 days, or a longer prednisolone course per the RAISE-style regimen, per specialist advice.
 Giant aneurysms, thrombosis or ischaemia → tertiary cardiology, anticoagulation plan and long-term imaging surveillance.
 Consider macrophage activation syndrome if ferritin climbs with falling counts and persistent fever — urgent rheumatology input.`,
     pitfalls: `• Waiting for 5 full days of fever plus all criteria in an infant — incomplete disease causes aneurysms too

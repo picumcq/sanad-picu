@@ -176,7 +176,6 @@ var FIGURES = (function () {
     needle: ["Needle decompression sites", ART.needle, ["tension-pneumothorax"], "Go in just above the lower rib of the space, then place a chest drain. Schematic, not to scale."],
     pards: ["pARDS severity and limits", pards, ["pards"], "PALICC-2, 2023."],
     dka: ["DKA: potassium and timing", dka, ["dka"], "ISPAD 2022 thresholds; some units hold insulin below 3.3–3.5 mmol/L."],
-    airway: ["Croup and epiglottitis on film", ART.airway, ["upper-airway", "bacterial-tracheitis"], "Drawn, not real films. Do not send a child with suspected epiglottitis for a film."],
     icp: ["Raised ICP, step by step", icp, ["severe-tbi", "vp-shunt-emergencies"], ""],
     shock: ["Which shock is this?", shock, ["undifferentiated-shock", "septic-shock", "cardiogenic-shock"], "Green: where treatment starts. Phenotypes overlap and change; echo settles it."],
     svt: ["Fast rhythms", svt, ["svt"], "Synthetic traces for pattern recognition."],

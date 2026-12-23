@@ -240,7 +240,7 @@ Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children un
 2. Secure access in a lower limb if SVC obstruction is severe (upper-limb infusions may not reach the circulation reliably); avoid upper-limb venepuncture congestion where possible.
 3. Start corticosteroids once oncology directs — ideally after the least-invasive diagnostic sample, but do not delay steroids in a life-threatening airway: **dexamethasone per oncology protocol (commonly 0.5–1 mg/kg IV loading, max 10 mg)** followed by protocol maintenance dosing.
 4. Urgent oncology-directed therapy: chemotherapy and/or radiotherapy planning starts immediately; diuretics and head-up nursing are adjuncts only.
-5. Cord compression: **dexamethasone per oncology / neurosurgical protocol (commonly 0.5–1 mg/kg IV loading, max 10 mg)** given as soon as compression is suspected — do not wait for MRI to give the first dose if neurology is present.
+5. Cord compression: **dexamethasone 1–2 mg/kg IV once, then 0.25–0.5 mg/kg every 6 h**, with the ceiling agreed with oncology, given as soon as compression is suspected — do not wait for MRI to give the first dose if neurology is present.
 6. Cord compression: urgent neurosurgical and radiation oncology referral; definitive treatment (surgery, radiotherapy or chemotherapy for chemosensitive tumours) is decided jointly within hours, with strict spinal precautions and bladder care meanwhile.
 7. Monitor for tumour lysis as therapy starts (hydration and rasburicase / allopurinol per oncology and lysis risk), and for reperfusion / airway deterioration in the first 24 h of tumour shrinkage.`,
     escalation: `• PICU / HDU for any mediastinal mass with airway symptoms, SVC syndrome, or new neurology.

@@ -84,29 +84,6 @@ var ART = (function () {
   })();
 
   /* ---------- Neck films ---------- */
-  var airway = (function () {
-    var f = function (id, s) { return blur(id, s); };
-    // Frontal view: the air column tapers UP to a point at the cords.
-    var o = '<rect x="4" y="4" width="172" height="222" rx="10" fill="#0a0d0f"/><g clip-path="url(#xa)">';
-    o += '<g filter="url(#x6)"><path d="M46 4C44 50 46 96 40 126C30 146 6 150 -6 156V240H186V156C174 150 150 146 140 126C134 96 136 50 134 4Z" fill="#6d777c"/><path d="M34 -10C36 26 60 44 90 44C120 44 144 26 146 -10Z" fill="#c3cbce"/><path d="M4 186C30 160 62 176 66 240H-6ZM176 186C150 160 118 176 114 240H186Z" fill="#15191c"/></g>';
-    o += '<g filter="url(#x2)">';
-    for (var i = 0; i < 9; i++) o += '<rect x="70" y="' + (46 + i * 20) + '" width="40" height="15" rx="4" fill="#aab4b8" opacity=".5"/><circle cx="90" cy="' + (55 + i * 20) + '" r="3.500" fill="#dfe5e7" opacity=".45"/>';
-    o += line("M-4 172C24 156 50 170 78 168M184 172C156 156 130 170 102 168", "#cfd6d8", 8, 'opacity=".75"') + line("M2 200C30 178 52 184 66 192M178 200C150 178 128 184 114 192", "#aab3b6", 6, 'opacity=".5"') + "</g>";
-    o += '<g filter="url(#x1)"><path d="M66 40C64 56 72 66 74 74C78 82 88 84 89 92L91 92C92 84 102 82 106 74C108 66 116 56 114 40C104 46 76 46 66 40Z" fill="#101417" opacity=".9"/><path d="M89.300 93C88 112 81 128 78 146L77 240H103L102 146C99 128 92 112 90.700 93Z" fill="#050708"/></g></g>';
-    o += line("M52 112L76 118M128 112L104 118", "#ffcf5c", 2) + el("M80 119L73 114L72 121Z", 'fill="#ffcf5c"') + el("M100 119L107 114L108 121Z", 'fill="#ffcf5c"');
-    // Lateral view, child facing left
-    o += '<rect x="184" y="4" width="172" height="222" rx="10" fill="#0a0d0f"/><g clip-path="url(#xb)"><g filter="url(#x6)"><path d="M224 60C222 90 236 110 240 136C242 170 238 200 236 240H352C350 180 356 120 350 -10H190C190 30 196 56 224 60Z" fill="#697378"/><path d="M180 26C204 52 244 50 262 22L270 -10H180Z" fill="#c5cdd0"/></g>';
-    o += '<g filter="url(#x2)">';
-    for (i = 0; i < 9; i++) { var vx = 306 - 5 * Math.sin(i / 8 * Math.PI) + i * 0.6, vy = 26 + i * 23; o += '<rect x="' + vx + '" y="' + vy + '" width="25" height="17" rx="4" fill="#d3dadc" opacity=".82"/>' + line("M" + (vx + 27) + " " + (vy + 8) + "L" + (vx + 45) + " " + (vy + 16), "#c2cacd", 6, 'opacity=".55"'); }
-    o += line("M238 88L252 82", "#d9dfe1", 5) + "</g>";
-    o += '<g filter="url(#x1)"><path d="M272 6C284 30 296 60 295 92C294 116 288 128 284 142C282 172 284 204 284 240H262C262 204 262 172 262 146C258 134 254 126 256 114C258 104 252 96 254 84C262 60 262 30 260 6Z" fill="#07090a"/>';
-    o += '<path d="M255 118C254 104 256 88 264 78C272 69 286 72 288 84C290 98 280 114 266 124C260 127 256 125 255 118Z" fill="#a9b3b7"/><path d="M262 128C272 122 282 126 288 134L284 142C276 138 268 138 262 142Z" fill="#8b969a"/></g></g>';
-    o += line("M226 104L250 99", "#ffcf5c", 2) + el("M256 98L248 95L249 103Z", 'fill="#ffcf5c"');
-    o += '<text x="14" y="216" class="fxr">Frontal</text><text x="194" y="216" class="fxr">Lateral</text>';
-    return wrap(292, "Drawn neck films. Croup on the frontal view: the tracheal air column tapers upward to a point below the cords, the steeple sign. Epiglottitis on the lateral view: a swollen, thumb-shaped epiglottis projects into the airway.",
-      o + txt(90, 248, "Croup: steeple sign", "ftb") + txt(90, 266, "Airway narrows to a point") + txt(90, 283, "just below the cords") + txt(270, 248, "Epiglottitis: thumb sign", "ftb") + txt(270, 266, "Swollen, rounded epiglottis") + txt(270, 283, "fills the airway"),
-      f("x6", 6) + f("x2", 1.7) + f("x1", 0.9) + '<clipPath id="xa"><rect x="4" y="4" width="172" height="222" rx="10"/></clipPath><clipPath id="xb"><rect x="184" y="4" width="172" height="222" rx="10"/></clipPath>');
-  })();
 
   /* ---------- Burns ---------- */
   var burns = (function () {
@@ -147,6 +124,6 @@ var ART = (function () {
       lin("eh", [[0, "#d8685d"], [1, "#a8362f"]], 'x1="0" y1="0" x2="1" y2="1"') + lin("eo", [[0, B], [1, R]], 'x1="0" y1="0" x2="1" y2="0"'));
   })();
 
-  return { palsy: palsy, needle: needle, airway: airway, burns: burns, ecmo: ecmo };
+  return { palsy: palsy, needle: needle, burns: burns, ecmo: ecmo };
 })();
 if (typeof window !== "undefined") window.ART = ART;

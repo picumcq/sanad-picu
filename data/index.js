@@ -189,6 +189,7 @@ const CALC_GROUPS = [
   { id: "neuro",          name: "Neuro & Sedation",         icon: "brain" },
   { id: "nutrition",      name: "Nutrition",                icon: "nutrition" },
   { id: "hematology",     name: "Hematology",               icon: "blood" },
+  { id: "ecmo",           name: "ECMO",                     icon: "heart" },
   { id: "resuscitation",  name: "Resuscitation",            icon: "bolt" }
 ];
 
