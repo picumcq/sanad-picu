@@ -87,3 +87,96 @@
     ["Care in kidney and liver disease: follow levels.", "Trough 5–25 mg/L. Toxic above 50 mg/L."], ["Symptomatic arrhythmia.", "Never caffeine benzoate in newborns: it is linked to kernicterus."], ["Fast heart, jitteriness, poor feeding, reflux.", "Hold the dose if the heart rate stays above 180."]], HL + "caffeine citrate entry.", { any: 1 });
   RESP.pages["Salbutamol nebulizer"] = RESP.pages["Salbutamol, continuous"] = RESP.pages["Salbutamol inhaler with spacer"] = "salbutamol"; RESP.pages["Magnesium sulfate IV"] = "magnesium";
 })();
+
+/* ---------- Pleural fluid and intrapleural fibrinolytics (pneumonia-empyema) ---------- */
+(function () {
+  Object.assign(LIMITS, {
+    tpaPl: ["Alteplase into the pleura", "4 mg in 40 mL 0.9% saline, clamp 1 h, once a day for 3 days", "4 mg a dose", "St Peter 2009 and IDSA/PIDS 2011, Table 9. Same dose at every weight"],
+    tpaPlW: ["Alteplase into the pleura, by weight", "0.1 mg/kg in 10–30 mL 0.9% saline, clamp 45–60 min, every 8 h for 9 doses", "3 mg", "IDSA/PIDS 2011, Table 9 (Hawkins 2004). An alternative, not an addition"]
+  });
+  PATH_LIMITS["pneumonia-empyema"] += " tpaPl tpaPlW";
+  var c = PATHWAY_CONTENT["pneumonia-empyema"];
+  c.extra = [
+    ["lytic", "Fibrinolytics", `Given through the chest drain for a loculated effusion or empyema. Choose **one** regimen:
+>> Agent | Regimen
+> **Alteplase (tPA)**, fixed dose | **4 mg** in 40 mL 0.9% saline ;; Clamp 1 h ;; Every 24 h, 3 doses
+> **Alteplase (tPA)**, by weight | **0.1 mg/kg (max 3 mg)** in 10–30 mL 0.9% saline ;; Clamp 45–60 min ;; Every 8 h, 9 doses
+> **Urokinase** | Under 1 year: **10,000 units** in 10 mL 0.9% saline ;; 1 year and over: **40,000 units** in 40 mL ;; Clamp 4 h ;; Every 12 h, 6 doses
+The large alteplase trial enrolled children from 6 months. Below that, agree the dose with surgery or pulmonology.
+1. Drain in place and open, position seen on imaging. Give analgesia first: it can hurt.
+2. Instill through the drain, clamp for the time above, and let the child move.
+3. Stay close. Open the clamp at once for distress, falling SpO₂ or severe pain.
+4. Unclamp to suction, −20 cmH₂O for alteplase and −10 to −20 cmH₂O for urokinase. Record output and color.
+5. Repeat the ultrasound at the end of the course. Moderate or large effusion with ongoing respiratory compromise after 2–3 days: VATS. About 1 child in 6 needs it.
+---
+>> Do not give with | Examples
+> Air leak | Bronchopleural fistula, drain still bubbling
+> Clamping not tolerated | Unstable, or worse each time the drain is closed
+> Bleeding or high risk of it | Recent surgery or stroke, uncorrected coagulopathy
+**DNase (dornase alfa):** 5 mg after each alteplase dose gave no benefit in a trial of 97 children. Not routine.`],
+    ["fluid", "Pleural fluid", `Take blood protein, LDH and glucose at the same time. Collect the pH sample without air, in a heparinized syringe.
+---
+>> Test | Normal | Transudate | Exudate
+> Protein g/dL | 1–2 | <3 | ≥3
+> LDH IU/L | Under half of blood | <200 | ≥200
+> Glucose mg/dL | Same as blood | ≥60 | <60
+> pH | 7.60–7.64 | ≥7.2 | <7.2
+> White cells ×10³/µL | 1.7 | <10 | >50
+Glucose 60 mg/dL is 3.3 mmol/L. An exudate need not meet every line.
+Normal volume is a few mL: 0.26 mL for each kg, with 75% macrophages and 23% lymphocytes (healthy adults).
+**Light's criteria:** exudate if **any one** is met. None met: transudate.
+>> Test | Exudate
+> Protein, fluid ÷ serum | Above **0.5**
+> LDH, fluid ÷ serum | Above **0.6**
+> Fluid LDH | Above **2/3** of the lab's upper limit for serum
+• Built in adults and not validated in children.
+• After diuretics or in heart failure a transudate can look like an exudate. Serum albumin minus fluid albumin above **1.2 g/dL (12 g/L)** favors a transudate.`],
+    ["read", "Read the result", `>> Finding | Think of
+> Pus, or organisms on Gram stain | **Empyema.** Drain it
+> pH below 7.2, glucose below 2.2 mmol/L (40 mg/dL) or LDH above 1,000 IU/L | **Complicated** parapneumonic effusion
+> Exudate, pH 7.2 or more, normal glucose, no organisms | **Simple** parapneumonic effusion. Size and the child decide on a drain
+> Transudate | Heart failure, nephrotic syndrome, low albumin, liver disease
+> Mostly neutrophils | Bacterial infection
+> Mostly lymphocytes | TB, lymphoma, chylothorax ;; Send cytology, TB culture and PCR
+> ADA above 40 U/L | TB possible: sensitivity 89%, specificity only 58% in children. Empyema raises it too
+> Triglycerides above 110 mg/dL (1.24 mmol/L) | **Chylothorax.** Below 50 mg/dL makes it unlikely
+> Hematocrit above half of the blood value | **Hemothorax**
+> High amylase | Pancreatitis or esophageal rupture
+• A sterile culture is common after antibiotics. Send pneumococcal PCR or antigen.
+• Numbers never outrank the child: a large effusion with distress needs a drain whatever the chemistry.`]
+  ];
+  c.sources += `
+Livingston MH, Mahant S, Connolly B, et al. Intrapleural tissue plasminogen activator and dornase alfa vs tissue plasminogen activator alone in children with pleural empyema. JAMA Pediatr. 2020;174(4):332-340. DOI: 10.1001/jamapediatrics.2019.5863. PMID: 32011642.
+St Peter SD, Tsao K, Spilde TL, et al. Thoracoscopic decortication vs tube thoracostomy with fibrinolysis for empyema in children. J Pediatr Surg. 2009;44(1):106-111. DOI: 10.1016/j.jpedsurg.2008.10.018. PMID: 19159726.
+Sonnappa S, Cohen G, Owens CM, et al. Comparison of urokinase and video-assisted thoracoscopic surgery for treatment of childhood empyema. Am J Respir Crit Care Med. 2006;174(2):221-227. DOI: 10.1164/rccm.200601-027OC. PMID: 16675783 (abstract read).
+Light RW, Macgregor MI, Luchsinger PC, Ball WC Jr. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med. 1972;77(4):507-513. DOI: 10.7326/0003-4819-77-4-507. PMID: 4642731 (criteria read in StatPearls, Pleural Effusion, NBK448189).
+Harriet Lane Handbook, 24th ed. (2026), eTable 29.1: transudate and exudate values.
+Noppen M. Normal volume and cellular contents of pleural fluid. Paediatr Respir Rev. 2004;5 Suppl A:S201-S203. DOI: 10.1016/s1526-0542(04)90038-3. PMID: 14980271 (abstract read).
+Normal pH, protein and LDH: reference ranges printed in Cureus. 2022. DOI: 10.7759/cureus.26618. PMID: 35949758.
+Segura RM. Useful clinical biological markers in diagnosis of pleural effusions in children. Paediatr Respir Rev. 2004;5 Suppl A:S205-S212. DOI: 10.1016/s1526-0542(04)90039-5. PMID: 14980272 (abstract read).
+McGraw MD, Robison K, Kupfer O, et al. The use of Light's criteria in hospitalized children with a pleural effusion of unknown etiology. Pediatr Pulmonol. 2018;53(8):1101-1106. DOI: 10.1002/ppul.24065. PMID: 29806196 (abstract read).
+Na F, Wang Y, Yang H, et al. Performance of adenosine deaminase in detecting paediatric pleural tuberculosis. Ann Med. 2022;54(1):3129-3135. DOI: 10.1080/07853890.2022.2140452. PMID: 36345981 (abstract read).
+Pediatric Critical Care, 6th ed. (Fuhrman and Zimmerman), 2022: triglycerides and amylase.
+Pediatric Critical Care: Text and Study Guide, 2nd ed., 2021: when not to give fibrinolytics.
+Bedside steps and bleeding cautions without a listed source are usual practice.`;
+
+  addCalc({ id: "pleural", group: "respiratory", name: "Pleural Fluid (Light's Criteria)", blurb: "Transudate or exudate, and whether it looks complicated.",
+    fields: [field("fp", "Fluid protein (g/dL)"), field("sp", "Serum protein (g/dL)"), field("fl", "Fluid LDH (IU/L)"), field("sl", "Serum LDH (IU/L)"), field("ul", "Lab upper limit for serum LDH (IU/L)"), field("ph", "Fluid pH, if measured"), field("gl", "Fluid glucose (mmol/L), if measured")],
+    compute: function (v) {
+      var L = [], met = 0, n = 0, bad = [];
+      function test(ok, yes, no) { n++; if (ok) met++; L.push((ok ? "Met: " : "Not met: ") + (ok ? yes : no)); }
+      if (v.fp > 0 && v.sp > 0) { var a = v.fp / v.sp; test(a > 0.5, "protein ratio " + a.toFixed(2) + ", above 0.5.", "protein ratio " + a.toFixed(2) + ", limit 0.5."); }
+      if (v.fl > 0 && v.sl > 0) { var b = v.fl / v.sl; test(b > 0.6, "LDH ratio " + b.toFixed(2) + ", above 0.6.", "LDH ratio " + b.toFixed(2) + ", limit 0.6."); }
+      if (v.fl > 0 && v.ul > 0) { var t = v.ul * 2 / 3; test(v.fl > t, "fluid LDH above " + r1(t, 0) + ", 2/3 of the upper limit.", "fluid LDH is not above " + r1(t, 0) + ", 2/3 of the upper limit."); }
+      if (!n) return null;
+      if (v.ph > 0 && v.ph < 7.2) bad.push("pH below 7.2"); if (v.gl != null && v.gl >= 0 && v.gl < 2.2) bad.push("glucose below 2.2 mmol/L"); if (v.fl > 1000) bad.push("LDH above 1,000 IU/L");
+      var h = met ? "Exudate" : n === 3 ? "Transudate" : "Not enough values to call it a transudate";
+      if (bad.length) L.push("Suggests a complicated effusion or empyema: " + bad.join(", ") + ".");
+      if (h === "Transudate") L.push("Think of heart failure, nephrotic syndrome, low albumin or liver disease.");
+      if (met) L.push("After diuretics, a serum albumin more than 1.2 g/dL above the fluid albumin favors a transudate.");
+      L.push("Pus or organisms on Gram stain is empyema whatever these numbers show.");
+      return { headline: ["Light's criteria", h], lines: L };
+    },
+    formula: "Exudate if any one is met:\n>> Test | Limit\n> Protein, fluid ÷ serum | Above 0.5\n> LDH, fluid ÷ serum | Above 0.6\n> Fluid LDH | Above 2/3 of the upper limit for serum\nBuilt in adults and not validated in children.",
+    source: "Light RW, et al. Ann Intern Med. 1972. DOI: 10.7326/0003-4819-77-4-507. PMID: 4642731.\nMcGraw MD, et al. Pediatr Pulmonol. 2018. DOI: 10.1002/ppul.24065. PMID: 29806196.\nHarriet Lane Handbook, 24th ed. (2026), eTable 29.1." });
+})();

@@ -142,6 +142,12 @@ for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id]; let cols = 0;
   for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id], d = o.DEPTH[p.id]; [c.presentation, c.investigations, c.pitfalls, d.m, d.n, d.w, d.a].forEach(x => rows(p.id, x)); }
   for (const c of o.LIB_CALCS.concat(o.CALCULATORS)) rows(c.id, c.formula);
   for (const k in o.SCORE_DEFS) rows(k, o.SCORE_DEFS[k].note); }
+// Light's criteria: any one makes an exudate; a transudate needs all three tested; limits are strict
+{ const P = v => { const r = o.LIB_CALCS.find(c => c.id === "pleural").compute(v); return r && r.headline[1] + " " + r.lines.join(" "); };
+  assert(P({}) === null, "pleural blank"); assert(/^Transudate/.test(P({ fp: 3, sp: 6, fl: 120, sl: 200, ul: 300 })), "exactly 0.5 and 0.6 is not an exudate");
+  assert(/^Exudate/.test(P({ fp: 3.1, sp: 6, fl: 100, sl: 300, ul: 300 })), "protein alone"); assert(/^Exudate/.test(P({ fp: 1, sp: 6, fl: 201, sl: 600, ul: 300 })), "LDH 2/3 alone");
+  assert(/^Not enough/.test(P({ fp: 1, sp: 6 })), "one test cannot call a transudate"); assert(/complicated.*pH below 7.2, glucose below 2.2 mmol\/L, LDH above 1,000/.test(P({ fp: 5, sp: 6, fl: 1200, sl: 300, ul: 300, ph: 7.1, gl: 1.5 })), "complicated"); 
+  for (const p of o.PATHWAYS) for (const x of o.PATHWAY_CONTENT[p.id].extra || []) for (const l of x[2].split("\n")) if (l.startsWith(">>")) assert(l.split("|").length > 1, p.id + " " + l); }
 // PALICC-2 non-invasive cut-off is S/F 250, not the 2015 value of 264
 { const P = (s, sf) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2: 50, spo2: sf / 2 }).verdict; assert(/^PARDS oxygenation criterion met/.test(P(1, 186)), "NIV met");
   const Q = (s, fio2, spo2) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2, spo2 }).verdict; assert(/not met/.test(Q(1, 37, 95)), "S/F 257 is not PARDS"); assert(/^Possible PARDS/.test(Q(2, 40, 95)), "nasal possible"); assert(/No PALICC-2/.test(Q(3, 40, 95)), "other oxygen"); }

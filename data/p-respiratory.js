@@ -265,7 +265,8 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 • Transudates: cardiac failure, nephrotic syndrome, hypoalbuminemia (usually bilateral, non-febrile course)`,
     investigations: `• Chest ultrasound is the key test: confirms effusion, size, septations/loculations and marks a safe drain site. Do this before any drain.
 • CXR: effusion size, mediastinal shift, parenchymal necrosis, pneumatoceles, air leak.
-• Bloods: FBC, CRP trend, U&E, blood culture; pleural fluid (if sampled) for culture, Gram stain and pneumococcal PCR — fluid pH is not used in children as in adults.
+• Bloods: FBC, CRP trend, U&E, blood culture; pleural fluid (if sampled) for Gram stain, culture, pneumococcal PCR and cell count with differential.
+• Fluid pH, glucose, protein and LDH rarely change care in clear parapneumonic effusion (IDSA 2011). Send them when the cause is in doubt. See Pleural fluid.
 • Sputum / tracheal aspirate culture if intubated; viral PCR to exclude co-infection.
 • CT chest with contrast only for suspected necrosis/abscess, failure to improve, or pre-surgical planning.
 • Re-image if fever persists > 48–72 h after drainage — undrained loculation is the usual cause.`,
@@ -278,7 +279,8 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 4. Moderate or large effusion, respiratory compromise or ongoing sepsis: ultrasound-guided **small-bore drain, 12 Fr or less**, with an underwater seal, under sedation or anesthesia with analgesia.
 5. Loculated effusion or empyema:
 - **Drain plus intrapleural alteplase (tPA) first**, rather than surgery (IDSA/PIDS 2026).
-- tPA alone is preferred to tPA with DNase. Dose per local protocol: do not improvise.
+- Alteplase **4 mg in 40 mL 0.9% saline** through the drain, clamp 1 h, once a day for 3 days. See Fibrinolytics for the other regimens.
+- tPA alone is preferred to tPA with DNase.
 - Fibrinolysis unsuitable or failing: VATS.
 6. Analgesia and physiotherapy: regular **paracetamol 15 mg/kg q6h (max 1 g/dose)** plus opioid as needed — a splinting, painful child does not ventilate or clear secretions.
 7. Step down to oral antibiotics when afebrile 24–48 h, drain out and improving; total course usually 2–4 weeks, guided by CRP and imaging.`,

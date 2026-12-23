@@ -286,3 +286,5 @@ h1 + .filter { margin-top: 14px; }
 @media print { .rx { break-inside: avoid; } }
 
 .dev { margin-top: 10px; font-size: .75rem; line-height: 1.5; color: var(--ink2); } .dev a { display: inline-block; padding: 6px 0; color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 359px) { .rx4 th, .rx4 td { padding-left: 6px; padding-right: 4px; font-size: .8125rem; } .rx.rx4 thead th { padding: 7px 4px 7px 6px; font-size: .75rem; } }
