@@ -202,5 +202,9 @@ dialog { width: min(560px, 100vw); max-width: none; max-height: 92dvh; padding: 
   #s-disease tr > * { display: block; padding: 0; border: 0; max-width: none; background: none; text-align: left; } #s-disease tr > :first-child { grid-column: 1 / -1; font-size: 1.0625rem; font-weight: 650; }
   #s-disease tr > :nth-child(5) { grid-column: 1; } #s-disease tr > :nth-child(6) { grid-column: 2 / -1; }
   #s-disease tr > :nth-child(n+2)::before { display: block; font-size: .8125rem; font-weight: 400; color: var(--ink2); }
-  #s-disease tr > :nth-child(2)::before { content: "Volume mL/kg"; } #s-disease tr > :nth-child(3)::before { content: "PEEP cmH₂O"; } #s-disease tr > :nth-child(4)::before { content: "Rate /min"; } #s-disease tr > :nth-child(5)::before { content: "Ti, I:E"; } #s-disease tr > :nth-child(6)::before { content: "Target"; }
+  #s-disease tr > :nth-child(2)::before { content: "Volume"; } #s-disease tr > :nth-child(3)::before { content: "PEEP cmH₂O"; } #s-disease tr > :nth-child(4)::before { content: "Rate /min"; } #s-disease tr > :nth-child(5)::before { content: "Ti, I:E"; } #s-disease tr > :nth-child(6)::before { content: "Target"; }
 }
+.quick + .muted { margin-top: 12px; } .kid h3 { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 1rem; } .kid h3 a { color: inherit; } .kid h3 + .quick { margin-top: 10px; } .kid .call { margin-top: 14px; }
+#s-vitals .tb table { min-width: 0; } #s-vitals .tb th, #s-vitals .tb td { min-width: 0; padding: 9px 8px; }
+@media (max-width: 480px) { #s-vitals .tb table { font-size: .8125rem; } #s-vitals .tb th, #s-vitals .tb td { padding: 9px 6px; } }
+#s-vitals td:last-child { white-space: nowrap; }

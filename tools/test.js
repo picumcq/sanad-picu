@@ -17,6 +17,12 @@ ok(D.rate(0.05, "units/kg/h", 20, 1), 1);
 ok(D.rate(0.001, "units/kg/min", 10, 0.2).toFixed(3), "3.000");
 ok(D.rate(2, "mcg/kg/h", 10, 0.02).toFixed(3), "1.000");
 ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Grey", "Pink", "Red", "Purple", "Yellow", "White", "Blue", "Orange", "Green", null]);
+// normal ranges and ventilator start by age
+ok([10 / 365, 0.25, 0.5, 1, 2.9, 3, 6, 12, 18].map(a => D.vitals(a, null).hr), ["100–150", "90–120", "80–120", "70–110", "70–110", "65–110", "60–95", "55–85", "55–85"]);
+ok([1, 4, 10, 17, 21].map(a => D.vitals(a, null).map), [[42, 57], [46, 61], [55, 70], [66, 81], [66, 81]]);
+ok([D.vitals(5 / 365, 30.7).map, D.vitals(5 / 365, 30.7).band, D.vitals(5 / 365, 38).band, D.vitals(null, null)], [[30, null], "Preterm", "0–3 months", null]);
+ok([0.05, 0.5, 1, 6, 7, 14].map(a => [D.vent(a, null).rate.join("-"), D.vent(a, null).ti]), [["25-35", "0.3–0.4"], ["25-35", "0.4–0.7"], ["20-25", "0.6–0.9"], ["20-25", "0.6–0.9"], ["12-20", "0.6–0.9"], ["12-20", "0.8–1.2"]]);
+ok([D.vol(5, 8, 12), D.vol(4, 6, 1.2), D.vol(6, 6, 20)], ["60–96 mL", "4.8–7.2 mL", "120 mL"]);
 // catalogue integrity
 for (const p of o.PATHWAYS) for (const k of ["presentation", "differentials", "investigations", "treatment", "escalation", "pitfalls", "sources"])
   assert(o.PATHWAY_CONTENT[p.id] && (o.PATHWAY_CONTENT[p.id][k] || (k === "differentials" && p.id === "ckrt")), p.id + "." + k);

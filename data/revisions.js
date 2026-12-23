@@ -462,5 +462,13 @@ var REVISIONS = [
   "was": "The dose table showed the clot-treatment infusion, 20–28 units/kg/h",
   "now": "Circuit heparin, 10–20 units/kg/h, adjusted to ACT 180–220 s or aPTT about 1.5 × normal",
   "src": "Target: Pediatric Nephrology 8th ed. Rate: usual practice"
+ },
+ {
+  "kind": "update",
+  "ids": ["vent-cmv"],
+  "title": "Settings and normal ranges for the child entered",
+  "was": "Per-kg volumes and rates by age group to look up",
+  "now": "Volume in mL, set rate, inspiratory time, heart rate, breathing, BP and MAP filled from weight and age",
+  "src": "Harriet Lane Handbook 2026; Haque and Zaritsky 2007; Fuhrman and Zimmerman 6th ed. Table 54.1"
  }
 ];

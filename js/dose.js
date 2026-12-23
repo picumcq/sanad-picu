@@ -118,6 +118,20 @@
     return y <= 5 ? 2 * y + 8 : 3 * y + 7;
   }
   function sbpFloor(y) { if (y == null) return null; if (y < 1 / 12) return 60; if (y < 1) return 70; if (y < 10) return Math.round(70 + 2 * y); return 90; }
+  // Normal vital signs by age: Harriet Lane Handbook 2026, front pages. MAP 5th and 50th centile: Haque and Zaritsky 2007 (fitted from 1 to 17 years).
+  var VITALS = [["Preterm", null, "120–170", "40–70", "55–75", "35–45"], ["0–3 months", 0.25, "100–150", "35–55", "65–85", "45–55"], ["3–6 months", 0.5, "90–120", "30–45", "70–90", "50–65"], ["6–12 months", 1, "80–120", "25–40", "80–100", "55–65"], ["1–3 years", 3, "70–110", "20–30", "90–105", "55–70"], ["3–6 years", 6, "65–110", "20–25", "95–110", "60–75"], ["6–12 years", 12, "60–95", "14–22", "100–120", "60–75"], ["Over 12 years", 99, "55–85", "12–18", "110–135", "65–85"]];
+  function vitals(y, pma) {
+    if (y == null) return null;
+    var pre = pma != null && pma < 37, r = pre ? VITALS[0] : VITALS.find(function (v) { return v[1] != null && y < v[1]; }), a = Math.min(y, 17);
+    return { band: r[0], hr: r[2], rr: r[3], sbp: r[4], dbp: r[5], map: pre ? [Math.floor(pma), null] : [Math.round(40 + 1.5 * a), Math.round(55 + 1.5 * a)], low: pre ? null : sbpFloor(y) };
+  }
+  // Ventilator start by age. Rates: Fuhrman 6th ed. Table 54.1, infant upper end 35. Preterm row matches the settings table.
+  function vent(y, pma) {
+    if (y == null) return null;
+    if (pma != null && pma < 37) return { pre: true, ml: [4, 6], peep: "5–7", rate: [40, 60], ti: "0.3–0.4" };
+    return { ml: [5, 8], peep: "5", rate: y < 1 ? [25, 35] : y <= 6 ? [20, 25] : [12, 20], ti: y < 1 / 12 ? "0.3–0.4" : y < 1 ? "0.4–0.7" : y < 12 ? "0.6–0.9" : "0.8–1.2" };
+  }
+  function vol(lo, hi, w) { var f = function (x) { return x < 10 ? Math.round(x * 10) / 10 : Math.round(x); }, a = f(lo * w), b = f(hi * w); return (a === b ? a : a + "–" + b) + " mL"; }
   // One row of the doses-and-limits table: the dose text, its written maximum and who the row is for.
   function limit(row, weight, age) {
     var d = row[1], cap = /^\d[\d,.]* (mg|mcg|g|mL|units|mmol)$/.test(row[2]) ? row[2] : null, who = row[4] || {};
@@ -130,7 +144,7 @@
     var hits = scan(d, weight); if (!hits.length) return null;
     return { hits: hits.filter(function (h, i) { return i === 0 || h.twin.unit !== hits[0].twin.unit || /^\s*\(max/.test(d.slice(h.end)); }) };
   }
-  var api = { limit: limit, scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor };
+  var api = { limit: limit, scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor, VITALS: VITALS, vitals: vitals, vent: vent, vol: vol };
   g.Dose = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);
