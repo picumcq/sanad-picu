@@ -20,7 +20,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Neurosurgery reviews imaging and the shunt; CSF sampling and any shunt tap are by neurosurgery only — do not tap or compress the reservoir yourself.
 • If infection suspected: CSF (via neurosurgery), wound and abdominal ultrasound for pseudocyst as directed.`,
     treatment: `1. ABCDE: airway protection if GCS ≤ 8, neuroprotective ventilation, head up 30 degrees, head midline; treat seizures and correct hypoglycaemia.
-2. Raised ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
+2. Raised ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
 3. Urgent neurosurgical referral in every suspected malfunction or infection — definitive treatment is surgical (revision, externalisation or removal), not medical.
 4. Suspected shunt infection: after cultures, start empiric cover for skin and nosocomial organisms per local policy and IDSA ventriculitis guidance, typically **vancomycin 20 mg/kg IV q6h (max 2.5 g per dose, then by level)** plus **cefepime 50 mg/kg IV q8h (max 2 g)** or **meropenem 40 mg/kg IV q8h (max 2 g)** as advised by microbiology and neurosurgery.
 5. Do not delay antibiotics for imaging or CSF in a septic child; give analgesia, antipyretics and sepsis resuscitation in parallel.
@@ -168,7 +168,7 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Reassess fluid balance, insulin timing and sodium trajectory with the diabetes / PICU team when deterioration occurs.`,
     treatment: `1. Stop and treat immediately on suspicion: call PICU and the diabetes team; raise the head of the bed to 30 degrees and keep the head midline.
 2. Reduce the IV fluid rate (typically to about two-thirds of the current rate) while cerebral oedema therapy is given, per ISPAD 2026.
-3. Give hyperosmolar therapy at once: **mannitol 0.5–1 g/kg IV (max 100 g)** over 10–15 min, or **3% hypertonic saline 2.5–5 mL/kg IV** over 10–15 min — choose per local protocol and availability; a second dose may be given if there is no response within 30 min, as advised.
+3. Give hyperosmolar therapy at once: **mannitol 0.5–1 g/kg IV (max 100 g)** over 10–15 min, or **3% hypertonic saline 2.5–5 mL/kg IV (max 250 mL)** over 10–15 min — choose per local protocol and availability; a second dose may be given if there is no response within 30 min, as advised.
 4. Intubate if airway, breathing or neurology demands it, with senior anaesthetic help: avoid hyperventilation — target PaCO₂ in the normal range for the child's compensated state and avoid abrupt rises or falls, as both aggressive hypercapnia and hypocapnia are harmful.
 5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral oedema.
 6. Treat fever, seizures and pain; avoid bicarbonate, which is associated with cerebral oedema risk and is not part of routine DKA care.

@@ -5,6 +5,7 @@ var HL = "Harriet Lane 2026", PALS = "Harriet Lane 2026, resuscitation table; AH
 var LIMITS = {
   // resuscitation
   epiArrest: ["Epinephrine, arrest or bradycardia", "0.01 mg/kg IV/IO every 3–5 min", "1 mg", PALS],
+  epiPush: ["Epinephrine, push dose with a pulse", "1 mcg/kg IV/IO from a 10 mcg/mL syringe, repeat by response", "10 mcg", "Dose: survey of paediatric resuscitation experts 2022; small PICU series. Cap: usual fixed dose in that survey"],
   epiIM: ["Epinephrine, anaphylaxis", "0.01 mg/kg IM every 5–15 min", "0.5 mg", PALS],
   epiInf: ["Epinephrine infusion", "0.05–0.3 mcg/kg/min, titrate", "1 mcg/kg/min in the formulary (2 in the resuscitation table)", HL],
   norInf: ["Norepinephrine infusion", "0.05–0.1 mcg/kg/min, titrate", "2 mcg/kg/min", HL],
@@ -91,9 +92,9 @@ var LIMITS = {
   valp: ["Valproate", "20–40 mg/kg IV", "3000 mg", "Harriet Lane 2026, status table"],
   pheno: ["Phenobarbital", "15–20 mg/kg IV", "1000 mg", HL],
   midR: ["Midazolam, refractory status", "0.2 mg/kg IV, then 0.05–2 mg/kg/h", "2 mg/kg/h", "Harriet Lane 2026, status table"],
-  hts: ["3% saline, raised ICP", "2–5 mL/kg IV over 10–20 min", "250 mL", "Dose: 2019 paediatric TBI guideline. Cap: usual practice"],
+  hts: ["3% saline, raised ICP", "2–5 mL/kg IV over 10–20 min", "250 mL", "Dose: 2019 paediatric TBI guideline. Cap: TREKK paediatric DKA algorithm 2023"],
   htsNa: ["3% saline, low-sodium seizure", "3–5 mL/kg IV over 10–15 min", "150 mL", "Dose: Harriet Lane 2026. Cap: adult bolus"],
-  mann: ["Mannitol", "0.25–1 g/kg IV over 10–20 min", "100 g", "Dose: Paediatric Critical Care Manual 2018. Cap: usual practice"],
+  mann: ["Mannitol", "0.25–1 g/kg IV over 10–20 min", "100 g", "Dose: Paediatric Critical Care Manual 2018. Cap: TREKK paediatric DKA algorithm 2023; some hospitals stop at 50 g"],
   asp: ["Aspirin, antiplatelet", "3–5 mg/kg PO daily", "81–100 mg in Kawasaki or MIS-C, 300 mg in stroke", "Dose: Harriet Lane 2026. Cap: usual practice"],
   aspK: ["Aspirin, Kawasaki acute phase", "30–50 or 80–100 mg/kg/day PO in 4 doses", "4 g/day", "Dose: Harriet Lane 2026. Cap: adult daily limit"],
   ivig: ["Immunoglobulin (IVIG)", "2 g/kg IV", "100 g", "Dose: AHA 2024. Cap: usual practice"],
@@ -139,13 +140,16 @@ var LIMITS = {
   rasb: ["Rasburicase (not in G6PD deficiency)", "0.1–0.2 mg/kg IV once", "Round down to a 1.5 mg vial", HL],
   vitk: ["Vitamin K, major bleeding", "5–10 mg IV slowly", "10 mg", HL],
   // blood
-  rbc: ["Red cells", "10–15 mL/kg over 2–4 h", "1–2 adult units", "TAXI recommendations; volume cap: usual practice"],
-  rbc5: ["Red cells, small aliquot", "5 mL/kg, then reassess", "1 adult unit", "Usual practice"],
-  plt: ["Platelets", "10–15 mL/kg", "1 adult dose", "Usual practice"],
-  ffp: ["Plasma (FFP)", "10–15 mL/kg", "By response, not INR alone", "Usual practice"],
-  cryo: ["Cryoprecipitate", "5–10 mL/kg", "10 units (adult pool)", "Usual practice"],
+  rbc: ["Red cells, not bleeding, up to 20 kg", "10–15 mL/kg at 5 mL/kg/h; aim no more than 20 g/L above the trigger", "1 adult unit (about 280 mL)", "Trigger: TAXI 2018. Volume and rate: BSH transfusion guideline 2016", { maxW: 20 }],
+  rbcBig: ["Red cells, not bleeding, over 20 kg", "1 adult unit, then recheck haemoglobin", "1 adult unit at a time", "Trigger: TAXI 2018. Volume: BSH transfusion guideline 2016", { minW: 20.01 }],
+  rbcMH: ["Red cells, major haemorrhage", "20 mL/kg, repeat by response", "4 adult units per round", "BSH transfusion guideline 2016; ratio 2:1:1 to 1:1:1 from TAXI-CAB 2022"],
+  rbc5: ["Red cells, small aliquot", "3–5 mL/kg, then reassess", "1 adult unit", "Splenic sequestration: sickle cell review with German consensus table, 2024. Severe chronic anaemia: usual practice"],
+  plt: ["Platelets, under 15 kg", "10–20 mL/kg at 10–20 mL/kg/h", "1 adult pack", "BSH transfusion guideline 2016", { maxW: 14.99 }],
+  pltBig: ["Platelets, 15 kg or more", "1 adult pack", "1 adult pack", "BSH transfusion guideline 2016", { minW: 15 }],
+  ffp: ["Plasma (FFP)", "15–20 mL/kg at 10–20 mL/kg/h", "4 adult units per round in major haemorrhage", "BSH transfusion guideline 2016. When to give: TAXI-CAB 2022"],
+  cryo: ["Cryoprecipitate", "5–10 mL/kg at 10–20 mL/kg/h; 10 mL/kg if bleeding", "2 adult pools", "BSH transfusion guideline 2016"],
   txa: ["Tranexamic acid", "15 mg/kg IV within 3 h, then 2 mg/kg/h for 8 h", "1 g", "SCCM PFCCS"],
-  hu: ["Hydroxyurea", "20–30 mg/kg PO daily, by oncology", "Oncology protocol", "Not found in the library; confirm"],
+  hu: ["Hydroxyurea, leukostasis", "50–60 mg/kg/day PO in 2–3 divided doses, by oncology", "No agreed cap; ask oncology", "J Clin Med 2024 review, from adult AML data. Children with APL: 40–80 mg/kg/day in the ERN PaedCan AML document"],
   toci: ["Tocilizumab, under 30 kg", "12 mg/kg IV over 1 h", "800 mg (8 mg/kg from 30 kg)", "CAR-T guidance in the library", { maxW: 30 }],
   anak: ["Anakinra", "2–10 mg/kg/day SC/IV, divided", "Rheumatology protocol", "SCCM Comprehensive 3rd ed.; Fuhrman 6th ed."],
   dexO: ["Dexamethasone, neurotoxicity or cord compression", "0.5 mg/kg IV", "10 mg", "Usual specialist regimen"],
@@ -173,13 +177,13 @@ var LIMITS = {
 };
 /* Which rows each pathway shows. */
 var PATH_LIMITS = {
-  "resp-failure": "ket roc fent", "bronchiolitis": "bolus10 d10 ket roc", "status-asthmaticus": "salbN salbC ipra pred mpred magA terb amin ketA epiIM", "pards": "vec roc fentInf dex ino furo", "upper-airway": "dexC epiN ceftr epiIM", "foreign-body": "dexC epiArrest", "pneumonia-empyema": "ceftr clinda vancM piptaz para", "rsi-airway": "ket etom fent roc sux atro neost dexE", "pertussis": "azi", "tension-pneumothorax": "bolus10 ket morph", "bacterial-tracheitis": "vanc ceftr clinda", "aspiration-pneumonitis": "clinda piptaz ceftr",
+  "resp-failure": "ket roc fent", "bronchiolitis": "bolus10 d10 ket roc", "status-asthmaticus": "salbN salbC ipra pred mpred magA terb amin ketA epiIM", "pards": "vec roc fentInf dex ino furo", "upper-airway": "dexC epiN ceftr epiIM", "foreign-body": "dexC epiArrest", "pneumonia-empyema": "ceftr clinda vancM piptaz para", "rsi-airway": "epiPush ket etom fent roc sux atro neost dexE", "pertussis": "azi", "tension-pneumothorax": "bolus10 ket morph", "bacterial-tracheitis": "vanc ceftr clinda", "aspiration-pneumonitis": "clinda piptaz ceftr",
   "undifferentiated-shock": "bolus20 epiInf norInf hydro d10 cagl", "septic-shock": "bolus20 epiInf norInf vaso hydro hydroM ceftr mero vanc", "cardiogenic-shock": "bolus10 milr epiInf dobut levo furo", "postop-lcos": "bolus10 milr epiInf levo cagl", "postop-jet": "mag amio amioInf esmo dex", "chylothorax": "octC furo", "svt": "adeno1 adeno2 adeno3 shock amio amioInf procain esmo", "bradycardia-block": "epiArrest atro epiInf cagl", "cardiac-arrest": "epiArrest shock amio lido cagl bicK mag d10 nalo", "post-rosc": "bolus10 epiInf norInf milr leve d10", "ph-crisis": "ino milr vaso norInf sild fent bicK", "duct-dependent": "pge bolus10 epiInf bicK d10", "kawasaki": "ivig aspK asp inflx mpulse", "cardiac-tamponade": "bolus10 ket epiInf", "pulmonary-embolism": "hep hepI enox2 enox6 prot norInf", "hypertensive-emergency": "nica labe labeI esmo hydra nitro furo",
   "severe-tbi": "hts mann leve fent roc", "status-epilepticus": "lora midS diaz leve fos valp pheno midR d10", "encephalopathy-coma": "d10 naloT hts mann aciC ceftr lora", "meningitis": "ceftr cefot ampi vancM aciN aciC dexM", "peds-stroke": "asp hepI labe leve hts", "gbs-weakness": "ivig roc atro", "brain-death-pathway": "vaso norInf dia hydro", "sedation-delirium": "morph fentInf mida dex clon meth vec", "vp-shunt-emergencies": "hts mann vancM cefep meroM", "pres": "nica labe labeI hydra leve lora", "status-dystonicus": "clon midS dex mida diaz", "botulism": "bigiv roc",
   "aki-crrt": "bolus10 furo cagl insK bicK", "severe-dehydration": "bolus20 d10 kcl", "hyperkalemia": "cagl cacl insK d10 salbN bicK kcl", "hyponatremia-siadh": "htsNa dia lora", "rhabdomyolysis": "bolus20 cagl insK furo", "dka": "bolus20 insD kcl mann hts", "hypoglycemia": "d10 gluc hydro", "adrenal-crisis": "hydro hydroM bolus20 d10 cagl", "hyperammonemia": "scav argi carg carni d10", "dka-cerebral-edema": "mann hts insD", "euglycemic-dka-hhs": "bolus20 insD insH kcl", "thyroid-storm": "esmo prop thio ki hydro para", "refeeding-syndrome": "thia phos kcl mag",
   "febrile-infant": "ampi genta cefot ceftaz aciN", "toxic-shock": "bolus20 clinda vanc ceftr ivig norInf", "misc-pathway": "ivig mis mpulse asp epiInf", "dengue-malaria": "artes bolus20 d10", "meningococcal": "ceftr bolus10 hydro epiInf rifa", "invasive-fungal": "micaf fluc vori ambi", "tetanus": "tig metro diaz mida mag vec",
-  "trauma-survey": "rbc txa cacl cagl ket roc", "burns": "morph ket bolus20 tig hocb", "drowning": "epiArrest bolus10 d10 roc", "non-accidental-trauma": "leve hts morph", "scorpion-envenomation": "praz dobut milr atro para", "snake-bite": "epiIM bolus20 para tig", "heat-stroke": "bolus20 lora diaz d10", "electrical-injury": "bolus20 morph cagl tig",
-  "acute-liver-failure": "d10 vitk nac hts mann", "upper-gi-bleed": "octr ppi rbc ceftr vitk", "severe-pancreatitis": "bolus20 morph cagl", "surgical-abdomen": "bolus20 ceftr metro piptazA morph", "necrotizing-enterocolitis": "ampi genta metro bolus10 fentInf",
-  "sickle-cell": "morph para ceftr azi rbc", "tumor-lysis": "allo rasb cagl insK salbN", "leukostasis": "hu allo rasb", "dic": "plt ffp cryo vitk", "febrile-neutropenia": "piptaz cefep mero vanc bolus20", "hlh-mas": "mpulse anak ivig", "cart-crs-icans": "toci dexO leve norInf", "oncologic-emergencies": "dexO ket", "splenic-sequestration": "rbc5 bolus10 morph",
-  "poisoned-child": "nalo naloT char d10 lora bolus10", "high-risk-poisonings": "nac bicT defe hie glucT cagl lipid nalo", "organophosphate-poisoning": "atrOP prali diaz midS roc", "co-methemoglobinemia": "mblue", "cyanide-poisoning": "hocb sthio lora epiInf", "serotonin-nms": "lora cypro dant diaz", "malignant-hyperthermia": "dant cagl insK bicK", "ecmo": "epiArrest hepI rbc fentInf", "transfusion": "rbc rbc5 plt ffp cryo txa cacl", "transport": "ket roc epiInf d10 hts", "transfusion-reactions": "epiIM furo para bolus20 cagl"
+  "trauma-survey": "rbc rbcBig rbcMH txa cacl cagl ket roc", "burns": "morph ket bolus20 tig hocb", "drowning": "epiArrest bolus10 d10 roc", "non-accidental-trauma": "leve hts morph", "scorpion-envenomation": "praz dobut milr atro para", "snake-bite": "epiIM bolus20 para tig", "heat-stroke": "bolus20 lora diaz d10", "electrical-injury": "bolus20 morph cagl tig",
+  "acute-liver-failure": "d10 vitk nac hts mann", "upper-gi-bleed": "octr ppi rbc rbcBig ceftr vitk", "severe-pancreatitis": "bolus20 morph cagl", "surgical-abdomen": "bolus20 ceftr metro piptazA morph", "necrotizing-enterocolitis": "ampi genta metro bolus10 fentInf",
+  "sickle-cell": "morph para ceftr azi rbc rbcBig", "tumor-lysis": "allo rasb cagl insK salbN", "leukostasis": "hu allo rasb", "dic": "plt pltBig ffp cryo vitk", "febrile-neutropenia": "piptaz cefep mero vanc bolus20", "hlh-mas": "mpulse anak ivig", "cart-crs-icans": "toci dexO leve norInf", "oncologic-emergencies": "dexO ket", "splenic-sequestration": "rbc5 bolus10 morph",
+  "poisoned-child": "nalo naloT char d10 lora bolus10", "high-risk-poisonings": "nac bicT defe hie glucT cagl lipid nalo", "organophosphate-poisoning": "atrOP prali diaz midS roc", "co-methemoglobinemia": "mblue", "cyanide-poisoning": "hocb sthio lora epiInf", "serotonin-nms": "lora cypro dant diaz", "malignant-hyperthermia": "dant cagl insK bicK", "ecmo": "epiArrest hepI rbc rbcBig fentInf", "transfusion": "rbc rbcBig rbcMH rbc5 plt pltBig ffp cryo txa cacl", "transport": "ket roc epiInf d10 hts", "transfusion-reactions": "epiIM furo para bolus20 cagl"
 };

@@ -98,7 +98,7 @@ Lumbar puncture deferred until count controlled and coagulopathy corrected.`,
     treatment: `1. ABCDE, high-flow O₂, PICU admission; involve haematology / oncology immediately.
 2. Hyperhydration: **crystalloid 2–3 L/m²/day** (no added potassium), monitor for fluid overload and TLS.
 3. Start TLS prophylaxis — **allopurinol 10 mg/kg/day (max 800 mg/day)** or rasburicase if high TLS risk (see TLS pathway).
-4. Cytoreduction: **hydroxyurea 20–30 mg/kg PO once daily** as a bridge, and urgent disease-directed chemotherapy as directed by oncology — definitive count reduction.
+4. Cytoreduction: **hydroxyurea 50–60 mg/kg/day PO in 2–3 divided doses** as a bridge (from adult AML data; oncology sets the dose), and urgent disease-directed chemotherapy as directed by oncology — definitive count reduction.
 5. Avoid red cell transfusion if possible — it raises whole-blood viscosity; if essential for symptomatic anaemia, transfuse slowly in small aliquots after discussion with haematology.
 6. Correct coagulopathy / thrombocytopenia for bleeding or procedures: platelets and cryoprecipitate as guided by haematology.
 7. Leukapheresis only for symptomatic leukostasis (severe respiratory / neurological dysfunction) as a temporising measure while chemotherapy is arranged — requires central access and specialist centre.
@@ -112,7 +112,9 @@ Reassess neurology frequently — intracranial bleed may need neurosurgical inpu
 • Performing lumbar puncture or central line insertion with uncorrected DIC / severe thrombocytopenia
 • Trusting a low PaO₂ from a delayed gas sample without checking SpO₂ (leukocyte larceny)
 • Missing concurrent TLS and DIC while focusing only on the white cell count`,
-    sources: `American Society for Apheresis. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice — leukocytapheresis in hyperleukocytosis / leukostasis. J Clin Apher. (ASFA, updated editions).`
+    sources: `American Society for Apheresis. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice — leukocytapheresis in hyperleukocytosis / leukostasis. J Clin Apher. (ASFA, updated editions).
+Emergencies in Hematology: Why, When and How I Treat? J Clin Med. 2024. PMCID: PMC11728391. (Hydroxyurea 50–60 mg/kg/day.)
+Mamez AC, Raffoux E, Chevret S, et al. Pre-treatment with oral hydroxyurea prior to intensive chemotherapy improves early survival of patients with high hyperleukocytosis in acute myeloid leukemia. Leuk Lymphoma. 2016;57:2281-2288. PMID: 26849624.`
   },
   "dic": {
     presentation: `Disseminated intravascular coagulation in sepsis: simultaneous microvascular thrombosis and bleeding from consumption of platelets and clotting factors.
@@ -133,9 +135,9 @@ Viscoelastic testing (TEG / ROTEM) where available to guide component therapy du
 Do not delay treating the underlying cause while confirming the score.`,
     treatment: `1. Treat the cause — source control, **early antibiotics per sepsis pathway**, and organ support; this is the definitive DIC therapy.
 2. Do NOT give blood components for abnormal numbers alone if not bleeding and no procedure planned.
-3. Active bleeding or high-risk procedure with low platelets: **platelets 10–15 mL/kg (max 1 adult dose)** — aim >50 × 10⁹/L, >100 × 10⁹/L for CNS bleeding / neurosurgery.
-4. Bleeding with prolonged PT/APTT: **FFP 10–15 mL/kg IV**.
-5. Bleeding with fibrinogen <1.5 g/L: **cryoprecipitate 5–10 mL/kg IV** (or fibrinogen concentrate per haematology).
+3. Active bleeding or high-risk procedure with low platelets: **platelets 10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)** — aim >50 × 10⁹/L, >100 × 10⁹/L for CNS bleeding / neurosurgery.
+4. Bleeding with prolonged PT/APTT: **FFP 15–20 mL/kg IV**.
+5. Bleeding with fibrinogen <1.5 g/L: **cryoprecipitate 5–10 mL/kg IV (max 2 pools)** (or fibrinogen concentrate per haematology).
 6. **Vitamin K 1 mg IV slowly** (age / weight per local policy) if deficiency possible; correct ionised hypocalcaemia and acidosis.
 7. Red cells for Hb / haemodynamics per transfusion thresholds, given slowly with reassessment.
 8. Avoid routine heparin — reserve therapeutic anticoagulation for thrombosis-predominant DIC (e.g. purpura fulminans, large-vessel thrombosis) only on haematology advice.`,
@@ -278,12 +280,12 @@ Two-sample group-and-save policy per local blood bank; confirm consent and speci
 Monitor temperature, potassium and calcium during rapid / large-volume transfusion.
 Post-transfusion FBC / coagulation to reassess — do not stack products without rechecking.
 For the cause of severe anaemia: reticulocyte count, LDH, bilirubin, direct antiglobulin test, blood film, ferritin / iron studies, B12 and folate, malaria film where relevant — transfusion treats the number, not the cause.`,
-    treatment: `1. Stable PICU patient: transfuse red cells if **Hb <70 g/L** — **packed red cells 10–15 mL/kg** over 2–4 h, then recheck.
+    treatment: `1. Stable PICU patient: no red cells if **Hb is 70 g/L or more**; at **50–70 g/L** decide on the clinical picture; **below 50 g/L** transfuse (TAXI). Give **packed red cells 10–15 mL/kg at 5 mL/kg/h (max 1 adult unit)**, aim no more than 20 g/L above the trigger, then recheck.
 2. Higher red cell thresholds (typically 80–100 g/L, individualised): cyanotic cardiac disease, severe hypoxaemia / PARDS, haemodynamic instability, active bleeding — decide with consultant / cardiology.
-3. Platelets: prophylaxis if **<10 × 10⁹/L** (<20 × 10⁹/L with fever / sepsis); **<50 × 10⁹/L** if bleeding or before most procedures; **<100 × 10⁹/L** for CNS / eye surgery or CNS bleeding. Dose **10–15 mL/kg (max 1 adult dose)**.
-4. **FFP 10–15 mL/kg** for bleeding with coagulopathy / DIC or before high-risk procedure with prolonged PT/APTT — not for volume or isolated number correction.
-5. **Cryoprecipitate 5–10 mL/kg** for fibrinogen <1.5 g/L with bleeding (target >1.5–2.0 g/L in major haemorrhage).
-6. Massive transfusion: activate major haemorrhage protocol — balanced red cells : plasma : platelets in approximately **1:1:1 ratio** by volume packs, plus **tranexamic acid 15 mg/kg (max 1 g) IV** within 3 h of injury / bleeding onset.
+3. Platelets: prophylaxis if **<10 × 10⁹/L** (<20 × 10⁹/L with fever / sepsis); **<50 × 10⁹/L** if bleeding or before most procedures; **<100 × 10⁹/L** for CNS / eye surgery or CNS bleeding. Dose **10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)**.
+4. **FFP 15–20 mL/kg** for bleeding with coagulopathy / DIC — not for volume or isolated number correction. With an INR of 1.5 or less it is unlikely to help (TAXI-CAB).
+5. **Cryoprecipitate 5–10 mL/kg (max 2 pools)** for fibrinogen <1.5 g/L with bleeding (target >1.5–2.0 g/L in major haemorrhage).
+6. Massive transfusion: activate major haemorrhage protocol — balanced red cells : plasma : platelets in a ratio between **2:1:1 and 1:1:1**. Each round: red cells 20 mL/kg (max 4 units), plasma 20 mL/kg (max 4 units), platelets 15–20 mL/kg (max 1 pack), cryoprecipitate 10 mL/kg (max 2 pools). Add **tranexamic acid 15 mg/kg (max 1 g) IV** within 3 h of injury / bleeding onset.
 7. Special products: irradiated components for immunodeficiency / post-transplant / intrauterine transfusion history; CMV-negative for at-risk neonates / immunocompromised — confirm with blood bank.
 8. Stop transfusion and seek urgent help for suspected reaction; keep line open with saline, inform blood bank, return unit for investigation.
 9. Chronic severe anaemia with cardiac compromise: transfuse in small aliquots — **packed red cells 5 mL/kg over 3–4 h**, reassess, then repeat; consider diuretic cover and continuous monitoring per consultant / haematology advice. Rapid large-volume transfusion precipitates pulmonary oedema in the high-output failing heart.`,
@@ -300,7 +302,8 @@ Escalate to ECMO centre discussion if transfusion need reflects refractory cardi
     sources: `Lacroix J et al. Transfusion strategies for patients in pediatric intensive care units (TRIPICU). N Engl J Med. 2007;356:1609-1619. DOI: 10.1056/NEJMoa066240. PMID: 17442904.
 National Institute for Health and Care Excellence. Blood transfusion. NICE Guideline NG24. 2015.
 Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI). Consensus Recommendations for RBC Transfusion Practice in Critically Ill Children — Executive Summary. Pediatr Crit Care Med. 2018. PMID: 30180125.
-Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI-CAB). Plasma and platelet transfusion recommendations — Executive Summary. Pediatr Crit Care Med. 2022. DOI: 10.1097/PCC.0000000000002851.`
+Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI-CAB). Plasma and platelet transfusion recommendations — Executive Summary. Pediatr Crit Care Med. 2022. DOI: 10.1097/PCC.0000000000002851.
+New HV, Berryman J, Bolton-Maggs PHB, et al. Guidelines on transfusion for fetuses, neonates and older children. Br J Haematol. 2016;175:784-828. PMID: 27861734. (Product volumes, rates and maximums; a 2026 edition exists.)`
   },
   "transport": {
     presentation: `Transport is a high-risk intervention — the child must be stabilised before transfer; an unstable departure rarely improves in transit.

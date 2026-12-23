@@ -272,7 +272,7 @@ Symptomatic malignant spinal cord compression in children: a single-center exper
 • Abdominal ultrasound if the diagnosis is uncertain or a surgical cause is possible.
 • Parvovirus B19 testing if the reticulocyte count is low (aplastic crisis instead).`,
     treatment: `1. ABCDE, large-bore access, continuous monitoring; treat hypovolaemia first with **balanced crystalloid 10 mL/kg IV** while blood is prepared, reassessing perfusion.
-2. Transfuse cautiously in small aliquots: **packed red cells 5 mL/kg IV per aliquot**, reassess haemoglobin, perfusion and spleen size, and repeat only as needed — the sequestered blood re-enters the circulation as the spleen releases, so full correction overshoots.
+2. Transfuse cautiously in small aliquots: **packed red cells 3–5 mL/kg IV per aliquot**, reassess haemoglobin, perfusion and spleen size, and repeat only as needed — the sequestered blood re-enters the circulation as the spleen releases, so full correction overshoots.
 3. Target a return towards the child's baseline haemoglobin, NOT a normal haemoglobin — over-transfusion risks hyperviscosity and stroke once sequestered cells are released.
 4. Treat triggers and companions: empiric antibiotics if febrile, analgesia for pain, oxygen only if hypoxaemic, careful fluids avoiding overload.
 5. Monitor closely for recurrence during the same admission — serial haemoglobin and spleen size at least daily, more often if unstable.
@@ -288,7 +288,8 @@ Symptomatic malignant spinal cord compression in children: a single-center exper
 • Missing recurrence after apparent stabilisation.
 • Discharging without a recurrence plan, vaccination check and family spleen-palpation education.`,
     sources: `National Heart, Lung, and Blood Institute. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014. National Institutes of Health; 2014.
-Davis BA, Allard S, Qureshi A, et al. Guidelines on red cell transfusion in sickle cell disease. Br J Haematol. 2017.`
+Davis BA, Allard S, Qureshi A, et al. Guidelines on red cell transfusion in sickle cell disease. Br J Haematol. 2017.
+Sickle Cell Disease. Transfus Med Hemother. 2024. PMID: 39371249. (Sequestration: small aliquots of 3–5 mL/kg.)`
   },
   "surgical-abdomen": {
     presentation: `Bowel obstruction / surgical abdomen in the PICU child: vomiting (bilious vomiting is always pathological), abdominal distension, absent or reduced stool, pain, and a tender, silent or high-pitched abdomen.

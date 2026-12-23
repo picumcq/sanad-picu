@@ -640,7 +640,7 @@ Drops in flow with chatter: volume, tension, tamponade, cannula position.
 Survival is about 60–70% for respiratory and 50% for cardiac runs; follow development.` },
 "transfusion": { n: `Stable, not bleeding: transfuse below 70 g/L. Not severe lung disease or shock: 70 g/L is safe. Biventricular repaired heart 70, single ventricle stage 1–2 90, uncorrected cyanotic 70–90 g/L.
 10 mL/kg of red cells raises haemoglobin by about 20–25 g/L.
-Volume (mL) ≈ weight × desired rise (g/L) × 0.4–0.5.
+Volume (mL) ≈ weight × desired rise (g/L) × 0.4. Aim no more than 20 g/L above the trigger.
 Platelets: below 10 prophylactic, below 20 if febrile, below 50 for bleeding or procedure, below 100 for the brain.`,
 m: `Observations at 0, 15 min and hourly; stop for fever above 1 °C rise, wheeze, rash or dark urine.
 Potassium and ionised calcium in fast or large transfusion.

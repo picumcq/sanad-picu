@@ -299,7 +299,8 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 • No capnography or disbelieving it: "no trace = wrong place" until proven otherwise.
 • Rocuronium without a reversal / ongoing sedation plan; paralysed but awake is a real harm — sedate first, always.
 • Ventilating a severe metabolic acidosis at "normal" rates after intubation — match their pre-intubation minute ventilation.`,
-    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.`
+    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.
+Peri-arrest bolus epinephrine practices amongst pediatric resuscitation experts. Resusc Plus. 2022. PMID: 35072126. (Usual first dose 1 mcg/kg, from a 10 mcg/mL syringe; expert survey.)`
   },
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunised or born to unimmunised mothers.

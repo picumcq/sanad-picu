@@ -1,5 +1,9 @@
 "use strict";
 var REVISIONS = [
+ {"kind": "correction", "ids": ["leukostasis"], "title": "Hydroxyurea in leukostasis", "was": "20–30 mg/kg once daily", "now": "50–60 mg/kg/day in 2–3 doses, set by oncology", "src": "J Clin Med 2024 (PMC11728391), adult AML data; ERN PaedCan AML document"},
+ {"kind": "update", "ids": ["transfusion", "dic", "trauma-survey"], "title": "Blood product volumes and maximums", "was": "Plasma 10–15, platelets 10–15 mL/kg, no source for the limits", "now": "Plasma 15–20 mL/kg; platelets 10–20 mL/kg or 1 pack from 15 kg; cryoprecipitate up to 2 pools; red cells 1 unit at a time if not bleeding", "src": "BSH guideline 2016 (PMID 27861734); TAXI 2018 and TAXI-CAB 2022 for when to give"},
+ {"kind": "update", "ids": ["severe-tbi", "dka"], "title": "Maximums for 3% saline and mannitol", "was": "250 mL and 100 g, marked as usual practice", "now": "Same limits, now sourced; some hospitals stop mannitol at 50 g", "src": "TREKK paediatric DKA algorithm 2023"},
+ {"kind": "update", "ids": ["rsi-airway"], "title": "Push-dose epinephrine", "was": "1 mcg/kg, max 10 mcg, no source", "now": "Same dose, now sourced; the evidence is expert practice, not trials", "src": "Resuscitation Plus 2022 (PMID 35072126)"},
  {
   "kind": "correction",
   "ids": [

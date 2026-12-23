@@ -21,7 +21,7 @@ Object.assign(PATHWAY_CONTENT, {
     treatment: `1. Neuroprotective RSI and ventilation: avoid hypoxia and hypotension at induction; ventilate to PaCO₂ **35–40 mmHg** — no prophylactic hyperventilation.
 2. Head up 30 degrees, head midline, loose ETT ties, adequate sedation and analgesia; treat pain and agitation.
 3. Maintain SBP above age threshold (avoid any hypotension): roughly **> 70 + (2 × age in years) mmHg** as a minimum guide; use fluids and vasoactives early.
-4. ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
+4. ICP crisis: give **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min; **mannitol 0.25–1 g/kg IV (max 100 g)** is an alternative if normotensive and euvolaemic.
 5. Brief hyperventilation only as a bridge for imminent herniation while definitive treatment is arranged.
 6. Seizure prophylaxis for 7 days (e.g. **levetiracetam** or **phenytoin** per local protocol); treat clinical and electrographic seizures promptly.
 7. Maintain normoglycaemia, normothermia, Na 135–145 mmol/L (higher target often used with hypertonic therapy per neurosurgery), platelets and coagulation corrected.
@@ -94,7 +94,7 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 2. Correct hypoglycaemia immediately: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, then a glucose infusion to prevent recurrence.
 3. Treat seizures; if opioid toxicity is plausible, give **naloxone 1–5 mcg/kg IV (max 100 mcg)** titrated to breathing (full reversal dose **100 mcg/kg, max 2 mg**) per local protocol.
 4. If CNS infection is possible, give age-appropriate empiric antibiotics plus **aciclovir** for encephalitis cover without delay.
-5. Raised ICP signs: head up 30 degrees, hyperosmolar therapy with **3% saline 2–5 mL/kg IV**, urgent imaging and neurosurgical discussion.
+5. Raised ICP signs: head up 30 degrees, hyperosmolar therapy with **3% saline 2–5 mL/kg IV (max 250 mL)**, urgent imaging and neurosurgical discussion.
 6. Hyperammonaemia: stop protein feeds, give IV glucose to suppress catabolism, seek metabolic advice urgently — ammonia scavengers and dialysis are specialist decisions.
 7. Avoid sedatives that obscure examination unless needed for safety, ventilation or ICP control; document neurology before sedation where possible.`,
     escalation: `• GCS ≤ 8, falling GCS, abnormal pupils or posturing: PICU, neuroprotective ventilation, urgent imaging.

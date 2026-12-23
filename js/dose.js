@@ -122,7 +122,7 @@
   function limit(row, weight, age) {
     var d = row[1], cap = /^\d[\d,.]* (mg|mcg|g|mL|units|mmol)$/.test(row[2]) ? row[2] : null, who = row[4] || {};
     if (!(weight > 0) || /J\/kg/.test(d)) return null;
-    if ((who.maxW && weight > who.maxW) || (who.minAge != null && age != null && age < who.minAge) || (who.maxAge != null && age != null && age >= who.maxAge)) return { off: true };
+    if ((who.maxW && weight > who.maxW) || (who.minW && weight < who.minW) || (who.minAge != null && age != null && age < who.minAge) || (who.maxAge != null && age != null && age >= who.maxAge)) return { off: true };
     if (cap && !/max \d/.test(d.split("/kg")[1] || "")) {
       if (/\(min /.test(d)) d = d.replace(/\((min [^)]*)\)/, "($1, max " + cap + ")");
       else { var u = d.match(/(mcg|mg|g|mL|units|mmol)\/kg/), t = d.match(/^[^(]*\/kg[^(]*\([\d.]+ (mcg|mg|g|mL)\/kg\)/); d = t && u && t[1] !== u[1] ? d.replace(/\/kg\)/, "/kg, max " + cap + ")") : d.replace("/kg", "/kg (max " + cap + ")"); }
