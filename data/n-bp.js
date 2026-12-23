@@ -98,5 +98,35 @@ var BP = (function () {
       if (b.level > 0) l.push("One high reading is not a diagnosis. Check the cuff size, treat pain and agitation, and repeat by auscultation.");
       return { tile: r.kind === "neo" ? "" : "High ≥" + r.s[2] + "/" + r.d[2], headline: v.sys == null ? [r.kind === "neo" ? "95th centile" : "High from", r.s[r.kind === "neo" ? 1 : 2] + "/" + r.d[r.kind === "neo" ? 1 : 2]] : [v.sys + (v.dia == null ? "" : "/" + v.dia) + " mmHg" + (b.map ? ", MAP about " + Math.round(b.map) : ""), b.name], bp: b, lines: l }; },
     formula: "Read from the AAP 2017 tables by sex, whole years of age and the nearest height column. Weight is not part of these tables. Under 13 years: elevated from the 90th centile or 120/80, stage 1 from the 95th or 130/80, stage 2 from the 95th + 12 or 140/90, whichever is lower. The higher of the systolic and diastolic stage counts.", source: SRC });
-  return { ref: ref, read: read, T: T, NEO: NEO };
+  // Lowering plan. Each value is the lowest BP allowed at that hour, rounded up so the fall never exceeds the share.
+  var STEP = [[0, 0], [8, 0.25], [24, 0.5], [48, 1]];
+  function share(h) { for (var i = 1; i < STEP.length; i++) if (h <= STEP[i][0]) { var a = STEP[i - 1], b = STEP[i]; return a[1] + (b[1] - a[1]) * (h - a[0]) / (b[0] - a[0]); } return 1; }
+  function lower(s, d, gs, gd) {
+    var fs = Math.max(0, s - gs), fd = d == null || gd == null ? null : Math.max(0, d - gd), up = function (x) { return Math.ceil(x - 1e-9); };
+    return function (h) { var k = share(h), x = s - k * fs, y = d == null ? null : fd == null ? null : d - k * fd; return { h: h, s: up(x), d: y == null ? null : up(y), map: y == null ? null : up((x + 2 * y) / 3) }; };
+  }
+  var under1 = function (v) { return v.age != null && v.age < 1; };
+  addCalc({ id: "bp-lowering", group: "cardiovascular", duo: true, name: "Lowering BP in Hypertensive Emergency", blurb: "Lowest BP allowed at 8, 24 and 48 h",
+    fields: [field("sys", "Systolic at start (mmHg)", { reading: "sys" }), field("dia", "Diastolic at start (mmHg)", { opt: true, reading: "dia" }), field("gs", "Goal systolic", { opt: true, hint: "Empty: 95th centile" }), field("gd", "Goal diastolic", { opt: true, hint: "Empty: 95th centile" }), { id: "sex", label: "Sex", type: "select", options: [["", "Choose"], ["m", "Male"], ["f", "Female"]], show: function (v) { return !under1(v); } }, field("age", "Age (years)", { prefill: "age", opt: true }), field("h", "Height (cm)", { opt: true, show: function (v) { return !under1(v); } }), field("ga", "Weeks at birth", { prefill: "ga", opt: true, show: under1 }), field("t", "Hours since treatment began", { opt: true, hint: "Optional: the limit now" })],
+    compute: function (v) {
+      if (v.sys == null) return null; var bad = function (t) { return { headline: ["Check the numbers", "–"], lines: [t] }; };
+      if (v.sys < 40 || v.sys > 300 || v.dia != null && (v.dia < 10 || v.dia >= v.sys)) return bad("Systolic must be above diastolic, and both in mmHg.");
+      if (v.gs != null && v.gd != null && v.gd >= v.gs || v.t != null && v.t < 0) return bad("The goal systolic must be above the goal diastolic, and hours cannot be negative.");
+      var p = { sex: v.sex, age: v.age, ht: v.h, ga: v.ga }, b = v.age != null && v.age >= 0 && v.age <= 21 ? read(p, v.sys, v.dia) : null, r = b && b.ref, i = r && r.kind === "neo" ? 1 : 2, has = r && r.s && !r.early;
+      var gs = v.gs != null ? v.gs : has ? r.s[i] : null, gd = v.gd != null ? v.gd : has ? r.d[i] : null, own = v.gs != null || v.gd != null;
+      if (gs == null || v.dia != null && gd == null) return { headline: ["Goal needed", "Add a goal BP"], lines: ["Enter the goal" + (gs == null ? "" : " diastolic") + ", or add age and sex to use the 95th centile." + (r && r.kind === "none" && !r.sex ? " No centile table exists between 1 and 12 months." : "")] };
+      if (gs < 40 || gd != null && (gd < 10 || gd >= gs)) return bad("Check the goal BP.");
+      if (v.sys <= gs && (v.dia == null || v.dia <= gd)) return { headline: ["Goal " + gs + (v.dia == null ? "" : "/" + gd), "Already at goal"], lines: ["No planned fall to divide."] };
+      var at = lower(v.sys, v.dia, gs, v.dia == null ? null : gd), a = at(8), bp = function (x) { return x.s + (x.d == null ? "" : "/" + x.d); }, l = [];
+      var f = [v.sys - a.s, v.dia == null ? null : v.dia - a.d];
+      l.push("Goal " + gs + (v.dia == null ? "" : "/" + gd) + (own ? ", as entered." : r.kind === "teen" ? ": the stage 1 limit from 13 years." : ": the 95th centile limit for this child" + (r.guess ? ", at average height." : ".")));
+      l.push("Most it may fall in the first 8 h: **" + f[0] + " mmHg systolic" + (f[1] == null ? "" : ", " + f[1] + " diastolic") + "**.");
+      if (v.t != null) { var n = at(v.t); l.unshift("**At " + (+v.t.toFixed(1)) + " h: not below " + bp(n) + "**" + (n.map ? ", MAP " + n.map : "") + "."); }
+      if (r && r.rows && (gs < r.rows[0][1] || gd != null && gd < r.rows[0][2])) l.push("**The goal is below the 50th centile for this child.** Check it.");
+      if (b && r.severe && !b.severe) l.push("This BP is below the severe range for the child. This plan is for acute severe hypertension.");
+      l.push("BP under the limit early: turn the infusion down or stop it, and recheck the brain, vision and urine output.", "First rule out raised ICP: there the high BP may be keeping the brain perfused.");
+      return { headline: ["At 8 h, not below", bp(a) + (a.map ? "" : " systolic")], plan: [a, at(24), at(48)], lines: l }; },
+    formula: "Planned fall = BP at start − goal. By 8 h, no more than 25% of the planned fall (AAP 2017). By 24 h, 50%. The rest by 48 h (MSD Manual schedule). Values between these times are read off a straight line and rounded up. Some books, Harriet Lane included, write 25% of the BP itself, which allows a larger fall; the smaller fall is used here.",
+    source: "Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical practice guideline for screening and management of high blood pressure in children and adolescents. Pediatrics. 2017;140(3):e20171904. DOI: 10.1542/peds.2017-1904. PMID: 28827377. Acute severe hypertension: no more than 25% of the planned reduction over the first 8 hours.\nMSD/Merck Manual, professional version: Acute Severe Hypertension in Children. 25% over 8–12 h, a further 25% over the next 8–12 h, the final 50% over the following 24 h.\nHarriet Lane Handbook, 2026: hypertensive crisis, chapter 1." });
+  return { ref: ref, read: read, lower: lower, T: T, NEO: NEO };
 })();
