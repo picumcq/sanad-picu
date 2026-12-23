@@ -1,0 +1,40 @@
+/* node tools/test.js — checks dose arithmetic, data integrity and calculators. */
+const assert = require("assert"), o = require("./load.js"), D = o.Dose;
+let n = 0; const ok = (a, b, m) => { assert.deepStrictEqual(JSON.parse(JSON.stringify(a)), b, m); n++; };
+const s = (l, w) => D.scan(l, w).map(h => h.text + (h.capped ? " cap" : "") + (h.uncapped ? " ?" : ""));
+ok(s("Epinephrine 0.01 mg/kg IV/IO (0.1 mL/kg of 0.1 mg/mL solution; max 1 mg)", 120), ["1 mg cap", "10 mL cap"]);
+ok(s("Epinephrine 0.01 mg/kg IV/IO (0.1 mL/kg of 0.1 mg/mL solution; max 1 mg)", 20), ["0.2 mg", "2 mL"]);
+ok(s("calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g) over", 70), ["3,000 mg cap", "30 mL cap"]);
+ok(s("D10% 5 mL/kg IV (0.5 g/kg, max 250 mL)", 70), ["250 mL cap", "25 g cap"]);
+ok(s("lorazepam 0.1 mg/kg IV (max 4 mg), or midazolam 0.2 mg/kg IV (max 10 mg)", 45), ["4 mg cap", "9 mg"]);
+ok(s("atropine 20 mcg/kg IV (min 100 mcg, max 500 mcg)", 4), ["100 mcg"]);
+ok(s("epinephrine 0.05–0.3 mcg/kg/min", 10), []);
+ok(s("urine > 2 mL/kg and 10 mcg/kg is the cardiac ARREST dose", 10), []);
+ok(s("rocuronium 1.2 mg/kg IV", 50), ["60 mg ?"]);
+// pump rates: 0.1 mcg/kg/min, 20 kg, 0.05 mg/mL = 2.4 mL/h
+ok(D.rate(0.1, "mcg/kg/min", 20, 0.05).toFixed(3), "2.400");
+ok(D.rate(0.05, "units/kg/h", 20, 1), 1);
+ok(D.rate(0.001, "units/kg/min", 10, 0.2).toFixed(3), "3.000");
+ok(D.rate(2, "mcg/kg/h", 10, 0.02).toFixed(3), "1.000");
+ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Grey", "Pink", "Red", "Purple", "Yellow", "White", "Blue", "Orange", "Green", null]);
+// catalogue integrity
+for (const p of o.PATHWAYS) for (const k of ["presentation", "differentials", "investigations", "treatment", "escalation", "pitfalls", "sources"])
+  assert(o.PATHWAY_CONTENT[p.id] && o.PATHWAY_CONTENT[p.id][k], p.id + "." + k);
+for (const d of o.DRUGS) { assert(o.DRUG_CONTENT[d.id], d.id); assert(o.DOSING[d.id], "dosing " + d.id); }
+for (const x of o.SCORES) assert(o.SCORE_DEFS[x.id], x.id);
+const ids = new Set([...o.PATHWAYS, ...o.DRUGS, ...o.SCORES].map(x => x.id));
+for (const r of o.REVISIONS) for (const i of r.ids) assert(ids.has(i), "revision id " + i);
+// structured maxima never exceed range logic
+for (const [id, d] of Object.entries(o.DOSING)) for (const b of d.bolus || []) { assert(b.max || b.adult, id + " has no maximum"); assert((b.lo == null || b.lo <= b.d) && (b.hi == null || b.d <= b.hi), id); }
+for (const g of o.RESUS) for (const r of g.rows) { assert(r.max || r.adult, r.name); if (r.drug) assert(ids.has(r.drug), r.drug); }
+// every calculator returns a finite answer for plausible input
+let bad = [];
+for (const c of o.LIB_CALCS) { const v = {}; let k = 0; for (const f of c.fields) { k++; const op = f.options && f.options[0]; v[f.id] = f.type === "check" ? false : op ? (Array.isArray(op) ? op[0] : op.value) : f.def != null ? f.def : f.prefill === "weight" ? 20 : f.prefill === "age" ? 5 : 10 + k; }
+  try { const r = c.compute(v); if (r && /NaN|Infinity|undefined/.test(JSON.stringify(r))) bad.push(c.id); } catch (e) { bad.push(c.id + " " + e.message); } }
+assert.deepStrictEqual(bad, []);
+// scores: PALICC-2 and Phoenix thresholds
+const ph = o.SCORE_DEFS.phoenix.compute; ok(ph({ resp: 1, vaso: 1, lactate: 0, age: 4, map: 60, gcs: 0 }).total, 2);
+ok(o.SCORE_DEFS["misc-crit"].compute({ age_lt21: 1, fever: 1, hospitalised: 1, crp_high: 1, sars_link: 1, no_alt_dx: 1, sys_gi: 1, sys_haem: 1 }).total, 2);
+// max energy
+const e = o.PICUCalc.shockEnergy(80); assert(e.defibSecond <= 200 && e.cardioSecond <= 200);
+console.log("ok:", n, "assertions,", o.PATHWAYS.length, "pathways,", o.DRUGS.length, "drugs,", o.LIB_CALCS.length + 6, "calculators,", o.SCORES.length, "scores");

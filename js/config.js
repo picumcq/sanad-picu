@@ -1,0 +1,10 @@
+"use strict";
+/* Renaming the app: change `name` and `tagline` here, then the matching lines in index.html and manifest.webmanifest. */
+var APP = {
+  name: "Sanad",
+  tagline: "PICU bedside reference",
+  version: "1.0.0",
+  updated: "December 2026",
+  store: "sanad.v1",
+  patientHours: 4   // a stored weight is forgotten after this long, so it cannot follow you to the next bed
+};
