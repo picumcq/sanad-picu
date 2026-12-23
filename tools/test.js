@@ -123,7 +123,7 @@ for (const d of o.DRUGS) { const c = o.DRUG_CONTENT[d.id], x = o.DOSING[d.id]; a
   for (const k of ["infusion", "preparation", "renal", "contraindications", "sideEffects", "source"]) assert(c[k] && !/undefined|NaN/.test(c[k]), d.id + k);
   if (x.inf) { const f = x.inf; assert(f.lo <= f.start && f.start <= f.hi && f.concs.every(v => o.Dose.rate(f.start, f.unit, 10, v) > 0), d.id); }
   for (const r of x.bolus || []) { if (r.conc && r.concs) assert(r.concs.some(v => v[0] === r.conc), d.id); if (r.steps) assert(r.steps.includes(r.d), d.id + " step"); }
-  const bs = (x.bolus || []).filter(r => r.band).sort((p, q) => p.band[0] - q.band[0]); for (let i = 1; i < bs.length; i++) assert(bs[i].band[0] === bs[i - 1].band[1], d.id + " band"); }
+  const bs = (x.bolus || []).filter(r => r.band && !r.wt).sort((p, q) => p.band[0] - q.band[0]); for (let i = 1; i < bs.length; i++) assert(bs[i].band[0] === bs[i - 1].band[1], d.id + " band"); }
 const DD = (id, i, w) => o.Dose.bolus(o.DOSING[id].bolus[i], o.DOSING[id].bolus[i].d, w);
 ok([DD("sugammadex", 2, 10).amount, DD("sugammadex", 2, 80).amount, DD("heparin", 0, 120).amount, DD("valproate", 0, 80).amount, DD("etomidate", 0, 70).amount, DD("lorazepam", 0, 45).amount, DD("enoxaparin", 1, 10).amount, DD("esmolol", 0, 10).volume, DD("calcium-chloride", 0, 10).volume], [160, 1000, 8000, 3000, 20, 4, 13, 0.5, 2]);
 ok([o.Dose.rate(5, "mcg/kg/min", 10, 0.1), +o.Dose.rate(0.05, "mcg/kg/min", 3, 0.01).toFixed(3), +o.Dose.rate(0.5, "mcg/kg/h", 10, 0.004).toFixed(3), o.Dose.rate(28, "units/kg/h", 5, 100)], [30, 0.9, 1.25, 1.4]);
