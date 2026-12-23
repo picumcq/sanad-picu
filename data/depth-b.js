@@ -531,36 +531,6 @@ After transfusion, trapped cells return to the circulation, so haemoglobin rises
 a: `Small aliquots, target haemoglobin about 70–80 g/L, not the usual baseline.
 Treat fever with ceftriaxone after cultures.
 Teach parents to feel the spleen. Discuss splenectomy after a severe or second episode, with vaccines and penicillin.` },
-"poisoned-child": { n: `Toxidromes: opioid (small pupils, slow breathing); anticholinergic (hot, dry, dilated); cholinergic (wet, small pupils); sympathomimetic (hot, sweaty, dilated); sedative.
-Anion gap = Na − (Cl + HCO₃), normal 8–12. Osmolar gap above 10–15 suggests toxic alcohol.
-One tablet can kill a toddler: calcium-channel blocker, sulfonylurea, tricyclic, opioid, chloroquine, camphor, methyl salicylate.`,
-m: `ECG at once and at 6 h: QRS above 100 ms, QT above 500 ms.
-Glucose, gas, electrolytes, paracetamol level at 4 h or later in every deliberate or unknown ingestion.
-Temperature: above 39 °C from a drug is an emergency.`,
-w: `Toxicology is mostly supportive care. Antidotes exist for few drugs, but they are time-critical.
-Slow-release tablets and drugs that slow the gut have a late peak. Early well-being is not reassurance.
-A urine drug screen seldom changes care: false positives and negatives are common.`,
-a: `Call the poison centre early. In Saudi Arabia use the Ministry of Health line 937.
-Charcoal within 1 h if the airway is safe; not for metals, alcohols, acids, alkalis or hydrocarbons.
-Whole bowel irrigation for iron, lithium, packets or slow-release drugs.
-Dialysis: salicylate, lithium, methanol, ethylene glycol, theophylline, valproate.
-Adolescent: mental health review before discharge. Toddler: home safety and supervision.` },
-"high-risk-poisonings": { n: `Paracetamol: treat at 150 mg/L or more at 4 h (nomogram). Toxic single dose 200 mg/kg or more, or 10 g.
-Salicylate: serious above 500 mg/L; dialysis above 900–1000 mg/L, or lower with brain or lung signs.
-TCA: QRS above 100 ms seizures, above 160 ms arrhythmia. Iron: above 60 mg/kg serious; level above 90 µmol/L (500 µg/dL) severe.
-Digoxin: potassium above 5–5.5 mmol/L in acute poisoning calls for Fab fragments.`,
-m: `Paracetamol: ALT, INR and creatinine at the start and end of acetylcysteine; continue if ALT is raised or drug is detectable.
-Salicylate: level and gas every 2 h, urine pH 7.5–8, potassium above 4 mmol/L.
-TCA: continuous ECG for at least 6 h; serum pH 7.45–7.55.
-Calcium-channel blocker: glucose; high glucose shows severity.`,
-w: `Paracetamol: NAPQI empties glutathione; acetylcysteine refills it and works fully within 8 h.
-Salicylate stimulates breathing. If you intubate and give normal minute volume, pH falls, drug enters the brain and the child dies.
-TCA blocks sodium channels: sodium and alkalinity free them.
-Iron has a quiet phase at 6–24 h that looks like recovery.`,
-a: `Do not give flumazenil in mixed or TCA overdose: seizures.
-Refractory shock from cardiac drugs: high-dose insulin, vasopressors, lipid as rescue, then ECMO. Recovery is usually full, so persist.
-Sulfonylurea: octreotide. Toxic alcohol: fomepizole and dialysis.
-Transplant review in paracetamol: pH below 7.3 after fluids, or INR above 6.5 with creatinine above 300 µmol/L and grade 3–4 encephalopathy.` },
 "organophosphate-poisoning": { n: `Muscarinic: diarrhoea, urination, small pupils, bradycardia, bronchorrhoea, vomiting, tears, saliva. Nicotinic: twitching, weakness, tachycardia, high BP.
 Children may show mainly coma, seizures and flaccidity, with fewer wet signs.
 Atropinised: clear chest, heart rate above 80/min (higher in infants), dry axillae. Pupils are not the target.`,

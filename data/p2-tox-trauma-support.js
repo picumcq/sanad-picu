@@ -165,8 +165,8 @@ Chest X-ray if aspiration suspected; save samples and involve the poison centre 
 Document exposure agent, concentration, route, time and estimated amount if known.`,
     treatment: `1. Protect staff (gloves, aprons), remove and bag contaminated clothing, wash skin with soap and water; ABCDE with suction immediately available.
 2. Airway / breathing: high-flow O₂, aggressive suctioning of secretions; intubate early for respiratory failure — use a non-depolarising blocker (e.g. rocuronium); AVOID succinylcholine (blocked plasma cholinesterase prolongs paralysis for hours).
-3. Atropine — titrate to drying of bronchial secretions and adequate heart rate / BP, NOT pupil size: **atropine 0.05 mg/kg (min 0.1 mg, max 2 mg) IV**, doubling the dose every 5 min until chest is clear and heart rate >80; then an atropine infusion (10–20% of the loading dose per hour) titrated to effect.
-4. Oxime early, before ageing: **pralidoxime 25–30 mg/kg (max 2 g) IV over 30 min**, then infusion **10–20 mg/kg/h IV** — per poison centre advice; benefit is greatest within the first hours.
+3. Atropine — titrate to drying of bronchial secretions and adequate heart rate / BP, NOT pupil size: **atropine 0.02–0.05 mg/kg IV (max 2 mg)**, doubling the dose every 5 min until the chest is dry, breathing is easier and perfusion recovers. Fast heart and large pupils are not end points; then an atropine infusion (10–20% of the loading dose per hour) titrated to effect.
+4. Oxime early, before ageing: **pralidoxime 20–50 mg/kg (max 2 g) IV over 15–30 min**, then infusion **10–20 mg/kg/h IV** — per poison centre advice; benefit is greatest within the first hours.
 5. Seizures / severe agitation: **diazepam 0.15–0.2 mg/kg (max 10 mg) IV** or **lorazepam 0.1 mg/kg (max 4 mg) IV** — benzodiazepines are also neuroprotective in OP poisoning; avoid phenytoin.
 6. Hypotension: **0.9% saline 10 mL/kg IV** boluses and vasoactive support as needed; correct hypoxia before treating bradycardia with more atropine alone.
 7. Activated charcoal **1 g/kg (max 50 g) PO/NG** only within 1 h and only with a protected airway, on poison centre advice.

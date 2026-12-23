@@ -208,3 +208,14 @@ dialog { width: min(560px, 100vw); max-width: none; max-height: 92dvh; padding: 
 #s-vitals .tb table { min-width: 0; } #s-vitals .tb th, #s-vitals .tb td { min-width: 0; padding: 9px 8px; }
 @media (max-width: 480px) { #s-vitals .tb table { font-size: .8125rem; } #s-vitals .tb th, #s-vitals .tb td { padding: 9px 6px; } }
 #s-vitals td:last-child { white-space: nowrap; }
+
+/* Toxicology tables: cards on a phone, so nothing hides off the edge */
+.cases details { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin-bottom: 8px; } .cases summary { display: flex; justify-content: space-between; gap: 12px; padding: 13px 16px; cursor: pointer; font-weight: 550; color: var(--ink); } .path .cases-note { padding: 0; margin: 0 0 10px; } .cases p { margin: 0; padding: 0 16px 14px; }
+.tox .tb table { min-width: 0; } .tox .tb th, .tox .tb td { min-width: 0; }
+@media (max-width: 640px) {
+  .tox .tb { border: 0; background: none; overflow: visible; } .tox table, .tox tbody { display: block; } .tox thead { display: none; }
+  .tox .tb tr { display: block; padding: 12px 16px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .tox .tb tr > * { display: block; padding: 0; border: 0; max-width: none; background: none; text-align: left; } .tox .tb tr > th { font-size: 1.0625rem; } .tox .tb td { position: relative; margin-top: 5px; padding-left: 100px; } .tox .tb td[data-h=""] { padding-left: 0; }
+  .tox .tb td::before { content: attr(data-h) " "; font-size: .8125rem; color: var(--ink2); position: absolute; left: 0; top: 1px; width: 96px; } .tox .tb td[data-h=""]::before { display: none; }
+}
+@media print { .cases details::details-content { content-visibility: visible; } }

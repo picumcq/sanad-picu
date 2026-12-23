@@ -58,7 +58,7 @@
       if (weight > 10 && /^(?: IV)? in infants/.test(tail)) continue;
       tail = clause(tail);
       var unit = m[4], lo = +m[2] * weight, hi = m[3] ? +m[3] * weight : null, cap = null, floor = null;
-      var mx = tail.match(/max(?:imum)?(?: dose| single dose)?\s*(\d[\d,]*(?:\.\d+)?)\s*(mcg|mg|g|mL|units?|mEq|mmol|J)\b(?!\/(?:day|h|24))/i);
+      var mx = tail.match(/max(?:imum)?(?: dose| single dose)?\s*(\d[\d,]*(?:\.\d+)?)\s*(mcg|mg|g|mL|units?|mEq|mmol|J)\b(?!\/(?:day|h|24|kg))/i);
       if (mx) cap = convert(+mx[1].replace(/,/g, ""), mx[2], unit);
       var mn = tail.match(/min(?:imum)?\s*(\d+(?:\.\d+)?)\s*(mcg|mg|g|mL)\b/i);
       if (mn) floor = convert(+mn[1], mn[2], unit);

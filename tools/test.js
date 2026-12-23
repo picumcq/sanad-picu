@@ -55,3 +55,15 @@ ok(D.limit(L.insK, 120, 15).hits.map(h => h.text), ["5 units", "25 g"]); ok(D.li
 for (const [k, n, i] of [["epiArrest", "Epinephrine IV/IO"], ["amio", "Amiodarone IV/IO"], ["lido", "Lidocaine IV/IO"], ["mag", "Magnesium sulfate"], ["cagl", "Calcium gluconate 10%"], ["adeno1", "Adenosine, 1st"], ["adeno2", "Adenosine, 2nd"], ["epiIM", "Epinephrine IM"], ["d10", "10% dextrose"], ["midS", "Midazolam IM/IN"], ["lora", "Lorazepam IV"], ["leve", "Levetiracetam IV"], ["hts", "3% saline"], ["mann", "Mannitol 20%"]]) {
   const r = o.RESUS.flatMap(g => g.rows).find(r => r.name === n); assert(r, n); const c = L[k][2].match(/^([\d,.]+) (\w+)/); assert.strictEqual(D.convert(+c[1].replace(/,/g, ""), c[2], r.unit), r.max, n); }
 console.log("doses and limits:", Object.keys(L).length, "rows");
+
+// toxicology: calculators, caps and the worked example of a 1.8 mg naloxone response
+const K = (id, v) => o.LIB_CALCS.find(c => c.id === id).compute(v), txt = r => r.headline.join(" ") + " " + r.lines.join(" ");
+ok(K("naloxone-infusion", { d: 1.8, c: 0.04 }).headline, ["Start", "1.2 mg/h"]);
+ok([[4, 150], [4, 149], [8, 75], [12, 37], [3, 500], [30, 90]].map(x => K("paracetamol-line", { t: x[0], c: x[1], u: "mg" }).headline[0]), ["On or above the line", "Below the line", "On or above the line", "Below the line", "Too early", "Outside the line"]);
+ok(K("paracetamol-line", { t: 4, c: 1000, u: "um" }).headline[0], "On or above the line");
+assert(/Bag 1: 4,000 mg = 20 mL.*62.5 mL\/h.*Bag 2: 2,000 mg = 10 mL/.test(txt(K("nac-bags", { w: 20, r: "2" })))); assert(/Bag 1: 15,000 mg.*Bag 2: 5,000 mg.*Bag 3: 10,000 mg/.test(txt(K("nac-bags", { w: 130, r: "3" })))); assert(/22,000 mg/.test(txt(K("nac-bags", { w: 130, r: "2" }))));
+ok(K("elemental-iron", { w: 10, n: 10, mg: 300, s: "0.2" }).headline[1], "60 mg/kg"); ok(K("digoxin-fab", { w: 20, a: null, l: 8 }).headline[1], "2 vials"); ok(K("digoxin-fab", { w: 10, a: 1, l: null }).headline[1], "2 vials");
+assert(/10 units\/h = \*\*1 mL\/h\*\*.*5 g\/h = \*\*25 mL\/h/.test(txt(K("high-dose-insulin", { w: 10, r: 1, c: 10, x: 20 })))); ok(K("high-dose-insulin", { w: 10, r: 12, c: 10, x: 20 }).headline[0], "Check");
+ok([D.limit(L.lipid, 90, 16).hits.map(h => h.text)[0], D.limit(L.nac2, 130, 16).hits.map(h => h.text), D.limit(L.octS, 60, 14).hits.map(h => h.text)], ["100 mL", ["22,000 mg"], ["50 mcg"]]);
+ok(D.scan("dantrolene 2.5 mg/kg IV repeated (total max 10 mg/kg)", 20)[0].text, "50 mg"); // a per-kg total is not a fixed cap
+console.log("total:", n, "assertions");

@@ -470,5 +470,37 @@ var REVISIONS = [
   "was": "Per-kg volumes and rates by age group to look up",
   "now": "Volume in mL, set rate, inspiratory time, heart rate, breathing, BP and MAP filled from weight and age",
   "src": "Harriet Lane Handbook 2026; Haque and Zaritsky 2007; Fuhrman and Zimmerman 6th ed. Table 54.1"
+ },
+ {
+  "kind": "update",
+  "ids": ["poisoned-child", "high-risk-poisonings", "paracetamol-poisoning", "salicylate-poisoning", "toxic-alcohols", "tca-poisoning", "cardiac-drug-poisoning", "opioid-sedative-poisoning", "iron-poisoning", "caustic-battery", "agitated-toxidrome", "local-anaesthetic-toxicity", "picu-drug-emergencies"],
+  "title": "Toxicology rebuilt, one page for each poison",
+  "was": "One page held paracetamol, salicylate, TCA, iron, CO and cardiac drugs",
+  "now": "Toxidrome grid, antidotes by weight, 11 new pages and 6 calculators",
+  "src": "AHA 2025 antidote table; Harriet Lane 2026; SCCM Comprehensive 3rd ed.; EXTRIP; RCH Melbourne; ESPGHAN 2021; ASRA 2020"
+ },
+ {
+  "kind": "correction",
+  "ids": ["organophosphate-poisoning"],
+  "title": "Atropine and pralidoxime in organophosphate poisoning",
+  "was": "Atropine 0.05–0.1 mg/kg, end point heart rate above 80. Pralidoxime 25–30 mg/kg",
+  "now": "Atropine from 0.02–0.05 mg/kg, doubled every 5 min to a dry chest. Pralidoxime 20–50 mg/kg over 15–30 min",
+  "src": "AHA 2025; SCCM Comprehensive 3rd ed.; Fuhrman and Zimmerman 6th ed."
+ },
+ {
+  "kind": "correction",
+  "ids": ["salicylate-poisoning"],
+  "title": "Urine pH target in salicylate poisoning",
+  "was": "7.5–8.5",
+  "now": "7.5–8.0, with serum pH no higher than 7.55",
+  "src": "Harriet Lane 2026 for serum pH; urine range is usual practice"
+ },
+ {
+  "kind": "correction",
+  "ids": ["serotonin-nms"],
+  "title": "Dantrolene dose shown too low by the weight calculator",
+  "was": "Above 4 kg, the computed dose on this page stopped at 10 mg. The total of 10 mg/kg was read as a fixed 10 mg",
+  "now": "The full 1–2.5 mg/kg is shown, for example 20–50 mg at 20 kg",
+  "src": "Fault in our calculator, not a change in the reference"
  }
 ];

@@ -127,7 +127,7 @@ const PATHWAYS = [
   { id: "oncologic-emergencies", system: "hemeonc", star: false, title: "Oncologic Emergencies: SVC Syndrome & Spinal Cord Compression" },
   { id: "splenic-sequestration", system: "hemeonc", star: false, title: "Splenic Sequestration (Sickle Cell)" },
   /* Toxicology */
-  { id: "poisoned-child",      system: "toxicology", star: false, title: "Approach to the Poisoned Child" },
+  { id: "poisoned-child",      system: "toxicology", star: false, title: "Poisoned Child: First Steps & Toxidromes" },
   { id: "high-risk-poisonings", system: "toxicology", star: false, title: "High-Risk Poisonings & Antidotes (Paracetamol, Salicylate, TCA, Iron, CO)" },
   { id: "organophosphate-poisoning", system: "toxicology", star: false, title: "Organophosphate Poisoning" },
   { id: "co-methemoglobinemia", system: "toxicology", star: false, title: "Carbon Monoxide & Methemoglobinemia" },

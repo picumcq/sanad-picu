@@ -185,7 +185,7 @@ var FIGURES = (function () {
     capno: ["Reading capnography", capno, ["rsi-airway", "status-asthmaticus"], "Synthetic traces."],
     burns: ["Surface area by age", ART.burns, ["burns"], "Front and back together, %. The child’s palm with fingers is about 1%. The calculator uses the exact Lund–Browder chart."],
     ecmo: ["VV and VA ECMO", ART.ecmo, ["ecmo"], "Blue, blood low in oxygen. Red, blood leaving the oxygenator. Cannula sites vary with age and centre."],
-    rumack: ["Paracetamol treatment line", rumack, ["poisoned-child", "high-risk-poisonings"], "150 mg/L line at 4 h. Not valid for staggered or unknown-time ingestion."]
+    rumack: ["Paracetamol treatment line", rumack, ["paracetamol-poisoning"], "150 mg/L line at 4 h. Not valid for staggered or unknown-time ingestion."]
   };
   return Object.keys(list).map(function (k) { var f = list[k]; return { id: k, title: f[0], svg: f[1], ids: f[2], note: f[3] }; });
 })();
