@@ -108,4 +108,13 @@ for (const id of ["paracetamol", "ibuprofen", "ondansetron", "diphenhydramine", 
 // strengths on the dose cards: positive, unique, and the default is always one of the choices
 for (const id in o.DOSING) for (const b of o.DOSING[id].bolus || []) { if (!b.concs) { assert(b.unit === "mL" || id === "epinephrine-bolus" || id === "insulin", id); continue; } const v = b.concs.map(c => c[0]); assert(v.every(x => x > 0) && new Set(v).size === v.length && (!b.conc || v.includes(b.conc)), id + " " + v); }
 ok([[0.1, 100], [0.2, 50], [0.25, 40]].map(([c]) => o.Dose.bolus(o.DOSING.mannitol.bolus[0], 0.5, 20).amount / c), [100, 50, 40]); assert(o.DOSING.mannitol.bolus[0].steps.includes(o.DOSING.mannitol.bolus[0].d));
+// respiratory cards give the same amounts as the respiratory calculator, at every age and size
+const nums = s => (s.replace(/,/g, "").match(/\d+(\.\d+)?/g) || []).map(Number), near = (x, y) => Math.abs(x - y) <= 0.006 * Math.max(x, y) + 0.0006; let rc = 0;
+for (const [w, a] of [[1.2, 0.01], [3, 0.1], [5, 0.3], [7, 0.6], [8, 1.2], [12, 2], [15, 4], [20, 6], [35, 11], [60, 15], [110, 18]]) for (const g of o.RESP.list(w, a)) for (const r of g.rows) {
+  const c = o.RESP.card(r.n, w, a); if (!c) { assert(/puffs|70:30|20 ppm|No set|Not |Specialist/.test(r.dose), r.n + r.dose); continue; }
+  const ds = c.fix ? [c.fix[0], c.fix[c.fix.length - 1]] : (c.d != null ? [c.d, c.d] : [c.lo, c.hi]).map(d => o.Dose.bolus(c, d, w).amount), nac = /NAC/.test(r.n) && c.unit === "mg", want = nums(r.dose), got = nac ? ds.map(x => x / 200) : ds;
+  assert(near(want[0], got[0]) && near(/^[\d.]+–/.test(r.dose) ? want[1] : want[0], got[1]), [r.n, w, a, r.dose, got].join(" ")); rc++;
+  if (c.concs) assert(!c.conc || c.concs.some(x => x[0] === c.conc), r.n);
+}
+ok(rc > 200, true);
 console.log("total:", n, "assertions");

@@ -3,7 +3,7 @@
 var APP = {
   name: "Sanad",
   tagline: "PICU bedside reference",
-  version: "1.10.0",
+  version: "1.11.0",
   updated: "December 2026",
   store: "sanad.v1",
   patientHours: 4   // a stored weight is forgotten after this long, so it cannot follow you to the next bed

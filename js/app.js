@@ -20,7 +20,7 @@
   function neoNote() { return newborn() ? '<div class="neo">' + ic("kid") + '<p><b>Newborn' + (ST.ga != null && ST.ga < 37 ? ", born at " + ST.ga + " weeks" : "") + '.</b> Amounts here follow doses for 1 month and over unless a line says newborn. Many drugs need longer gaps. Use <a href="#/calc/neo-abx">newborn antibiotic doses</a>, <a href="#/pathway/preterm-picu">the preterm page</a> and your neonatal formulary.</p></div>' : ""; }
 
   /* ---------- Icons ---------- */
-  var IC = {
+  var IC = { ruler: "M3 16.5 16.5 3 21 7.5 7.5 21zM7 12.5l2 2M10 9.5l3 3M13 6.5l2 2",
     cuff: "M12 3.500a8.500 8.500 0 1 0 0 17 8.500 8.500 0 0 0 0-17zM12 13.500l3.500-5M12 6v1.500M6.500 12H8M16 12h1.500M9.500 17h5",
     star: "M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900-4.300-4.100 5.900-.8z", lock: "M7 11V8a5 5 0 0 1 10 0v3M6 11h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z",
     home: "M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z", list: "M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01", pill: "M10.5 20.5a5 5 0 0 1-7-7l7-7a5 5 0 0 1 7 7zM7 10l7 7", calc: "M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8.500 7h7M8.500 12h.01M12 12h.01M15.500 12h.01M8.500 16h.01M12 16h.01M15.500 16h.01", pulse: "M3 12h4l2.500-7 5 14 2.500-7h4", search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4", pin: "M12 17v4M8 3h8l-1 6 3 4v1H6v-1l3-4z", back: "M15 5l-7 7 7 7", go: "M9 5l7 7-7 7", x: "M6 6l12 12M18 6L6 18", sheet: "M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8.500 12h7M8.500 16h5", check: "M5 12.500l4.500 4.500L19 7.500", book: "M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10", figure: "M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4", kid: "M12 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21v-7a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v7",
@@ -217,7 +217,7 @@
     var stars = PATHWAYS.filter(function (p) { return p.star; }), rec = ST.recent.filter(function (h) { return ST.pins.indexOf(h) < 0; }).slice(0, 5).map(function (h) { return INDEX.find(function (x) { return x.h === h; }); }).filter(Boolean);
     var first = ["septic-shock", "status-epilepticus", "status-asthmaticus", "rsi-airway", "dka", "severe-tbi", "svt", "hyperkalemia"];
     return '<div class="home"><h1 class="vh">' + APP.name + '</h1><button class="hero-s" data-act="search">' + ic("search") + "<span>Search a diagnosis, drug or score</span></button>" +
-      '<div class="hc">' + band(ST) + (ST.weight || ST.age != null ? "" : '<p class="lab">No scale? Tap the length-tape colour.</p>') + (ST.weight ? "" : tape(null, true)) + (ST.weight ? quick() : "") + (ST.age != null ? '<h3 class="qh"><a href="#/vitals">Normal range for this age</a></h3>' + vitalCells() : "") + "</div>" + favBlock() +
+      '<div class="hc">' + band(ST) + (ST.weight || ST.age != null ? "" : '<p class="lab">No scale? Tap the length-tape colour.</p>') + (ST.weight ? "" : tape(null, true)) + (ST.weight ? quick() : "") + (ST.age != null ? pane("Normal for this age", vitalCells(), "#/vitals", "pulse", "Normal vital signs", "Every age, with sources") : "") + "</div>" + favBlock() +
       '<div class="now"><a class="act red" href="#/arrest">' + ic("pulse") + "<b>" + (CodeBlue.running() ? "Arrest running" : "Arrest timer") + '</b><span>Clock, energies, record</span></a><a class="act" href="#/sheet">' + ic("sheet") + "<b>Emergency sheet</b><span>Drugs, tube, joules in one place</span></a>" + '<a class="act v" href="#/calc/bp-percentile">' + ic("cuff") + "<b>Blood pressure</b><span>Limits, reading, lowering</span></a>" + '<a class="act v" href="#/pathway/vent-cmv">' + ic("wave") + "<b>Ventilator settings</b><span>First settings by disease</span></a></div>" +
       '<section><h2>First ten minutes</h2><ul class="tiles">' + first.map(function (id) { var p = by(PATHWAYS, id); return '<li><a href="#/pathway/' + id + '">' + ic(p.system) + "<b>" + esc(TILE[id] || short(p.title)) + "</b></a></li>"; }).join("") + "</ul></section>" +
       (rec.length ? '<section><h2>Recent</h2><ul class="rows">' + rec.map(function (x) { return row(x.h, x.t, "", "", KI[x.k]); }).join("") + "</ul></section>" : "") +
@@ -225,10 +225,13 @@
   }
   var TILE = { "rsi-airway": "Intubation (RSI)", "dka": "DKA", "severe-tbi": "Severe TBI", "hyperkalemia": "Hyperkalaemia" };
   function short(t) { return t.replace(/\s*[(:].*$/, "").replace(/ & Escalation of Support/, "").replace(/^Severe Traumatic Brain Injury.*/, "Severe TBI"); }
+  // Four numbers in a card, with the page behind them as its last row.
+  function pane(title, body, href, icon, name, sub) { return '<section class="pane"><h2>' + title + "</h2>" + body + '<a class="more" href="' + href + '">' + ic(icon) + "<span><b>" + name + "</b><small>" + sub + "</small></span>" + ic("go", "go") + "</a></section>"; }
   function quick() {
     var w = ST.weight, a = PICUCalc.shockEnergy(w), t = tube(ST.age, w), f = PICUCalc.hollidaySegar(w);
     var c = [["Epinephrine IV", Dose.num(Math.min(1, 0.01 * w) * 10) + " mL", "of 0.1 mg/mL"], ["First shock", a.defibFirst + " J", "then " + a.defibSecond + " J"], ["Tube", t ? t.cuffed === "–" ? t.un : t.cuffed : "–", t ? (t.cuffed === "–" ? "uncuffed, " : "cuffed, ") + t.depth : "add age"], ["Maintenance", f.mlHr + "", "mL/h"]];
-    return '<dl class="quick">' + c.map(function (q) { return "<div><dt>" + q[0] + '</dt><dd class="num">' + q[1] + "</dd><dd>" + q[2] + "</dd></div>"; }).join("") + '</dl><p class="qh"><a class="link" href="#/calc/tube-line-sizes">All equipment sizes</a></p>';
+    var e = [].concat.apply([], EQUIP.list(w, ST.age, ST.ht).groups.map(function (g) { return g.rows; })), z = function (n) { return e.find(function (r) { return r.n === n; }).dose; };
+    return pane("First numbers", cells(c), "#/calc/tube-line-sizes", "ruler", "Equipment sizes", "Central line " + z("Central line") + " · Chest tube " + z("Chest tube"));
   }
   function pathways(sys) {
     var list = SYSTEMS.filter(function (s) { return !sys || s.id === sys; });
@@ -263,13 +266,16 @@
     var f = d.inf; if (!w) return f.start + " " + f.unit; return f.start + " " + f.unit + " = " + Dose.num(Dose.rate(f.start, f.unit, w, f.concs[0])) + " mL/h at " + f.concs[0] + (f.unit.indexOf("units") === 0 ? " units/mL" : " mg/mL");
   }
   function young(r) { return r.from && ST.age != null && ST.age < r.from[0]; }
+  var CARDS = [];
+  function cardText(mix, note) { return (mix ? '<p class="mx">' + rich(mix) + "</p>" : "") + (note ? '<p class="muted small">' + rich(note) + "</p>" : ""); }
   function drug(id) {
+    CARDS = [];
     var d = by(DRUGS, id); if (!d) return missing(); var c = DRUG_CONTENT[id], x = DOSING[id], w = ST.weight;
     var calc = '<section class="dosebox"><h2 class="vh">Dose</h2>' + (w ? "" : setWeight()) + (d.category === "Antimicrobials" ? neoNote() : "");
-    if (x.resp) { if (w && ST.age == null) calc += ask("<b>Add the age</b> for the right dose."); var rr = RESP.rows(w, ST.age, x.resp); calc += rr.length ? rr.map(function (r) { return '<div class="db"><h3>' + r.n + '</h3><p class="big">' + r.dose + '</p><p class="how">' + r.how + "</p>" + (r.mix ? "<p>" + rich(r.mix) + "</p>" : "") + '<p class="muted small">' + rich(r.note) + "</p></div>"; }).join("") : '<div class="db"><p class="big">Not for this age</p><p class="how">Used in preterm and young infants.</p></div>'; }
+    if (x.resp) { if (w && ST.age == null) calc += ask("<b>Add the age</b> for the right dose."); var rr = RESP.rows(w, ST.age, x.resp); calc += rr.length ? rr.map(function (r, i) { var k = RESP.card(r.n, w, ST.age); if (!k) return '<div class="db dc"><h3>' + r.n + '</h3><div class="dv"><div class="dg one"><p><b class="num">' + r.dose + "</b><small>" + r.how + "</small></p></div></div>" + cardText(r.mix, r.note) + "</div>"; k.name = r.n; k.note = r.how; k.after = cardText(k.mix != null ? k.mix : (r.mix || "").replace(/^(Load )?\*\*[^*]+\*\* of [\d.]+ mg\/mL(, diluted)?\. /, ""), r.note); CARDS[i] = k; return doseCard(k, i); }).join("") : '<div class="db"><p class="big">Not for this age</p><p class="how">Used in preterm and young infants.</p></div>'; }
     (x.bolus || []).forEach(function (r, i) {
       if (young(r)) { calc += '<div class="db"><h3>' + esc(r.name) + '</h3><p class="how"><strong>' + r.from[1] + "</strong></p></div>"; return; }
-      calc += doseCard(r, i);
+      CARDS[i] = r; calc += doseCard(r, i);
     });
     if (x.inf) { var f = x.inf, units = f.unit.indexOf("units") === 0;
       calc += '<div class="db inf"><h3>Infusion</h3><p class="big num" id="inf-out"></p><p class="how" id="inf-how"></p><label class="rng"><span>Rate <b class="num" id="inf-d">' + f.start + "</b> " + f.unit + '</span><input type="range" id="inf-r" min="' + f.lo + '" max="' + f.hi + '" step="' + step(f.lo, f.hi, f.start) + '" value="' + f.start + '"></label><label class="conc">Syringe strength<span class="unit"><input id="inf-c" inputmode="decimal" value="' + f.concs[0] + '"><b>' + (units ? "units/mL" : "mg/mL") + "</b></span></label>" + (f.concs.length > 1 ? '<div class="seg">' + f.concs.map(function (k) { return '<button data-act="conc" data-c="' + k + '">' + k + "</button>"; }).join("") + "</div>" : "") + '<p class="muted small">Read the strength off your own syringe label.' + (f.note ? " " + esc(f.note) : "") + "</p></div>"; }
@@ -284,27 +290,30 @@
   }
   // One dose, worked out: what to give, what to draw up, and the sum between them.
   function doseCard(r, i) {
-    var st = r.steps || [r.lo, r.d, r.hi].filter(function (v, k, l) { return v != null && l.indexOf(v) === k; }), u = r.unitName || r.unit;
-    return '<div class="db dc" data-b="' + i + '" data-d="' + r.d + '" data-c="' + (r.conc || "") + '"><h3>' + esc(r.name) + "</h3>" +
-      (st.length > 1 ? '<div class="seg" role="group" aria-label="Dose per kg">' + st.map(function (v) { return '<button type="button" data-dose="' + v + '"><span><b class="num">' + v + "</b> " + u + "/kg</span></button>"; }).join("") + "</div>" : "") +
+    var st = r.fix || r.steps || [r.lo, r.d, r.hi].filter(function (v, k, l) { return v != null && l.indexOf(v) === k; }), u = r.unitName || r.unit, per = r.per ? "/" + r.per : "", d0 = r.fix ? r.fix.length === 1 ? r.fix[0] : "" : r.d != null ? r.d : "";
+    return '<div class="db dc" data-b="' + i + '" data-d="' + d0 + '" data-c="' + (r.conc || "") + '"><h3>' + esc(r.name) + "</h3>" +
+      (st.length > 1 ? '<div class="seg" role="group" aria-label="' + (r.fix ? "Dose" : "Dose per kg") + '">' + st.map(function (v) { return '<button type="button" data-dose="' + v + '"><span><b class="num">' + (r.fix ? Dose.num(v) : v) + "</b> " + u + (r.fix ? "" : "/kg") + per + "</span></button>"; }).join("") + "</div>" : "") +
       '<div class="dv" aria-live="polite"></div>' +
-      (r.concs ? '<p class="lab">Strength on your label</p><div class="cs" role="group" aria-label="Strength">' + r.concs.map(function (c) { return '<button type="button" data-conc="' + c[0] + '"><span>' + esc(c[1]) + '</span><b class="num"></b></button>'; }).join("") + '<label><span>' + (r.concs.length ? "Other" : "Type it") + '</span><span class="unit"><input inputmode="decimal" autocomplete="off" placeholder="–" aria-label="Other strength, ' + u + ' per mL"><i>' + u + "/mL</i></span></label></div>" : "") + "</div>";
+      (r.concs ? '<p class="lab">Strength on your label</p><div class="cs" role="group" aria-label="Strength">' + r.concs.map(function (c) { return '<button type="button" data-conc="' + c[0] + '"><span>' + esc(c[1]) + '</span><b class="num"></b></button>'; }).join("") + '<label><span>' + (r.concs.length ? "Other" : "Type it") + '</span><span class="unit"><input inputmode="decimal" autocomplete="off" placeholder="–" aria-label="Other strength, ' + u + ' per mL"><i>' + u + "/mL</i></span></label></div>" : "") + (r.after || "") + "</div>";
   }
-  function volText(ml) { return Dose.num(ml) + " mL"; }
   function doseFill(box, r) {
-    var w = ST.weight, d = +box.dataset.d, c = +box.dataset.c || null, u = r.unitName || r.unit, a = w ? Dose.bolus(r, d, w) : null, main = a ? Dose.pretty(a.amount, r.unit).text + (r.unitName ? " PE" : "") : d + " " + u + "/kg", ml = a && c ? a.amount / c : null, ml0 = r.unit === "mL", only = ml0 || !r.concs && !r.conc;
-    var cap = a && (a.capped ? '<strong class="cp">Capped at the maximum, ' + main + "</strong>" : a.floored ? '<strong class="cp">Raised to the minimum, ' + main + "</strong>" : ""), label = r.concs && c ? (r.concs.find(function (x) { return x[0] === c; }) || [0, Dose.num(c) + " " + u + "/mL"])[1] : r.concName;
-    var sum = a ? '<b>' + d + " " + u + "/kg</b> × <b>" + Dose.num(w) + " kg</b>" + (cap ? " = " + Dose.num(d * w) + " " + u : "") + (ml != null ? cap ? "; " + main + " ÷ <b>" + Dose.num(c) + " " + u + "/mL</b>" : " ÷ <b>" + Dose.num(c) + " " + u + "/mL</b>" : "") : "Set a weight to work it out.";
-    $(".dv", box).innerHTML = '<div class="dg' + (only ? " one" : "") + '"><p><small>' + (ml0 ? "Volume" : "Dose") + '</small><b class="num">' + main + "</b><small>to give</small></p>" + (only ? "" : '<p class="v"><small>Volume</small><b class="num">' + (ml != null ? volText(ml) : "–") + "</b><small>" + (ml != null ? "of " + esc(label) : !a ? "set a weight" : "choose a strength") + "</small></p>") + '</div><p class="sum num">' + sum + "</p>" +
-      '<p class="how">' + [cap || (r.max ? "Max " + Dose.pretty(r.max, r.unit).text : r.adult && w >= 40 ? '<strong class="cp">Check the adult maximum</strong>' : ""), ml != null && ml < 0.1 ? '<strong class="cp">Too small to draw up safely. Dilute first</strong>' : "", r.note ? esc(r.note) : ""].filter(Boolean).map(function (s) { return s.replace(/\.$/, "") + "."; }).join(" ") + "</p>";
-    $$("[data-dose]", box).forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.dose === d); });
-    $$("[data-conc]", box).forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.conc === c); $("b", b).textContent = a ? volText(a.amount / +b.dataset.conc) : ""; });
+    var w = ST.weight, set = box.dataset.d !== "", ds = set ? [+box.dataset.d] : r.fix ? [r.fix[0], r.fix[r.fix.length - 1]] : [r.lo, r.hi], c = +box.dataset.c || null, u = r.unitName || r.unit, per = r.per ? "/" + r.per : "", un = " " + (r.unitName || Dose.pretty(1, r.unit).unit) + per;
+    var am = r.fix ? ds.map(function (v) { return { amount: v }; }) : w ? ds.map(function (v) { return Dose.bolus(r, v, w); }) : null, ml0 = r.unit === "mL", only = ml0 || !r.concs && !r.conc && !r.vol;
+    function rng(l) { var s = l.map(Dose.num); return s[1] == null || s[0] === s[1] ? s[0] : s[0] + "–" + s[1]; }
+    function vols(k) { return am.map(function (x) { return x.amount / k; }); }
+    var main = am ? rng(am.map(function (x) { return x.amount; })) + un : ds.join("–") + " " + u + "/kg" + per, ml = am && c ? vols(c) : null, z = am && am[am.length - 1], str = c ? "<b>" + Dose.num(c) + " " + u + "/mL</b>" : "";
+    var cap = !am ? "" : am[0].capped ? '<strong class="cp">Capped at the maximum, ' + main + "</strong>" : z.capped ? '<strong class="cp">Top end held at the maximum, ' + Dose.num(z.amount) + un + "</strong>" : am[0].floored ? '<strong class="cp">Raised to the minimum, ' + main + "</strong>" : "", label = r.concs && c ? (r.concs.find(function (x) { return x[0] === c; }) || [0, Dose.num(c) + " " + u + "/mL"])[1] : r.concName;
+    var sum = r.fix ? (r.sum || (ml ? "<b>" + main + "</b> ÷ " + str : "Set dose, not by weight")) : am ? "<b>" + ds.join("–") + " " + u + "/kg" + per + "</b> × <b>" + Dose.num(w) + " kg</b>" + (cap ? " = " + rng(ds.map(function (v) { return v * w; })) + un : "") + (ml ? (cap ? "; " + main : "") + " ÷ " + str : "") : "Set a weight to work it out.";
+    $(".dv", box).innerHTML = '<div class="dg' + (only ? " one" : "") + '"><p><small>' + (ml0 ? "Volume" : "Dose") + '</small><b class="num' + (main.length > 10 ? " lg" : "") + '">' + main + "</b><small>to give</small></p>" + (only ? "" : '<p class="v"><small>Volume</small><b class="num">' + (r.vol || (ml ? rng(ml) + " mL" + (r.per === "h" ? per : "") : "–")) + "</b><small>" + (r.volBy || (ml ? "of " + esc(label) : !am ? "set a weight" : "choose a strength")) + "</small></p>") + '</div><p class="sum num">' + sum + "</p>" +
+      '<p class="how">' + [cap || (r.max ? "Max " + Dose.num(r.max) + un : r.adult && w >= 40 ? '<strong class="cp">Check the adult maximum</strong>' : ""), ml && ml[0] < 0.1 ? '<strong class="cp">Too small to draw up safely. Dilute first</strong>' : "", r.note ? esc(r.note.replace(/^./, function (s) { return s.toUpperCase(); })) : ""].filter(Boolean).map(function (s) { return s.replace(/\.$/, "") + "."; }).join(" ") + "</p>";
+    $$("[data-dose]", box).forEach(function (b) { b.setAttribute("aria-pressed", set && b.dataset.dose === box.dataset.d); });
+    $$("[data-conc]", box).forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.conc === c); $("b", b).textContent = am ? rng(vols(+b.dataset.conc)) + " mL" : ""; });
   }
   function wireDrug(id) {
     var x = DOSING[id], w = ST.weight;
-    $$(".dc").forEach(function (box) {
-      var r = x.bolus[+box.dataset.b], o = $(".cs input", box); doseFill(box, r);
-      box.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.dose) box.dataset.d = b.dataset.dose; else if (b.dataset.conc) { box.dataset.c = b.dataset.conc; o.value = ""; } doseFill(box, r); });
+    $$(".dc[data-b]").forEach(function (box) {
+      var r = CARDS[+box.dataset.b], o = $(".cs input", box); doseFill(box, r);
+      box.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.dose) box.dataset.d = r.d == null && box.dataset.d === b.dataset.dose ? "" : b.dataset.dose; else if (b.dataset.conc) { box.dataset.c = b.dataset.conc; o.value = ""; } doseFill(box, r); });
       if (o) o.addEventListener("input", function () { var v = readNum(o.value); o.setAttribute("aria-invalid", v != null && !(v > 0)); box.dataset.c = v > 0 ? v : o.value.trim() ? "" : r.conc || ""; doseFill(box, r); });
     });
     if (!x.inf) return; var f = x.inf, u = f.unit.split("/")[0];
@@ -334,7 +343,7 @@
     var m = c.fields.filter(function (f) { return known(f) == null && !f.opt && f.def == null && f.type !== "select"; }).map(function (f) { return f.label.replace(/\s*[(,].*$/, ""); });
     return m.length && m.length < 4 && m.join().length < 44 ? "Needs " + m.join(", ").replace(/^[A-Z](?=[a-z])/, function (x) { return x.toLowerCase(); }) : c.blurb;
   }
-  var START = ["tube-line-sizes", "pgcs", "fluids", "resp-meds", "oi"].map(function (x) { return "#/calc/" + x; }), isTool = function (h) { return /^#\/(calc|score)\//.test(h); };
+  var START = ["pgcs", "fluids", "resp-meds", "vis", "oi"].map(function (x) { return "#/calc/" + x; }), isTool = function (h) { return /^#\/(calc|score)\//.test(h); };
   function entry(h) { return INDEX.find(function (x) { return x.h === h; }); }
   function formulas() {
     var fav = ST.pins.filter(isTool), used = Object.keys(ST.use).filter(function (h) { return isTool(h) && ST.use[h] > 1; }).sort(function (a, b) { return ST.use[b] - ST.use[a]; }), l = fav.slice();
