@@ -1,8 +1,4 @@
-/* structured data
-   Phase 1 built the catalogue/framework below. Phase 2 clinical content
-   lives in content/*.js and is merged in via the registries at the bottom
-   of this file (PATHWAY_CONTENT / DRUG_CONTENT / SCORE_DEFS).
-   Everything remains DRAFT pending the owner's clinical review. */
+/* Catalogue: systems, pathways, drugs, calculators and scores. Clinical text lives in the other files of this folder. */
 
 "use strict";
 
@@ -183,9 +179,6 @@ const DRUGS = [
 ];
 
 /* ---------- Calculators (working) ---------- */
-/* The 6 original calculators have bespoke UIs (CALC_META in app.js).
-   The full formula library (LIB_CALCS, content/c-lib-*.js) is data-driven
-   and grouped by CALC_GROUPS below. */
 const CALC_GROUPS = [
   { id: "respiratory",    name: "Respiratory",              icon: "lungs" },
   { id: "cardiovascular", name: "Cardiovascular",           icon: "heart" },
@@ -244,9 +237,7 @@ const DISCLAIMER =
   "or local protocols. Always verify doses, contraindications and allergies against " +
   "your local formulary before prescribing.";
 
-const DRAFT_BANNER = "DRAFT — pending clinical review. Not for clinical use.";
-
-/* ---------- Phase 2 content registries (populated by content/*.js) ---------- */
+/* ---------- Content registries, filled by the other data files ---------- */
 /* PATHWAY_CONTENT[id] = { presentation, differentials, investigations,
    treatment, escalation, pitfalls, sources }
    DRUG_CONTENT[id]    = { dosePerKg, infusion, preparation, renal,
