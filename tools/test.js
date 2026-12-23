@@ -172,4 +172,26 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   ["SYSTEMS", "PATHWAYS", "DRUGS", "CALC_GROUPS", "SCORES"].forEach(k => assert(app.indexOf("sortBy(" + k + ",") > -1, k + " sorted"));
   assert(app.indexOf("cats.sort(az)") > -1 && app.indexOf("sortBy(CORE_CALCS.concat(LIB_CALCS)") > -1, "groups and tools sorted");
 })();
+{ // newborn bilirubin: AAP 2022 lines and what the tool says
+  const c = o.LIB_CALCS.find(c => c.id === "bilirubin"), go = v => c.compute(Object.assign({ ga: "39", by: "h", u: "mg", risk: [], more: [] }, v)), L = r => r.lines.join(" "), B = v => go(v).bili;
+  // weeks, hour, risk, phototherapy, exchange: read from PediTools
+  for (const [g, h, k, p, e] of [[35, 23, 0, 10.4, 17.8], [36, 47, 0, 14.6, 21.8], [38, 47, 1, 13.9, 20], [39, 23, 0, 12.7, 21.2], [40, 48, 0, 17, 24], [37, 71, 0, 18, 25.2], [38, 63, 1, 15.7, 21.4], [36, 165, 1, 17.4, 22.6], [35, 71, 1, 14.5, 20.1], [39, 280, 0, 21.8, 27], [40, 165, 1, 18.2, 23.5], [35, 293, 0, 19.5, 26.1]]) {
+    const l = o.BILI.lines(g, !!k, h); assert.deepStrictEqual([l.p, l.e, l.c], [p, e, Math.round((e - 2) * 10) / 10], g + " wk " + h + " h " + k);
+  }
+  for (const k of ["p035", "p040", "p138", "e038", "e135"]) { const a = o.BILI.curve(k); assert.equal(a.length, 337); for (let i = 2; i < 337; i++) assert(a[i] >= a[i - 1], k + " falls at " + i); }
+  assert.equal(o.BILI.lines(39, false, 48.9).p, o.BILI.lines(39, false, 48).p);
+  const p = o.BILI.lines(39, false, 60); // each step of the ladder
+  assert.deepStrictEqual([p.p - 7, p.p - 1.9, p.p, p.c, p.e].map(t => B({ age: 60, tsb: t }).level), [0, 1, 2, 3, 4]);
+  assert.match(L(go({ age: 60, tsb: p.p - 3 })), /4–24 h/); assert.match(L(go({ age: 60, tsb: p.p - 5 })), /1–2 days/); assert.match(L(go({ age: 60, tsb: p.p - 6 })), /within 2 days/); assert.match(L(go({ age: 60, tsb: p.p - 8 })), /within 3 days/); assert.match(L(go({ age: 20, tsb: o.BILI.lines(39, false, 20).p - 1 })), /4–8 h/);
+  assert.equal(B({ age: 60, tsb: Math.round(p.p * 17.1), u: "umol" }).level, 2); assert.match(go({ age: 60, tsb: 240 }).headline[1], /µmol/);
+  assert.equal(B({ age: 60, tsb: 12, more: ["alb"], alb: 2.8 }).risk, true); assert.equal(B({ age: 60, tsb: 12, alb: 2.8 }).risk, false); // hidden field is ignored
+  assert.match(L(go({ age: 20, tsb: 9, more: ["t0"], t0: 6, dh: 10 })), /fast/); assert.match(L(go({ age: 60, tsb: 9, more: ["t0"], t0: 8, dh: 10 })), /Below the 0.2/); { const q = go({ age: 60, tsb: 12, more: ["t0"], t0: 7, dh: 20 }); assert.equal(q.bili.level, 1); assert.match(L(q), /4–6 h/); assert(!/1–2 days/.test(L(q))); }
+  const on = go({ age: 80, tsb: p.p - 2, more: ["on"], on: 60 }); assert.equal(on.bili.verdict, "Phototherapy can stop"); assert.equal(go({ age: 80, tsb: p.p - 1.9, more: ["on"], on: 60 }).bili.verdict, "Keep the lights on"); assert.match(L(go({ age: 80, tsb: 9, more: ["on"], on: 40 })), /6–12 h/);
+  assert.equal(B({ age: 60, tsb: 24, more: ["on"], on: 40 }).level, 3 + (24 >= p.e)); assert.match(L(go({ age: 60, tsb: 20, more: ["alb"], alb: 2.5, risk: [] })), /from 7.2: \*\*reached/);
+  assert.equal(go({ by: "t", born: 0, taken: 60 * 36e5, tsb: p.p }).bili.level, 2); assert.match(go({ by: "t", born: 5, taken: 1, tsb: 5 }).headline[1], /before birth/);
+  assert.deepStrictEqual([[29, 5, 0], [29, 7, 1], [29, 8, 2], [29, 13, 3], [29, 14, 4]].map(x => B({ ga: "34", pma: x[0], tsb: x[1] }).level), [0, 1, 2, 3, 4]); assert.equal(B({ ga: "34", pma: 29, tsb: 6, risk: ["sep"] }).level, 2);
+  for (const v of [{ age: 60, tsb: 15 }, { age: 200, tsb: 31, u: "mg" }, { age: 60, tsb: 200, u: "umol" }, { ga: "34", pma: 30, tsb: 9 }]) for (const W of [256, 700]) { const h = o.BILI.svg(go(v).bili, W); assert(!/NaN|undefined|Infinity/.test(h) && /class="pt"/.test(h)); }
+  assert(o.PATHWAY_CONTENT["neonatal-jaundice"].extra.length >= 6 && o.SCORE_DEFS["bind-m"].items.length === 4);
+  assert(!/calcForm\(by\(CALCS, "pd-fill"/.test(require("fs").readFileSync(__dirname + "/../js/app.js", "utf8")));
+}
 console.log("total:", n, "assertions");
