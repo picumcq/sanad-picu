@@ -21,6 +21,7 @@ ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Grey", "Pink", "Red", "P
 ok([10 / 365, 0.25, 0.5, 1, 2.9, 3, 6, 12, 18].map(a => D.vitals(a, null).hr), ["100–150", "90–120", "80–120", "70–110", "70–110", "65–110", "60–95", "55–85", "55–85"]);
 ok([1, 4, 10, 17, 21].map(a => D.vitals(a, null).map), [[42, 57], [46, 61], [55, 70], [66, 81], [66, 81]]);
 ok([D.vitals(5 / 365, 30.7).map, D.vitals(5 / 365, 30.7).band, D.vitals(5 / 365, 38).band, D.vitals(null, null)], [[30, null], "Preterm", "0–3 months", null]);
+ok([0.05, 0.9, 1, 5.9, 6, 14].map(a => D.vent(a, null).ps), [10, 10, 8, 8, 6, 6]); ok(D.vent(0.05, 32).ps, null);
 ok([0.05, 0.5, 1, 6, 7, 14].map(a => [D.vent(a, null).rate.join("-"), D.vent(a, null).ti]), [["25-35", "0.3–0.4"], ["25-35", "0.4–0.7"], ["20-25", "0.6–0.9"], ["20-25", "0.6–0.9"], ["12-20", "0.6–0.9"], ["12-20", "0.8–1.2"]]);
 ok([D.vol(5, 8, 12), D.vol(4, 6, 1.2), D.vol(6, 6, 20)], ["60–96 mL", "4.8–7.2 mL", "120 mL"]);
 // catalogue integrity
@@ -256,4 +257,11 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   r = F.calc({ w: 25, ht: 125 }); near(r.day, 1600); near(r.bsa * 100, 93.2); near(r.iwl, 15.5); near(F.calc({ w: 25, ht: 125, loss: "vent" }).iwl, 11.6); near(F.calc({ w: 25, ht: 125, loss: "hot" }).iwl, 19.4);
   assert.equal(F.calc({ w: 120 }).m, 120); assert.equal(F.calc({ w: 5, pct: 5, bolus: 400 }).left, 0); assert.equal(F.compute({}), null); assert.match(F.compute({ w: 10, pct: 40 }).headline[1], /0–20/);
   const c = o.CORE_CALCS.find(x => x.id === "fluids"), t = c.compute({ w: 20, pct: 5 }).table; for (const s of ["1.5 ×", "2 ×", "First 8 h", "48 h", "Insensible"]) assert(t.includes(s), s); assert(!/NaN|undefined/.test(t + JSON.stringify(c.compute({ w: 3 })))); }
+// Ventilator drawings: physics of the lung model, one scale, every card draws
+{ const o = require("./load.js"), V = o.VENTWAVE, mx = (r, i) => Math.max(...r.d.map(q => q[i])), end = r => r.d[r.d.length - 1], hold = c => V.run({ T: 3, breaths: [{ t: 0.2, mode: "vc", ti: 1, hold: 0.35, vt: 160 }], ...c });
+  const at = (r, t) => r.d[Math.round(t / 0.002)], n = hold({}), h = hold({ R: 48 }), s = hold({ C: 7 }); const pl = r => at(r, 1.1)[1], gap = r => mx(r, 1) - pl(r);
+  assert(Math.abs(mx(n, 1) - 19.6) < 0.6 && Math.abs(pl(n) - 15.7) < 0.4, "normal " + mx(n, 1) + " " + pl(n)); assert(Math.abs(pl(h) - pl(n)) < 0.5 && gap(h) > 10, "resistance"); assert(pl(s) > 26 && Math.abs(gap(s) - gap(n)) < 0.5, "stiff");
+  const c = V.run(V.S.comppc.b), p = V.run(V.S.comppc.a); assert(mx(c, 3) < 0.55 * mx(p, 3) && Math.abs(mx(c, 1) - mx(p, 1)) < 0.5, "pc"); const lv = V.run(V.S.leak.b); assert(at(lv, 2.6)[3] > 30 && Math.abs(at(lv, 2.6)[2]) < 1, "leak"); const tr = V.run(V.S.trap.b); assert(at(tr, 2.14)[2] < -3, "trap"); assert(at(V.run(V.S.exhold.b), 4)[1] > 9, "hold");
+  const keys = V.SETS.flatMap(x => x.k); assert.equal(new Set(keys).size, keys.length); for (const x of V.SETS) assert(!/NaN|undefined|Infinity/.test(V.set(x.k)), x.id);
+  for (const k of Object.keys(V.S)) for (const r of [V.S[k].a, V.S[k].b].filter(Boolean)) { const q = V.run(r); assert(mx(q, 1) <= 41 && mx(q, 3) <= (V.S[k].vm || 250), k + " off the scale " + mx(q, 1) + " " + mx(q, 3)); } console.log("ventilator cards: " + keys.length); }
 console.log("total:", n, "assertions");

@@ -126,10 +126,11 @@
     return { band: r[0], hr: r[2], rr: r[3], sbp: r[4], dbp: r[5], map: pre ? [Math.floor(pma), null] : [Math.round(40 + 1.5 * a), Math.round(55 + 1.5 * a)], low: pre ? null : sbpFloor(y) };
   }
   // Ventilator start by age. Rates: Fuhrman 6th ed. Table 54.1, infant upper end 35. Preterm row matches the settings table.
+  // ps: pressure support that offsets the tube, Fuhrman 6th ed. ch. 54 by tube size (3–3.5: 10, 4–4.5: 8, 5 or more: 6), put against the usual tube for age.
   function vent(y, pma) {
     if (y == null) return null;
-    if (pma != null && pma < 37) return { pre: true, ml: [4, 6], peep: "5–7", rate: [40, 60], ti: "0.3–0.4" };
-    return { ml: [5, 8], peep: "5", rate: y < 1 ? [25, 35] : y <= 6 ? [20, 25] : [12, 20], ti: y < 1 / 12 ? "0.3–0.4" : y < 1 ? "0.4–0.7" : y < 12 ? "0.6–0.9" : "0.8–1.2" };
+    if (pma != null && pma < 37) return { pre: true, ml: [4, 6], peep: "5–7", rate: [40, 60], ti: "0.3–0.4", ps: null };
+    return { ml: [5, 8], peep: "5", rate: y < 1 ? [25, 35] : y <= 6 ? [20, 25] : [12, 20], ti: y < 1 / 12 ? "0.3–0.4" : y < 1 ? "0.4–0.7" : y < 12 ? "0.6–0.9" : "0.8–1.2", ps: y < 1 ? 10 : y < 6 ? 8 : 6 };
   }
   function vol(lo, hi, w) { var f = function (x) { return x < 10 ? Math.round(x * 10) / 10 : Math.round(x); }, a = f(lo * w), b = f(hi * w); return (a === b ? a : a + "–" + b) + " mL"; }
   // One row of the doses-and-limits table: the dose text, its written maximum and who the row is for.
