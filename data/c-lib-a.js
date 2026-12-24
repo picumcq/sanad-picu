@@ -258,18 +258,33 @@
       lines.push("Caution: RSBI is adult-derived and not validated as a stand-alone extubation criterion in children — use within a full readiness assessment.");
       return { headline: ["RSBI", rsbi.toFixed(0) + " /min/L"], lines: lines };
     } },
-  { id: "rox", group: "respiratory", name: "ROX Index", blurb: "HFNC failure predictor — adult-derived",
-    formula: "ROX = (SpO₂ ÷ FiO₂) ÷ RR",
-    source: "Roca O et al. An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy. Am J Respir Crit Care Med. 2019;199(11):1368-1376. PMID: 30576221.",
+  { id: "rox", group: "respiratory", name: "ROX Index (high flow)", blurb: "Will high flow be enough? With pediatric study limits",
+    formula: "ROX = (SpO₂ ÷ FiO₂) ÷ respiratory rate\nROX-HR = ROX ÷ heart rate × 100",
+    source: "Children:\nKannikeswaran N et al. Eur J Pediatr. 2022;181(11):3977-3983. PMID: 36102995.\nNascimento MS et al. Sci Rep. 2024;14:389. PMID: 38172405.\nYuniar I et al. BMC Pulm Med. 2024;24:216. PMID: 38698400.\nYuwattana et al. Pediatr Pulmonol. 2026;61(11). DOI: 10.1002/ppul.71937. PMID: 43076029 (abstract read).\nWebb et al. Respir Care. 2022;67(11):1377-1384. PMID: 35853705 (abstract read).\nStudies where it did not work: Milesi 2024, PMID 38197495; Vasquez-Hoyos 2024, PMID 38305069; Le Pallec 2025, PMID 40478439; Kannikeswaran 2026, PMID 41661547 (abstracts read).\nAdults: Roca O et al. Am J Respir Crit Care Med. 2019;199(11):1368-1376. PMID: 30576221.",
     fields: [
       { id: "spo2", label: "SpO₂ (%)", step: "0.1" },
-      { id: "fio2", label: "FiO₂ (0.21–1.00)", step: "0.01" },
-      { id: "rr", label: "Respiratory rate (/min)", step: "1" }
+      { id: "fio2", label: "FiO₂ (0.21–1.00, or %)", step: "0.01" },
+      { id: "rr", label: "Respiratory rate (/min)", step: "1" },
+      { id: "hr", label: "Heart rate (/min), optional", step: "1", opt: true },
+      { id: "t", label: "Time on high flow", type: "select", options: [["0", "Just started"], ["1", "About 1 h"], ["1.5", "About 1.5 h"], ["6", "About 6 h"], ["12", "About 12 h"]], def: "1" },
+      { id: "age", label: "Age (years)", step: "0.1", prefill: "age", opt: true }
     ],
     compute: function (v) {
-      if (v.spo2 == null || v.fio2 == null || v.rr == null) return null;
-      var rox = (v.spo2 / v.fio2) / v.rr;
-      return { headline: ["ROX index", rox.toFixed(2)], lines: ["In adults on HFNC, ROX ≥4.88 at 12 h was reassuring (lower intubation risk).", "Caution: pediatric evidence is limited — do not use adult thresholds alone to decide escalation in children."] };
+      if (!v.spo2 || !v.fio2 || !v.rr) return null;
+      var f = v.fio2 > 1 ? v.fio2 / 100 : v.fio2;
+      if (f < 0.21 || f > 1 || v.spo2 > 100) return { headline: ["ROX index", "Check the values"], lines: ["FiO₂ is 0.21–1.00 (or 21–100%), and SpO₂ is at most 100%."] };
+      var x = v.spo2 / f / v.rr, a = v.age, L = [], young = a == null || a < 2, child = a == null || a < 18, t = v.t || "1", at = function (lim, who) { L.push((x < lim ? "**Below " : "Not below ") + lim + (x < lim ? "**" : "") + ": " + who); };
+      if (child) {
+        if (t === "0" && young) L.push(x < 5.39 ? "**Below 5.39**: lowest quarter in bronchiolitis under 2 years. Needing pressure support was about 3 times more likely than above 8.21." : x > 8.21 ? "Above 8.21: highest quarter in bronchiolitis under 2 years, the lowest risk." : "Between 5.39 and 8.21: middle group in bronchiolitis under 2 years.");
+        else if (t === "0") L.push("No useful limit at the start after 2 years of age. Repeat at 1 h.");
+        if (t === "1") at(5.52, "limit at 60 min, 1 month to 18 years. It caught 90% of failures, with 29% false alarms.");
+        if (t === "1.5") at(5.68, "limit at 90 min, 1 month to 18 years. It caught 78% of failures, with 24% false alarms.");
+        if (t === "12") { if (young) at(7.18, "limit at 12 h in infants with bronchiolitis. It caught 92% of failures, with 46% false alarms."); if (a == null || a >= 2) at(7.1, "limit at 12 h, under 18 years. It caught 71% of failures, with 35% false alarms."); }
+        if (t === "6") L.push("No agreed ROX limit at 6 h in children. Compare with the earlier value" + (young ? ", or add the heart rate." : "."));
+      } else L.push(x >= 4.88 ? "Adult limit: 4.88 or above is the lower-risk side." : "Adult limit: below 4.88, higher risk.");
+      if (v.hr) { var h = x / v.hr * 100; L.push("ROX-HR " + h.toFixed(1) + (young && (t === "1" || t === "6") ? (h < 3 ? ": **below 3**, more failures at 1 h and 6 h up to 2 years." : ": 3 or above, fewer failures at 1 h and 6 h up to 2 years.") : ". The limit of 3 is for 1 h and 6 h, up to 2 years.")); }
+      L.push("A weak test in children: other studies found no value. Tiring, drowsy or working harder? Step up now, whatever the number.");
+      return { headline: ["ROX index", x.toFixed(2)], lines: L };
     } },
   { id: "etco2-gap", group: "respiratory", name: "PaCO₂–EtCO₂ Gradient", blurb: "Arterial to end-tidal CO₂ difference",
     formula: "Gradient = PaCO₂ − EtCO₂",

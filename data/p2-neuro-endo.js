@@ -109,10 +109,17 @@ Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Scr
     treatment: `1. ABCDE and PICU admission: give oxygen, secure IV access, treat pain and distress early; intubate for airway compromise, exhaustion or refractory spasms.
 2. Find and treat the trigger: antibiotics for infection, analgesia, treat constipation and reflux, correct electrolytes and dehydration.
 3. Restore any abruptly stopped dystonia therapy (especially baclofen) urgently with neurology advice — withdrawal can itself drive the storm.
-4. Start the enteral dystonia ladder with neurology: **clonidine** (enteral or transdermal) as a sedating antidystonic backbone, plus **trihexyphenidyl** and **baclofen** titrated by specialists — dosing is individualized and deliberately protocol-led rather than fixed here.
+4. Start the enteral dystonia ladder with neurology: **clonidine** (enteral or transdermal) as a sedating antidystonic backbone, plus **trihexyphenidyl** and **baclofen** titrated by specialists. Tetrabenazine and gabapentin are the next choices.
 5. Give IV fluids generously for rhabdomyolysis (aim for good urine output per local rhabdomyolysis protocol) and treat hyperkalemia and AKI per standard pathways.
-6. If spasms remain refractory: escalate sedation in PICU, e.g. **midazolam infusion** or **clonidine / dexmedetomidine infusion** per local protocol, titrated to spasm control and comfort.
-7. Deep sedation with neuromuscular blockade and ventilation is a last resort for life-threatening spasms, hyperthermia or rhabdomyolysis, with neurology agreement.
+6. Help the child to sleep: sleep stops dystonia. Step up in PICU, few drugs at good doses:
+>> Drug | Dose
+> Clonidine, enteral | 1–5 mcg/kg a dose, 3 times a day ;; In PICU up to every 3 h, by BP and heart rate
+> Clonidine IV | 0.25–2 mcg/kg/h ;; Does not depress breathing
+> Chloral hydrate, enteral | From 30 mg/kg (max 1,000 mg) every 3–6 h; the maximum is usual practice ;; More than three times this is published, in PICU only
+> Midazolam IV | 0.03–0.1 mg/kg/h ;; Tolerance comes fast
+> Propofol IV, ventilated | 0.3–3 mg/kg/h ;; Shortest time: propofol infusion syndrome
+- Dexmedetomidine infusion is another choice, per local protocol.
+7. Deep sedation with neuromuscular blockade and ventilation is for life-threatening spasms, hyperthermia or rhabdomyolysis. Use a non-depolarizing agent; **no succinylcholine**.
 8. Early dietitian, physiotherapy and pressure-area care; protect joints and skin during prolonged spasms.`,
     escalation: `• Airway or bulbar failure, rising CK, AKI or hyperthermia: PICU, consider intubation and deep sedation.
 • Refractory despite the enteral ladder and ICU sedation: call tertiary neurology **early** (2024 recommendations). Options are deep brain stimulation and intrathecal baclofen. Send genetic tests early.
@@ -121,9 +128,11 @@ Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Scr
     pitfalls: `• Treating distress as purely behavioral or as pain alone and missing escalating dystonia.
 • Missing baclofen withdrawal (including pump failure) as the trigger — it can be fatal.
 • Under-hydrating evolving rhabdomyolysis until AKI is established; follow CK and potassium serially.
+• Metoclopramide, haloperidol, pimozide, or stopping baclofen, a benzodiazepine or tetrabenazine: each can start the storm.
 • Repeated bolus sedation without a maintenance ladder, so spasms rebound each time it wears off.
 • Confusing dystonic spasms with seizures and escalating antiepileptics while the dystonia goes untreated — use EEG and neurology input.`,
     sources: `Vogt LM, Yang K, Tse G, et al. Recommendations for the Management of Initial and Refractory Pediatric Status Dystonicus. Mov Disord. 2024;39(9):1435-1445. DOI: 10.1002/mds.29794. PMID: 38619077.
+Allen NM, Lin JP, Lynch T, King MD. Status dystonicus: a practice guide. Dev Med Child Neurol. 2014;56(2):105-112. DOI: 10.1111/dmcn.12339. (Sedative doses and severity grades. Based on case reports and expert practice.)
 Fasano A, Ricciardi L, Bentivoglio AR, et al. Status dystonicus: predictors of outcome and progression patterns of underlying disease. Mov Disord. 2012. DOI: 10.1002/mds.24981.
 Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr. 2017. DOI: 10.1097/MOP.0000000000000556.`
   },

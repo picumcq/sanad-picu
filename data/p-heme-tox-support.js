@@ -237,8 +237,21 @@ For the cause of severe anemia: reticulocyte count, LDH, bilirubin, direct antig
 > 50–70 g/L | Decide on the clinical picture
 > Below 50 g/L | Transfuse
 - Give **packed red cells 10–15 mL/kg at 5 mL/kg/h (max 1 adult unit)**.
-- Aim no more than 20 g/L above the trigger, then recheck.
-2. Higher red cell thresholds (typically 80–100 g/L, individualized): cyanotic cardiac disease, severe hypoxemia / PARDS, hemodynamic instability, active bleeding — decide with consultant / cardiology.
+- Aim no more than 20 g/L above the trigger, then recheck. After transfusion 70–95 g/L is enough.
+- Hemolytic anemia follows other rules: ask hematology.
+2. Red cells in special groups (TAXI 2018):
+>> Child, stable | Hemoglobin
+> Heart: two-ventricle repair | No red cells at 70 g/L or more
+> Heart: not yet repaired | Keep at least 70–90 g/L, by reserve
+> Heart: single ventricle, any stage | Do not transfuse on the number alone above 90 g/L
+> Weak ventricle or pulmonary hypertension | No target. No gain above 100 g/L
+> Acute brain injury | Consider between 70 and 100 g/L
+> Cancer or stem cell transplant | 70–80 g/L
+> Sickle cell, before general anesthesia | Raise to 100 g/L
+> Sickle cell, acute chest | Simple transfusion; exchange if getting worse
+> Kidney support (CKRT) | No routine red cells above 70 g/L
+> ECMO | By oxygen delivery, not by a number alone
+- **No number is agreed** for severe hypoxemia, unstable shock or active bleeding. Decide on oxygen delivery; improve output, oxygen and sedation too.
 3. Platelets, **10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)**:
 >> Count, × 10⁹/L | Give when
 > Below 10 | Always, to prevent bleeding
@@ -271,7 +284,7 @@ Escalate to ECMO center discussion if transfusion need reflects refractory cardi
 • Rapid transfusion of the chronically severely anemic child in high-output failure — small slow aliquots, reassess between units`,
     sources: `Lacroix J et al. Transfusion strategies for patients in pediatric intensive care units (TRIPICU). N Engl J Med. 2007;356:1609-1619. DOI: 10.1056/NEJMoa066240. PMID: 17442904.
 National Institute for Health and Care Excellence. Blood transfusion. NICE Guideline NG24. 2015.
-Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI). Consensus Recommendations for RBC Transfusion Practice in Critically Ill Children — Executive Summary. Pediatr Crit Care Med. 2018. PMID: 30180125.
+Valentine SL, Bembea MM, Muszynski JA, et al. Consensus Recommendations for RBC Transfusion Practice in Critically Ill Children From the Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI). Pediatr Crit Care Med. 2018;19(9):884-898. PMID: 30180125. (Full text read.)
 Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI-CAB). Plasma and platelet transfusion recommendations — Executive Summary. Pediatr Crit Care Med. 2022. DOI: 10.1097/PCC.0000000000002851.
 New HV, Berryman J, Bolton-Maggs PHB, et al. Guidelines on transfusion for fetuses, neonates and older children. Br J Haematol. 2016;175:784-828. PMID: 27861734. (Product volumes, rates and maximums; a 2026 edition exists.)`
   },

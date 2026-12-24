@@ -185,24 +185,38 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • EEG if seizures or diagnostic doubt; LP only after imaging and if infection remains a concern.`,
     treatment: `1. ABCDE:
 - Correct hypoglycemia.
-- Maintain normoxia, normothermia and normoglycemia.
-- Avoid hypotension.
+- Maintain normoxia. Treat a temperature above 38 °C.
+- Treat a lasting high glucose to 7.8–10 mmol/L (140–180 mg/dL), and avoid below 3.3 (60 mg/dL).
+- Treat low blood pressure firmly, above all with moyamoya or another narrowed artery.
 2. Urgent stroke / neurology and hematology consultation — treatment decisions in pediatric stroke are specialist-led.
 3. Thrombolysis is generally NOT recommended in children outside specialist consultation and protocol settings; do not give adult-protocol alteplase routinely.
 4. Mechanical thrombectomy may be considered in selected children with large-vessel occlusion at an experienced center — early referral is essential.
-5. Once hemorrhage is excluded, start **aspirin 1–5 mg/kg PO (max 300 mg)** daily for arterial ischemic stroke unless a cardioembolic or dissection indication for anticoagulation is decided by specialists.
-6. Sickle cell stroke: urgent exchange transfusion per hematology — do not delay for full work-up.
-7. Hemorrhagic stroke: reverse coagulopathy, control blood pressure with specialist advice, urgent neurosurgical discussion.`,
+5. Once hemorrhage is excluded, start **aspirin 3–5 mg/kg PO (max 300 mg)** daily for arterial ischemic stroke unless a cardioembolic or dissection indication for anticoagulation is decided by specialists.
+6. Sickle cell stroke: transfuse within hours, even before the MRI, with hematology.
+>> Hemoglobin | Do
+> Below 100 g/L | Simple red cell transfusion now, not above 110 g/L ;; Recheck within 2 h, then exchange
+> Above 100 g/L | Exchange transfusion from the start
+- Goal of the exchange: HbS about 15%, hemoglobin about 100 g/L.
+- Look for venous sinus clot too (MRV).
+7. Hemorrhagic stroke: urgent neurosurgical discussion.
+- Correct a bleeding disorder while imaging is arranged: factor, platelets.
+- Head up 30°, isotonic fluid, normal glucose and temperature. **Avoid hypotension**; lower a high pressure only with specialist advice.
+- No known bleeding disorder: image the vessels urgently. Most have a structural cause.
+- Continuous EEG if the child stays drowsy.
+8. Venous sinus clot (CSVT): confirm by MRV or CT venography.
+- Anticoagulate in most cases, with heparin first if bleeding is a worry. Ear or mastoid cause, bleeding, trauma or recent surgery: decide as a team.
+- Not anticoagulated: repeat imaging in 3–7 days.
+- Fluids, head up 30°, treat infection and seizures. Watch vision and ICP.`,
     escalation: `• Large-vessel occlusion: immediate discussion with a thrombectomy-capable center; time windows are extrapolated from adult practice and decisions are individualized.
 • Reduced consciousness, malignant MCA swelling or hemorrhage: PICU, raised-ICP management, neurosurgery.
 • Recurrent events or progressive arteriopathy: tertiary neurology / hematology work-up.
 • Arrange early rehabilitation, and screen swallowing before oral intake in children with bulbar or severe deficits.`,
     pitfalls: `• Stroke is diagnosed late in children because migraine and Todd paresis are assumed — image acute focal deficits.
 • Giving thrombolysis on adult criteria without pediatric specialist agreement.
-• Missing sickle cell disease as the cause and delaying exchange transfusion.
+• Missing sickle cell disease as the cause and delaying transfusion.
 • Aspirin before hemorrhage has been excluded on imaging.
 • Forgetting cardiac sources: undiagnosed congenital heart disease and endocarditis.`,
-    sources: `Ferriero DM et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association / American Stroke Association. Stroke. 2019.
+    sources: `Ferriero DM, Fullerton HJ, Bernard TJ, et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association / American Stroke Association. Stroke. 2019;50(3):e51-e96. DOI: 10.1161/STR.0000000000000183. (Full text read.)
 Royal College of Paediatrics and Child Health. Stroke in childhood: clinical guideline for diagnosis, management and rehabilitation. 2017.
 Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. DOI: 10.1161/STR.0000000000000513. PMID: 41582814. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },

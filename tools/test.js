@@ -147,7 +147,7 @@ for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id]; let cols = 0;
   assert(P({}) === null, "pleural blank"); assert(/^Transudate/.test(P({ fp: 3, sp: 6, fl: 120, sl: 200, ul: 300 })), "exactly 0.5 and 0.6 is not an exudate");
   assert(/^Exudate/.test(P({ fp: 3.1, sp: 6, fl: 100, sl: 300, ul: 300 })), "protein alone"); assert(/^Exudate/.test(P({ fp: 1, sp: 6, fl: 201, sl: 600, ul: 300 })), "LDH 2/3 alone");
   assert(/^Not enough/.test(P({ fp: 1, sp: 6 })), "one test cannot call a transudate"); assert(/complicated.*pH below 7.2, glucose below 2.2 mmol\/L, LDH above 1,000/.test(P({ fp: 5, sp: 6, fl: 1200, sl: 300, ul: 300, ph: 7.1, gl: 1.5 })), "complicated"); 
-  for (const p of o.PATHWAYS) for (const x of o.PATHWAY_CONTENT[p.id].extra || []) for (const l of x[2].split("\n")) if (l.startsWith(">>")) assert(l.split("|").length > 1, p.id + " " + l); }
+  for (const p of o.PATHWAYS) for (const x of o.PATHWAY_CONTENT[p.id].extra || []) for (const l of (x[2].t || x[2]).split("\n")) if (l.startsWith(">>")) assert(l.split("|").length > 1, p.id + " " + l); }
 // PALICC-2 non-invasive cut-off is S/F 250, not the 2015 value of 264
 { const P = (s, sf) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2: 50, spo2: sf / 2 }).verdict; assert(/^PARDS oxygenation criterion met/.test(P(1, 186)), "NIV met");
   const Q = (s, fio2, spo2) => o.SCORE_DEFS["pards-sev"].compute({ support: s, fio2, spo2 }).verdict; assert(/not met/.test(Q(1, 37, 95)), "S/F 257 is not PARDS"); assert(/^Possible PARDS/.test(Q(2, 40, 95)), "nasal possible"); assert(/No PALICC-2/.test(Q(3, 40, 95)), "other oxygen"); }
@@ -229,4 +229,24 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert.match(d.source, /Guidelines 2026/); for (const p of ["dka", "euglycemic-dka-hhs", "cerebral-edema-dka"]) if (o.PATHWAY_CONTENT[p]) assert.match(o.PATHWAY_CONTENT[p].sources, /43131056/, p);
   for (const [p, m] of [["hlh-mas", 39046779], ["dic", 40216223], ["pulmonary-embolism", 40423983], ["bronchiolitis", 40685806], ["status-asthmaticus", 40323974], ["tumor-lysis", 40903841], ["ph-crisis", 43018529], ["peds-stroke", 41582814]]) assert(o.PATHWAY_CONTENT[p].sources.includes(m), p);
 }
+{ // 1.21: CKiD U25, pediatric ROX, PE, PH, stroke, TAXI, dystonia
+  const L = id => o.LIB_CALCS.find(c => c.id === id), u = L("egfr-u25"), e = x => u.compute(Object.assign({ unit: "mgdl" }, x)), num = r => +r.headline[1].split(" ")[0];
+  assert.equal(num(e({ age: 12, sex: "m", height: 150, scr: 1 })), 59); assert.equal(num(e({ age: 12, sex: "f", height: 150, scr: 1 })), 54); assert.equal(num(e({ age: 20, sex: "m", height: 175, scr: 1 })), 89); assert.equal(num(e({ age: 20, sex: "f", height: 165, scr: 1 })), 68);
+  assert.equal(num(e({ age: 5, sex: "m", height: 110, scr: 0.5 })), Math.round(39 * Math.pow(1.008, -7) * 1.1 / 0.5)); assert.equal(num(e({ age: 15, sex: "f", cys: 1 })), Math.round(79.9 * Math.pow(0.974, 3))); assert.equal(num(e({ age: 15, sex: "m", cys: 1 })), 87);
+  assert.equal(num(e({ age: 12, sex: "m", height: 150, scr: 88.4, unit: "umol" })), 59); assert.equal(num(e({ age: 12, sex: "m", height: 150, scr: 1, cys: 1 })), Math.round((58.5 + 87.2 * Math.pow(1.011, -3)) / 2));
+  assert.match(e({ age: 0.5, sex: "m", height: 60, scr: 0.3 }).headline[1], /1–25/); assert.equal(e({ age: 5, sex: "", height: 100, scr: 1 }), null); assert.equal(e({ age: 5, sex: "m" }), null);
+  const x = v => L("rox").compute(Object.assign({ spo2: 95, fio2: 0.4, rr: 50, t: "1", age: 1 }, v)), J = r => r.lines.join("\n");
+  assert.equal(x({}).headline[1], "4.75"); assert.equal(x({ fio2: 40 }).headline[1], "4.75"); assert.match(J(x({})), /Below 5\.52/); assert.match(J(x({ rr: 40 })), /Not below 5\.52/); assert.match(J(x({ t: "12" })), /Below 7\.18/); assert.doesNotMatch(J(x({ t: "12", age: 8 })), /7\.18/);
+  assert.match(J(x({ hr: 170 })), /ROX-HR 2\.8: \*\*below 3/); assert.doesNotMatch(J(x({})), /4\.88/); assert.match(J(x({ age: 20 })), /Adult/); assert.match(x({ fio2: 0.1 }).headline[1], /Check/); for (const t of ["0", "1", "1.5", "6", "12"]) assert.match(J(x({ t })), /whatever the number/);
+  const P = id => o.PATHWAY_CONTENT[id]; assert.match(P("pulmonary-embolism").treatment, /3 mg\/kg \(max 100 mg\)/); assert.match(P("ph-crisis").treatment, /1–2 ng\/kg\/min/); assert.doesNotMatch(P("ph-crisis").sources, /43018529\. \(Newer/); assert.match(P("peds-stroke").treatment, /aspirin 3–5/); assert.match(P("transfusion").treatment, /No number is agreed/); assert.match(P("status-dystonicus").treatment, /no succinylcholine/);
+  assert.doesNotMatch(JSON.stringify(o.DRUG_CONTENT.sildenafil), /up to 1–2 mg|0\.5–3 mg/);
+}
+// Cardiac surgery algorithms: every line parses, every page has one, and doses agree with the page
+{ const o = require("./load.js"), ids = o.PATHWAYS.filter(p => p.system === "surgery").map(p => p.id), P = o.PATHWAY_CONTENT;
+  for (const id of ["postop-lcos", "postop-jet", "postop-pacing", "postop-bleeding", "postop-arrest", "ph-crisis", "chylothorax", "op-btt", "op-norwood", "op-glenn", "op-fontan", "op-switch", "op-coarctation", "op-tof", "op-tapvr"]) assert.equal(P[id].extra[0][0], "algo", id);
+  let k = 0; for (const p of o.PATHWAYS) { const x = (P[p.id].extra || []).find(y => y[0] === "algo"); if (!x) continue; k++; const L = x[2].t.trim().split("\n"); assert(x[2].src.length > 20 && L[0][0] === "*" && L[L.length - 1][0] === "=", p.id);
+    for (const l of L) { assert("*>!=?%".includes(l[0]), p.id + l); const q = l.slice(1).split("||"); if (l[0] === "?") assert.equal(q.length, 4, p.id + l); else if (l[0] === "%") { assert(q.length >= 3 && q.length <= 5, l); for (const c of q.slice(1)) assert.equal(c.split("|").length, 2, l); } else assert.equal(q.length, 1, l); } }
+  for (const p of o.PATHWAYS) for (const m of JSON.stringify(P[p.id]).split("\\n")) if (/^> /.test(m) && m.includes(" | ")) assert(!m.split(" | ")[0].includes(";;"), p.id + m);
+  assert(k >= 22); assert(/Henry BM/.test(P["postop-approach"].sources)); for (const id of ids) if (id.startsWith("op-")) assert(P[id].extra.some(x => x[0] === "defect"), id);
+  for (const f of o.FIGURES.filter(f => f.id.startsWith("les-"))) assert(/commons\.wikimedia\.org/.test(f.credit) && require("fs").existsSync(__dirname + "/../img/" + f.id + ".webp"), f.id); }
 console.log("total:", n, "assertions");

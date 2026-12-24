@@ -94,8 +94,11 @@ Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 20
     presentation: `Venous thromboembolism obstructing the pulmonary circulation — uncommon in children but under-recognized, and usually provoked.
 PICU risk factors: central venous catheter (the commonest association), nephrotic syndrome, malignancy, estrogen-containing contraception, thrombophilia, immobility, recent surgery, severe infection and dehydration.
 Signs: acute dyspnea, pleuritic chest pain, tachycardia, hypoxemia out of proportion to the chest examination, hemoptysis (older children).
-Massive PE: hypotension, obstructive shock, syncope or arrest with RV failure.
-Submassive PE: normotensive but with RV strain on echo or raised troponin / BNP.
+High-risk (massive) PE, any one of:
+- Arrest.
+- Systolic BP below the 5th centile for 15 min or more, or a vasoactive drug needed.
+- Normal BP with signs of shock. Children hold their pressure until late.
+Intermediate-risk (submassive) PE: no shock, but RV strain on imaging or a raised troponin.
 Maintain a high index of suspicion — a deteriorating child with a CVC and unexplained hypoxemia has PE on the list.`,
     differentials: `• Pneumonia or pneumothorax — fever, focal signs, or absent breath sounds point away
 • Sepsis with ARDS — bilateral infiltrates and a septic source
@@ -123,9 +126,16 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 > [0-1] Infusion, under 1 year | **28 units/kg/h**
 > [1-] Infusion, from 1 year | **20 units/kg/h**
 - Highest first rate 1650 units/h. Titrate to aPTT or anti-Xa per local protocol.
-5. Massive PE with hypotension or arrest: systemic thrombolysis with alteplase, in PICU with bleeding precautions.
-- Per hematology and the local massive-PE protocol.
-- Dosing regimens vary, so prescribe only against the local protocol (see Pitfalls).
+5. High-risk PE: open the artery quickly, by **alteplase** or by surgical embolectomy. Decide together with hematology, cardiology and surgery.
+>> Alteplase IV | Dose
+> Arrest or near arrest | **0.5 mg/kg (max 50 mg)** over 2 min ;; May repeat once after 15 min. Consider VA-ECMO
+> High-risk PE | 0.5 mg/kg/h for 6 h ;; Total **3 mg/kg (max 100 mg)**
+> Intermediate risk, only if chosen | 0.1–0.3 mg/kg/h for 6 h ;; Total max 50 mg
+- Doses come from one hospital's protocol, not from trials. Follow your local protocol if it differs.
+- Halve the heparin rate while alteplase runs. Keep platelets at 100 × 10⁹/L or more and fibrinogen at 1 g/L or more.
+- Newborn: plasma **10–20 mL/kg** before or with alteplase, because plasminogen is low.
+- Surgery is preferred with a clot inside the heart, an intracardiac shunt, a tumor clot, ECMO, or a reason not to give alteplase.
+- Intermediate risk: anticoagulation alone is often enough; watch closely for 48–72 h. If the clot must be opened, a catheter treatment is preferred.
 6. Remove or replace an infected or malpositioned culprit CVC once anticoagulated, with hematology and interventional advice; do not pull a line the child still depends on without a plan.
 7. After the acute phase, with hematology:
 >> Question | ASH/ISTH 2024
@@ -139,10 +149,12 @@ Arrest or refractory obstructive shock from proven / strongly suspected PE → t
 Any major bleeding on anticoagulation or thrombolysis → stop the infusion, urgent hematology advice, protamine for heparin effect where appropriate.`,
     pitfalls: `• Delaying anticoagulation for hours while awaiting CTPA in a high-suspicion child
 • Large fluid boluses in RV failure — the dilated RV gets worse, not better
+• Intubating without preparation: arrest is common. Have a vasoactive drug running, use ketamine or fentanyl, keep airway pressure low
 • Using adult D-dimer thresholds to rule out PE in a hospitalized child with a CVC
 • Forgetting the contraceptive pill, nephrotic syndrome or a family thrombophilia history in the adolescent history
 • Thrombolysing without hematology involvement and a bleeding plan, or using a remembered adult dose in a child`,
-    sources: `Monagle P, Azzam M, Bercovitz R, et al. American Society of Hematology/ISTH 2024 updated guidelines for treatment of venous thromboembolism in pediatric patients. Blood Adv. 2025;9(10):2587-2636. DOI: 10.1182/bloodadvances.2024015328. PMID: 40423983.
+    sources: `Ross C, Kumar R, Pelland-Marcotte MC, et al. Acute management of high-risk and intermediate-risk pulmonary embolism in children: a review. Chest. 2022;161(3):791-802. DOI: 10.1016/j.chest.2021.09.019. (Expert review; the alteplase doses are one children's hospital's protocol.)
+Monagle P, Azzam M, Bercovitz R, et al. American Society of Hematology/ISTH 2024 updated guidelines for treatment of venous thromboembolism in pediatric patients. Blood Adv. 2025;9(10):2587-2636. DOI: 10.1182/bloodadvances.2024015328. PMID: 40423983.
 Monagle P, Cuello CA, Augustine C, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2(22):3292-3316. DOI: 10.1182/bloodadvances.2018024786. PMID: 30482766.
 Monagle P, Chan AKC, Goldenberg NA, et al. Antithrombotic therapy in neonates and children: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012.`
   },

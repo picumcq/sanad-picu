@@ -211,15 +211,19 @@ CXR / ultrasound for effusion size and drain position; echo for venous pressures
 Venous imaging (ultrasound / CT venogram) if thrombosis or SVC obstruction is suspected.
 Dietitian review from day one — losses are a nutritional emergency, not just a surgical one.`,
     treatment: `1. Drain the effusion if respiratory compromise; replace large losses and monitor electrolytes and albumin.
-2. Stop enteral long-chain fat: switch to a **medium-chain triglyceride (MCT)** based feed, or fat-free feed, per dietitian plan.
-3. If output remains high, stop enteral feeds entirely and start parenteral nutrition — gut rest is the most effective conservative step.
+2. Stop long-chain fat: a **medium-chain triglyceride (MCT)** feed or a fat-modified diet. Judge it by the drain volume after 24–72 h.
+3. Step up to nil by mouth with parenteral nutrition for:
+- Above 20 mL/kg/day after the trial or on any day.
+- Above 10 mL/kg/day after 4–5 days on the diet.
 4. **Octreotide** infusion: start 1 mcg/kg/h, step up daily, up to 10 mcg/kg/h. Review at 48–72 h.
+- The 2024 Work Group starts at 3 mcg/kg/h, doubled daily to 10.
 - In newborns it worked in about half; 14% had side effects.
 - Consensus steps go by the drain volume a day: try the fat-modified feed first, add drugs sooner if output is high (2022).
 5. Replace immunoglobulin and fat-soluble vitamins if losses are prolonged; monitor lymphopenia and infection risk.
 6. Treat any central venous thrombosis (anticoagulation) and optimize venous pressures — a leak will not seal against high downstream pressure.
-7. Reintroduce feeds gradually (MCT first) once output is minimal for 24–48 h, watching for recurrence.`,
-    escalation: `High output persisting beyond **1–2 weeks** of maximal conservative therapy, or nutritional / immunological depletion → surgical referral for thoracic duct ligation or pleurodesis.
+7. Drain out below 5 mL/kg/day. Once below 10 mL/kg/day, keep the MCT diet for **2 weeks** from that day; longer in some centers after a Glenn or Fontan.`,
+    escalation: `Above 10 mL/kg/day after **7 days nil by mouth**: refractory. Echo and catheter for a pressure problem, then a lymphatic center for imaging and embolization.
+High output persisting beyond **1–2 weeks** of maximal conservative therapy, or nutritional / immunological depletion → surgical referral for thoracic duct ligation or pleurodesis.
 Fontan patients with chylothorax → urgent cardiology review; consider catheter study to find and treat a pressure problem or a ligatable lymphatic channel.
 Recurrent effusion with respiratory failure → re-drain, ventilatory support, and lymphatic imaging (MR lymphangiography) at a specialist center.
 Any signs of sepsis in an immunoglobulin- and lymphocyte-depleted child → treat early and aggressively.`,
@@ -228,7 +232,9 @@ Any signs of sepsis in an immunoglobulin- and lymphocyte-depleted child → trea
 • Forgetting the hidden losses: lymphocytes, immunoglobulin, albumin, fat-soluble vitamins
 • Missing central venous thrombosis as the treatable driver
 • Prolonged conservative management in a Fontan patient whose venous pressures are the real problem`,
-    sources: `Lion RP, Winder MM, Amirnovin R, et al. Development of consensus recommendations for the management of post-operative chylothorax in paediatric CHD. Cardiol Young. 2022;32(8):1202-1209. DOI: 10.1017/S1047951122001871. PMID: 35792060.
+    sources: `Chylothorax Work Group. Postoperative chylothorax algorithm, version 2.0. March 28, 2024.
+Winder MM, Schwartz S, Buckley JR, et al. Optimal fat-modified diet duration for the treatment of postoperative chylothorax in children. Ann Thorac Surg. 2023.
+Lion RP, Winder MM, Amirnovin R, et al. Development of consensus recommendations for the management of post-operative chylothorax in paediatric CHD. Cardiol Young. 2022;32(8):1202-1209. DOI: 10.1017/S1047951122001871. PMID: 35792060.
 Bellini C, Cabano R, De Angelis LC, et al. Octreotide for congenital and acquired chylothorax in newborns: A systematic review. J Paediatr Child Health. 2018;54(8):840-847. DOI: 10.1111/jpc.13889. PMID: 29602276.
 Mery CM et al. Incidence and treatment of chylothorax after cardiac surgery in children: analysis of a large multi-institution database. J Thorac Cardiovasc Surg. 2014;147(2):678-686.e1. PMID: 24246545.
 Note: no randomised guideline exists for post-operative chylothorax management; dietary, octreotide and surgical steps reflect the practice patterns documented in the above cohort and standard pediatric cardiac surgical practice — verify against local protocol.`
@@ -418,8 +424,16 @@ FBC, electrolytes, lactate; review sedation adequacy and recent trigger events (
 3. Correct acidosis: optimize ventilation to a mild respiratory alkalosis short-term and correct metabolic acidosis; treat hypoxia, hypercapnia, hypothermia and hypocalcemia.
 4. Start or maximize **inhaled nitric oxide** — typical starting dose **20 ppm** — and confirm delivery at the patient end.
 5. Support the systemic circulation to protect RV coronary perfusion: **norepinephrine** or vasopressin infusion per local protocol; avoid systemic vasodilators and avoid large fluid boluses — small **5–10 mL/kg** aliquots only if clearly underfilled.
-6. Add a second pulmonary vasodilator per specialist advice (inhaled or IV prostacyclin, or enteral sildenafil when the gut works); milrinone supports the RV if systemic pressure allows.
-7. Once stabilized: minimize triggers — pre-medicate before suction, maintain sedation, and wean iNO very slowly with a written plan.`,
+6. Add a second pulmonary vasodilator with the PH team. Milrinone supports the RV if systemic pressure allows.
+>> Drug | Start
+> Epoprostenol IV | 1–2 ng/kg/min, then raise ;; Lasts 2–5 min: never let it run out
+> Treprostinil IV or SC | 1–2 ng/kg/min, then raise
+> Iloprost, inhaled | 2.5 mcg a dose, 1.25 mcg in a small child ;; Up to 5 mcg, 6–9 times a day. Can cause wheeze
+> Sildenafil IV | 2–4 mg/kg/day as an infusion, usually no bolus
+> Sildenafil, enteral | 0.3–0.5 mg/kg (max 20 mg) a dose ;; 4 times a day under 1 year, 3 times above
+- Low systemic pressure or poor V/Q match: choose an inhaled drug before an IV prostacyclin.
+- Do not go above 1 mg/kg a dose of enteral sildenafil in infants: more deaths were seen.
+7. Once stabilized: minimize triggers — pre-medicate before suction, maintain sedation, and wean iNO very slowly with a written plan. Sildenafil, enteral or IV, helps to prevent rebound.`,
     escalation: `Any PH crisis → consultant intensivist and cardiology / pulmonary hypertension service immediately.
 Recurrent or refractory crisis → discuss inhaled prostacyclin escalation and transfer to a specialist PH / ECMO center; VA-ECMO is the rescue for refractory RV failure.
 Post-operative crisis with tamponade physiology → bedside echo and surgical review for resternotomy.
@@ -427,11 +441,12 @@ Repeated crises → catheter laboratory review for residual lesions or a treatab
     pitfalls: `• Suctioning or agitating the child during the crisis — stimulation perpetuates it
 • Stopping iNO abruptly for transport or a circuit change — rebound can be fatal
 • Large fluid boluses distending a failing RV and worsening septal shift
+• Nitric oxide when the problem is a failing left ventricle: the lungs flood
 • Dropping systemic pressure with sedative or vasodilator boluses — the RV perfuses against systemic pressure
 • Missing a simple DOPE cause while escalating exotic therapy`,
     sources: `Abman SH et al. Pediatric Pulmonary Hypertension: Guidelines From the American Heart Association and American Thoracic Society. Circulation. 2015;132:2037-2099. DOI: 10.1161/CIR.0000000000000329. PMID: 26534956.
 Ivy D, Rosenzweig EB, Abman SH, et al. Embracing the challenges of neonatal and paediatric pulmonary hypertension (7th World Symposium on Pulmonary Hypertension, paediatric task force). Eur Respir J. 2024;64(4):2401345. DOI: 10.1183/13993003.01345-2024. PMID: 39209483.
-Hansmann G, Idorn L, Melicoff E, et al. Treatment of pulmonary hypertension in infants, children and young adults. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
+Hansmann G, Idorn L, Melicoff E, et al. Treatment of pulmonary hypertension in infants, children and young adults. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529. (Full text read: drug table and newborn table.)`
   },
   "duct-dependent": {
     presentation: `The neonate whose systemic or pulmonary circulation depends on a patent ductus arteriosus — well at birth, collapsing as the duct closes, usually in the first days of life.

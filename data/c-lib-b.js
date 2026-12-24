@@ -265,6 +265,32 @@
         var egfr = 0.413 * v.height / scrMg;
         return { headline: ["eGFR (bedside CKiD)", r(egfr, 1) + " mL/min/1.73 m2"], lines: ["Creatinine used: " + r(scrMg, 2) + " mg/dL. Validated in children with CKD using enzymatic creatinine; unreliable when creatinine is changing rapidly (AKI)."] };
       } },
+    { id: "egfr-u25", group: "renal", name: "eGFR - CKiD U25 (ages 1–25)", blurb: "Age and sex based eGFR from creatinine, cystatin C, or both.",
+      formula: "Creatinine: eGFR = K × height (m) ÷ creatinine (mg/dL)\nCystatin C: eGFR = K ÷ cystatin C (mg/L)\nBoth: the average of the two\n---\n>> K for creatinine | Male ;; Female\n> 1 to under 12 y | 39.0 × 1.008^(age − 12) ;; 36.1 × 1.008^(age − 12)\n> 12 to under 18 y | 39.0 × 1.045^(age − 12) ;; 36.1 × 1.023^(age − 12)\n> 18–25 y | 50.8 ;; 41.4\n---\n>> K for cystatin C | Value\n> Male, 1 to under 15 y | 87.2 × 1.011^(age − 15)\n> Male, 15 to under 18 y | 87.2 × 0.960^(age − 15)\n> Male, 18–25 y | 77.1\n> Female, 1 to under 12 y | 79.9 × 1.004^(age − 12)\n> Female, 12 to under 18 y | 79.9 × 0.974^(age − 12)\n> Female, 18–25 y | 68.3",
+      source: "Pierce CB, Muñoz A, Ng DK, Warady BA, Furth SL, Schwartz GJ. Age- and sex-dependent clinical equations to estimate glomerular filtration rates in children and young adults with chronic kidney disease. Kidney Int. 2021;99(4):948-956. DOI: 10.1016/j.kint.2020.10.047. PMID: 33301749.",
+      fields: [
+        { id: "age", label: "Age (years)", step: "0.1", prefill: "age" },
+        { id: "sex", label: "Sex", type: "select", options: [["", "Choose"], ["m", "Male"], ["f", "Female"]], def: "" },
+        { id: "height", label: "Height (cm)", step: "0.5", opt: true },
+        { id: "scr", label: "Serum creatinine", step: "0.01", opt: true },
+        { id: "unit", label: "Creatinine unit", type: "select", options: [["mgdl", "mg/dL"], ["umol", "micromol/L"]], def: "mgdl" },
+        { id: "cys", label: "Cystatin C (mg/L), if known", step: "0.01", opt: true }
+      ],
+      compute: function (v) {
+        if (v.age == null || !v.sex) return null;
+        if (v.age < 1 || v.age >= 26) return { headline: ["eGFR (CKiD U25)", "For ages 1–25 only"], lines: ["Under 1 year no bedside formula is reliable. Use the trend and the normal creatinine for age."] };
+        var a = v.age, m = v.sex === "m", mg = v.scr ? (v.unit === "umol" ? v.scr / 88.4 : v.scr) : null, P = Math.pow;
+        var kc = m ? (a < 12 ? 39 * P(1.008, a - 12) : a < 18 ? 39 * P(1.045, a - 12) : 50.8) : (a < 12 ? 36.1 * P(1.008, a - 12) : a < 18 ? 36.1 * P(1.023, a - 12) : 41.4);
+        var ky = m ? (a < 15 ? 87.2 * P(1.011, a - 15) : a < 18 ? 87.2 * P(0.960, a - 15) : 77.1) : (a < 12 ? 79.9 * P(1.004, a - 12) : a < 18 ? 79.9 * P(0.974, a - 12) : 68.3);
+        var c = mg && v.height ? kc * v.height / 100 / mg : null, y = v.cys ? ky / v.cys : null;
+        if (c == null && y == null) return null;
+        var e = c != null && y != null ? (c + y) / 2 : c != null ? c : y, g = e >= 90 ? "G1" : e >= 60 ? "G2" : e >= 45 ? "G3a" : e >= 30 ? "G3b" : e >= 15 ? "G4" : "G5", L = [];
+        if (c != null) L.push("From creatinine: " + r(c, 0) + " (K " + r(kc, 1) + ", creatinine " + r(mg, 2) + " mg/dL).");
+        if (y != null) L.push("From cystatin C: " + r(y, 0) + " (K " + r(ky, 1) + ").");
+        if (c != null && y != null && Math.abs(c - y) > 0.3 * e) L.push("The two differ by more than 30%. Think of low muscle (creatinine reads too high) or of steroids, thyroid disease or inflammation (cystatin C reads too low).");
+        L.push("Grade " + g + (e < 60 ? ", if it lasts more than 3 months." : "."), "Not valid while creatinine is still rising or falling (AKI).");
+        return { headline: ["eGFR (CKiD U25)", r(e, 0) + " mL/min/1.73 m2"], lines: L };
+      } },
     { id: "crcl-measured", group: "renal", name: "Measured Creatinine Clearance", blurb: "Timed urine collection creatinine clearance, optionally normalized to 1.73 m2.",
       formula: "CrCl (mL/min) = (urine Cr x urine volume mL) / (serum Cr x collection minutes); normalized = CrCl x 1.73 / BSA",
       source: "Method note: measured creatinine clearance = urine Cr x urine flow / plasma Cr - definitional clearance formula (timed collection).",

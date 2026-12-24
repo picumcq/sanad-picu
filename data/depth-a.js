@@ -227,7 +227,7 @@ Loss means malnutrition, infection and clotting, not just fluid.
 Medium-chain fats enter the portal vein directly, so they reduce lymph flow while still feeding the child.`,
 a: `Typical ladder: low-fat MCT feed for 5–7 days, then nil by mouth with parenteral nutrition and octreotide, then lymphatic imaging with embolization or duct ligation at about 2–4 weeks.
 Treat any obstruction or raised right heart pressure first.
-Continue the low-fat diet about 6 weeks after the leak stops.` },
+Low-fat diet: 2 weeks was enough in the 2023 multicenter study. Many units still use 4–6 weeks.` },
 "svt": { n: `Infant above 220/min, child above 180/min, fixed rate, absent or abnormal P waves, sudden start and stop.
 Success of adenosine is about 80–95% when given fast into a large proximal vein.
 Synchronized shock: 0.5–1 J/kg, then 2 J/kg.`,
@@ -285,7 +285,7 @@ Pre-oxygenate and pre-sedate before suction and any procedure.`,
 w: `Hypoxia, acidosis, pain and cold tighten pulmonary arterioles. The thin right ventricle dilates, pushes the septum to the left, and both outputs fall.
 That spiral ends in arrest within minutes, so prevention is stronger than any drug.
 High lung volume and collapse both raise resistance; aim for normal functional residual capacity.`,
-a: `Never stop nitric oxide or a prostacyclin suddenly. Reduce in steps to 1 ppm, with sildenafil cover if rebound has happened.
+a: `Never stop nitric oxide or a prostacyclin suddenly. Reduce in steps to 1 ppm. Sildenafil, by mouth or IV, helps to prevent rebound.
 If the crisis breaks through: atrial septostomy or ECMO in a specialist center.
 Look for the reason: residual lesion, pulmonary vein stenosis, airway disease, thrombus.` },
 "duct-dependent": { n: `Collapse typically at 3–14 days of life. Hyperoxia test: PaO₂ below 100–150 mmHg in 100% oxygen suggests a cyanotic lesion.
@@ -324,10 +324,11 @@ Removing even a small amount restores output, because the pressure–volume curv
 a: `Send fluid for cells, culture, protein, cytology and TB tests as the history suggests.
 Causes: post-operative, infection, malignancy, uremia, autoimmune, central line erosion in neonates.
 Post-pericardiotomy syndrome at 1–6 weeks: fever, pain and effusion.` },
-"pulmonary-embolism": { n: `Massive: hypotension or arrest. Submassive: normal BP with right ventricular strain or raised troponin/BNP.
+"pulmonary-embolism": { n: `High risk: arrest, low BP, or shock with a normal BP. Intermediate: no shock, but right ventricular strain or raised troponin.
 Most children have a risk factor; a central line is the main one.
 Anti-Xa target 0.35–0.7 units/mL for heparin, 0.5–1 for enoxaparin.`,
 m: `Continuous ECG, SpO₂, BP; echo for right heart size and septal position.
+On alteplase: neuro checks, puncture sites, fibrinogen and platelets.
 aPTT or anti-Xa 4 h after starting and after each change. Platelets every 2–3 days for heparin-induced thrombocytopenia.
 Look for limb swelling and a line-related clot.`,
 w: `Clot obstructs flow and releases vasoconstrictors. Right ventricular pressure rises, the septum bows, the left heart empties.
@@ -402,11 +403,11 @@ Thrombectomy may be possible up to 6–24 h in large-vessel occlusion, in a spec
 Treat BP in ischemic stroke only if well above the 95th centile or for thrombolysis.`,
 m: `Neuro checks every 15 min for 2 h, then hourly for 24 h.
 SpO₂ above 94%, temperature below 37.5 °C, glucose 4–10 mmol/L, head flat unless ICP is raised.
-Large middle cerebral infarct: swelling peaks at day 2–4; call neurosurgery early for possible craniectomy.`,
+Infarct over half of the middle cerebral territory: swelling peaks at day 2–4. Discuss craniectomy in the first 24 h, or repeat imaging over 72 h.`,
 w: `About half of childhood strokes are ischemic, half hemorrhagic. Main causes: arteriopathy, heart disease, sickle cell disease, dissection, infection and clotting disorders.
 The penumbra is kept alive by collateral flow, so avoid hypotension and hyperventilation.
 Mimics are common: migraine, post-ictal weakness, functional, demyelination. MRI with diffusion sorts them.`,
-a: `Sickle cell stroke: exchange transfusion first, not thrombolysis.
+a: `Sickle cell stroke: transfuse first, not thrombolysis. Hemoglobin below 100 g/L: simple transfusion at once, then exchange.
 Search: vessel imaging head and neck, echo with bubble study, thrombophilia, infection including varicella.
 Prevention continues for at least 2 years in most arteriopathies. Start rehabilitation in the first 48 h.` },
 "gbs-weakness": { n: `20/30/40 rule: consider intubation when vital capacity is below 20 mL/kg, maximal inspiratory pressure weaker than −30, expiratory below 40 cmH₂O, or a fall above 30%.
@@ -471,12 +472,12 @@ Most recover in 1–2 weeks. Repeat MRI if recovery is incomplete.
 Antiseizure treatment is usually short; stop when the trigger and imaging have cleared.` },
 "status-dystonicus": { n: `Dystonia Severity Action Plan:
 >> Grade | Child
-> 1 | Sits comfortably
-> 2 | Irritable
-> 3 | Cannot lie
-> 4 | Early metabolic change
-> 5 | Full decompensation
-CK above 1000 IU/L, fever and dark urine mark danger.
+> 1 | Sits comfortably, sleeps ;; No change
+> 2 | Irritable, cannot sit, settles only lying ;; Review within days
+> 3 | Cannot lie, sleep broken ;; Urgent review, check CK
+> 4 | As 3, with fever, dehydration or CK above 1000 IU/L ;; HDU or PICU
+> 5 | Organ failure: breathing, kidney or circulation ;; PICU
+Grades 4 and 5 are status dystonicus. Dark urine marks danger.
 Triggers are found in most: infection, pain, drug change, device failure.`,
 m: `CK, potassium, creatinine and urine color every 6–12 h.
 Temperature, airway, swallow, sleep. Record hours of sleep: sleep stops dystonia.

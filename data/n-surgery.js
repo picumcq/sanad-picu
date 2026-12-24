@@ -7,7 +7,7 @@
     pals: "Marino BS, Tabbutt S, MacLaren G, et al. Cardiopulmonary resuscitation in infants and children with cardiac disease. Circulation. 2018;137(22):e691-782.",
     prima: "Hoffman TM, Wernovsky G, Atz AM, et al. Milrinone in preventing low cardiac output syndrome. Circulation. 2003;107(7):996-1002. DOI: 10.1161/01.CIR.0000051365.81920.28",
     wern: "Wernovsky G, Wypij D, Jonas RA, et al. Postoperative course after the arterial switch operation. Circulation. 1995;92(8):2226-35.",
-    ph: "Hansmann G, Koestenberger M, Alastalo TP, et al. 2019 consensus on paediatric pulmonary hypertension (EPPVDN). J Heart Lung Transplant. 2019;38(9):879-901. DOI: 10.1016/j.healun.2019.06.022",
+    ph: "Hansmann G, Idorn L, Melicoff E, et al. EPPVDN consensus on pediatric pulmonary hypertension. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529\nHansmann G, Koestenberger M, Alastalo TP, et al. 2019 consensus on paediatric pulmonary hypertension (EPPVDN). J Heart Lung Transplant. 2019;38(9):879-901. DOI: 10.1016/j.healun.2019.06.022",
     block: "Romer AJ, Tabbutt S, Etheridge SP, et al. Atrioventricular block after congenital heart surgery. J Thorac Cardiovasc Surg. 2019;157(3):1168-77. DOI: 10.1016/j.jtcvs.2018.09.142\nKruse K, Matsubara M, Schaeffer T, et al. Postoperative atrioventricular block. Eur J Cardiothorac Surg. 2025;67(3):ezaf059. DOI: 10.1093/ejcts/ezaf059",
     jet: "Sasikumar N, Kumar RK, Balaji S. Junctional ectopic tachycardia in children. Ann Pediatr Cardiol. 2021;14(3):372-81. DOI: 10.4103/apc.apc_35_21",
     ohye: "Ohye RG, Sleeper LA, Mahony L, et al. Comparison of shunt types in the Norwood procedure. N Engl J Med. 2010;362:1980-92.",
