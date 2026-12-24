@@ -55,15 +55,6 @@
 
   function scr(x, y, w, h) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="8" fill="#0b1513"/>'; }
   function wt(x, y, s, c, a) { return '<text x="' + x + '" y="' + y + '" font-size="11" text-anchor="' + (a || "start") + '" style="fill:' + (c || "#dfe9e5") + '">' + s + "</text>"; }
-  /* ---------- HFOV: loss of swing along the airway ---------- */
-  var hf = (function () {
-    var o = scr(4, 4, 352, 132), i, d1 = "", d2 = "", y = 74; for (i = 0; i <= 330; i++) { var s = Math.sin(i / 330 * Math.PI * 12); d1 += (i ? "L" : "M") + (15 + i) + " " + (y - s * 44).toFixed(1); d2 += (i ? "L" : "M") + (15 + i) + " " + (y - Math.sin(i / 330 * Math.PI * 12 - 0.9) * 9).toFixed(1); }
-    o += ln("M15 " + y + "H345", "#5d7770", 1.2, 'stroke-dasharray="5 4"') + ln(d1, "#ffd34e", 2) + ln(d2, "#fff", 2) + wt(16, 18, "At the tube", "#ffd34e") + wt(344, 18, "In the lung", "#fff", "end");
-    var r = [["Mean pressure", "Opens the lung", "Oxygen"], ["Amplitude up", "Bigger swing", "CO₂ falls"], ["Hz down", "Longer stroke", "CO₂ falls"]];
-    r.forEach(function (q, k) { var x = 4 + k * 119; o += '<rect x="' + x + '" y="148" width="114" height="72" rx="10" class="fb"/>' + t(x + 57, 169, q[0], "ftb") + t(x + 57, 188, q[1], "s") + t(x + 57, 208, q[2], "ftb"); });
-    return wrap(246, "High-frequency oscillation. The large swing at the tube is damped to a small swing in the lung. Mean pressure sets oxygenation. More amplitude or a lower frequency removes more carbon dioxide.", o + t(180, 240, "Volume per stroke is 1–3 mL/kg", "ft"));
-  })();
-
   /* ---------- ECMO circuit pressures ---------- */
   var circ = (function () {
     var o = tube("M20 60H92", B, BD, 9) + tube("M128 60H188", B, BD, 9) + tube("M250 60H340", R, RD, 9) + '<circle cx="110" cy="60" r="24" fill="#eef3f4" stroke="#71828a" stroke-width="1.500"/><circle cx="110" cy="60" r="16" fill="' + B + '" stroke="' + BD + '"/>'; for (var a = 0; a < 5; a++) o += '<path d="M110 60q8 -4 6 -13" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" transform="rotate(' + a * 72 + ' 110 60)"/>';
@@ -84,13 +75,12 @@
     return wrap(302, "CKRT circuit. Citrate goes in before the pump. Blood passes the filter. Dialysate runs against it. Fluid can be added before or after the filter. Calcium is given back to the child.", o + t(8, 276, "Diffusion: dialysate clears small molecules", "ft", "start") + t(8, 294, "Convection: replacement fluid drags larger ones", "ft", "start"));
   })();
 
-  FIGURES.push.apply(FIGURES, VENTWAVE.figures.concat(ECGWAVE.figures, ARTWAVE.figures));
+  FIGURES.push.apply(FIGURES, VENTWAVE.figures.concat(ECGWAVE.figures, ARTWAVE.figures, HFWAVE.figures));
   FIGURES.push(
     { id: "bd-order", title: "The protocol in order", svg: order, ids: ["brain-death-pathway"], note: "Saudi Center for Organ Transplantation protocol. Intervals: 24 h for 37 weeks to 30 days, 12 h for 31 days to 18 years." },
     { id: "bd-apnoea", title: "Apnoea test", svg: apnoea, ids: ["brain-death-pathway"], note: "The rise in PaCO₂ is drawn at about 3 mmHg a minute. Read the real gas, not the clock." },
     { id: "sv-balance", title: "Balance of lung and body flow", svg: balance, ids: ["op-norwood", "op-btt", "op-truncus"], note: "One ventricle feeds both circulations. What goes to one is lost to the other." },
     { id: "jet-strip", title: "JET against sinus rhythm", svg: jet, ids: ["postop-jet", "postop-pacing"], note: "Drawn strips. In some children the atria follow the junction one to one." },
-    { id: "hfov-swing", title: "HFOV: what reaches the lung", svg: hf, ids: ["hfov"], note: "A blocked tube or a small tube damps the swing even more." },
     { id: "ecmo-pressures", title: "Reading circuit pressures", svg: circ, ids: ["ecmo-vv", "ecmo-va"], note: "Trends matter more than one value." },
     { id: "ckrt-circuit", title: "CKRT circuit", svg: ck, ids: ["ckrt"], note: "Heparin, if used, goes in at the citrate point and no calcium line is needed." },
     /* Published pictures; the source is shown under each one. */
