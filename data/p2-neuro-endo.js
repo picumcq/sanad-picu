@@ -167,8 +167,8 @@ Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr
 Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immune globulin for the treatment of infant botulism. N Engl J Med. 2006.`
   },
   "dka-cerebral-edema": {
-    presentation: `Cerebral edema is the most feared complication of pediatric diabetic ketoacidosis, usually arising 4–12 h into treatment, sometimes before it.
-• Risk factors: younger age, new-onset diabetes, severe acidosis, low initial PaCO₂, high urea, severe dehydration, attenuated rise in sodium during treatment, bicarbonate therapy, early or large insulin and fluid volumes.
+    presentation: `Cerebral edema is the most feared complication of pediatric diabetic ketoacidosis, usually in the first 12 h of treatment, sometimes before it, rarely at 24–48 h.
+• Risk factors: younger age, new-onset diabetes, severe acidosis, low initial PaCO₂, high urea, long symptoms, bicarbonate therapy. ISPAD 2026: the evidence does not support fast fluids as the cause.
 • Warning signs (Muir): headache, recurrence of vomiting, change in neurology or arousal, inappropriate slowing of heart rate, rising blood pressure, falling oxygen saturation.
 • Diagnostic features include abnormal motor or verbal response to pain, posturing, cranial nerve palsy and abnormal breathing pattern.
 • Any neurological deterioration in DKA is cerebral edema until proven otherwise — treat first, image later.`,
@@ -184,14 +184,14 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Do NOT delay treatment for CT: imaging is often normal early and is done after stabilization to exclude thrombosis, hemorrhage or infarction.
 • Reassess fluid balance, insulin timing and sodium trajectory with the diabetes / PICU team when deterioration occurs.`,
     treatment: `1. Stop and treat immediately on suspicion: call PICU and the diabetes team; raise the head of the bed to 30 degrees and keep the head midline.
-2. Reduce the IV fluid rate (typically to about two-thirds of the current rate) while cerebral edema therapy is given, per ISPAD 2026.
+2. Adjust IV fluids to keep a normal blood pressure: avoid excess fluid, and avoid hypotension (ISPAD 2026).
 3. Hyperosmolar therapy at once, over 10–15 min. Choose by local protocol and what is at hand:
 >> Drug | Dose
 > Mannitol | **0.5–1 g/kg IV (max 100 g)**
 > 3% saline | **2.5–5 mL/kg IV (max 250 mL)**
-- No response in 30 min: a second dose may be given, as advised.
+- Mannitol should work in about 15 min and lasts about 2 h. No response in 15–30 min: repeat it or add the other drug.
 4. Intubate if airway, breathing or neurology demands it, with senior anesthetic help.
-- Avoid hyperventilation. Target PaCO₂ in the normal range for the child's compensated state.
+- Avoid hyperventilation. Aim for the PaCO₂ expected for this level of acidosis, close to the value before intubation.
 - Avoid abrupt rises or falls: both hypercapnia and hypocapnia are harmful.
 5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral edema.
 6. Treat fever, seizures and pain; avoid bicarbonate, which is associated with cerebral edema risk and is not part of routine DKA care.
@@ -203,7 +203,7 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
     pitfalls: `• Waiting for CT confirmation before giving mannitol or hypertonic saline — clinical treatment saves brain.
 • Attributing headache and vomiting to the DKA itself as it evolves during treatment.
 • Aggressive hyperventilation after intubation worsening cerebral ischemia.
-• A falling or flat measured sodium during treatment (failure of sodium to rise as glucose falls) is a warning sign, not a reassurance.
+• Relying on the sodium trend. A large prospective study found no link between falling sodium and brain injury: watch the child, not the number.
 • Giving bicarbonate for acidosis in DKA, which increases cerebral edema risk.`,
     sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoacidosis: natural history, radiographic findings, and early identification. Diabetes Care. 2004.`
@@ -212,11 +212,11 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
     presentation: `Two hyperglycemic emergencies that are missed because the glucose misleads.
 • Euglycemic DKA: ketoacidosis with glucose under 11 mmol/L — seen with SGLT2 inhibitor use, starvation, pregnancy, vomiting with reduced intake, or partially treated DKA. Ketones and the anion gap tell the truth.
 • Hyperosmolar hyperglycemic state (HHS), often with altered consciousness:
-- Severe hyperglycemia and severe dehydration
+- Glucose over **33.3 mmol/L (600 mg/dL)** and severe dehydration
 - Effective osmolality over **320 mOsm/kg**
 - Minimal ketosis and acidosis: venous pH over 7.30, bicarbonate over 15 mmol/L
-- ISPAD 2026 aligned the pH cut-off with adult criteria; the 2022 chapter used 7.25.
-• Mixed DKA / HHS features occur, especially in adolescents with type 2 diabetes and obesity.
+- Older texts used a pH of 7.25.
+• Hyperosmolar DKA (mixed): DKA criteria plus glucose over 33.3 and osmolality over 320. Often missed; common in type 2 diabetes and obesity.
 • Both carry high thrombosis risk; HHS dehydration is deeper and evolves over days.`,
     differentials: `• Standard hyperglycemic DKA
 • Sepsis or gastroenteritis with starvation ketosis (ketones without significant acidosis)
@@ -229,25 +229,30 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
 • Diagnose euglycemic DKA on ketones plus acidosis, NOT glucose: capillary ketones over **3 mmol/L** with pH under 7.3 or bicarbonate under 18 mmol/L.
 • ECG for potassium; cultures and precipitant screen (infection, missed insulin, new drugs including SGLT2 inhibitors).
 • In HHS: frequent osmolality, sodium and neurology monitoring; screen for thrombosis and infection; consider imaging if neurology does not improve as osmolality falls.`,
-    treatment: `1. ABCDE and PICU / HDU referral for both conditions; treat shock with **0.9% saline 10 mL/kg IV** boluses with reassessment (HHS may need repeated boluses — dehydration is often 12–15% of body weight).
-2. Euglycemic DKA: follow the standard DKA pathway (ISPAD) but add dextrose early — start **10% dextrose-containing fluids** alongside insulin so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal.
+    treatment: `1. ABCDE and PICU / HDU referral for both conditions; treat shock with **0.9% saline 10–20 mL/kg IV (max 1,000 mL)** at a time and reassess. HHS without shock: **20 mL/kg (max 1,000 mL) over 20–30 min**, repeated until perfusion is good. It often takes 40 mL/kg or more.
+2. Euglycemic DKA: follow the standard DKA pathway (ISPAD) but add dextrose early — start **dextrose-containing fluids** right after the first bolus so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal.
 3. Euglycemic DKA insulin: **insulin infusion 0.05–0.1 units/kg/h IV** per DKA protocol, continued until ketonemia and acidosis resolve, with glucose maintained using dextrose.
 4. HHS is fluid-first: restore perfusion and dilute glucose with fluids over 24–48 h.
-- ISPAD 2026 allows 0.45–0.9% sodium chloride for HHS rehydration.
-- Aim for a gradual fall in osmolality and sodium: rapid shifts risk cerebral edema.
-5. HHS insulin comes LATER and LOWER: start only after initial fluid resuscitation and when glucose stops falling with fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV** per ISPAD.
-6. Replace potassium early and generously once urine output is established in HHS (losses are large); monitor phosphate, calcium and magnesium.
-7. Hold SGLT2 inhibitors and other culprit drugs; give thromboprophylaxis by age and risk in HDU / PICU, especially in HHS with a central line.
+- Deficit 12–15% of body weight plus maintenance, as 0.45–0.9% sodium chloride.
+- Also replace urine: 0.5 mL for each 1 mL passed.
+- Aim: osmolality falls 3–8 mOsm/kg/h, sodium under 0.5 mmol/L/h, glucose up to 5 mmol/L/h.
+- Glucose still falling faster than 5 after the first hours: add 2.5–5% dextrose.
+5. HHS insulin comes LATER and LOWER: start when glucose falls by less than 3 mmol/L/h (50 mg/dL/h) on fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV**. No bolus. Aim for a fall of 3–4 mmol/L/h.
+6. HHS potassium: 40 mmol/L in the fluid once K⁺ is below 5.5 and urine flows; more may be needed after insulin starts.
+- K⁺, sodium, phosphate, calcium, magnesium and CK every 2–3 h.
+- **No bicarbonate in HHS.**
+7. Hold SGLT2 inhibitors and other culprit drugs; give thromboprophylaxis by age and risk in HDU / PICU, especially in HHS over 12 years, with a central line or immobile for more than 24–48 h.
 8. Treat the precipitant: infection, missed doses, new diabetes presentation; involve the diabetes team in every case.`,
     escalation: `• Altered consciousness, osmolality over 340 mOsm/kg, AKI, rhabdomyolysis or refractory electrolyte disturbance: PICU.
-• Falling GCS during treatment of either condition: treat as possible cerebral edema (see DKA cerebral edema pathway) and image after stabilization.
+• Falling GCS during treatment of either condition: in DKA treat as cerebral edema; in HHS edema is rare, so also look at once for clot, bleed or seizure. Image after stabilization.
 • Suspected thrombosis (limb, line, cerebral): urgent imaging and hematology discussion.
 • Pregnancy in an adolescent with euglycemic DKA: joint obstetric, diabetes and PICU care.`,
     pitfalls: `• Excluding DKA because the glucose is normal — check ketones in every unwell child on an SGLT2 inhibitor, and in starvation or pregnancy.
 • Stopping the insulin infusion in euglycemic DKA when glucose falls, instead of adding dextrose and continuing insulin.
-• Giving HHS insulin early and fast, before fluids — precipitous osmolality falls risk cerebral edema.
+• Giving HHS insulin early and fast, before fluids — water leaves the circulation: collapse, clots and low potassium.
 • Underestimating HHS dehydration and potassium losses because blood pressure is initially maintained.
-• Missing mixed DKA / HHS physiology and applying only one protocol.`,
+• Missing hyperosmolar DKA and giving simple DKA fluids: it needs more.
+• Corrected sodium that does not fall in HHS: linked with death. Recheck the fluid.`,
     sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that SGLT2 inhibitors for diabetes may result in a serious condition of too much acid in the blood. 2015.`
   },
@@ -342,6 +347,7 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
 • Treating a single low phosphate value once and advancing feeds anyway while levels keep falling.
 • Missing the risk in normal-weight children: prolonged critical illness, fasting and oncology treatment also cause refeeding syndrome.`,
     sources: `da Silva JSV, Seres DS, Sabino K, et al. ASPEN Consensus Recommendations for Refeeding Syndrome. Nutr Clin Pract. 2020.
-National Institute for Health and Care Excellence. Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition. Clinical guideline CG32. 2006 (updated 2017).`
+National Institute for Health and Care Excellence. Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition. Clinical guideline CG32. 2006 (updated 2017).
+Matthews-Rensch K, Blackwood K, Lawlis D, et al. The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on refeeding syndrome. Nutr Diet. 2025;82(2):128-142. DOI: 10.1111/1747-0080.70003. PMID: 40090863. (Abstract read: it advises against a lower starting rate, reaching goal in 24–72 h, with thiamine. The steps here follow ASPEN 2020; ask your dietitian which one your unit uses.)`
   }
 });

@@ -382,7 +382,8 @@ All susceptible families: registry registration, alert documentation, and trigge
     sources: `Hopkins PM, Girard T, Dalay S, et al. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia. 2021;76(5):655-664. DOI: 10.1111/anae.15317. PMID: 33399225.
 Tsutsumi YM, Nagasaka H, Mukaida K, et al. JSA guideline for management of malignant hyperthermia in 2025. J Anesth. 2026;40(1):4-12. DOI: 10.1007/s00540-025-03647-y. PMID: 41504952.
 Malignant Hyperthermia Association of the United States (MHAUS). Emergency treatment of malignant hyperthermia: MHAUS treatment protocol and hotline guidance. MHAUS (mhaus.org).
-Glahn KPE, Ellis FR, Halsall PJ, et al. Recognizing and treating malignant hyperthermia. Br J Anaesth. 2010.`
+Glahn KPE, Ellis FR, Halsall PJ, et al. Recognizing and treating malignant hyperthermia. Br J Anaesth. 2010.
+Glahn KPE, Girard T, Hellblom A, et al. Recognition and management of a malignant hyperthermia crisis: updated 2024 guideline from the European Malignant Hyperthermia Group. Br J Anaesth. 2025;134(1):221-223. DOI: 10.1016/j.bja.2024.09.022. PMID: 39482150. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "transfusion-reactions": {
     presentation: `Any new symptom during or within 24 h of transfusion is a reaction until proven otherwise — STOP the transfusion first, diagnose second.

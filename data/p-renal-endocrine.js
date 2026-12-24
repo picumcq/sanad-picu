@@ -208,9 +208,9 @@ Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guide
   },
   "dka": {
     presentation: `Diabetic ketoacidosis: hyperglycemia >11 mmol/L, pH <7.3 or bicarbonate <18 mmol/L, with ketonemia/ketonuria — in known or new type 1 diabetes.
-Severity (ISPAD): mild pH <7.3, moderate pH <7.2, severe pH <7.1.
+Severity (ISPAD 2026): mild pH <7.3 or bicarbonate <18, moderate <7.2 or <10, severe <7.1 or <5.
 Signs: dehydration, Kussmaul breathing, abdominal pain, vomiting, drowsiness; beware the child who looks like gastroenteritis or an acute abdomen.
-Cerebral edema is the killer: headache, falling GCS, bradycardia with hypertension, pupillary change — usually 4–12 h into treatment. ABCDE, weigh, capillary ketones.`,
+Cerebral edema is the killer: headache, falling GCS, bradycardia with hypertension, pupillary change — usually in the first 12 h of treatment. ABCDE, weigh, capillary ketones.`,
     differentials: `• Hyperosmolar hyperglycemic state — extreme hyperglycemia, minimal ketosis, more common in type 2 diabetes
 • Sepsis or pneumonia driving decompensation of known diabetes
 • Gastroenteritis or surgical abdomen mimicking DKA pain and vomiting
@@ -221,31 +221,34 @@ Cerebral edema is the killer: headache, falling GCS, bradycardia with hypertensi
 Sodium (corrected for glucose), potassium, urea, creatinine, osmolality, phosphate, calcium, magnesium.
 FBC, CRP, cultures, urinalysis — find the precipitant; infection screen in every new presentation.
 ECG if potassium is abnormal; continuous monitoring in severe DKA.
-Hourly glucose, 2–4 hourly gases/electrolytes and ketones until resolution (pH >7.3, ketones <0.6 mmol/L).
+Hourly glucose, 2–4 hourly gases/electrolytes and ketones until resolution (any one: pH >7.3, bicarbonate >18, blood ketones <1 mmol/L, or a normal anion gap).
 HbA1c and diabetes autoantibodies in new diagnoses, before insulin if possible.`,
-    treatment: `1. Resuscitate: **0.9% sodium chloride 10–20 mL/kg over 20–30 min** for volume depletion (20 mL/kg rapidly if shocked); repeat only for persistent shock.
-2. Replace deficit plus maintenance evenly over **24–48 h** with 0.9% sodium chloride initially; change tonicity per protocol and sodium trend.
-3. Start insulin only after fluids have begun (≥1 h): **insulin (soluble) infusion 0.05–0.1 unit/kg/h** — 0.05 for younger children and milder DKA. **No insulin bolus.**
+    treatment: `1. Resuscitate: **0.9% sodium chloride 10–20 mL/kg (max 1,000 mL) over 20–30 min**. Repeat if perfusion is still poor. In shock: 10–20 mL/kg (max 1,000 mL) at a time in the first hour, antibiotics, early vasoactive drug.
+2. Replace deficit plus maintenance evenly over **24–48 h** with 0.45–0.9% sodium chloride. If sodium needs to change, change the sodium in the fluid, not the rate.
+3. Start insulin only after fluids have begun (≥1 h): **insulin (soluble) infusion 0.05–0.1 unit/kg/h** — 0.1 is usual; 0.05 for mild to moderate DKA or under 5 years. **No insulin bolus.**
 4. Potassium, by serum K⁺:
 >> K⁺, mmol/L | Do
-> Below 3.0 | **Hold insulin.** Replace K⁺ first, up to **0.5 mmol/kg/h** with ECG monitoring
-> 3.0–5.5 | Add **potassium chloride 40 mmol/L** to the fluids
-> Above 5.5, or no urine | No potassium until it falls and urine passes
-- Some local protocols hold insulin below 3.3–3.5.
-5. Add dextrose (5%, up to 10–12.5%) when glucose falls to **14–17 mmol/L** or falls faster than 5 mmol/L/h — keep insulin running to clear ketones.
-6. Cerebral edema: raise head, cut fluid rate by one third, and call PICU/neurosurgery. Give one of:
+> Below 3.0 | **Hold insulin.** Replace K⁺ up to **0.5 mmol/kg/h (max 40 mmol/h)**, ECG on. Recheck every 30–60 min
+> 3.0–3.4 at arrival | **Hold insulin until 3.5.** Replace K⁺ as above
+> 3.0–3.4 on treatment | Replace K⁺. Cut insulin if K⁺ has not risen in 1 h
+> 3.5–5.4 | **Potassium 40 mmol/L** in the fluids. Insulin runs
+> 5.5 or more, or no urine | No potassium yet. Recheck every hour
+- More than 40 mmol/L goes through a central line only.
+- Part of the potassium can be potassium phosphate. Treat phosphate below **0.48 mmol/L (1.5 mg/dL)** even without symptoms.
+5. Add dextrose (5%, up to 10–12.5%) when glucose falls to **17 mmol/L (300 mg/dL)** or falls faster than 5 mmol/L/h — keep insulin running to clear ketones.
+6. Cerebral edema: raise the head, call PICU, and keep a normal blood pressure without extra fluid. Give one of these at once, over 10–15 min; repeat after 30 min if there is no effect:
 - **mannitol 20% 0.5–1 g/kg IV (max 100 g)**
 - **3% sodium chloride 2.5–5 mL/kg (max 250 mL)**
-7. No bicarbonate — even in severe acidosis — unless life-threatening hyperkalemia or compromised cardiac contractility, and only with PICU/endocrine agreement.
-8. ISPAD 2026 additions:
-- Continuous glucose monitoring may support blood glucose checks.
-- Once DKA is resolving, give early long-acting insulin alongside the infusion, for a smoother change to SC.
-- Mild DKA and hyperosmolar DKA have their own pathways: see the chapter.`,
-    escalation: `Escalate to PICU/HDU for severe DKA (pH <7.1), GCS <12 or falling, age <2 years, potassium <3.5 or >5.5 mmol/L, oxygen saturation low, or failure to improve.
+7. No bicarbonate, unless there is life-threatening hyperkalemia, pH below 6.9 with unstable circulation, or severe kidney injury with acidosis that does not respond.
+8. Moving to SC insulin, once acidosis has cleared and the child can drink:
+- Best: long-acting insulin **at least 4 h before** the infusion stops.
+- If both are given at the end: rapid-acting insulin with a meal, 15–30 min before stopping.
+- Pump: restart it 1 h before stopping. No long-acting insulin then.`,
+    escalation: `Escalate to PICU/HDU for severe DKA (pH <7.1), GCS <12 or falling, age <5 years, PaCO₂ <21 mmHg, BUN >20 mg/dL (7.1 mmol/L), osmolality >320, potassium <3.5 or >5.5 mmol/L, oxygen saturation low, or failure to improve.
 Any sign of cerebral edema: immediate treatment on the spot, PICU, urgent CT head after stabilization, neurosurgical awareness.
 Endocrinology involved from diagnosis in every case; follow the local ISPAD-based protocol.`,
     pitfalls: `• Insulin bolus or insulin before fluids and potassium are known
-• Too-rapid fluid or sodium shifts and failure to watch corrected sodium — cerebral edema risk
+• Pushing the corrected sodium up. Measured sodium should rise as glucose falls; corrected sodium should stay normal or fall slowly
 • Stopping insulin when glucose normalizes while ketones persist — add dextrose instead
 • Missing cerebral edema because headache and drowsiness are attributed to "just DKA"
 • Potassium omitted once urine flows — total body potassium is depleted however normal the level looks
@@ -324,7 +327,8 @@ If meningococcemia is possible, follow the sepsis pathway in full, including pub
 • Steroids stopped abruptly after the crisis — taper and give the family a sick-day/emergency plan
 • Missing the infant with salt-wasting CAH labeled as gastroenteritis or sepsis`,
     sources: `Bornstein SR et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101:364-389. DOI: 10.1210/jc.2015-1710. PMID: 26760044.
-Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844. — hydrocortisone in catecholamine-refractory shock.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844. — hydrocortisone in catecholamine-refractory shock.
+McKenna M, McBay-Doherty R, Heffernan E, et al. Emergency and perioperative management of adrenal insufficiency in children and young people: BSPED consensus guidelines. Arch Dis Child Educ Pract Ed. 2024;109(3):127-130. DOI: 10.1136/archdischild-2023-325725. PMID: 38307712. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "hyperammonemia": {
     presentation: `Hyperammonemia is a neurotoxic emergency: ammonia >100 micromol/L in a sick neonate or >150 micromol/L in an older child needs same-hour action; level plus encephalopathy grade the urgency.

@@ -203,7 +203,8 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • Aspirin before hemorrhage has been excluded on imaging.
 • Forgetting cardiac sources: undiagnosed congenital heart disease and endocarditis.`,
     sources: `Ferriero DM et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association / American Stroke Association. Stroke. 2019.
-Royal College of Paediatrics and Child Health. Stroke in childhood: clinical guideline for diagnosis, management and rehabilitation. 2017.`
+Royal College of Paediatrics and Child Health. Stroke in childhood: clinical guideline for diagnosis, management and rehabilitation. 2017.
+Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. DOI: 10.1161/STR.0000000000000513. PMID: 41582814. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "gbs-weakness": {
     presentation: `Guillain–Barré syndrome: progressive, symmetric, ascending flaccid weakness with areflexia over days to 4 weeks, often 1–3 weeks after a respiratory or GI infection.

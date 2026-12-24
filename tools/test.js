@@ -28,7 +28,7 @@ for (const p of o.PATHWAYS) for (const k of ["presentation", "differentials", "i
   assert(o.PATHWAY_CONTENT[p.id] && (o.PATHWAY_CONTENT[p.id][k] || (k === "differentials" && p.id === "ckrt")), p.id + "." + k);
 for (const d of o.DRUGS) { assert(o.DRUG_CONTENT[d.id], d.id); assert(o.DOSING[d.id], "dosing " + d.id); }
 for (const x of o.SCORES) assert(o.SCORE_DEFS[x.id], x.id);
-const ids = new Set([...o.PATHWAYS, ...o.DRUGS, ...o.SCORES].map(x => x.id));
+const ids = new Set([...o.PATHWAYS, ...o.DRUGS, ...o.SCORES, ...o.CORE_CALCS, ...o.LIB_CALCS].map(x => x.id));
 for (const r of o.REVISIONS) for (const i of r.ids) assert(ids.has(i), "revision id " + i);
 // structured maxima never exceed range logic
 for (const [id, d] of Object.entries(o.DOSING)) for (const b of d.bolus || []) { assert(b.max || b.adult, id + " has no maximum"); assert((b.lo == null || b.lo <= b.d) && (b.hi == null || b.d <= b.hi), id); }
@@ -202,4 +202,31 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert.equal(o.FIGURES.filter(f => f.ids.includes("tracheostomy-care")).length, 4);
 }
 { const a = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"); assert(!/href="#\/evidence"/.test(a) && !/Changed in this edition/.test(a) && !/sign-off is still/.test(a)); } // hidden at the owner's request
+{ // one QTc tool, fed by small boxes; formulas checked by hand at RR 15 boxes (0.6 s, rate 100), QT 9 boxes (360 ms)
+  const all = [...o.CORE_CALCS, ...o.LIB_CALCS], q = all.filter(c => /qtc/.test(c.id)); assert.deepStrictEqual(q.map(c => c.id).join(), "qtc"); assert.deepStrictEqual([...q[0].fields].map(f => f.id).join().split(","), ["qt", "rr"]);
+  const r = o.QTC.all(9, 15); assert.deepStrictEqual(["qt", "rr", "hr", "baz", "fri", "fra", "hod"].map(k => Math.round(r[k])), [360, 600, 100, 465, 427, 422, 430]);
+  const one = o.QTC.all(10, 25); for (const k of ["baz", "fri", "fra", "hod"]) assert.equal(Math.round(one[k]), 400, k); // at a rate of 60 all four agree
+  const c = (qt, rr) => q[0].compute({ qt, rr }); assert.equal(c(9, null), null); assert.match(c(16, 15).headline[1], /shorter/); assert.match(c(9, 2).headline[1], /4–50/); assert.match(c(11, 15).lines[0], /500 ms/); assert.match(c(9, 15).lines[0], /Prolonged/); assert.match(c(8.7, 15).lines[0], /Borderline/); assert.match(c(8, 15).lines[0], /Not prolonged/); assert.match(c(6, 15).lines[0], /Short/); assert.match(c(8.7, 15).lines[1], /Fridericia/);
+  for (const [a, b] of [[null, null], [9, 15], [5, 8], [12, 40], [7.5, 9], [3, 4], [20, 50]]) { const f = o.QTC.fig({ qt: a, rr: b }); assert(!/NaN|undefined|Infinity/.test(f) && /small boxes/.test(f), a + "/" + b); }
+}
+{ // every tool and score explains itself
+  const all = [...o.CORE_CALCS, ...o.LIB_CALCS], ids = all.map(c => c.id).concat(o.SCORES.map(s => s.id)), plainSum = ["dilution", "percent-solution", "rule-of-six", "conc-builder", "drip-rate", "electrolyte-converter", "glucose-converter", "cr-converter", "urea-converter"];
+  for (const i of ids) { const g = o.GUIDE[i]; assert(g && g[1] && (g[0] || plainSum.includes(i)), "guide " + i); assert(!/!!|undefined/.test(g.join(" ")), i); }
+  for (const k in o.GUIDE) assert(ids.includes(k), "stray guide " + k);
+  for (const c of all) assert(c.formula && c.source, c.id);
+}
+{ // 2024–2026 reference updates
+  const S = o.SCORE_DEFS, h = S.hlh2004, on = k => Object.fromEntries(h.items.slice(0, k).map(i => [i.id, true])); assert.equal(h.items.length, 7); assert(!h.items.some(i => /NK/.test(i.label)));
+  assert.match(h.compute(on(5)).verdict, /MET — ≥ 5 of 7/); assert.match(h.compute(on(4)).verdict, /NOT yet/); assert.equal(h.compute(on(7)).max, 7);
+  assert.match(S["isth-dic"].items[1].options.map(x => x[1]).join(), /3 × ULN \(2\).*7 × ULN \(3\)/);
+  const d = o.LIB_CALCS.find(c => c.id === "dka"), v = { w: 60, g: 45, gu: "mmol", na: 145, cl: 105, b: 18, k: 4.5, bol: 0, hrs: "48", ins: "0.1" }, H = ph => /hyperosmolar state/.test(d.compute(Object.assign({ ph }, v)).lines.join()); assert.deepStrictEqual([H(7.28), H(7.32)], [false, true]);
+  const D = x => d.compute(Object.assign({ w: 20, g: 28, gu: "mmol", ph: 7.12, na: 134, cl: 100, b: 8, k: 4.8, bol: 0, hrs: "48", ins: "0.1" }, x)).lines.join("\n");
+  assert.match(D({}), /200–400 mL of 0\.9% saline over 20–30 min/); assert.match(D({}), /7% dehydration/); assert.doesNotMatch(D({}), /hold insulin|20–60|brain swelling/);
+  assert.match(D({ k: 3.4 }), /hold insulin/); assert.match(D({ k: 3.4 }), /up to 10 mmol\/h/); assert.match(D({ k: 3.4, w: 100 }), /up to 40 mmol\/h/); assert.match(D({ k: 5.5 }), /wait until it is below 5\.5/);
+  const M = D({ g: 45, na: 145 }), HH = D({ g: 45, na: 145, ph: 7.35, b: 20 });
+  assert.match(M, /hyperosmolar DKA \(mixed\)/); assert.match(M, /400–600 mL/); assert.match(M, /10% dehydration/); assert.match(HH, /0\.5–1 units\/h/); assert.match(HH, /12% dehydration/); assert.match(HH, /\*\*Bolus:\*\* 400 mL/);
+  assert.match(o.PATHWAY_CONTENT.dka.treatment, /Hold insulin until 3\.5/); assert.doesNotMatch(JSON.stringify([o.GUIDE.dka, d.source, o.PATHWAY_CONTENT["phosphate-disorders"].sources]), /2022|not open/);
+  assert.match(d.source, /Guidelines 2026/); for (const p of ["dka", "euglycemic-dka-hhs", "cerebral-edema-dka"]) if (o.PATHWAY_CONTENT[p]) assert.match(o.PATHWAY_CONTENT[p].sources, /43131056/, p);
+  for (const [p, m] of [["hlh-mas", 39046779], ["dic", 40216223], ["pulmonary-embolism", 40423983], ["bronchiolitis", 40685806], ["status-asthmaticus", 40323974], ["tumor-lysis", 40903841], ["ph-crisis", 43018529], ["peds-stroke", 41582814]]) assert(o.PATHWAY_CONTENT[p].sources.includes(m), p);
+}
 console.log("total:", n, "assertions");

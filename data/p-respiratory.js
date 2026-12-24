@@ -58,11 +58,11 @@ Emeriaud G et al. Executive Summary of the Second International Guidelines for t
 • FBC/CRP do not reliably separate viral from bacterial disease — do not start antibiotics on numbers alone.
 • Blood glucose and U&E if dehydrated or IV fluids running.`,
     treatment: `1. Supportive care is the treatment: minimal handling, cluster observations, nurse head-up.
-2. O₂ to keep **SpO₂ ≥ 92%**: start low-flow, escalate to HFNC **2 L/kg/min** if work of breathing or O₂ need rises.
+2. O₂ to keep **SpO₂ ≥ 92%** under 6 weeks or with a heart, lung or other condition. In a healthy infant from 6 weeks, start oxygen when SpO₂ stays below **90%** (Australasian guideline 2025). Start low-flow, escalate to HFNC **2 L/kg/min** if work of breathing or O₂ need rises.
 3. Apnea, HFNC failure or rising CO₂ → CPAP **5–7 cmH₂O** in PICU/HDU.
 4. Fluids: small frequent oral/NG feeds if safe; if respiratory rate > 60 or feeding < 50–75% of usual, give NG or IV fluids at **2/3 maintenance** and monitor sodium (SIADH is common).
 5. Suction only if secretions obstruct the nose/airway — routine deep suction worsens edema and apnea.
-6. Do NOT give routine bronchodilators, steroids, epinephrine nebulizers, hypertonic saline or antibiotics — none improve outcomes (AAP guideline).
+6. Do NOT give routine bronchodilators, steroids, epinephrine nebulizers, hypertonic saline or antibiotics — none improve outcomes (AAP; Australasian 2025). In severe ICU disease alone, steroid with epinephrine may be considered.
 7. Intubate for recurrent apnea, exhaustion or refractory hypercapnia; ventilate with adequate expiratory time and accept permissive hypercapnia if pH acceptable.`,
     escalation: `• Apnea (even brief, in a young infant), SpO₂ < 92% on HFNC, or rising CO₂ → HDU/PICU and CPAP.
 • Increasing work of breathing with poor response to CPAP, or pH < 7.25 → intubation and ventilation.
@@ -73,7 +73,8 @@ Emeriaud G et al. Executive Summary of the Second International Guidelines for t
 • Full maintenance IV fluids → hyponatremia from SIADH; restrict and check electrolytes.
 • Missing apnea risk in infants < 6 weeks — they need monitored admission even if saturations are normal.
 • Attributing fever and toxicity in a young infant to bronchiolitis and missing sepsis / UTI.`,
-    sources: `Ralston SL et al. Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis. Pediatrics. 2014;134(5):e1474-e1502.
+    sources: `Borland ML, Loveys K, Babl FE, et al. Australasian Bronchiolitis Guideline: 2025 Update. J Paediatr Child Health. 2025;61(8):1197-1215. DOI: 10.1111/jpc.70144. PMID: 40685806.
+Ralston SL et al. Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis. Pediatrics. 2014;134(5):e1474-e1502.
 National Institute for Health and Care Excellence. Bronchiolitis in children: diagnosis and management. NICE Guideline NG9. 2015 (updated 2021).`
   },
   "status-asthmaticus": {
@@ -116,6 +117,7 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 > Infusion, to 12 years | **1 mg/kg/h**
 > Infusion, over 12 years | 0.5 mg/kg/h
 - Check levels.
+- The 2025 AARC/PALISI guideline makes no recommendation for or against aminophylline, high flow or heliox. It suggests continuous over intermittent salbutamol, IV magnesium, IV salbutamol, and BiPAP over oxygen alone.
 6. Consider NIV (BiPAP) in PICU for the tiring but protecting child while infusions run — a bridge, not a substitute for intubation if deteriorating.
 7. Intubate for exhaustion, falling GCS, refractory hypoxia or rising CO₂: most experienced operator, **ketamine 1–2 mg/kg IV** induction, ventilate slowly with long expiratory time and permissive hypercapnia; watch for breath-stacking and pneumothorax.`,
     escalation: `• Needing IV bronchodilator infusions, magnesium without response, or NIV → PICU.
@@ -127,7 +129,8 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 • Ventilating too fast after intubation: breath-stacking → hypotension and pneumothorax. Allow full exhalation.
 • Forgetting potassium: salbutamol and aminophylline drive K⁺ down — check and replace.
 • Aminophylline loading in a child already on theophylline → toxicity (arrhythmia, seizures); omit the load and check a level.`,
-    sources: `Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. GINA Report, 2025.
+    sources: `White BR, Miller AG, Baker J, et al. AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma. Respir Care. 2025;70(5):593-609. DOI: 10.1089/respcare.12897. PMID: 40323974. (Recommendations read in the abstract.)
+Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. GINA Report, 2025.
 British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management. NICE Guideline NG245. 2024. (Acute asthma attack care remains in the BTS/SIGN acute asthma guidance carried in the NG244 pathway.)`
   },
   "pards": {

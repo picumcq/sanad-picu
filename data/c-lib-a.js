@@ -342,44 +342,6 @@
       var verdict = si > cutoff ? "Above the SIPA cutoff (" + cutoff + ") — elevated, associated with worse outcome in pediatric trauma." : "At or below the SIPA cutoff (" + cutoff + ").";
       return { headline: ["Shock index", si.toFixed(2)], lines: [verdict, "SIPA cutoffs (Acker 2015): 4–6 y 1.22 · 7–12 y 1.0 · >12 y 0.9."] };
     } },
-  { id: "qtc-bazett", group: "cardiovascular", name: "QTc — Bazett", blurb: "Corrected QT by the Bazett formula",
-    formula: "QTc = QT ÷ √RR, RR (s) = 60 ÷ HR",
-    source: "Bazett HC. An analysis of the time-relations of electrocardiograms. Heart. 1920;7:353-370.",
-    fields: [
-      { id: "qt", label: "QT interval (ms)", step: "1" },
-      { id: "hr", label: "Heart rate (/min)", step: "1" }
-    ],
-    compute: function (v) {
-      if (v.qt == null || v.hr == null) return null;
-      var rr = 60 / v.hr;
-      var qtc = v.qt / Math.sqrt(rr);
-      return { headline: ["QTc (Bazett)", qtc.toFixed(0) + " ms"], lines: ["Bazett over-corrects at high heart rates and under-corrects at low rates; compare with Fridericia when the rate is extreme."] };
-    } },
-  { id: "qtc-fridericia", group: "cardiovascular", name: "QTc — Fridericia", blurb: "Corrected QT by the Fridericia formula",
-    formula: "QTc = QT ÷ ∛RR, RR (s) = 60 ÷ HR",
-    source: "Fridericia LS. Die Systolendauer im Elektrokardiogramm bei normalen Menschen und bei Herzkranken. Acta Med Scand. 1920;53:469-486.",
-    fields: [
-      { id: "qt", label: "QT interval (ms)", step: "1" },
-      { id: "hr", label: "Heart rate (/min)", step: "1" }
-    ],
-    compute: function (v) {
-      if (v.qt == null || v.hr == null) return null;
-      var rr = 60 / v.hr;
-      var qtc = v.qt / Math.pow(rr, 1 / 3);
-      return { headline: ["QTc (Fridericia)", qtc.toFixed(0) + " ms"], lines: ["Often preferred over Bazett at high heart rates."] };
-    } },
-  { id: "qtc-hodges", group: "cardiovascular", name: "QTc — Hodges", blurb: "Corrected QT by the Hodges linear formula",
-    formula: "QTc = QT + 1.75 × (HR − 60)",
-    source: "Hodges M, Salerno D, Erlien D. Bazett's QT correction reviewed: evidence that a linear QT correction for heart rate is better. J Am Coll Cardiol. 1983;1(2):694 (abstract).",
-    fields: [
-      { id: "qt", label: "QT interval (ms)", step: "1" },
-      { id: "hr", label: "Heart rate (/min)", step: "1" }
-    ],
-    compute: function (v) {
-      if (v.qt == null || v.hr == null) return null;
-      var qtc = v.qt + 1.75 * (v.hr - 60);
-      return { headline: ["QTc (Hodges)", qtc.toFixed(0) + " ms"], lines: ["Linear correction; QT in ms and HR in beats/min."] };
-    } },
   { id: "svri", group: "cardiovascular", name: "SVR Index (SVRI)", blurb: "Indexed systemic vascular resistance",
     formula: "SVRI = (MAP − CVP) × 80 ÷ CI",
     source: "Method note: SVRI = 80 x (MAP - CVP) / cardiac index - definitional hemodynamic formula (80 converts to dyn.s/cm5).",

@@ -127,7 +127,12 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 - Per hematology and the local massive-PE protocol.
 - Dosing regimens vary, so prescribe only against the local protocol (see Pitfalls).
 6. Remove or replace an infected or malpositioned culprit CVC once anticoagulated, with hematology and interventional advice; do not pull a line the child still depends on without a plan.
-7. Continue anticoagulation for at least **3 months** for a provoked PE, with hematology follow-up and thrombophilia work-up as advised.`,
+7. After the acute phase, with hematology:
+>> Question | ASH/ISTH 2024
+> Which drug | A DOAC (rivaroxaban or dabigatran) is suggested over heparin or warfarin, once stable and feeding
+> Provoked PE | **3 months.** The shorter 6-week course for some clots does not cover PE
+> Unprovoked PE | 6–12 months
+> Central line | Keep it if it works and is needed; remove it if not`,
     escalation: `Massive PE or shock → PICU consultant, hematology, cardiology, interventional radiology and cardiothoracic surgery as a combined PE response.
 Failure of, or contraindication to, systemic thrombolysis → catheter-directed therapy or surgical embolectomy at a specialist center.
 Arrest or refractory obstructive shock from proven / strongly suspected PE → thrombolysis during CPR and early ECPR / VA-ECMO discussion.
@@ -137,7 +142,8 @@ Any major bleeding on anticoagulation or thrombolysis → stop the infusion, urg
 • Using adult D-dimer thresholds to rule out PE in a hospitalized child with a CVC
 • Forgetting the contraceptive pill, nephrotic syndrome or a family thrombophilia history in the adolescent history
 • Thrombolysing without hematology involvement and a bleeding plan, or using a remembered adult dose in a child`,
-    sources: `Monagle P, Cuello CA, Augustine C, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2(22):3292-3316. DOI: 10.1182/bloodadvances.2018024786. PMID: 30482766.
+    sources: `Monagle P, Azzam M, Bercovitz R, et al. American Society of Hematology/ISTH 2024 updated guidelines for treatment of venous thromboembolism in pediatric patients. Blood Adv. 2025;9(10):2587-2636. DOI: 10.1182/bloodadvances.2024015328. PMID: 40423983.
+Monagle P, Cuello CA, Augustine C, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2(22):3292-3316. DOI: 10.1182/bloodadvances.2018024786. PMID: 30482766.
 Monagle P, Chan AKC, Goldenberg NA, et al. Antithrombotic therapy in neonates and children: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012.`
   },
   "hypertensive-emergency": {

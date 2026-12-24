@@ -38,7 +38,7 @@ var DOSING = {
   "calcium-gluconate": { bolus: [{ name: "Emergency dose", unit: "mg", d: 60, lo: 50, hi: 100, max: 3000, conc: 100, concName: "10% (100 mg/mL)", note: "Over 10–20 min with ECG; 30–60 min if stable." }] },
   "sodium-bicarbonate": { bolus: [{ name: "Single dose", unit: "mEq", d: 1, lo: 0.5, hi: 1, max: 50, conc: 1, concName: "8.4% (1 mEq/mL)", note: "Dilute 1:1 for neonates. Flush after calcium." }] },
   "dextrose": { bolus: [{ name: "Hypoglycemia, 10% dextrose", unit: "mL", d: 5, lo: 2, hi: 5, max: 250, note: "Recheck glucose in 15 min." }] },
-  "insulin": { bolus: [{ name: "High potassium, once", unit: "units", d: 0.1, max: 5, note: "With dextrose 0.5 g/kg (max 25 g). Glucose every 30–60 min for 6 h. Not for DKA." }], inf: { unit: "units/kg/h", lo: 0.05, hi: 0.1, start: 0.05, concs: [1], note: "DKA: start at least 1 h after fluids. No bolus." } },
+  "insulin": { bolus: [{ name: "High potassium, once", unit: "units", d: 0.1, max: 5, note: "With dextrose 0.5 g/kg (max 25 g). Glucose every 30–60 min for 6 h. Not for DKA." }], inf: { unit: "units/kg/h", lo: 0.05, hi: 0.1, start: 0.1, infant: 0.05, concs: [1], note: "DKA: start at least 1 h after fluids. No bolus. 0.05 for mild to moderate DKA or under 5 years. HHS: 0.025–0.05." } },
   "hydrocortisone": { bolus: [
     { name: "Stress dose", unit: "mg", d: 2, max: 100, conc: 50, concName: "50 mg/mL (check vial)" },
     { name: "Then every 6 h", unit: "mg", d: 1, max: 50, conc: 50, concName: "50 mg/mL (check vial)" }] },

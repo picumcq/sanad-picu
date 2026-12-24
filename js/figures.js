@@ -103,11 +103,11 @@ var FIGURES = (function () {
 
   var dka = (function () {
     var o = '<clipPath id="tb"><path d="M18 30H52V206A17 17 0 0 1 18 206Z"/></clipPath><g clip-path="url(#tb)"><rect x="14" y="30" width="44" height="200" fill="#f6eedc"/><rect x="14" y="44" width="44" height="62" fill="#d9a441"/><rect x="14" y="106" width="44" height="58" fill="#2f8a68"/><rect x="14" y="164" width="44" height="64" fill="#b3261e"/><rect x="23" y="34" width="6" height="180" rx="3" fill="#fff" opacity=".4"/></g><path d="M18 30V206A17 17 0 0 0 52 206V30" fill="none" stroke="#71828a" stroke-width="2"/><rect x="13" y="14" width="44" height="18" rx="4" fill="#8a4fa3"/><rect x="13" y="26" width="44" height="6" rx="2" fill="#6f3c86"/>';
-    o += t(66, 24, "Serum potassium, mmol/L", "fts") + p("M52 106H104M52 164H104", "fl") + t(66, 102, "5.5", "ftb") + t(66, 160, "3.0", "ftb");
-    [[64, "Above 5.5: start insulin", "No K⁺ until it falls and", "the child passes urine"], [126, "3.0–5.5: start insulin", "Add K⁺ 40 mmol/L to fluids", ""], [186, "Below 3.0: hold insulin", "Replace K⁺ first, ECG on", ""]].forEach(function (r) { o += t(112, r[0], r[1], "ftb") + t(112, r[0] + 17, r[2]) + t(112, r[0] + 33, r[3]); });
+    o += t(66, 24, "Serum potassium, mmol/L", "fts") + p("M52 106H104M52 164H104", "fl") + t(66, 102, "5.5", "ftb") + t(66, 160, "3.5", "ftb");
+    [[64, "5.5 or more: start insulin", "No K⁺ until it falls and", "the child passes urine"], [126, "3.5–5.4: start insulin", "Add K⁺ 40 mmol/L to fluids", ""], [186, "Below 3.5: hold insulin", "Replace K⁺ first, ECG on.", "Once on a drip: hold below 3.0"]].forEach(function (r) { o += t(112, r[0], r[1], "ftb") + t(112, r[0] + 17, r[2]) + t(112, r[0] + 33, r[3]); });
     o += t(12, 254, "Order of treatment", "ftb") + p("M20 290H340", "faxis");
     [[20, "0 h", "Fluid bolus", "10–20 mL/kg", "start", 12], [180, "1 h", "Insulin", "0.05–0.1 U/kg/h", "middle", 180], [340, "24–48 h", "Deficit replaced", "evenly", "end", 348]].forEach(function (r) { o += '<circle cx="' + r[0] + '" cy="290" r="6" class="fdot-a"/>' + t(r[5], 277, r[1], "ftb", r[4]) + t(r[5], 312, r[2], "ft", r[4]) + t(r[5], 329, r[3], "ft", r[4]); });
-    return svg(336, o, "DKA: below 3.0 mmol/L potassium hold insulin and replace potassium; 3.0 to 5.5 start insulin with 40 mmol/L potassium; above 5.5 start insulin without potassium.", "11 0 338");
+    return svg(336, o, "DKA at arrival: potassium below 3.5 mmol/L, hold insulin and replace potassium; 3.5 to 5.4, start insulin with 40 mmol/L potassium; 5.5 or more, start insulin without potassium. On treatment, hold insulin below 3.0.", "11 0 338");
   })();
 
   var icp = (function () {
@@ -175,7 +175,7 @@ var FIGURES = (function () {
     palsy: ["Stroke or Bell palsy", ART.palsy, ["peds-stroke"], "Ask the child to raise both eyebrows, close the eyes tightly and smile."],
     needle: ["Needle decompression sites", ART.needle, ["tension-pneumothorax"], "Go in just above the lower rib of the space, then place a chest drain. Schematic, not to scale."],
     pards: ["pARDS severity and limits", pards, ["pards"], "PALICC-2, 2023."],
-    dka: ["DKA: potassium and timing", dka, ["dka"], "ISPAD 2022 thresholds; some units hold insulin below 3.3–3.5 mmol/L."],
+    dka: ["DKA: potassium and timing", dka, ["dka"], "Limits from ISPAD 2026."],
     icp: ["Raised ICP, step by step", icp, ["severe-tbi", "vp-shunt-emergencies"], ""],
     shock: ["Which shock is this?", shock, ["undifferentiated-shock", "septic-shock", "cardiogenic-shock"], "Green: where treatment starts. Phenotypes overlap and change; echo settles it."],
     svt: ["Fast rhythms", svt, ["svt"], "Synthetic traces for pattern recognition."],

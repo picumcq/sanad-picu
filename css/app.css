@@ -312,3 +312,9 @@ h1 + .filter { margin-top: 14px; }
 .bdt { margin-top: 10px; border-top: 1px solid var(--line); } .bdt summary { min-height: 44px; display: flex; align-items: center; font-size: .9375rem; font-weight: 550; color: var(--acc); cursor: pointer; } .bdt table { width: 100%; font-size: .875rem; } .bdt td, .bdt th { padding: 7px 0; } .bdt thead th { font-size: .75rem; } .bdt td, .bdt thead th + th { text-align: right; }
 @media (min-width: 960px) { .tw.wide { grid-template-columns: 340px minmax(0, 1fr); } .tw.wide .bro { min-height: 1.5em; } }
 @media print { .bsv rect, .bsv path, .bv { print-color-adjust: exact; -webkit-print-color-adjust: exact; } .bch { break-inside: avoid; } }
+/* ECG paper on the QTc page */
+.ecg { margin-top: 20px; max-width: 620px; padding: 12px; } .ecg svg { display: block; width: 100%; height: auto; border-radius: 8px; background: #fff7f5; } .ecg figcaption { margin: 10px 2px 0; font-size: .875rem; color: var(--ink2); }
+.eg { stroke: #f7d3cd; stroke-width: .7; } .eg5 { stroke: #eaa59b; stroke-width: 1; } .egt { fill: none; stroke: #101a16; stroke-width: 2; stroke-linejoin: round; } .egd { fill: none; stroke-width: 1.3; stroke-dasharray: 3 3; }
+.ecg path.q { stroke: #0f6b4f; } .ecg path.r { stroke: #1f4fa3; } .ecg path.q:not(.egd), .ecg path.r:not(.egd) { stroke-width: 2; } .ecg path.tk { stroke-width: 1.2; }
+.ecg text { font-size: 14px; font-weight: 650; stroke: #fff7f5; stroke-width: 4px; paint-order: stroke; } .ecg text.q { fill: #0f6b4f; } .ecg text.r { fill: #1f4fa3; } .ecg text.ew { fill: #101a16; }
+@media (prefers-color-scheme: dark) { .ecg svg { background: #241a18; } .eg { stroke: #432b27; } .eg5 { stroke: #70443c; } .egt { stroke: #f1f5f3; } .ecg path.q { stroke: #62c8a2; } .ecg path.r { stroke: #9dbdf5; } .ecg text { stroke: #241a18; } .ecg text.q { fill: #62c8a2; } .ecg text.r { fill: #9dbdf5; } .ecg text.ew { fill: #f1f5f3; } }

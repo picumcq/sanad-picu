@@ -67,19 +67,20 @@ Recurrent, exercise-induced or infection-triggered episodes, or CK that stays hi
 Avoid suxamethonium and volatile agents until a myopathy has been excluded.` },
 "dka": { n: `Diagnosis: glucose above 11 mmol/L, pH below 7.3 or bicarbonate below 18 mmol/L, and ketones 3 mmol/L or more.
 Mild pH 7.2–7.3, moderate 7.1–7.2, severe below 7.1. Assume a deficit of 5%, 7% and 10%.
-Corrected sodium = Na + 2 × (glucose − 5.6) ÷ 5.6 (mmol/L). It should rise as glucose falls.
-Resolved: pH above 7.3, bicarbonate above 18, ketones below 1 mmol/L, anion gap normal.`,
+Corrected sodium = Na + 1.6 × (glucose − 5.6) ÷ 5.6 (mmol/L). It should stay normal or fall slowly; the measured sodium rises.
+Resolved, any one: pH above 7.3, bicarbonate above 18, ketones below 1 mmol/L, anion gap normal.`,
 m: `Hourly: glucose, GCS, pupils, pulse, BP, fluid balance. Every 2–4 h: gas, sodium, potassium, ketones.
 Goal rates: glucose falls 2–5 mmol/L/h; ketones by about 0.5 mmol/L/h.
-Add dextrose at glucose 14–17 mmol/L and keep insulin running until ketones clear.
+Every 30 min under 2 years or in severe acidosis.
+Add dextrose at glucose 17 mmol/L and keep insulin running until ketones clear.
 ECG while potassium is abnormal.`,
 w: `Without insulin, fat becomes ketones. Acidosis comes from ketones, not from glucose, so insulin continues after the glucose is normal.
 Total potassium is always depleted even when the first value is high. Insulin and falling acidosis push it into cells.
-A normal anion gap with persistent acidosis is usually chloride from saline. It is harmless and does not need more insulin.
+A normal anion gap with persistent acidosis is usually chloride from saline. Cl⁻ ÷ Na⁺ above 0.79 supports it. It is harmless, needs no extra insulin, and should not delay SC insulin.
 Cerebral injury reflects low brain perfusion and inflammation as well as fluid shift. Young, new-onset, very acidotic children are at most risk.`,
 a: `Not improving in 4–6 h: check the line, the insulin mix, the dose, sepsis and the fluid calculation.
-Change to subcutaneous insulin at a mealtime. Give rapid insulin 15–30 min, or basal insulin 1–2 h, before stopping the infusion.
-Bicarbonate only for life-threatening hyperkalemia or arrest-level acidosis.
+Change to subcutaneous insulin at a mealtime. Basal insulin goes in at least 4 h before the infusion stops, or rapid insulin 15–30 min before.
+Bicarbonate only for life-threatening hyperkalemia, or pH below 6.9 with unstable circulation or severe kidney injury.
 Teach sick-day rules, screen for celiac and thyroid disease, and ask why it happened.` },
 "hypoglycemia": { n: `Treat at glucose below 2.6 mmol/L (47 mg/dL) in any child, and below 3.9 mmol/L (70 mg/dL) in diabetes.
 Glucose infusion rate (mg/kg/min) = % dextrose × mL/kg/h ÷ 6. Usual need: infant 5–8, child 3–5.
@@ -121,24 +122,25 @@ a: `Stop protein, but only for 24–48 h; then restart essential amino acids or 
 Send before treatment: plasma amino acids, acylcarnitines, urine organic and orotic acids.
 Avoid valproate and steroids. Prefer hemodialysis or high-dose CRRT; peritoneal dialysis is slow.
 Plan with a metabolic center and give the family an emergency letter.` },
-"dka-cerebral-edema": { n: `Clinically apparent in 0.5–1% of DKA. Usually 4–12 h after starting treatment, but may be present at arrival.
+"dka-cerebral-edema": { n: `Clinically apparent in 0.3–0.9% of DKA. Usually in the first 12 h of treatment, but may be present at arrival.
 Diagnostic: abnormal pain response, posturing, cranial nerve palsy or abnormal breathing.
 Major: changing consciousness, heart rate fall above 20/min, incontinence. Minor: vomiting, headache, lethargy, diastolic BP above 90, age below 5.
 One diagnostic, or two major, or one major with two minor: treat.`,
 m: `GCS and pupils every 15 min after treatment. Head up 30°, midline.
-Sodium should rise as glucose falls. A flat or falling sodium is a warning.
-Repeat osmotherapy after 30 min if there is no response.`,
+Mannitol 0.5 g/kg and 3% saline 2.5 mL/kg carry the same osmotic load.
+Repeat after 30 min if there is no response. The effect fades at about 2 h.`,
 w: `Dehydration, low PaCO₂ and acidosis reduce brain perfusion; reperfusion then causes vasogenic edema.
 Risk: high urea, low PaCO₂, severe acidosis, new diabetes, young age, bicarbonate use.
 The PECARN FLUID trial found no difference between fast and slow fluids of 0.45% or 0.9% saline in neurological outcome.`,
 a: `Treat first, then scan. CT may be normal early and is mainly to exclude thrombosis, stroke or bleeding.
 Avoid intubation unless forced. If intubated, do not let PaCO₂ rise abruptly above the level the child was keeping.
-Mortality is about 20–25% and many survivors have deficits: arrange neuropsychology follow-up.` },
-"euglycemic-dka-hhs": { n: `HHS: glucose above 33 mmol/L, pH above 7.25, bicarbonate above 15, few ketones, effective osmolality above 320 mOsm/kg.
+Mortality was about 20% in older series and may now be lower; many survivors have deficits: arrange neuropsychology follow-up.` },
+"euglycemic-dka-hhs": { n: `HHS: glucose above 33 mmol/L, pH above 7.30, bicarbonate above 15, few ketones, effective osmolality above 320 mOsm/kg.
 Effective osmolality = 2 × Na + glucose (mmol/L).
+Resolved: osmolality below 300, glucose below 15 mmol/L, urine at least 0.5 mL/kg/h, and mental state back to normal.
 Euglycemic DKA: ketones 3 mmol/L or more and acidosis with glucose below 11 mmol/L.`,
 m: `HHS: glucose fall of 4–5 mmol/L/h with fluids alone; sodium falling about 0.5 mmol/L/h.
-CK, creatinine, potassium, phosphate and magnesium every 2–4 h.
+CK, creatinine, potassium, phosphate and magnesium every 2–3 h.
 Watch for clots, rhabdomyolysis, fever with muscle rigidity and arrhythmia.`,
 w: `In HHS a little insulin stops ketosis but not glucose production. Long osmotic diuresis removes 12–15% of body weight.
 High osmolality keeps the circulation looking better than it is. Glucose falls with rehydration, and early insulin can collapse the volume.
@@ -498,14 +500,13 @@ a: `Vancomycin only for shock, skin or line infection, pneumonia or resistant co
 Fever for 96 h or more: antifungal and CT of chest.
 Unstable: add a second Gram-negative drug and widen to a carbapenem.
 Remove the line for S. aureus, Candida, Pseudomonas, tunnel infection or persistent bacteremia.` },
-"hlh-mas": { n: `HLH-2004, five of eight:
-- Fever
+"hlh-mas": { n: `HLH, 2024 revision, five of seven:
+- Fever 38.5 °C or above
 - Big spleen
 - Two low cell lines
 - Triglyceride 3 mmol/L or above, or fibrinogen 1.5 g/L or below
 - Hemophagocytosis
 - Ferritin 500 µg/L or above
-- Low NK activity
 - sCD25 2400 U/mL or above
 Ferritin above 10,000 µg/L is highly suggestive in children.
 MAS in systemic JIA: ferritin above 684 with two of platelets 181 or below, AST above 48, triglyceride above 156 mg/dL, fibrinogen 360 mg/dL or below.`,

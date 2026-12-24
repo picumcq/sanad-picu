@@ -197,19 +197,18 @@ Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fe
 • EBV, CMV and other viral infections; visceral leishmaniasis where endemic
 • Primary immunodeficiency and metabolic disease in infants
 • Severe liver failure and multi-organ dysfunction from other causes`,
-    investigations: `• HLH-2004 features (5 of 8):
-- Fever
+    investigations: `• HLH criteria, 2024 revision (5 of 7):
+- Fever ≥ 38.5 °C
 - Splenomegaly
 - Cytopenias in ≥ 2 lineages
 - Hypertriglyceridemia and/or hypofibrinogenemia
 - Hemophagocytosis on marrow / tissue
-- Low / absent NK activity
 - Ferritin ≥ 500 mcg/L, often far higher
 - Raised soluble IL-2 receptor (sCD25)
-• Core labs: CBC, ferritin (serial), fibrinogen, triglycerides, LFTs, LDH, coagulation, U&E, blood gas, lactate; soluble IL-2 receptor and NK function where available.
+• Core labs: CBC, ferritin (serial), fibrinogen, triglycerides, LFTs, LDH, coagulation, U&E, blood gas, lactate; soluble IL-2 receptor, and perforin / CD107a by flow cytometry where available.
 • Trigger hunt: EBV and CMV PCR, full infection screen and cultures, malignancy screen; bone marrow aspirate looks for hemophagocytosis AND leukemia — absence of hemophagocytosis does not exclude HLH.
 • CNS assessment: lumbar puncture and MRI brain if CNS features and the child is stable enough.
-• Genetics / immunology referral in infants, familial cases and recurrent disease; HScore may support assessment in older children but does not replace HLH-2004 and specialist judgment.`,
+• Genetics / immunology referral in infants, familial cases and recurrent disease; HScore may support assessment in older children but does not replace the HLH criteria and specialist judgment.`,
     treatment: `1. ABCDE and full sepsis management including empiric antibiotics — never withhold sepsis cover while HLH is assessed.
 2. Hematology or immunology, and rheumatology, now. Send ferritin in every suspected case.
 - Getting worse fast: do **not** wait for full criteria. Start high-dose steroid, anakinra and/or IVIG while tests run (EULAR/ACR 2022).
@@ -230,11 +229,12 @@ Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fe
 • Transfer to a center with HLH / transplant expertise if not on site, before multi-organ failure makes transfer unsafe.
 • Escalate for rising ferritin with worsening cytopenias or organ function despite 48 h of directed therapy.`,
     pitfalls: `• Attributing everything to sepsis and missing the ferritin / fibrinogen / platelet pattern.
-• Waiting for marrow hemophagocytosis or all 8 criteria before involving specialists — treatment delay worsens outcome.
+• Waiting for marrow hemophagocytosis or all criteria before involving specialists — treatment delay worsens outcome.
 • Giving etoposide or protocol steroids without hematology direction and a trigger search (malignancy must not be masked).
 • Missing CNS disease — check for it; it changes protocol intensity.
 • In MAS, escalating steroids alone for days while withholding anakinra / rheumatology input.`,
-    sources: `Shakoory B, Geerlinks A, Wilejto M, et al. The 2022 EULAR/ACR points to consider at the early stages of diagnosis and management of suspected haemophagocytic lymphohistiocytosis/macrophage activation syndrome (HLH/MAS). Ann Rheum Dis. 2023;82(10):1271-1285. DOI: 10.1136/ard-2023-224123. PMID: 37487610.
+    sources: `Henter JI, Sieni E, Eriksson J, et al. Diagnostic guidelines for familial hemophagocytic lymphohistiocytosis revisited. Blood. 2024;144(22):2308-2318. DOI: 10.1182/blood.2024025077. PMID: 39046779.
+Shakoory B, Geerlinks A, Wilejto M, et al. The 2022 EULAR/ACR points to consider at the early stages of diagnosis and management of suspected haemophagocytic lymphohistiocytosis/macrophage activation syndrome (HLH/MAS). Ann Rheum Dis. 2023;82(10):1271-1285. DOI: 10.1136/ard-2023-224123. PMID: 37487610.
 Hines MR, von Bahr Greenwood T, Beutel G, et al. Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic Lymphohistiocytosis in Critically Ill Children and Adults. Crit Care Med. 2022;50(5):860-872. DOI: 10.1097/CCM.0000000000005361. PMID: 34605776.
 Verkamp B, Jordan MB, Allen CE. Pediatric hemophagocytic lymphohistiocytosis: current conceptualization, diagnosis, and treatment. Blood. 2026;147(10):1019-1036. DOI: 10.1182/blood.2025028762. PMID: 41481377.
 Henter JI, Horne A, Arico M, et al. HLH-2004: Diagnostic and therapeutic guidelines for hemophagocytic lymphohistiocytosis. Pediatr Blood Cancer. 2007.

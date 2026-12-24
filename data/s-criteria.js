@@ -82,32 +82,31 @@ Object.assign(SCORE_DEFS, {
     }
   },
   "hlh2004": {
-    formula: `HLH-2004: ≥ 5 of 8 criteria — or a molecular diagnosis consistent with HLH.`,
-    note: `A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects) establishes the diagnosis on its own, without needing 5 of 8. Do not delay treatment in a deteriorating child while awaiting NK-cell activity or sCD25 results.`,
+    formula: `At least 5 of these 7 criteria, or a genetic or cell-function diagnosis of HLH together with signs of the disease.`,
+    note: `A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects), or absent perforin or defective cell killing (CD107a), makes the diagnosis in a child with signs of HLH, without 5 of 7. Do not delay treatment in a deteriorating child while waiting for sCD25 or genetic results.`,
     items: [
-      { id: "fever", label: "Fever", type: "check" },
-      { id: "splenomegaly", label: "Splenomegaly", type: "check" },
+      { id: "fever", label: "Fever ≥ 38.5 °C", type: "check" },
+      { id: "splenomegaly", label: "Splenomegaly, ≥ 2 cm below the costal margin", type: "check" },
       { id: "cytopenias", label: "Cytopenias affecting ≥ 2 lineages (hemoglobin < 90 g/L, platelets < 100 × 10⁹/L, neutrophils < 1.0 × 10⁹/L; hemoglobin < 100 g/L in infants < 4 weeks)", type: "check" },
       { id: "trig_fibrinogen", label: "Hypertriglyceridemia (fasting ≥ 3.0 mmol/L) and / or hypofibrinogenemia (≤ 1.5 g/L)", type: "check" },
       { id: "hemophagocytosis", label: "Hemophagocytosis in bone marrow, spleen or lymph nodes (no evidence of malignancy)", type: "check" },
-      { id: "nk_low", label: "Low or absent NK-cell activity", type: "check" },
       { id: "ferritin", label: "Ferritin ≥ 500 µg/L", type: "check" },
       { id: "scd25", label: "Soluble CD25 (soluble IL-2 receptor) raised (≥ 2400 U/mL)", type: "check" }
     ],
     compute: function (v) {
-      var ids = ["fever", "splenomegaly", "cytopenias", "trig_fibrinogen", "hemophagocytosis", "nk_low", "ferritin", "scd25"];
+      var ids = ["fever", "splenomegaly", "cytopenias", "trig_fibrinogen", "hemophagocytosis", "ferritin", "scd25"];
       var n = 0;
       for (var i = 0; i < ids.length; i++) { if (v[ids[i]]) n++; }
-      var lines = ["Criteria present: " + n + " of 8 (≥ 5 required)."];
+      var lines = ["Criteria present: " + n + " of 7 (≥ 5 required)."];
       var verdict;
       if (n >= 5) {
-        verdict = "HLH-2004 criteria MET — ≥ 5 of 8 criteria. Urgent hematology involvement; look for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
+        verdict = "HLH criteria MET — ≥ 5 of 7 criteria. Urgent hematology involvement; look for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
       } else {
-        verdict = "HLH-2004 criteria NOT yet met — fewer than 5 of 8 criteria documented.";
-        lines.push("HLH can evolve: repeat ferritin, blood counts, fibrinogen and triglycerides, and pursue pending NK activity / sCD25 and marrow examination if suspicion remains high.");
-        lines.push("A molecular diagnosis consistent with HLH establishes the diagnosis independently of the 5-of-8 count.");
+        verdict = "HLH criteria NOT yet met — fewer than 5 of 7 criteria documented.";
+        lines.push("HLH can evolve: repeat ferritin, blood counts, fibrinogen and triglycerides, and pursue sCD25, perforin / CD107a and marrow examination if suspicion remains high.");
+        lines.push("A molecular diagnosis consistent with HLH establishes the diagnosis independently of the 5-of-7 count.");
       }
-      return { total: n, max: 8, lines: lines, verdict: verdict };
+      return { total: n, max: 7, lines: lines, verdict: verdict };
     }
   },
   "jones": {
@@ -173,14 +172,14 @@ Object.assign(SCORE_DEFS, {
   },
   "isth-dic": {
     formula: `ISTH overt DIC score: platelets + fibrin-related marker + PT prolongation + fibrinogen. Score ≥ 5 = overt DIC.`,
-    note: `Use only in a patient with an underlying disorder known to be associated with DIC. If the score is < 5, repeat the score in 1–2 days — non-overt DIC may evolve. The fibrin-related marker is D-dimer or fibrin degradation products, graded by the local assay ranges.`,
+    note: `Use only in a patient with an underlying disorder known to be associated with DIC. If the score is < 5, repeat the score in 1–2 days — non-overt DIC may evolve. D-dimer is graded in multiples of your lab's upper limit (ULN), as in the 2025 ISTH update.`,
     resultLabel: "ISTH DIC score",
     max: 8,
     items: [
       { id: "platelets", label: "Platelet count (× 10⁹/L)", type: "select",
         options: [[0, "> 100 (0)"], [1, "50–100 (1)"], [2, "< 50 (2)"]] },
-      { id: "ddimer", label: "Fibrin-related marker (D-dimer / FDPs)", type: "select",
-        options: [[0, "No increase (0)"], [2, "Moderate increase (2)"], [3, "Strong increase (3)"]] },
+      { id: "ddimer", label: "D-dimer", type: "select",
+        options: [[0, "Up to 3 × ULN (0)"], [2, "Above 3 × ULN (2)"], [3, "Above 7 × ULN (3)"]] },
       { id: "pt", label: "PT prolongation above the upper reference limit", type: "select",
         options: [[0, "< 3 s (0)"], [1, "3–6 s (1)"], [2, "> 6 s (2)"]] },
       { id: "fibrinogen", label: "Fibrinogen level", type: "select",

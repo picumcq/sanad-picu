@@ -96,7 +96,8 @@ Escalate chemotherapy / cytoreduction decisions only with oncology.`,
 • Delaying dialysis while repeating ineffective medical therapy for refractory hyperkalemia`,
     sources: `Perissinotti AJ, Bishop MR, Bubalo J, et al. Expert consensus guidelines for the prophylaxis and management of tumor lysis syndrome in the United States: Results of a modified Delphi panel. Cancer Treat Rev. 2023;120:102603. DOI: 10.1016/j.ctrv.2023.102603. PMID: 37579533.
 Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification. Br J Haematol. 2004;127:3-11. DOI: 10.1111/j.1365-2141.2004.05094.x.
-Cairo MS et al. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome in adults and children with malignant diseases. Br J Haematol. 2010.`
+Cairo MS et al. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome in adults and children with malignant diseases. Br J Haematol. 2010.
+Chan YLT, El-Sharkawi D, Shah P, et al. British Society for Haematology updated guidelines for the diagnosis and management of tumour lysis syndrome in adults and children with haematological malignancies. Br J Haematol. 2025;207(4):1248-1258. DOI: 10.1111/bjh.70092. PMID: 40903841. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "leukostasis": {
     presentation: `Symptomatic hyperleukocytosis — usually WCC >100 × 10⁹/L in AML (lower in ALL) with end-organ dysfunction from leukocyte plugging.
@@ -138,7 +139,7 @@ Mamez AC, Raffoux E, Chevret S, et al. Pre-treatment with oral hydroxyurea prior
   "dic": {
     presentation: `Disseminated intravascular coagulation in sepsis: simultaneous microvascular thrombosis and bleeding from consumption of platelets and clotting factors.
 Signs: oozing from lines / wounds, purpura fulminans, digital ischemia, organ dysfunction, or occult bleeding.
-ISTH overt DIC score ≥5 is compatible with overt DIC (platelets, fibrinogen, PT prolongation, D-dimer).
+ISTH overt DIC score ≥5 is compatible with overt DIC (platelets, fibrinogen, PT prolongation, D-dimer). The 2025 update counts D-dimer above 3 × the upper limit as 2 points and above 7 × as 3.
 Always driven by an underlying cause — sepsis, trauma, malignancy, liver failure.`,
     differentials: `• Thrombotic thrombocytopenic purpura / hemolytic uremic syndrome
 • Acute liver failure with coagulopathy (factor deficiency without consumption)
@@ -169,7 +170,9 @@ Protein C concentrate may be considered in meningococcal purpura fulminans only 
 • Missing purpura fulminans / limb ischemia while focused on oozing
 • Forgetting ionized calcium, temperature and acidosis, which worsen coagulopathy
 • Assuming DIC when the picture is TTP/HUS or liver failure — management differs`,
-    sources: `Taylor FB Jr et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH). Thromb Haemost. 2001;86:1327-1330. PMID: 11816725.
+    sources: `Iba T, Levy JH, Maier CL, et al. Updated definition and scoring of disseminated intravascular coagulation in 2025: communication from the ISTH SSC Subcommittee on Disseminated Intravascular Coagulation. J Thromb Haemost. 2025;23(7):2356-2362. DOI: 10.1016/j.jtha.2025.03.038. PMID: 40216223. (Abstract read.)
+Koç A, Aydoğdu N. Prognostic value of the 2025 ISTH disseminated intravascular coagulation score for mortality in medical intensive care unit patients. Diagnostics (Basel). 2026;16(23):4146. DOI: 10.3390/diagnostics16234146. PMID: 43174541. (The 2025 point table was read here.)
+Taylor FB Jr et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH). Thromb Haemost. 2001;86:1327-1330. PMID: 11816725.
 Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "ecmo": {

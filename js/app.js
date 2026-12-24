@@ -6,6 +6,10 @@
   var RD = { sys: null, dia: null };   // the BP reading being checked, never stored
   function forget() { RD.sys = RD.dia = null; ST.weight = ST.age = ST.ga = ST.ht = ST.sex = ST.at = null; }
   try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(APP.store) || "{}")); } catch (e) {}
+  // The three old QTc tools are one page now: carry favorites and use counts over.
+  var OLDQT = /^#\/calc\/qtc-(bazett|fridericia|hodges)$/, QT = "#/calc/qtc";
+  ["pins", "recent"].forEach(function (k) { ST[k] = (ST[k] || []).map(function (h) { return OLDQT.test(h) ? QT : h; }).filter(function (h, i, a) { return a.indexOf(h) === i; }); });
+  Object.keys(ST.use || {}).forEach(function (h) { if (OLDQT.test(h)) { ST.use[QT] = (ST.use[QT] || 0) + ST.use[h]; delete ST.use[h]; } });
   if (ST.at && Date.now() - ST.at > APP.patientHours * 36e5) forget();
   function save() { try { localStorage.setItem(APP.store, JSON.stringify(ST)); } catch (e) {} }
   save();
@@ -425,17 +429,23 @@
       return '<label data-l="' + f.id + '">' + esc(f.label) + '<input data-f="' + f.id + '" inputmode="decimal" autocomplete="off" value="' + esc(v) + '">' + (f.hint ? "<small>" + esc(f.hint) + "</small>" : "") + "</label>";
     }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div>';
   }
+  // Below every tool and score: formula, how to read the answer, good to know, references.
+  function about(id, head, formula, src) {
+    var g = GUIDE[id] || [], sec = function (h, t, c) { return t ? '<section class="sec' + (c || "") + '"><h2>' + h + "</h2>" + t + "</section>" : ""; };
+    return sec(head, formula) + sec("How to interpret", g[0] && prose(g[0])) + sec("Good to know", g[1] && prose(g[1])) + sec("References", sources(src + (g[2] ? "\n" + g[2] : "")), " sources");
+  }
   function calc(id) {
     var c = by(CALCS, id); if (!c) return missing();
-    return '<article class="tool"><header class="ph"><div><a class="crumb" href="#/tools">' + esc(by(CALC_GROUPS, c.group).name) + "</a><h1>" + esc(c.name) + '</h1><p class="muted">' + esc(c.blurb) + "</p></div>" + pinBtn() + '</header>' + (/^bp-/.test(id) ? '<div class="seg wide"><a href="#/calc/bp-percentile"' + (id === "bp-percentile" ? ' aria-current="true"' : "") + '>Limits and reading</a><a href="#/calc/bp-lowering"' + (id === "bp-lowering" ? ' aria-current="true"' : "") + '>Lowering plan</a></div>' : "") + calcForm(c) + '<section class="sec"><h2>Formula</h2>' + facts(c.formula) + '</section><section class="sec sources"><h2>Source</h2>' + sources(c.source) + "</section></article>";
+    return '<article class="tool"><header class="ph"><div><a class="crumb" href="#/tools">' + esc(by(CALC_GROUPS, c.group).name) + "</a><h1>" + esc(c.name) + '</h1><p class="muted">' + esc(c.blurb) + "</p></div>" + pinBtn() + '</header>' + (/^bp-/.test(id) ? '<div class="seg wide"><a href="#/calc/bp-percentile"' + (id === "bp-percentile" ? ' aria-current="true"' : "") + '>Limits and reading</a><a href="#/calc/bp-lowering"' + (id === "bp-lowering" ? ' aria-current="true"' : "") + '>Lowering plan</a></div>' : "") + (c.fig ? '<figure class="ecg" id="cfig"></figure>' : "") + calcForm(c) + about(id, "Formula", facts(c.formula), c.source) + "</article>";
   }
-  function show(r) { return r ? (r.bili ? BILI.view(r.bili) : r.headline ? '<p class="lab">' + esc(r.headline[0]) + '</p><p class="big num' + (String(r.headline[1]).length > 16 ? " long" : "") + '">' + esc(r.headline[1]) + "</p>" : "") + (r.bp ? bpView(r.bp, true) : "") + (r.plan ? planView(r.plan) : "") + (r.meds ? medsView(r.meds) : "") + (r.lines && r.lines.length ? '<ul class="pts">' + r.lines.map(function (l) { return "<li>" + rich(l) + "</li>"; }).join("") + "</ul>" : "") : ""; }
+  function show(r) { return r ? (r.bili ? BILI.view(r.bili) : r.headline ? '<p class="lab">' + esc(r.headline[0]) + '</p><p class="big num' + (String(r.headline[1]).length > 16 ? " long" : "") + '">' + esc(r.headline[1]) + "</p>" : "") + (r.bp ? bpView(r.bp, true) : "") + (r.plan ? planView(r.plan) : "") + (r.meds ? medsView(r.meds) : "") + (r.lines && r.lines.length ? '<ul class="pts">' + r.lines.map(function (l) { return "<li>" + rich(l) + "</li>"; }).join("") + "</ul>" : "") + (r.table ? prose(r.table) : "") : ""; }
   function wireCalc(id) {
     var c = by(CALCS, id);
     function go() {
       var v = {}, bad = false; $$("[data-f]").forEach(function (i) { var f = by(c.fields, i.dataset.f); if (f.type === "chips") v[f.id] = f.one ? i.value || null : i.value ? i.value.split(",") : []; else if (f.type === "dt") { var ms = i.value ? new Date(i.value).getTime() : NaN; v[f.id] = isNaN(ms) ? null : ms; } else if (f.type === "select") { var o = f.options.find(function (o) { return String(o[0]) === i.value; }); v[f.id] = o ? o[0] : i.value; } else { var n = readNum(i.value); i.setAttribute("aria-invalid", n != null && isNaN(n)); if (n != null && isNaN(n)) { bad = true; n = null; } v[f.id] = n; } });
       c.fields.forEach(function (f) { if (f.show) $('[data-l="' + f.id + '"]').hidden = !f.show(v); if (f.reading) RD[f.reading] = v[f.id]; });
       var r = null; try { r = bad ? null : c.compute(v); } catch (e) {}
+      if (c.fig && $("#cfig")) $("#cfig").innerHTML = c.fig(v);
       $("#res").innerHTML = bad ? '<p class="err">Use numbers only.</p>' : r && /NaN|Infinity|undefined/.test(JSON.stringify(r)) ? '<p class="err">Those values cannot be combined. Check each field.</p>' : show(r) || '<p class="muted">Fill in the fields and the answer appears here.</p>'; if (r && r.bili) BILI.wire($("#res"), r.bili);
     }
     $$("[data-f]").forEach(function (i) { i.addEventListener("input", go); i.addEventListener("change", go); });
@@ -448,7 +458,7 @@
       if (i.type === "check") return '<label class="ck"><input type="checkbox" data-i="' + i.id + '"><span>' + esc(clean(i.label)) + "</span></label>";
       if (i.type === "number") return '<label class="nm">' + esc(i.label) + '<input data-i="' + i.id + '" inputmode="decimal" autocomplete="off">' + (i.hint ? "<small>" + esc(i.hint) + "</small>" : "") + "</label>";
       return '<fieldset data-i="' + i.id + '"><legend>' + esc(i.label.replace(/\s*\((?:Never = 4|REVERSE-scored)[^)]*\)/, "")) + "</legend>" + i.options.map(function (o, k) { return '<label><input type="radio" name="' + i.id + '" value="' + o[0] + '"' + (k === 0 && o[0] === 0 ? " checked" : "") + "><span>" + esc(o[1]) + "</span></label>"; }).join("") + "</fieldset>";
-    }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div><section class="sec"><h2>How it works</h2>' + facts(d.formula) + facts(m) + '</section><section class="sec sources"><h2>Source</h2>' + sources(s.source) + "</section></article>";
+    }).join("") + '</form><div class="res" id="res" aria-live="polite"></div></div>' + about(id, "Formula", facts(d.formula) + facts(m), s.source) + "</article>";
   }
   function wireScore(id) {
     var d = SCORE_DEFS[id];
@@ -493,6 +503,7 @@
     if (!keep && prev) pos[prev] = y;
     CodeBlue.unmount();
     if (v === "vent") { location.replace(id === "hfov" ? "#/pathway/hfov" : "#/pathway/vent-cmv"); return; } // old simulator links
+    if (OLDQT.test(h)) { location.replace(QT); return; }
     var html = v === "" ? home() : v === "pathways" ? pathways(id) : v === "pathway" ? pathway(id) : v === "drugs" ? drugs() : v === "drug" ? drug(id) : v === "tools" ? tools(id) : v === "calculators" ? tools() : v === "scores" ? tools("scores") : v === "calc" ? calc(id) : v === "score" ? score(id) : v === "sheet" ? sheet() : v === "vitals" ? vitalsPage() : v === "figures" ? figuresPage() : v === "evidence" ? evidence() : v === "arrest" || v === "codeblue" ? "" : missing();
     main.className = "v-" + (v || "home"); main.innerHTML = html;
     if (v === "arrest" || v === "codeblue") CodeBlue.mount(main, { weight: function () { return ST.weight; }, esc: esc, copy: copy, toast: toast });

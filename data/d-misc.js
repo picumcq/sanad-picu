@@ -133,22 +133,23 @@ Object.assign(DRUG_CONTENT, {
   },
   "insulin": {
     dosePerKg: 0.05,
-    infusion: `• DKA (ISPAD): start soluble insulin infusion at **0.05 units/kg/h** (range **0.05–0.1 units/kg/h**) AFTER initial fluid resuscitation has begun (typically after the first hour of fluids).
-• **NO insulin bolus in DKA** — boluses increase the risk of cerebral edema and hypokalemia.
+    infusion: `• DKA (ISPAD): soluble insulin infusion **0.1 units/kg/h**; **0.05 units/kg/h** for mild to moderate DKA or under 5 years. Start AFTER initial fluid resuscitation has begun (at least 1 h after fluids start).
+• HHS: **0.025–0.05 units/kg/h**, only once glucose falls by less than 3 mmol/L/h on fluids alone.
+• **NO insulin bolus in DKA or HHS** — boluses increase the risk of shock and hypokalemia.
 • High K⁺ is a separate use: one dose of **0.1 units/kg IV (max 5 units)** with dextrose 0.5 g/kg (max 25 g).
-• Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to ~14–17 mmol/L in DKA rather than stopping insulin.`,
+• Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to 17 mmol/L (300 mg/dL) in DKA rather than stopping insulin.`,
     preparation: `• Standard concentration: 1 unit/mL soluble (regular) insulin in 0.9% saline (e.g. 50 units in 50 mL).
 • Prime the giving set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
 • High-alert drug — independent double-check of dose, concentration and pump programming.`,
     renal: `• No dose adjustment for starting DKA therapy.
 • In renal failure insulin clearance falls — requirements may be lower and hypoglycemia risk higher; monitor glucose more frequently and involve endocrinology / nephrology.`,
     contraindications: `• Hypoglycemia — stop the infusion and treat.
-• Uncorrected hypokalaemia in DKA: if potassium is < 3.0 mmol/L, defer insulin and replace potassium first with ECG monitoring (ISPAD 2022; some protocols use 3.3–3.5).
+• Hypokalemia in DKA: hold insulin if potassium is below 3.5 mmol/L at arrival, or below 3.0 during treatment. Replace potassium first, with ECG monitoring (ISPAD 2026).
 • Known insulin allergy (rare).`,
     sideEffects: `• Hypoglycemia — the most common harm; hourly glucose monitoring is mandatory.
 • Hypokalemia (insulin drives potassium intracellularly) — monitor and replace.
-• In DKA, overly rapid falls in glucose / osmolality are associated with cerebral edema — follow ISPAD fluid and monitoring guidance.`,
-    source: `ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (Horm Res Paediatr. 2026; DOI 10.1159/hrp/adaag078; PMID 43131056): soluble insulin infusion 0.05-0.1 units/kg/h started after initial fluid resuscitation, with no insulin bolus.`
+• In HHS, early insulin drops glucose fast, pulls water out of the circulation and can cause collapse or clots.`,
+    source: `ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (Horm Res Paediatr. 2026; DOI 10.1159/hrp/adaag078; PMID 43131056): full text read (accepted manuscript).`
   },
   "hydrocortisone": {
     dosePerKg: 2,

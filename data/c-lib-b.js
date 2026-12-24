@@ -102,7 +102,7 @@
       } },
     { id: "corrected-na-glucose", group: "fluids", name: "Corrected Sodium for Glucose", blurb: "Corrected Na+ in hyperglycemia by the Katz (1.6) and Hillier (2.4) factors.",
       formula: "Corrected Na = measured Na + factor x (glucose mg/dL - 100) / 100, factor 1.6 (Katz) or 2.4 (Hillier)",
-      source: "Katz MA. Hyperglycemia-induced hyponatremia: calculation of expected serum sodium depression. Am J Med. 1973;54(2):289-290; Hillier TA et al. Hyponatremia: evaluating the correction factor for hyperglycemia. Am J Med. 1999;106(4):399-403.",
+      source: "Katz MA. Hyperglycemia-induced hyponatremia: calculation of expected serum sodium depression. N Engl J Med. 1973;289(16):843-844; Hillier TA et al. Hyponatremia: evaluating the correction factor for hyperglycemia. Am J Med. 1999;106(4):399-403.",
       fields: [
         { id: "na", label: "Measured Na+ (mmol/L)", step: "1" },
         { id: "glucose", label: "Glucose", step: "1" },
@@ -580,7 +580,7 @@
       } },
     { id: "na-trend-dka", group: "neuro", name: "Corrected Na+ in DKA (Trend)", blurb: "Katz-corrected Na+ in DKA - track its trend as glucose falls.",
       formula: "Corrected Na = measured Na + 1.6 x (glucose mg/dL - 100) / 100 (Katz)",
-      source: "Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056; corrected sodium: Katz MA. Am J Med. 1973;54(2):289-290.",
+      source: "Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056; corrected sodium: Katz MA. N Engl J Med. 1973;289(16):843-844.",
       fields: [
         { id: "na", label: "Measured Na+ (mmol/L)", step: "1" },
         { id: "glucose", label: "Glucose", step: "1" },
@@ -590,7 +590,7 @@
         if (v.na == null || v.glucose == null) return null;
         var g = (v.unit === "mmol") ? v.glucose * 18 : v.glucose;
         var corr = v.na + 1.6 * (g - 100) / 100;
-        return { headline: ["Corrected Na+ (Katz)", r(corr, 1) + " mmol/L"], lines: ["During DKA therapy the corrected Na+ should rise as glucose falls.", "A falling corrected Na+ is a cerebral-edema risk marker (ISPAD) - escalate monitoring and discuss with the senior team."] };
+        return { headline: ["Corrected Na+ (Katz)", r(corr, 1) + " mmol/L"], lines: ["As glucose falls, the measured Na+ should rise and the corrected Na+ should stay normal or drift down slowly (ISPAD 2026).", "If Na+ needs to change, change the sodium in the fluid, not the rate."] };
       } },
     { id: "osmolar-gap-neuro", group: "neuro", name: "Osmolar Gap (Mannitol Monitoring)", blurb: "Osmolar gap during mannitol therapy - a rising gap suggests mannitol accumulation.",
       formula: "Gap = measured osmolality - (2 x Na + glucose/18 + BUN/2.8), all in mg/dL-based units",
