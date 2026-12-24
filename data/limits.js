@@ -176,7 +176,7 @@ var LIMITS = {
   dant: ["Dantrolene", "2.5 mg/kg IV, repeat to effect", "10 mg/kg in total, more only if still active", "Pediatric Critical Care Text 2nd ed.; Harriet Lane 2026"],
   praz: ["Prazosin", "30 mcg/kg PO/NG, repeat at 3 h then every 6 h", "0.5 mg", "Dose: Paediatric Critical Care Manual 2018. Cap: usual practice"],
   octr: ["Octreotide, variceal bleed", "1–2 mcg/kg IV, then 1–2 mcg/kg/h", "100 mcg", "Rogers Handbook 6th ed."],
-  octC: ["Octreotide, chylothorax", "1 mcg/kg/h IV, step up daily", "10 mcg/kg/h", "Rocha 2021; Bellini 2018"],
+  octC: ["Octreotide, chylothorax", "1–3 mcg/kg/h IV, step up daily", "10 mcg/kg/h", "Rocha 2021; Bellini 2018; Work Group 2024"],
   ppi: ["Pantoprazole IV", "10 mg to 15 kg, 20 mg to 40 kg, 40 mg above, daily", "40 mg; bleeding regimens need GI advice", HL]
 };
 /* Which rows each pathway shows. */

@@ -249,4 +249,5 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   for (const p of o.PATHWAYS) for (const m of JSON.stringify(P[p.id]).split("\\n")) if (/^> /.test(m) && m.includes(" | ")) assert(!m.split(" | ")[0].includes(";;"), p.id + m);
   assert(k >= 22); assert(/Henry BM/.test(P["postop-approach"].sources)); for (const id of ids) if (id.startsWith("op-")) assert(P[id].extra.some(x => x[0] === "defect"), id);
   for (const f of o.FIGURES.filter(f => f.id.startsWith("les-"))) assert(/commons\.wikimedia\.org/.test(f.credit) && require("fs").existsSync(__dirname + "/../img/" + f.id + ".webp"), f.id); }
+{ const c = require("./load.js").PATHWAY_CONTENT.chylothorax, t = JSON.stringify(c); assert(!/40 mg\/kg\/day/.test(t) && !/100 mg\/dL\)/.test(c.presentation) && /Not above 1 mg\/kg/.test(t)); assert.deepEqual(c.extra.map(x => x[0]), ["algo", "addon", "feeds"]); }
 console.log("total:", n, "assertions");

@@ -196,7 +196,7 @@ New arrhythmia with sudden deterioration → exclude tamponade and residual lesi
   "chylothorax": {
     presentation: `Milky pleural effluent after cardiac surgery or central line insertion, typically appearing once enteral feeds (containing fat) are established.
 Drain losses can be large: hypovolemia, lymphopenia, hypogammaglobulinemia, malnutrition and electrolyte disturbance follow.
-Diagnosis is biochemical: pleural fluid **triglycerides > 1.1 mmol/L (100 mg/dL)** and lymphocyte predominance, with chylomicrons present.
+Diagnosis is biochemical: one is enough: pleural **triglycerides above 1.2 mmol/L (110 mg/dL)**, lymphocytes above 80%, chylomicrons, or triglycerides higher than in serum.
 Highest risk after arch surgery, Glenn / Fontan pathways, and with central venous thrombosis or raised venous pressures (Fontan physiology tolerates it badly).
 Presents as rising drain output, persistent effusion, or respiratory compromise from re-accumulation.`,
     differentials: `• Simple post-operative pleural effusion / hemothorax — triglycerides low, not lymphocyte-rich
@@ -208,7 +208,7 @@ Presents as rising drain output, persistent effusion, or respiratory compromise 
 Bloods: FBC with lymphocyte count, immunoglobulins, albumin, U&E, fat-soluble vitamin status if prolonged.
 Quantify drain losses in **mL/kg/day** — output **> 10 mL/kg/day** persisting beyond about a week predicts failure of conservative management.
 CXR / ultrasound for effusion size and drain position; echo for venous pressures and Fontan pathway.
-Venous imaging (ultrasound / CT venogram) if thrombosis or SVC obstruction is suspected.
+Ultrasound of the head and neck veins in every case. High volume: consider a venogram even if the ultrasound is clear.
 Dietitian review from day one — losses are a nutritional emergency, not just a surgical one.`,
     treatment: `1. Drain the effusion if respiratory compromise; replace large losses and monitor electrolytes and albumin.
 2. Stop long-chain fat: a **medium-chain triglyceride (MCT)** feed or a fat-modified diet. Judge it by the drain volume after 24–72 h.
@@ -216,12 +216,12 @@ Dietitian review from day one — losses are a nutritional emergency, not just a
 - Above 20 mL/kg/day after the trial or on any day.
 - Above 10 mL/kg/day after 4–5 days on the diet.
 4. **Octreotide** infusion: start 1 mcg/kg/h, step up daily, up to 10 mcg/kg/h. Review at 48–72 h.
-- The 2024 Work Group starts at 3 mcg/kg/h, doubled daily to 10.
+- Two North American pathways start at 3 mcg/kg/h. The 2024 Work Group doubles it daily to 10.
 - In newborns it worked in about half; 14% had side effects.
 - Consensus steps go by the drain volume a day: try the fat-modified feed first, add drugs sooner if output is high (2022).
 5. Replace immunoglobulin and fat-soluble vitamins if losses are prolonged; monitor lymphopenia and infection risk.
 6. Treat any central venous thrombosis (anticoagulation) and optimize venous pressures — a leak will not seal against high downstream pressure.
-7. Drain out below 5 mL/kg/day. Once below 10 mL/kg/day, keep the MCT diet for **2 weeks** from that day; longer in some centers after a Glenn or Fontan.`,
+7. Drain out below 5 mL/kg/day. Once below 10 mL/kg/day, keep the MCT diet and count from that day. How long: see Feeds and nutrition.`,
     escalation: `Above 10 mL/kg/day after **7 days nil by mouth**: refractory. Echo and catheter for a pressure problem, then a lymphatic center for imaging and embolization.
 High output persisting beyond **1–2 weeks** of maximal conservative therapy, or nutritional / immunological depletion → surgical referral for thoracic duct ligation or pleurodesis.
 Fontan patients with chylothorax → urgent cardiology review; consider catheter study to find and treat a pressure problem or a ligatable lymphatic channel.
@@ -233,7 +233,11 @@ Any signs of sepsis in an immunoglobulin- and lymphocyte-depleted child → trea
 • Missing central venous thrombosis as the treatable driver
 • Prolonged conservative management in a Fontan patient whose venous pressures are the real problem`,
     sources: `Chylothorax Work Group. Postoperative chylothorax algorithm, version 2.0. March 28, 2024.
-Winder MM, Schwartz S, Buckley JR, et al. Optimal fat-modified diet duration for the treatment of postoperative chylothorax in children. Ann Thorac Surg. 2023.
+Johns Hopkins All Children's Hospital Heart Institute. Chylothorax management in the CVICU: clinical pathway. Revised June 2025. (Full text read. It prints subcutaneous octreotide in mg and albumin in mg/dL; mcg and g/dL are used here.)
+Winder MM, Schwartz S, Buckley JR, et al. Optimal fat-modified diet duration for the treatment of postoperative chylothorax in children. Ann Thorac Surg. 2024;118(1):181-187. DOI: 10.1016/j.athoracsur.2023.05.021. PMID: 37308065 (abstract read; Fontan patients were excluded).
+Corda R, Chrisomalis-Dring S, Crook S, et al. Propranolol treatment for chylothorax after congenital cardiac surgery. J Thorac Cardiovasc Surg. 2022;163(5):1630-1641.e2. DOI: 10.1016/j.jtcvs.2021.09.007. PMID: 34583843 (abstract read).
+Liou DZ, Warren H, Maher DP, et al. Midodrine: a novel therapeutic for refractory chylothorax. Chest. 2013;144(3):1055-1057. DOI: 10.1378/chest.12-3081. PMID: 24008957 (abstract read).
+Bernet-Buettiker V, Waldvogel K, Cannizzaro V, Albisetti M. Antithrombin activity in children with chylothorax. Eur J Cardiothorac Surg. 2006;29(3):406-409. DOI: 10.1016/j.ejcts.2005.12.015. PMID: 16439146 (abstract read).
 Lion RP, Winder MM, Amirnovin R, et al. Development of consensus recommendations for the management of post-operative chylothorax in paediatric CHD. Cardiol Young. 2022;32(8):1202-1209. DOI: 10.1017/S1047951122001871. PMID: 35792060.
 Bellini C, Cabano R, De Angelis LC, et al. Octreotide for congenital and acquired chylothorax in newborns: A systematic review. J Paediatr Child Health. 2018;54(8):840-847. DOI: 10.1111/jpc.13889. PMID: 29602276.
 Mery CM et al. Incidence and treatment of chylothorax after cardiac surgery in children: analysis of a large multi-institution database. J Thorac Cardiovasc Surg. 2014;147(2):678-686.e1. PMID: 24246545.

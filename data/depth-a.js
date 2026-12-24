@@ -227,7 +227,7 @@ Loss means malnutrition, infection and clotting, not just fluid.
 Medium-chain fats enter the portal vein directly, so they reduce lymph flow while still feeding the child.`,
 a: `Typical ladder: low-fat MCT feed for 5–7 days, then nil by mouth with parenteral nutrition and octreotide, then lymphatic imaging with embolization or duct ligation at about 2–4 weeks.
 Treat any obstruction or raised right heart pressure first.
-Low-fat diet: 2 weeks was enough in the 2023 multicenter study. Many units still use 4–6 weeks.` },
+Low-fat diet: 2 to 6 weeks by center and anatomy. The study behind the short course left out Fontan patients.` },
 "svt": { n: `Infant above 220/min, child above 180/min, fixed rate, absent or abnormal P waves, sudden start and stop.
 Success of adenosine is about 80–95% when given fast into a large proximal vein.
 Synchronized shock: 0.5–1 J/kg, then 2 J/kg.`,
