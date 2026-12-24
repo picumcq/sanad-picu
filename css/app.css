@@ -327,6 +327,8 @@ h1 + .filter { margin-top: 14px; }
 .vgc[hidden] { display: none; } figure p.vgh { margin: 0 0 8px; font-weight: 600; } figure p.vgl { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; font-size: .8125rem; color: var(--ink2); } .vgl b { color: var(--ink); text-align: right; }
 .vgc ol { list-style: none; counter-reset: v; margin-top: 10px; font-size: .9375rem; } .vgc li { counter-increment: v; display: flex; gap: 10px; padding: 5px 0; } .vgc li::before { content: counter(v); flex: none; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background: #b3261e; color: #fff; font-size: .75rem; font-weight: 700; line-height: 20px; text-align: center; }
 .vgf { margin-top: 10px; font-size: .9375rem; } .vgf div { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); } .vgf dt { font-weight: 600; } .vgf dd { text-align: right; }
+.vgd { display: flex; gap: 10px; margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--acc-soft, var(--bg)); font-size: .9375rem; } .vgd > b { flex: none; color: var(--acc); }
+.ecgp { background: #fff; border-radius: 10px; padding: 8px 4px; } .vgc .pts { margin-top: 10px; font-size: .9375rem; }
 @media print { .vgp { display: none; } }
 
 .mv-l { margin: 16px 0 8px; font-weight: 600; font-size: .9375rem; } .seg.mv button { padding: 8px 6px; align-content: center; } .seg.mv b { font-size: 1rem; } .seg.mv small { font-size: .75rem; font-weight: 450; } .seg.mv button[aria-pressed="true"] { background: var(--acc); color: var(--on-acc); }

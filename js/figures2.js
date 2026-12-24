@@ -84,7 +84,7 @@
     return wrap(302, "CKRT circuit. Citrate goes in before the pump. Blood passes the filter. Dialysate runs against it. Fluid can be added before or after the filter. Calcium is given back to the child.", o + t(8, 276, "Diffusion: dialysate clears small molecules", "ft", "start") + t(8, 294, "Convection: replacement fluid drags larger ones", "ft", "start"));
   })();
 
-  FIGURES.push.apply(FIGURES, VENTWAVE.figures);
+  FIGURES.push.apply(FIGURES, VENTWAVE.figures.concat(ECGWAVE.figures, ARTWAVE.figures));
   FIGURES.push(
     { id: "bd-order", title: "The protocol in order", svg: order, ids: ["brain-death-pathway"], note: "Saudi Center for Organ Transplantation protocol. Intervals: 24 h for 37 weeks to 30 days, 12 h for 31 days to 18 years." },
     { id: "bd-apnoea", title: "Apnoea test", svg: apnoea, ids: ["brain-death-pathway"], note: "The rise in PaCO₂ is drawn at about 3 mmHg a minute. Read the real gas, not the clock." },

@@ -1,0 +1,162 @@
+"use strict";
+/* Pediatric ECG patterns, computed beat by beat. True paper: 1 small square = 40 ms across and 0.1 mV up on every card.
+   Beats are built from real intervals (PR, QRS, QT in ms), so what a card says can be measured on it. */
+var ECGWAVE = (function () {
+  function g(x, m, s, a) { var z = (x - m) / s; return z * z > 40 ? 0 : a * Math.exp(-z * z / 2); }
+  function sg(x) { return 1 / (1 + Math.exp(-x)); }
+  /* x: ms from the R peak. d: QRS duration. pr, qt from QRS onset. st: level of the ST segment, stl: how long it stays flat.
+     j: J wave, dl: delta wave, r2: late second R, u: U wave, prs: PR segment shift, cov: coved ST of Brugada. */
+  function beat(x, o) {
+    var w = (o.d || 70) / 70, on = -35 * w, qt = o.qt || 280, tw = o.tw || 34, tc = on + qt - 2.1 * tw, y = 0, pr = o.pr || 120, pw = o.pw || 15;
+    if (o.p !== 0) y += g(x, on - pr + 2.3 * pw, pw, o.p == null ? 0.14 : o.p);
+    if (o.pb) y += g(x, on - pr + 5 * pw, pw, o.pb);
+    if (o.prs) y += o.prs * sg((x - (on - pr + 4.4 * pw)) / 5) * sg((on + 6 - x) / 3);
+    y += g(x, -20 * w, 6.5 * w, o.q == null ? -0.08 : o.q) + g(x, 0, 8 * w, o.r == null ? 0.9 : o.r) + g(x, 20 * w, 7 * w, o.s == null ? -0.2 : o.s);
+    if (o.qw) y += g(x, -26, 15, o.qw);
+    if (o.r2) y += g(x, 26 * w, 6.5 * w, o.r2);
+    if (o.dl) y += o.dl * sg((x + 30 * w) / 7) * sg((-x + 4) / 7);
+    if (o.st) y += o.st * sg((x - 32 * w) / 6) * sg((tc - 0.6 * tw - x) / (o.sl || 14));
+    if (o.scoop) y += g(x, 110, 38, o.scoop);
+    if (o.j) y += g(x, 34 * w + 14, 11, o.j);
+    if (o.cov) { var c = x - 24; if (c > -18) y += o.cov * sg(c / 4) * (c < 0 ? 1 : c < 150 ? 1 - Math.pow(c / 150, 1.5) : 0); }
+    y += g(x, tc, tw, o.t == null ? 0.24 : o.t);
+    if (o.u) y += g(x, tc + (o.uo || 150), 30, o.u);
+    return y;
+  }
+  function sum(l) { return function (m) { var y = 0, i; for (i = 0; i < l.length; i++) if (m > l[i][0] - 520 && m < l[i][0] + 700) y += beat(m - l[i][0], l[i][1]); return y; }; }
+  function reg(rr, o, off, n) { var l = [], k; for (k = -1; k < (n || 40); k++) { var t = (off || 0) + k * rr; if (t < 5200) l.push([t, o]); } return l; }
+  function at(ts, o) { return ts.map(function (t) { return [t, o]; }); }
+  function ps(rr, off, a, w) { return function (m) { var y = 0, k = Math.floor((m - off) / rr), i; for (i = k - 1; i <= k + 2; i++) y += g(m, off + i * rr, w || 16, a || 0.14); return y; }; }
+  function add() { var f = [].slice.call(arguments); return function (m) { return f.reduce(function (s, q) { return s + q(m); }, 0); }; }
+  function spikes(ts) { return function (m) { return ts.some(function (t) { return Math.abs(m - t) <= 4; }) ? 0.95 : 0; }; }
+  function saw(rr) { return function (m) { var u = ((m % rr) + rr) % rr / rr; return 0.26 * (u < 0.72 ? 0.5 - u / 0.72 : (u - 0.72) / 0.28 - 0.5); }; }
+  var vf = function (m) { return 0.42 * Math.sin(m / 31) * Math.sin(m / 410 + 1) + 0.3 * Math.sin(m / 47 + 2) + 0.17 * Math.sin(m / 19 + Math.sin(m / 300)); };
+  var fine = function (m) { return 0.02 * Math.sin(m / 700) + 0.012 * Math.sin(m / 230 + 1); };
+
+  var WIDE = { p: 0, d: 140, r: 0.95, q: 0, s: -0.35, t: -0.34, qt: 300, tw: 38 }, AF = [160, 400, 610, 940, 1170, 1460, 1680, 2060, 2300, 2510, 2830, 3060];
+  var twist = function (m) { if (m < 1330) return 0; var e = m - 1330, a = 0.28 + 0.62 * Math.abs(Math.sin(e / 1150 * Math.PI)); return a * Math.sin(e / 255 * 2 * Math.PI) * Math.min(1, e / 90); };
+  var CHB = add(ps(430, 90, 0.15), sum(reg(1150, { p: 0, d: 72, qt: 340, tw: 40 }, 420)));
+
+  /* rows: l label, f trace, ms shown, h boxes high, b boxes above the baseline. m: badges [row, ms, mV, n]. br: brackets [row, ms from, ms to, text, mV]. */
+  var C = {
+    parts: { chip: "Parts of a beat", h: "One beat, measured", rows: [{ l: "II", ms: 1000, h: 19, b: 12, f: sum([[250, { pr: 130, qt: 330, d: 80, tw: 36 }], [900, { pr: 130, qt: 330, d: 80, tw: 36 }]]) }], br: [[0, 80, 210, "PR 130", -0.42], [0, 210, 290, "QRS 80", 1.08], [0, 210, 540, "QT 330", -0.62]], m: [[0, 118, 0.3, 1], [0, 340, 0.17, 2], [0, 462, 0.4, 3]],
+      n: ["**P wave:** upright in I, II and aVF means the sinus node leads.", "**ST segment:** level with the line before the P wave.", "**T wave:** upright in V1 is abnormal from the end of week 1 until about 8 years."], x: "1 small square is 40 ms and 0.1 mV. 1 large square is 200 ms." },
+    rate: { chip: "Rate and QTc", h: "Count the squares", rows: [{ l: "II", ms: 3000, f: sum(reg(600, { pr: 120, qt: 320 }, 320)) }], br: [[0, 920, 1520, "RR 600 ms = 3 large squares", 1.12], [0, 1485, 1805, "QT 320", -0.42]], m: [],
+      n: ["**Rate** = 300 ÷ large squares between R waves. Here 300 ÷ 3 = 100.", "**QTc** = QT ÷ √RR in seconds. Here 320 ÷ √0.6 = 413 ms.", "**Fast heart:** Bazett reads too long. Use Fridericia as well."] },
+    newborn: { chip: "Normal newborn", h: "The right ventricle leads", rows: [{ l: "V1", ms: 2400, b: 13, f: sum(reg(400, { pr: 100, d: 65, qt: 260, tw: 26, q: 0, r: 1.05, s: -0.45, t: -0.14 }, 220)) }, { l: "V6", ms: 2400, h: 16, b: 8, f: sum(reg(400, { pr: 100, d: 65, qt: 260, tw: 26, r: 0.5, s: -0.55, t: 0.16 }, 220)) }], m: [[0, 285, 1.0, 1], [0, 370, -0.38, 2], [1, 285, -0.5, 3]],
+      n: ["**Tall R in V1.** Normal at birth; adult rules would call it hypertrophy.", "**T in V1** is upright for the first days, then turns down. Upright after week 1 suggests right ventricular hypertrophy.", "**Deep S in V6** fits the same picture."], d: "Well newborn: reassure." },
+
+    sinus: { chip: "Sinus tachycardia", h: "A P before every QRS", rows: [{ l: "II · 170/min", ms: 3000, f: sum(reg(353, { pr: 95, d: 62, qt: 220, tw: 24, p: 0.17, t: 0.2 }, 160)) }], m: [[0, 1100, 0.42, 1]],
+      n: ["**P before every QRS**, upright in II. The rate drifts with fever, pain, crying and volume."], d: "Treat the cause. Do not cardiovert." },
+    svt: { chip: "SVT", h: "Fixed, fast, no clear P", rows: [{ l: "II · 260/min", ms: 3000, f: sum(reg(231, { p: 0, d: 62, qt: 175, tw: 20, t: 0.17 }, 90)) }], m: [[0, 1140, 1.12, 1], [0, 1590, -0.32, 2]],
+      n: ["**Fixed R–R.** 220 or more in an infant, 180 or more in a child. Starts and stops suddenly.", "**P hidden** or just after the QRS."], d: "Unstable, or no IV: synchronized shock 0.5–1 J/kg, then 2. Stable: ice to the face, then adenosine. See **SVT**." },
+    wpw: { chip: "WPW", h: "Short PR and a slurred start", rows: [{ l: "II", ms: 2400, f: sum(reg(680, { pr: 82, d: 104, qt: 340, q: 0, r: 0.8, dl: 0.3, s: -0.15, t: 0.2 }, 330)) }], br: [[0, 876, 958, "PR 82", -0.42]], m: [[0, 975, 0.62, 1], [0, 1660, 0.95, 2]],
+      n: ["**Delta wave:** slow, slurred start of the QRS.", "**Short PR, wide QRS** in sinus rhythm. The tachycardia itself is usually narrow."], d: "Syncope or pre-excited AF: electrophysiology study and ablation. Give adenosine only with a defibrillator ready." },
+    aet: { chip: "Atrial ectopic", h: "P waves carry on after adenosine", rows: [{ l: "II · 190/min", ms: 3000, h: 16, f: sum(reg(316, { pr: 105, d: 62, qt: 200, tw: 22, p: -0.13, t: 0.17 }, 150)) }, { l: "After adenosine", ms: 3000, h: 16, f: add(ps(316, 48, -0.13, 15), sum(at([150, 466, 2362, 2678, 2994], { p: 0, d: 62, qt: 200, tw: 22, t: 0.17 }))) }], m: [[0, 1310, -0.38, 1], [1, 1312, -0.38, 2]],
+      n: ["**P of the wrong shape** or axis. Speeds up and slows down gradually.", "**Adenosine blocks the AV node only:** P waves continue and the tachycardia returns."], d: "Do not repeat adenosine. Control the rate or rhythm with a cardiologist." },
+    jet: { chip: "JET", h: "The QRS outruns the P", rows: [{ l: "II · 200/min", ms: 3000, f: add(ps(470, 40, 0.15), sum(reg(300, { p: 0, d: 66, qt: 195, tw: 22, t: 0.16 }, 130))) }], m: [[0, 980, 0.42, 1], [0, 1930, 1.12, 2]],
+      n: ["**P waves are slower** and unrelated to the QRS. In some children they follow the QRS one to one.", "**Narrow, 170–260 a minute,** in the first 1–2 days after heart surgery."], d: "Treat fever and cool, sedate, lower catecholamines, correct K and Mg, amiodarone, pace the atrium above the rate. Adenosine and shocks do not work. See **JET**." },
+    ajr: { chip: "Accelerated junctional", h: "Looks like block, but is not", rows: [{ l: "II · 110/min", ms: 3000, f: add(ps(640, 60, 0.15), sum(reg(545, { p: 0, d: 68, qt: 300 }, 330))) }], m: [[0, 700, 0.42, 1], [0, 1420, 1.12, 2]],
+      n: ["**P waves are slower than the QRS.** In complete heart block they are faster.", "**Narrow QRS** at a rate just above the sinus rate."], d: "Well child: no pacing. Look for the driver: surgery, digoxin, myocarditis, catecholamines." },
+    flutter: { chip: "Atrial flutter", h: "Saw-tooth between the beats", rows: [{ l: "II · 2:1, 150/min", ms: 3000, h: 16, f: add(saw(200), sum(reg(400, { p: 0, d: 64, qt: 200, tw: 22, t: 0.06 }, 130))) }, { l: "After adenosine · 4:1 and more", ms: 3000, h: 16, f: add(saw(200), sum(at([130, 530, 1330, 2530], { p: 0, d: 64, qt: 200, tw: 22, t: 0.06 }))) }], m: [[0, 1330, 1.05, 1], [1, 1930, 0.42, 2]],
+      n: ["**Rate fixed** near 150 in a child; faster in a newborn, as flutter waves run at 300–500.", "**Adenosine shows the flutter waves.** It does not stop flutter."], d: "Synchronized shock, or overdrive pacing through atrial wires." },
+
+    vt: { chip: "VT", h: "Wide, regular, fast", rows: [{ l: "II · 200/min", ms: 3000, h: 20, b: 12, f: add(ps(520, 60, 0.13), sum(reg(300, { p: 0, d: 135, r: 0.95, q: 0, s: -0.3, t: -0.42, qt: 255, tw: 30 }, 150))) }], m: [[0, 1050, 1.15, 1], [0, 1890, -0.72, 2]],
+      n: ["**QRS over 90 ms.** Call it VT until proven otherwise.", "**P waves unrelated;** fusion or captured beats confirm VT."], d: "No pulse: defibrillate. Pulse, poor perfusion: synchronized shock 0.5–1 J/kg, then 2. Stable: expert advice, then amiodarone or procainamide, not both." },
+    tdp: { chip: "Torsades", h: "Twists around the baseline", rows: [{ l: "II", ms: 4400, h: 22, b: 11, f: add(sum(at([260, 960], { pr: 130, qt: 500, tw: 48, t: 0.26 })), twist) }], br: [[0, 925, 1420, "Long QT", -0.6]], m: [[0, 1950, 1.02, 1]],
+      n: ["**QRS height grows and shrinks.** The beats before it show a long QT."], d: "No pulse: defibrillate. Magnesium even if the level is normal. Stop QT drugs; keep K above 4." },
+    paf: { chip: "Pre-excited AF", h: "Wide, very fast, irregular", rows: [{ l: "II", ms: 3000, h: 20, b: 13, f: sum(AF.map(function (t, i) { return [t, { p: 0, d: [120, 95, 140, 110, 130, 90][i % 6], r: [1, 0.75, 1.05, 0.85, 0.95, 0.7][i % 6], q: 0, dl: 0.25, s: -0.25, t: -0.24, qt: 215, tw: 24 }]; })) }], br: [[0, 400, 610, "210", -0.52]], m: [[0, 1310, 1.18, 1], [0, 700, -0.56, 2]],
+      n: ["**Irregular, and the QRS keeps changing shape.** Atrial fibrillation running down an accessory pathway.", "**Shortest R–R 250 ms or less:** high risk of VF."], d: "Unstable: synchronized shock. Stable: procainamide with a cardiologist. **No adenosine, verapamil, digoxin, beta-blocker or IV amiodarone.**" },
+    pvc: { chip: "PVC", h: "Early, wide, then a pause", rows: [{ l: "II", ms: 3400, h: 20, b: 13, f: sum(at([240, 860, 2100, 2720, 3340], { pr: 120, qt: 300 }).concat([[1270, { p: 0, d: 150, r: 1.1, q: 0, s: -0.2, t: -0.36, qt: 360, tw: 44 }]])) }], br: [[0, 1270, 2100, "Pause", 1.02]], m: [[0, 1150, 0.6, 1]],
+      n: ["**No P before it, wide QRS.** Pairs, changing shapes or a PVC on the T wave raise the risk of VT."], d: "Check K, Mg, Ca, oxygen, line tip and drugs. In refeeding correct Mg, K and phosphate." },
+    vf: { chip: "VF", h: "No QRS at all", rows: [{ l: "II", ms: 3000, h: 18, b: 9, f: vf }], m: [], n: ["**Chaotic baseline, no pulse.** Think of potassium, myocarditis, long QT and poisoning."], d: "Shock 2 J/kg, CPR 2 min, then 4 J/kg. Do not delay the shock for a drug. See **Cardiac arrest**." },
+    asys: { chip: "Asystole and PEA", h: "No shock", rows: [{ l: "Asystole", ms: 4000, h: 10, b: 5, f: fine }, { l: "PEA, slow and wide", ms: 4000, h: 15, b: 9, f: add(fine, sum(at([620, 2650], { p: 0, d: 170, r: 0.6, q: 0, s: -0.2, t: -0.2, qt: 480, tw: 60 }))) }], m: [[0, 2000, 0.28, 1], [1, 1650, 0.4, 2]],
+      n: ["**Flat line:** check leads and gain. Fine VF can look flat.", "**Complexes without a pulse** are an arrest, whatever they look like."], d: "CPR with ventilation and epinephrine at once. Find the cause." },
+
+    brady: { chip: "Sinus bradycardia", h: "Slow, but every P conducts", rows: [{ l: "II · 50/min", ms: 3600, f: sum(reg(1200, { pr: 140, qt: 400, tw: 42 }, 420)) }], m: [[0, 1450, 0.42, 1]],
+      n: ["**Hypoxia first.** Then vagal tone, raised ICP, hypothermia, clonidine, opioid, beta-blocker, dexmedetomidine."], d: "Below 60 with poor perfusion despite oxygen and ventilation: start CPR. See **Bradycardia**." },
+    av1: { chip: "First degree", h: "PR long for age, none dropped", rows: [{ l: "II", ms: 3000, f: sum(reg(700, { pr: 220, qt: 310 }, 420)) }], br: [[0, 865, 1085, "PR 220", -0.42]], m: [],
+      n: ["**Use the limit for age.** 200 ms is an adult limit; the upper limit is about 150 ms at 1–5 years.", "**A fast rate shortens the PR,** so a PR near the limit during tachycardia is long."], d: "Look for myocarditis, rheumatic fever, Lyme disease, digoxin, beta-blocker." },
+    wenck: { chip: "Mobitz I", h: "PR grows, then a beat drops", rows: [{ l: "II", ms: 3600, f: add(ps(640, 130, 0.15), sum(at([270, 990, 1680, 2830, 3550], { p: 0, qt: 300 }))) }], br: [[0, 95, 235, "140", -0.42], [0, 735, 955, "220", -0.42], [0, 1375, 1645, "270", -0.42]], m: [[0, 2050, 0.42, 1]],
+      n: ["**P without a QRS** after the PR has lengthened. The next PR is short again."], d: "Usually harmless: sleep, vagal tone, digoxin, swelling after surgery. Watch." },
+    mob2: { chip: "Mobitz II", h: "PR fixed, a beat drops suddenly", rows: [{ l: "II", ms: 3600, f: add(ps(640, 130, 0.15), sum(at([290, 930, 1570, 2850, 3490], { p: 0, d: 110, qt: 340, s: -0.35, t: 0.2 }))) }], br: [[0, 95, 235, "140", -0.42], [0, 735, 875, "140", -0.42], [0, 1375, 1515, "140", -0.42]], m: [[0, 2050, 0.42, 1]],
+      n: ["**P without a QRS and no warning.** The QRS is often wide, as the block sits below the AV node."], d: "Can turn into complete block at any time: have pacing connected and ready." },
+    chb: { chip: "Complete block", h: "P and QRS ignore each other", rows: [{ l: "II · narrow escape", ms: 3600, h: 16, f: CHB }, { l: "Wide escape, after surgery", ms: 3600, h: 16, b: 10, f: add(ps(430, 90, 0.15), sum(reg(1300, { p: 0, d: 140, r: 0.8, q: 0, s: -0.3, t: -0.25, qt: 420, tw: 46 }, 380))) }], m: [[0, 1040, 0.42, 1], [1, 1980, 0.95, 2]],
+      n: ["**Both regular, P faster than QRS.** Newborn: ask about lupus in the mother (anti-Ro, anti-La).", "**Wide and slow escape** is unreliable: surgery near the AV node, Lyme disease, myocarditis."], d: "Poor output: pace the **ventricle**, as atrial pacing does not conduct. Isoproterenol or epinephrine as a bridge. See **Bradycardia**." },
+    pace: { chip: "Pacing problems", h: "Find the spike first", rows: [{ l: "No capture", ms: 3600, h: 17, b: 11, f: add(spikes([300, 1000, 1700, 2400, 3100]), sum(at([375, 1075, 3175], { p: 0, d: 140, r: 0.7, q: 0, s: -0.2, t: -0.26, qt: 380, tw: 42 }))) }, { l: "No sensing", ms: 3600, h: 18, b: 13, f: add(spikes([420, 1270, 2120, 2970]), sum(reg(620, { pr: 120, qt: 300 }, 300))) }], m: [[0, 1820, 0.5, 1], [1, 1270, 1.08, 2]],
+      n: ["**Spike without a QRS.** Raise the output, check leads and battery, swap the polarity.", "**Spikes on top of the child’s own beats.** Make the box more sensitive: lower the mV number."], d: "No spike when one is needed is oversensing: raise the mV number, or pace without sensing. Keep skin pads ready." },
+
+    hyperk: { chip: "High potassium", h: "T, then P, then QRS, then sine", rows: [{ l: "Peaked T", ms: 2400, h: 13, b: 9, f: sum(reg(620, { t: 0.72, tw: 20, qt: 270, r: 0.7 }, 300)) }, { l: "Flat P, wide QRS", ms: 2400, h: 14, b: 9, f: sum(reg(680, { p: 0.05, pr: 200, d: 140, r: 0.65, s: -0.35, t: 0.62, tw: 32, qt: 380 }, 380)) }, { l: "Sine wave", ms: 2400, h: 14, b: 7, f: function (m) { return 0.55 * Math.sin(m / 560 * 2 * Math.PI); } }], m: [[0, 595, 0.6, 1], [1, 1150, 0.68, 2], [2, 1320, 0.42, 3]],
+      n: ["**Tall, narrow, symmetrical T waves.**", "**PR lengthens, P fades, QRS widens.** Calcium now.", "**QRS and T merge.** Arrest is next. Stages can be skipped, and a normal ECG does not exclude it."], d: "Wide QRS or arrhythmia: calcium first, repeat until it narrows. Then insulin with glucose, salbutamol, and remove potassium. See **Hyperkalemia**." },
+    hypok: { chip: "Low potassium", h: "Flat T, then a U wave", rows: [{ l: "II", ms: 3000, f: sum(reg(760, { t: 0.06, st: -0.08, qt: 300, u: 0.19, uo: 140 }, 320)) }], m: [[0, 1200, -0.32, 1], [0, 1455, 0.44, 2]],
+      n: ["**ST sags, T is flat.**", "**U wave after the T.** Counting it as T gives a false long QT."], d: "Replace K and Mg together. Avoid QT drugs." },
+    hypoca: { chip: "Low calcium", h: "Long, flat ST segment", rows: [{ l: "II", ms: 3000, f: sum(reg(720, { qt: 420, tw: 22, t: 0.22 }, 260)) }], br: [[0, 1020, 1290, "Flat ST", 0.38], [0, 945, 1365, "QT 420", -0.42]], m: [],
+      n: ["**QT is long because of the ST segment.** The T wave keeps its normal shape."], d: "IV calcium; check Mg. Think of citrate from transfusion, DiGeorge syndrome and tumor lysis." },
+    lqt: { chip: "Long QT", h: "Broad T, late end", rows: [{ l: "II", ms: 3000, f: sum(reg(750, { qt: 440, tw: 50, t: 0.24 }, 300)) }], br: [[0, 1050, 1800, "RR 750", 1.12], [0, 1015, 1455, "QT 440", -0.42]], m: [],
+      n: ["**QTc = 440 ÷ √0.75 = 508 ms.** Above the limit at every age; over 500 the risk of torsades is high.", "**T can be notched** or change height from beat to beat."], d: "Stop QT drugs, K above 4, Mg normal. Inherited type: beta-blocker, and test the family. Use the **QTc** tool." },
+    cold: { chip: "Hypothermia", h: "A hump after the QRS", rows: [{ l: "V4 · 45/min", ms: 3600, h: 19, b: 13, f: sum(reg(1330, { pr: 200, d: 90, qt: 560, tw: 55, j: 0.42, t: 0.17, r: 1 }, 480)) }], m: [[0, 1940, 0.55, 1]],
+      n: ["**J (Osborn) wave** at the end of the QRS, with a slow rate, long intervals and shiver artifact."], d: "Rewarm and handle gently. The wave goes as the child warms." },
+    dig: { chip: "Digoxin", h: "Scooped is effect, arrhythmia is poisoning", rows: [{ l: "Effect", ms: 3000, h: 16, f: sum(reg(720, { pr: 150, qt: 270, t: 0.08, tw: 22, scoop: -0.2 }, 330)) }, { l: "Poisoning: bidirectional VT", ms: 3000, h: 20, b: 10, f: function () { var l = []; for (var k = 0; k < 11; k++) l.push([90 + k * 310, k % 2 ? { p: 0, d: 130, r: -0.75, q: 0, s: 0.15, t: 0.28, qt: 260, tw: 30 } : { p: 0, d: 130, r: 0.8, q: 0, s: -0.2, t: -0.28, qt: 260, tw: 30 }]); return sum(l); }() }], m: [[0, 1160, -0.42, 1], [1, 1330, 0.95, 2]],
+      n: ["**Scooped ST, short QT.** Seen at a normal level.", "**QRS points up, then down.** Also atrial tachycardia with block, junctional rhythm and AV block."], d: "Dangerous arrhythmia, block or high potassium: digoxin antibody fragments. See **Cardiac drug poisoning**." },
+    tca: { chip: "Tricyclic", h: "Wide QRS, late R in aVR", rows: [{ l: "II", ms: 2400, h: 16, f: sum(reg(390, { pr: 105, d: 122, r: 0.75, s: -0.42, qt: 290, tw: 26, t: 0.17 }, 220)) }, { l: "aVR", ms: 2400, h: 16, b: 8, f: sum(reg(390, { pr: 105, d: 122, p: -0.12, q: 0, r: -0.55, s: 0, r2: 0.46, qt: 290, tw: 26, t: -0.14 }, 220)) }], br: [[0, 549, 671, "122", 0.95]], m: [[1, 1100, 0.66, 1]],
+      n: ["**R in aVR 3 mm or more,** or QRS over 100 ms, warns of seizures. Over 160 ms warns of ventricular arrhythmia."], d: "Sodium bicarbonate for a wide QRS or arrhythmia. Benzodiazepine for seizures. No procainamide, flecainide or phenytoin." },
+
+    myo: { chip: "Myocarditis", h: "Small QRS, flat or inverted T", rows: [{ l: "II", ms: 3000, h: 13, b: 8, f: sum(reg(390, { pr: 120, d: 70, r: 0.36, q: -0.04, s: -0.1, t: -0.07, qt: 250, tw: 26, p: 0.11 }, 210)) }], m: [[0, 990, 0.58, 1], [0, 1520, -0.3, 2]],
+      n: ["**QRS under 5 mm in the limb leads,** with tachycardia out of proportion to fever.", "**T flat or inverted.** Block, Q waves, ST change or VT can also appear."], d: "Troponin, echo, continuous ECG. Arrhythmia or falling function: move to an ECMO center early." },
+    alca: { chip: "ALCAPA", h: "Infarct pattern in an infant", rows: [{ l: "aVL", ms: 2400, h: 17, b: 8, f: sum(reg(430, { pr: 105, d: 72, q: 0, qw: -0.52, r: 0.42, s: -0.05, st: 0.1, t: -0.2, qt: 270, tw: 26 }, 230)) }, { l: "II", ms: 2400, h: 14, f: sum(reg(430, { pr: 105, d: 68, r: 0.7, qt: 265, tw: 26, t: 0.16 }, 230)) }], m: [[0, 1010, -0.62, 1], [0, 1720, -0.4, 2]],
+      n: ["**Q wave wide, over 30 ms, and deep, over 3 mm,** in I, aVL and V5–V6.", "**T inverted there;** inferior leads are usually spared."], d: "“Dilated cardiomyopathy” in an infant: look for the left coronary on echo. Surgery is the cure." },
+    peri: { chip: "Pericarditis", h: "ST up almost everywhere", rows: [{ l: "II", ms: 2400, h: 16, f: sum(reg(560, { pr: 140, prs: -0.07, st: 0.17, sl: 26, t: 0.28, qt: 300 }, 300)) }, { l: "aVR", ms: 2400, h: 16, b: 6, f: sum(reg(560, { pr: 140, p: -0.12, prs: 0.07, q: 0, r: -0.7, s: 0.1, st: -0.14, sl: 26, t: -0.2, qt: 300 }, 300)) }], m: [[0, 1005, 0.55, 1], [1, 1000, -0.55, 2]],
+      n: ["**Saddle-shaped ST rise** in most leads, and the PR segment dips.", "**aVR is the mirror:** ST down, PR up."], d: "Echo for fluid. Viral, after heart surgery, lupus, uremia, bacterial." },
+    alt: { chip: "Big effusion", h: "QRS height alternates", rows: [{ l: "II", ms: 3000, h: 14, b: 9, f: function () { var l = []; for (var k = 0; k < 8; k++) l.push([180 + k * 410, { pr: 110, d: 66, r: k % 2 ? 0.28 : 0.58, s: k % 2 ? -0.06 : -0.14, t: 0.1, qt: 250, tw: 26, p: 0.1 }]); return sum(l); }() }], m: [[0, 1000, 0.78, 1], [0, 1410, 0.52, 2]],
+      n: ["**Tall beat,**", "**then a short one.** The heart swings in the fluid. Low voltage and tachycardia go with it."], d: "Echo now and drain. Fluid bolus as a bridge. See **Cardiac tamponade**." },
+    brug: { chip: "Brugada", h: "Coved ST in V1–V2", rows: [{ l: "V1", ms: 2700, h: 15, b: 8, f: sum(reg(800, { pr: 150, d: 90, q: 0, r: 0.22, s: -0.05, cov: 0.4, t: -0.26, tw: 36, qt: 380, p: 0.09 }, 380)) }], m: [[0, 1290, 0.6, 1], [0, 1560, -0.44, 2]],
+      n: ["**ST up 2 mm or more, sloping down**", "**into an inverted T.** Only this type 1 shape is diagnostic. Fever and sodium channel blockers bring it out."], d: "Treat fever hard. No sodium channel blocker. Electrical storm: isoproterenol." },
+    dcm: { chip: "Dilated heart", h: "Big left atrium, strain", rows: [{ l: "V1", ms: 2400, h: 20, b: 5, f: sum(reg(460, { pr: 145, p: 0.09, pb: -0.14, d: 82, q: 0, r: 0.12, s: -1.15, t: 0.2, qt: 290, tw: 28 }, 250)) }, { l: "V6", ms: 2400, h: 20, b: 14, f: sum(reg(460, { pr: 145, d: 82, r: 1.15, q: -0.12, s: -0.05, st: -0.09, t: -0.22, qt: 290, tw: 28 }, 250)) }], m: [[0, 590, -0.36, 1], [1, 1330, -0.5, 2]],
+      n: ["**P in V1 ends deep and wide:** large left atrium.", "**T inverted in V5–V6** with tall R: left ventricular strain."], d: "Before calling it idiopathic, exclude ALCAPA, myocarditis, low calcium and a nonstop tachycardia." },
+    hcm: { chip: "Hypertrophic heart", h: "Tall R, narrow deep Q", rows: [{ l: "V5", ms: 2400, h: 30, b: 21, f: sum(reg(760, { pr: 140, d: 84, r: 1.9, q: -0.42, s: -0.1, st: -0.12, t: -0.42, qt: 350, tw: 36 }, 380)) }], m: [[0, 1060, -0.62, 1], [0, 1390, -0.72, 2]],
+      n: ["**Deep, narrow Q waves** in inferior and lateral leads.", "**T inverted, ST down:** strain."], d: "Outflow obstruction worsens with an empty heart, inotropes and vasodilators. Give volume, phenylephrine, beta-blocker." },
+    pompe: { chip: "Pompe disease", h: "Very short PR, giant QRS", rows: [{ l: "V4", ms: 2400, h: 34, b: 22, f: sum(reg(430, { pr: 72, d: 80, r: 2, q: -0.25, s: -0.95, t: -0.25, qt: 280, tw: 28, pw: 11 }, 240)) }], br: [[0, 558, 630, "PR 72", 0.5]], m: [[0, 1200, 1.7, 1]],
+      n: ["**Huge voltage in a floppy infant** with a large tongue and a thick heart."], d: "Enzyme test and early enzyme replacement. Anesthesia is high risk." }
+  };
+  var SETS = [
+    { id: "ecg-normal", title: "Normal and how to measure", k: ["parts", "rate", "newborn"], ids: ["ecg"] },
+    { id: "ecg-narrow", title: "Fast and narrow", k: ["sinus", "svt", "wpw", "flutter", "aet", "jet", "ajr"], ids: ["ecg"] },
+    { id: "ecg-wide", title: "Wide or no pulse", k: ["vt", "tdp", "paf", "pvc", "vf", "asys"], ids: ["ecg"] },
+    { id: "ecg-slow", title: "Slow, block and pacing", k: ["brady", "av1", "wenck", "mob2", "chb", "pace"], ids: ["ecg"] },
+    { id: "ecg-met", title: "Electrolytes, cold and drugs", k: ["hyperk", "hypok", "hypoca", "lqt", "tca", "dig", "cold"], ids: ["ecg"] },
+    { id: "ecg-heart", title: "Heart muscle and pericardium", k: ["myo", "alca", "dcm", "hcm", "pompe", "peri", "alt", "brug"], ids: ["ecg"] }
+  ];
+
+  var INK = "#1b2023", W = 340, X0 = 6, PW = 328;
+  function path(d, c, w, x) { return '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="' + w + '" stroke-linejoin="round" ' + (x || "") + "/>"; }
+  function txt(x, y, s, a, c, b) { return '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="11" style="fill:' + (c || INK) + '\" text-anchor="' + (a || "start") + '"' + (b ? ' font-weight="650"' : "") + ">" + s + "</text>"; }
+  function badge(x, y, n) { return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="7.500" fill="#b3261e" stroke="#fff" stroke-width="1.200"/><text x="' + x.toFixed(1) + '" y="' + (y + 3.600).toFixed(1) + '" font-size="10" font-weight="700" style="fill:#fff" text-anchor="middle">' + n + "</text>"; }
+  function paper(y, h, u) {
+    var a = "", b = "", i, n = PW / u;
+    for (i = 1; i < n; i++) { var s = "M" + (X0 + i * u).toFixed(2) + " " + y.toFixed(1) + "v" + h.toFixed(1); if (i % 5) a += s; else b += s; }
+    for (i = 1; i * u < h - 0.1; i++) { var r = "M" + X0 + " " + (y + i * u).toFixed(2) + "h" + PW; if (i % 5) a += r; else b += r; }
+    return '<rect x="' + X0 + '" y="' + y.toFixed(1) + '" width="' + PW + '" height="' + h.toFixed(1) + '" fill="#fff8f6"/>' + path(a, "#f8dcd6", 0.5) + path(b, "#efb3aa", 0.8);
+  }
+  function line(f, ms, px, base, k) {
+    var out = "", lx = 0, ly = 0, py = null, ps = null, st = ms > 1500 ? 4 : 2, m;
+    for (m = 0; m <= ms; m += st) { var y = base - f(m) * k, s = py == null ? null : y - py; if (py == null || m + st > ms || ps == null || Math.abs(s - ps) > 0.035 || m - lx > 60) { if (py != null && ps != null && m - st > lx) out += "L" + (X0 + (m - st) * px).toFixed(1) + " " + py.toFixed(1); out += (out ? "L" : "M") + (X0 + m * px).toFixed(1) + " " + y.toFixed(1); lx = m; ly = y; } ps = s; py = y; }
+    return out;
+  }
+  function draw(k) {
+    var s = C[k], y = 4, o = "", R = [];
+    s.rows.forEach(function (r) {
+      var u = PW / (r.ms / 40), h = (r.h || 18) * u, base = y + 16 + (r.b || (r.h ? Math.round(r.h * 0.68) : 12)) * u, px = PW / r.ms;
+      o += txt(X0, y + 11, r.l, "start", null, 1) + paper(y + 16, h, u); R.push({ px: px, base: base, k: u * 10, top: y + 16, bot: y + 16 + h });
+      o += path(line(r.f, r.ms, px, base, u * 10), INK, 1.5); y += 16 + h + 10;
+    });
+    (s.br || []).forEach(function (b) { var r = R[b[0]], a = X0 + b[1] * r.px, z = X0 + b[2] * r.px, v = r.base - b[4] * r.k, up = b[4] > 0 ? 1 : -1, w = b[3].length * 5.8 + 6, mx = Math.max(X0 + w / 2, Math.min(X0 + PW - w / 2, (a + z) / 2)), ty = v + (up > 0 ? -5 : 12); o += path("M" + a.toFixed(1) + " " + (v + 4 * up).toFixed(1) + "V" + v.toFixed(1) + "H" + z.toFixed(1) + "V" + (v + 4 * up).toFixed(1), "#1c5fa8", 1.4) + '<rect x="' + (mx - w / 2).toFixed(1) + '" y="' + (ty - 9.5).toFixed(1) + '" width="' + w.toFixed(1) + '" height="12" rx="3" fill="#fff8f6" opacity=".88"/>' + txt(mx, ty, b[3], "middle", "#1c5fa8", 1); });
+    s.m.forEach(function (m) { var r = R[m[0]]; o += badge(X0 + m[1] * r.px, r.base - m[2] * r.k, m[3]); });
+    return '<div class="ecgp"><svg viewBox="0 0 ' + W + " " + (y - 4).toFixed(0) + '" role="img" aria-label="' + (s.chip + ": " + s.h + ". " + s.n.join(" ")).replace(/\*\*/g, "").replace(/"/g, "") + '">' + o + "</svg></div>";
+  }
+  function bold(t) { return t.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+  function wrap(D, dr, keys) {
+    return '<div class="vg"><div class="vgp" role="group" aria-label="Pick a pattern">' + keys.map(function (k, i) { return '<button type="button" data-vg="' + k + '" aria-pressed="' + !i + '">' + D[k].chip + "</button>"; }).join("") + "</div>" +
+      keys.map(function (k, i) { var s = D[k], pts = !s.m.length; return '<div class="vgc" data-k="' + k + '"' + (i ? " hidden" : "") + '><p class="vgh">' + s.h + "</p>" + dr(k) + (pts ? '<ul class="pts">' : "<ol>") + s.n.map(function (n) { return "<li><span>" + bold(n) + "</span></li>"; }).join("") + (pts ? "</ul>" : "</ol>") + (s.d ? '<p class="vgd"><b>Do</b><span>' + bold(s.d) + "</span></p>" : "") + (s.x ? '<p class="muted small">' + s.x + "</p>" : "") + "</div>"; }).join("") + "</div>";
+  }
+  return { C: C, SETS: SETS, wrap: wrap, badge: badge, draw: draw, set: function (k) { return wrap(C, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = wrap(C, draw, s.k)); }, note: "Drawn from the intervals shown, not recorded from a child. Small square 40 ms and 0.1 mV." }; }) };
+})();
