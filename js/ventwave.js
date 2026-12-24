@@ -159,8 +159,8 @@ var VENTWAVE = (function () {
     { id: "vent-mech", title: "Airway or lung?", k: ["res", "comp", "comppc", "secr", "si"], ids: ["vent-trouble", "vent-cmv"] },
     { id: "vent-exp", title: "Expiration and leak", k: ["trap", "exhold", "ti", "leak", "active"], ids: ["vent-trouble"] },
     { id: "vent-sync", title: "Child and machine out of step", k: ["ineff", "delay", "auto", "dbl", "rev", "starve", "batman", "rise", "early", "late", "cyc"], ids: ["vent-trouble"] },
-    { id: "vent-pv", title: "Pressure–volume loops", k: Object.keys(PV), ids: ["vent-trouble"] },
-    { id: "vent-fv", title: "Flow–volume loops", k: Object.keys(FV), ids: ["vent-trouble"] }
+    { id: "vent-pv", title: "Pressure–volume loops", k: Object.keys(PV), ids: ["vent-trouble", "vent-cmv"] },
+    { id: "vent-fv", title: "Flow–volume loops", k: Object.keys(FV), ids: ["vent-trouble", "vent-cmv"] }
   ];
   if (typeof document !== "undefined") document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-vg]"); if (!b) return; var w = b.closest(".vg");
