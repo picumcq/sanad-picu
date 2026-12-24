@@ -142,15 +142,27 @@ var ECGWAVE = (function () {
     for (m = 0; m <= ms; m += st) { var y = base - f(m) * k, s = py == null ? null : y - py; if (py == null || m + st > ms || ps == null || Math.abs(s - ps) > 0.035 || m - lx > 60) { if (py != null && ps != null && m - st > lx) out += "L" + (X0 + (m - st) * px).toFixed(1) + " " + py.toFixed(1); out += (out ? "L" : "M") + (X0 + m * px).toFixed(1) + " " + y.toFixed(1); lx = m; ly = y; } ps = s; py = y; }
     return out;
   }
-  function draw(k) {
-    var s = C[k], y = 4, o = "", R = [];
-    s.rows.forEach(function (r) {
-      var u = PW / (r.ms / 40), h = (r.h || 18) * u, base = y + 16 + (r.b || (r.h ? Math.round(r.h * 0.68) : 12)) * u, px = PW / r.ms;
-      o += txt(X0, y + 11, r.l, "start", null, 1) + paper(y + 16, h, u); R.push({ px: px, base: base, k: u * 10, top: y + 16, bot: y + 16 + h });
-      o += path(line(r.f, r.ms, px, base, u * 10), INK, 1.5); y += 16 + h + 10;
+  // Labels and badges move away from the trace, and from each other, until they are clear. The paper grows to hold them.
+  function place(s, i, px, k) {
+    var f = s.rows[i].f, T = s.rows[i].ms, box = [], hi = 0, lo = 0, out = { br: [], m: [] };
+    function clear(x0, x1, y0, y1) { var m, a = Math.max(0, x0 / px), z = Math.min(T, x1 / px), st = Math.min(6, Math.max(2, (z - a) / 60)); if (box.some(function (b) { return x0 < b[1] && x1 > b[0] && y0 < b[3] && y1 > b[2]; })) return false; var p = f(a) * k; for (m = a; m <= z; m += st) { var y = f(m) * k; if (Math.max(y, p) > y0 && Math.min(y, p) < y1) return false; p = y; } return true; }
+    (s.br || []).forEach(function (b) {
+      if (b[0] !== i) return; var up = b[4] > 0 ? 1 : -1, v = b[4] * k, a = b[1] * px, z = b[2] * px, w = b[3].length * 6.3 + 6, mx = Math.max(w / 2, Math.min(PW - w / 2, (a + z) / 2)), n = 0;
+      while (n++ < 60 && !(clear(mx - w / 2, mx + w / 2, up > 0 ? v + 2 : v - 15, up > 0 ? v + 15 : v - 2) && clear(a, z, v - 5, v + 5))) v += up * 2;
+      box.push([mx - w / 2, mx + w / 2, up > 0 ? v + 1 : v - 16, up > 0 ? v + 16 : v - 1], [a, z, v - 5, v + 5]); hi = Math.max(hi, v + (up > 0 ? 17 : 2)); lo = Math.min(lo, v - (up > 0 ? 2 : 17)); out.br.push([a, z, v, up, mx, b[3]]);
     });
-    (s.br || []).forEach(function (b) { var r = R[b[0]], a = X0 + b[1] * r.px, z = X0 + b[2] * r.px, v = r.base - b[4] * r.k, up = b[4] > 0 ? 1 : -1, w = b[3].length * 5.8 + 6, mx = Math.max(X0 + w / 2, Math.min(X0 + PW - w / 2, (a + z) / 2)), ty = v + (up > 0 ? -5 : 12); o += path("M" + a.toFixed(1) + " " + (v + 4 * up).toFixed(1) + "V" + v.toFixed(1) + "H" + z.toFixed(1) + "V" + (v + 4 * up).toFixed(1), "#1c5fa8", 1.4) + '<rect x="' + (mx - w / 2).toFixed(1) + '" y="' + (ty - 9.5).toFixed(1) + '" width="' + w.toFixed(1) + '" height="12" rx="3" fill="#fff8f6" opacity=".88"/>' + txt(mx, ty, b[3], "middle", "#1c5fa8", 1); });
-    s.m.forEach(function (m) { var r = R[m[0]]; o += badge(X0 + m[1] * r.px, r.base - m[2] * r.k, m[3]); });
+    s.m.forEach(function (q) { if (q[0] !== i) return; var x = Math.max(9, Math.min(PW - 9, q[1] * px)), v = q[2] * k, up = q[2] >= f(q[1]) ? 1 : -1, best = null; [0, -4, 4, -8, 8, -12, 12].forEach(function (dx) { for (var n = 0; n < 60; n++) { var c = Math.abs(dx) * 1.2 + n * 2, X = x + dx, V = v + up * n * 2; if (best && c >= best[0]) return; if (X > 8 && X < PW - 8 && clear(X - 8.5, X + 8.5, V - 8.5, V + 8.5)) { best = [c, X, V]; return; } } }); if (best) { x = best[1]; v = best[2]; } box.push([x - 9, x + 9, v - 9, v + 9]); hi = Math.max(hi, v + 10); lo = Math.min(lo, v - 10); out.m.push([x, v, q[3]]); });
+    out.hi = hi; out.lo = -lo; return out;
+  }
+  function draw(k) {
+    var s = C[k], y = 4, o = "", top = "";
+    s.rows.forEach(function (r, i) {
+      var u = PW / (r.ms / 40), px = PW / r.ms, b0 = r.b || (r.h ? Math.round(r.h * 0.68) : 12), P = place(s, i, px, u * 10), up = Math.max(b0, Math.ceil(P.hi / u)), dn = Math.max((r.h || 18) - b0, Math.ceil(P.lo / u)), h = (up + dn) * u, base = y + 16 + up * u;
+      o += txt(X0, y + 11, r.l, "start", null, 1) + paper(y + 16, h, u) + path(line(r.f, r.ms, px, base, u * 10), INK, 1.5);
+      P.br.forEach(function (b) { var a = X0 + b[0], z = X0 + b[1], v = base - b[2], d = 4 * b[3]; top += path("M" + a.toFixed(1) + " " + (v + d).toFixed(1) + "V" + v.toFixed(1) + "H" + z.toFixed(1) + "V" + (v + d).toFixed(1), "#1c5fa8", 1.4) + txt(X0 + b[4], v + (b[3] > 0 ? -5 : 12), b[5], "middle", "#1c5fa8", 1); });
+      P.m.forEach(function (m) { top += badge(X0 + m[0], base - m[1], m[2]); }); y += 16 + h + 10;
+    });
+    o += top;
     return '<div class="ecgp"><svg viewBox="0 0 ' + W + " " + (y - 4).toFixed(0) + '" role="img" aria-label="' + (s.chip + ": " + s.h + ". " + s.n.join(" ")).replace(/\*\*/g, "").replace(/"/g, "") + '">' + o + "</svg></div>";
   }
   function bold(t) { return t.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }

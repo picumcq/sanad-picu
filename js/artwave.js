@@ -37,11 +37,11 @@ var ARTWAVE = (function () {
       n: ["**Systolic reads low, diastolic high,** MAP about right. Bubble, clot, kink, soft tubing, loose tap, tip against the wall."], d: "Aspirate, then flush. Check taps, wrist and pressure bag. Use MAP and the cuff until it is fixed." },
     under: { chip: "Underdamped", h: "Tall spike and ringing", p: [[base, 1.2, 1, "Normal"], [function () { return steady(sim({ T: 3.6 }), function (a) { return tube(a, 6.6, 0.08); }); }, 3.6, 0, "Underdamped"]], m: [[1, 0.77, 14, 1]],
       n: ["**Systolic reads high, diastolic low,** MAP about right. Long or stiff tubing, extra taps, fast heart."], d: "Shorten the tubing and remove spare taps. Do not treat this systolic value." },
-    flush: { chip: "Flush test", h: "Pull, let go, count the bounces", num: false, p: [[function () { return tube(sim({ T: 1.7, off: 0.75 }), 9, 0.32, [0.12, 0.42]); }, 1.7, 0, "Good"], [function () { return tube(steady(sim({ T: 1.8, off: 0.75 }), function (a) { return tube(a, 1.9, 1); }), 1.9, 1.25, [0.12, 0.42]); }, 1.8, 0, "Overdamped"], [function () { return tube(sim({ T: 1.8, off: 0.95 }), 7.5, 0.07, [0.12, 0.42]); }, 1.8, 0, "Underdamped"]], m: [[0, 0.62, -34, 1], [1, 0.66, 16, 2], [2, 0.82, 30, 3]],
+    flush: { chip: "Flush test", h: "Pull, let go, count the bounces", num: false, p: [[function () { return tube(sim({ T: 1.7, off: 0.75 }), 9, 0.32, [0.12, 0.42]); }, 1.7, 0, "Good"], [function () { return tube(steady(sim({ T: 1.8, off: 0.75 }), function (a) { return tube(a, 1.9, 1); }), 1.9, 1.25, [0.12, 0.42]); }, 1.8, 0, "Overdamped"], [function () { return tube(sim({ T: 1.8, off: 0.95 }), 7.5, 0.07, [0.12, 0.42]); }, 1.8, 0, "Underdamped"]], m: [[0, 0.64, -28, 1], [1, 0.84, 14, 2], [2, 1.0, 20, 3]],
       n: ["**1–2 bounces,** then the normal trace.", "**No bounce,** slow return.", "**Many bounces.**"], d: "Test after insertion, every shift, and whenever the shape or the numbers change." },
     level: { chip: "Wrong level", h: "Every number moves, the shape does not", p: [[base, 1.2, 1, "Level"], [function () { return mapv(sim({ T: 3.6 }), function (x) { return x + 15; }); }, 3.6, 0, "20 cm too low"]], m: [[1, 0.79, 14, 1]],
       n: ["**Transducer 20 cm too low adds 15 mmHg;** too high takes 15 away. 10 cm is 7.4 mmHg."], d: "Level at the mid-chest, right atrium height, and zero after every bed move. For CPP level at the tragus." },
-    distal: { chip: "Foot or wrist", h: "Farther out: taller and thinner", p: [[function () { return sim({ T: 1.2, back: 0.05 }); }, 1.2, 1, "Aorta"], [function () { return steady(sim({ T: 3.6 }), function (a) { return tube(a, 3.5, 0.3); }); }, 3.6, 0, "Dorsalis pedis"]], m: [[1, 0.8, 14, 1], [1, 0.99, 16, 2]],
+    distal: { chip: "Foot or wrist", h: "Farther out: taller and thinner", p: [[function () { return sim({ T: 1.2, back: 0.05 }); }, 1.2, 1, "Aorta"], [function () { return steady(sim({ T: 3.6 }), function (a) { return tube(a, 3.5, 0.3); }); }, 3.6, 0, "Dorsalis pedis"]], m: [[1, 0.8, 14, 1], [1, 1.0, -14, 2]],
       n: ["**Systolic higher, diastolic lower,** MAP nearly the same.", "**The notch comes later.**"], d: "Follow MAP when you compare two sites or a line with a cuff." },
 
     ppv: { chip: "Ventilated, empty", h: "Beats swing with the ventilator", num: false, W: 6.6, bands: [[1.8, 3], [4.8, 6]], p: [[S({ T: 1.2, hr: 120, sv: 32 }), 1.2, 1, "Normal"], [function () { return sim({ T: 5.4, hr: 120, sv: 25, k: function (i, t) { return 1 + 0.27 * rp(t - 0.6); } }); }, 5.4, 0, "Pale band: ventilator breath"]], m: [[1, 1.64, 14, 1], [1, 2.64, 14, 2]],
@@ -84,6 +84,7 @@ var ARTWAVE = (function () {
   var W = 340, X0 = 32, X1 = 332, Y0 = 24, Y1 = 178, MX = 160, RED = "#ff7a6b", GR = "#8b9a97", TX = "#e8f0ee";
   function txt(x, y, s, c, a, z, b) { return '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="' + (z || 11) + '" style="fill:' + c + '\" text-anchor="' + (a || "start") + '"' + (b ? ' font-weight="650"' : "") + ">" + s + "</text>"; }
   function Yv(v) { return Y1 - Math.max(0, Math.min(MX, v)) / MX * (Y1 - Y0); }
+  function hit(a, t0, t1, y0, y1) { for (var i = Math.max(0, Math.round(t0 / DT)); i < Math.min(a.length, t1 / DT); i++) { var y = Yv(a[i]); if (y > y0 && y < y1) return true; } return false; }
   function data(k) { return C[k].p.map(function (q) { return q[0](); }); }
   function draw(k) {
     var s = C[k], T = s.p.reduce(function (a, q) { return a + q[1]; }, 0), sc = (X1 - X0) / T, H = 200, o = '<rect width="' + W + '" height="' + H + '" rx="10" fill="#0b1513"/>', t0 = 0, D = data(k);
@@ -101,7 +102,7 @@ var ARTWAVE = (function () {
       t0 += q[1];
     });
     (s.lab || []).forEach(function (l) { o += txt(X0 + l[0] * sc, H - 8, l[1], TX, "middle", 10.5, 1); });
-    s.m.forEach(function (m) { var a = 0, i; for (i = 0; i < m[0]; i++) a += s.p[i][1]; o += ECGWAVE.badge(X0 + (a + m[1]) * sc, Math.max(Y0 + 6, Yv(Math.min(MX, D[m[0]][Math.round(m[1] / DT)]) + m[2])), m[3]); });
+    s.m.forEach(function (m) { var a = 0, i, n = 0; for (i = 0; i < m[0]; i++) a += s.p[i][1]; var x = X0 + (a + m[1]) * sc, y = Math.max(Y0 + 6, Yv(Math.min(MX, D[m[0]][Math.round(m[1] / DT)]) + m[2])), up = m[2] > 0 ? -1 : 1, w = 8.5 / sc; while (n++ < 40 && y > Y0 + 6 && y < Y1 - 9 && hit(D[m[0]], m[1] - w, m[1] + w, y - 8.5, y + 8.5)) y += up * 2; o += ECGWAVE.badge(x, y, m[3]); });
     return '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + (s.chip + ": " + s.h + ". " + s.n.join(" ")).replace(/\*\*/g, "").replace(/"/g, "") + '">' + o + "</svg>";
   }
   return { C: C, SETS: SETS, draw: draw, data: data, nums: nums, sim: sim, set: function (k) { return ECGWAVE.wrap(C, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(C, draw, s.k)); }, note: "Calculated from a model of the heart, vessels and tubing of a school-age child. Numbers are read from the trace: systolic/diastolic (MAP)." }; }) };

@@ -270,7 +270,13 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   const keys = E.SETS.flatMap(x => x.k); assert.equal(new Set(keys).size, keys.length); assert.deepEqual([...keys].sort(), Object.keys(E.C).sort());
   for (const k of keys) { const c = E.C[k]; assert(!/NaN|undefined|Infinity/.test(E.draw(k)), k); c.rows.forEach(r => { const h = r.h || 18, b = r.b || (r.h ? Math.round(h * 0.68) : 12); for (let m = 0; m <= r.ms; m += 2) { const y = r.f(m) * 10; assert(y <= b + 0.2 && -y <= h - b + 0.2, k + " off the paper " + y); } });
     for (const m of c.m) assert(m[1] < c.rows[m[0]].ms, k); for (const b of c.br || []) { const n = b[3].match(/^(?:PR |QRS |QT |RR )?(\d+)/); if (n) assert(Math.abs(b[2] - b[1] - n[1]) <= 1, k + " " + b[3]); } if (c.m.length) assert(c.m.length <= c.n.length, k); }
-  assert(Math.abs(320 / Math.sqrt(0.6) - 413) < 1 && Math.abs(440 / Math.sqrt(0.75) - 508) < 1); assert(/No adenosine, verapamil, digoxin, beta-blocker or IV amiodarone/.test(E.C.paf.d)); console.log("ECG cards:", keys.length); }
+  assert(Math.abs(320 / Math.sqrt(0.6) - 413) < 1 && Math.abs(440 / Math.sqrt(0.75) - 508) < 1); assert(/No adenosine, verapamil, digoxin, beta-blocker or IV amiodarone/.test(E.C.paf.d)); console.log("ECG cards:", keys.length);
+  // a bulleted card must not get number badges, and every label and badge sits on the paper, apart from the others
+  const css = require("fs").readFileSync(__dirname + "/../css/app.css", "utf8"); assert(!/\.vgc li/.test(css) && /\.vgc ol li::before/.test(css));
+  for (const k of keys) { const v = E.draw(k), pp = [...v.matchAll(/<rect x="6" y="([\d.]+)" width="328" height="([\d.]+)"/g)].map(m => [+m[1], +m[1] + +m[2]]), b = [];
+    for (const m of v.matchAll(/<text x="([\d.]+)" y="([\d.]+)" font-size="11" style="fill:#1c5fa8"[^>]*>([^<]+)/g)) b.push([+m[1] - m[3].length * 3, +m[1] + m[3].length * 3, +m[2] - 9, +m[2] + 1, m[3]]);
+    for (const m of v.matchAll(/<circle cx="([\d.]+)" cy="([\d.]+)"/g)) b.push([+m[1] - 7, +m[1] + 7, +m[2] - 7, +m[2] + 7, "badge"]);
+    b.forEach((x, i) => { assert(pp.some(p => x[2] >= p[0] - 1 && x[3] <= p[1] + 1) && x[0] >= 5 && x[1] <= 336, k + " outside the paper: " + x[4]); b.slice(0, i).forEach(y => assert(!(x[0] < y[1] && x[1] > y[0] && x[2] < y[3] && x[3] > y[2]), k + " overlap: " + x[4] + " / " + y[4])); }); } }
 // Arterial line: the traces do what the words say
 { const o = require("./load.js"), A = o.ARTWAVE, keys = A.SETS.flatMap(x => x.k), q = k => A.data(k).map(A.nums), pp = x => x[0] - x[1]; assert.equal(new Set(keys).size, Object.keys(A.C).length);
   for (const k of keys) { assert(!/NaN|undefined|Infinity/.test(A.draw(k)), k); if (k !== "flush") for (const x of q(k)) assert(x[0] <= 150 && x[1] >= 0, k + x); for (const m of A.C[k].m) assert(m[1] < A.C[k].p[m[0]][1], k); }
