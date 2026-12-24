@@ -250,4 +250,10 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert(k >= 22); assert(/Henry BM/.test(P["postop-approach"].sources)); for (const id of ids) if (id.startsWith("op-")) assert(P[id].extra.some(x => x[0] === "defect"), id);
   for (const f of o.FIGURES.filter(f => f.id.startsWith("les-"))) assert(/commons\.wikimedia\.org/.test(f.credit) && require("fs").existsSync(__dirname + "/../img/" + f.id + ".webp"), f.id); }
 { const c = require("./load.js").PATHWAY_CONTENT.chylothorax, t = JSON.stringify(c); assert(!/40 mg\/kg\/day/.test(t) && !/100 mg\/dL\)/.test(c.presentation) && /Not above 1 mg\/kg/.test(t)); assert.deepEqual(c.extra.map(x => x[0]), ["algo", "addon", "feeds"]); }
+// Fluids: the worked example in Harriet Lane 2026, eTable 11.1 (15 kg, 10%), with and without a 300 mL bolus
+{ const o = require("./load.js"), F = o.FLUIDS, near = (a, b) => assert(Math.abs(a - b) < 0.6, a + " vs " + b); let r = F.calc({ w: 15, pct: 10 });
+  near(r.m, 52); near(r.a, 146); near(r.b, 99); near(r.d24, 114.6); near(r.d48, 83.3); r = F.calc({ w: 15, pct: 10, bolus: 300 }); near(r.a, 127); near(r.b, 90);
+  r = F.calc({ w: 25, ht: 125 }); near(r.day, 1600); near(r.bsa * 100, 93.2); near(r.iwl, 15.5); near(F.calc({ w: 25, ht: 125, loss: "vent" }).iwl, 11.6); near(F.calc({ w: 25, ht: 125, loss: "hot" }).iwl, 19.4);
+  assert.equal(F.calc({ w: 120 }).m, 120); assert.equal(F.calc({ w: 5, pct: 5, bolus: 400 }).left, 0); assert.equal(F.compute({}), null); assert.match(F.compute({ w: 10, pct: 40 }).headline[1], /0–20/);
+  const c = o.CORE_CALCS.find(x => x.id === "fluids"), t = c.compute({ w: 20, pct: 5 }).table; for (const s of ["1.5 ×", "2 ×", "First 8 h", "48 h", "Insensible"]) assert(t.includes(s), s); assert(!/NaN|undefined/.test(t + JSON.stringify(c.compute({ w: 3 })))); }
 console.log("total:", n, "assertions");
