@@ -227,23 +227,32 @@
       (h ? '<p class="call"><b>Heavy for age.</b> Use ideal weight for the volume' + (h > 0 ? ": about " + h + " kg at this age gives " + Dose.vol(ml[0], ml[1], h) : ", worked out from height") + ".</p>" : "") +
       (ST.age != null ? '<h3>Normal range for this age</h3>' + vitalCells() + VNOTE : ask("<b>Add the age</b> for the rate and the normal heart rate, breathing and BP.")) + "</div>";
   }
+  // One disease at a time: chips to choose, then only its settings.
+  var DZ = null;
+  function oneDisease(rows) {
+    var nm = function (c) { return c[0].replace(/\*/g, ""); }, hd = rows[0], l = rows.slice(1), on = l.find(function (c) { return nm(c) === DZ; }) || l[0];
+    var unit = { PEEP: " cmH₂O", Rate: " /min" };
+    return '<div class="vgp" role="group" aria-label="Choose the disease">' + l.map(function (c) { var k = nm(c); return '<button type="button" data-act="dz" data-k="' + esc(k) + '" aria-pressed="' + (c === on) + '">' + esc(k.length > 18 ? k.split(",")[0] : k) + "</button>"; }).join("") + "</div>" +
+      '<div class="kid vd" aria-live="polite"><h3>' + esc(nm(on)) + "</h3><dl>" + on.slice(1).map(function (v, i) { return "<div><dt>" + hd[i + 1] + (unit[hd[i + 1]] || (/^Pressure/.test(hd[i + 1]) ? ", cmH₂O" : "")) + "</dt><dd>" + rich(v) + "</dd></div>"; }).join("") + "</dl></div>";
+  }
+  function dzDraw() { $("#mvt").innerHTML = ventTable(PATHWAY_CONTENT["vent-cmv"].extra.find(function (x) { return x[0] === "disease"; })[2]); }
   // Fills the disease table with this child's milliliters and rates.
   // Question first, answer on tap.
   function cases(t) { return '<p class="muted small cases-note">Name the poison and the first action, then tap.</p><div class="cases">' + t.split("\n").map(function (l) { var x = l.split(" | "); return "<details><summary><span>" + rich(x[0]) + "</span></summary><p>" + rich(x[1]) + "</p></details>"; }).join("") + "</div>"; }
   function ventTable(t) {
-    var s = Dose.vent(ST.age, pma()), w = ST.weight, a = ST.age, hid = [], pc = mvMode() === "pc", r = s && s.rate, n = r && r.join("–");
+    var s = Dose.vent(ST.age, pma()), w = ST.weight, a = ST.age, pc = mvMode() === "pc", r = s && s.rate, n = r && r.join("–");
     var R = r && { pARDS: r[1] < 35 ? n + ", up to 35" : n, Raised: n + ", then by PaCO₂", Glenn: "Low end: " + r[0], Severe: "**" + r[1] + " or more**, match the child", Air: r[1] + " or more" };
     var rows = t.split("\n").map(function (l, i) {
       var c = l.split("|").slice(1, -1).map(function (x) { return x.trim(); }), k = c[0].replace(/\*/g, "");
       if (!i) { c[1] = pc ? "Volume to aim for" : "Set volume"; if (pc) c.splice(1, 0, "Pressure above PEEP"); return c; }
-      if (/^Preterm/.test(k) && a != null && a >= 0.25 || /^Bronchiolitis/.test(k) && a != null && a >= 3) { hid.push(k); return null; }
+      if (/^Preterm/.test(k) && a != null && a >= 0.25 || /^Bronchiolitis/.test(k) && a != null && a >= 3) return null;
       c[1] = w ? c[1].replace(/(\d+)(?:–(\d+))?/g, function (m, x, y) { return Dose.vol(+x, +(y || x), w); }) : c[1].replace(/^([\d–]+)/, "$1 mL/kg");
       if (r && !s.pre) { var f = k.split(/[ ,]/)[0]; if (R[f]) c[2 + 1] = R[f]; else if (/^Normal/.test(c[3])) c[3] = n; if (c[4] === "1:2") c[4] = s.ti + " s, 1:2"; }
       if (pc) c.splice(1, 0, /^pARDS/.test(k) ? "10–15, not more" : /^Asthma/.test(k) ? "10–15, often more" : /^(Air|Glenn)/.test(k) ? "Lowest that gives the volume" : "10–15");
       return c;
     }).filter(Boolean);
     if (s && s.pre) { var p = rows.findIndex(function (c) { return /Preterm/.test(c[0]); }); rows.splice(1, 0, rows.splice(p, 1)[0]); }
-    return (w && heavy() ? '<p class="call"><b>Volumes below use the entered weight.</b> This child is heavy for age: use ideal weight.</p>' : "") + prose(rows.map(function (c) { return "| " + c.join(" | ") + " |"; }).join("\n")) + (hid.length ? '<p class="muted small">Not shown at this age: ' + hid.join(", ").toLowerCase() + ".</p>" : "");
+    return (w && heavy() ? '<p class="call"><b>Volumes below use the entered weight.</b> This child is heavy for age: use ideal weight.</p>' : "") + oneDisease(rows);
   }
   function setWeight() { return ST.weight ? "" : '<button class="ask" data-act="patient">' + ic("kid") + "<span><b>Set the weight</b> to see every dose worked out.</span></button>"; }
   function revItem(r) { return '<div class="ri"><b>' + esc(r.title) + "</b><dl><dt>Before</dt><dd>" + esc(r.was) + "</dd><dt>Now</dt><dd>" + esc(r.now) + "</dd><dt>Basis</dt><dd>" + esc(r.src) + "</dd></dl></div>"; }
@@ -306,7 +315,7 @@
   }
   function pathway(id) {
     var p = by(PATHWAYS, id); if (!p) return missing(); var c = PATHWAY_CONTENT[id], s = by(SYSTEMS, p.system), fg = figs(id), rel = related(p);
-    var ex = (c.extra || []).map(function (x) { return [x[0], x[1], x[0] === "disease" ? '<div id="mvt" class="' + mvMode() + '">' + ventTable(x[2]) + "</div>" : x[0] === "algo" ? algo(x[2]) : x[0] === "cases" ? cases(x[2]) : prose(x[2], { dose: 1 })]; }), parts = [["treat", "Treat now", prose(c.treatment, { dose: 1 })], ["limits", "Doses and limits", limits(id)], ["escalate", "Escalate", prose(c.escalation, { dose: 1 })], ["watch", "Monitor", prose(DEPTH[id].m)], ["numbers", "Key numbers", prose(DEPTH[id].n)], fg && ["figure", "Figure", fg], ["recognize", "Recognize", prose(c.presentation)], ["tests", "Investigate", prose(c.investigations)], c.differentials && ["mimics", MIMICS[id] || "Differentials", prose(c.differentials)], ["why", "Why it happens", prose(DEPTH[id].w)], ["next", "Next steps", prose(DEPTH[id].a)], ["pitfalls", "Pitfalls", prose(c.pitfalls)], rel.length && ["related", "Linked tools", '<ul class="rows cols">' + rel.join("") + "</ul>"], ["sources", "Sources", sources(c.sources)]].filter(Boolean); parts.splice.apply(parts, [1, 0].concat(ex));
+    var ex = (c.extra || []).map(function (x) { return [x[0], x[1], x[0] === "disease" ? '<div id="mvt">' + ventTable(x[2]) + "</div>" : x[0] === "algo" ? algo(x[2]) : x[0] === "cases" ? cases(x[2]) : prose(x[2], { dose: 1 })]; }), parts = [["treat", "Treat now", prose(c.treatment, { dose: 1 })], ["limits", "Doses and limits", limits(id)], ["escalate", "Escalate", prose(c.escalation, { dose: 1 })], ["watch", "Monitor", prose(DEPTH[id].m)], ["numbers", "Key numbers", prose(DEPTH[id].n)], fg && ["figure", "Figure", fg], ["recognize", "Recognize", prose(c.presentation)], ["tests", "Investigate", prose(c.investigations)], c.differentials && ["mimics", MIMICS[id] || "Differentials", prose(c.differentials)], ["why", "Why it happens", prose(DEPTH[id].w)], ["next", "Next steps", prose(DEPTH[id].a)], ["pitfalls", "Pitfalls", prose(c.pitfalls)], rel.length && ["related", "Linked tools", '<ul class="rows cols">' + rel.join("") + "</ul>"], ["sources", "Sources", sources(c.sources)]].filter(Boolean); parts.splice.apply(parts, [1, 0].concat(ex));
     if (id === "peritoneal-dialysis") { parts[0][1] = "How to start"; parts.splice(1, 0, ["first-day", "First-day prescription", pdCard()]); }
     if (id === "tracheostomy-care") { var fi = parts.splice(parts.findIndex(function (x) { return x[0] === "figure"; }), 1)[0]; parts.splice(parts.findIndex(function (x) { return x[0] === "types"; }) + 1, 0, fi); }
     if (id === "neonatal-jaundice") parts.splice(1, 0, ["chart", "Bilirubin chart", biliCard()]);
@@ -551,7 +560,8 @@
     if (t === "search") openSearch(); else if (t === "patient") openPatient(a.dataset.to); else if (t === "favs") openFavs();
     else if (t === "fav") { var fh = a.dataset.h, fi = ST.pins.indexOf(fh); if (fi > -1) ST.pins.splice(fi, 1); else ST.pins.push(fh); save(); a.setAttribute("aria-pressed", fi < 0); }
     else if (t === "sex") { var was = a.getAttribute("aria-pressed") === "true"; $$('#patient [data-act="sex"]').forEach(function (b) { b.setAttribute("aria-pressed", b === a && !was); }); preview(); }
-    else if (t === "mv") { ST.mv = a.dataset.m; save(); var dt = PATHWAY_CONTENT["vent-cmv"].extra.find(function (x) { return x[0] === "disease"; }); $("#mvc").innerHTML = ventChild(); $("#mvt").className = mvMode(); $("#mvt").innerHTML = ventTable(dt[2]); $('#mvc [data-m="' + ST.mv + '"]').focus(); }
+    else if (t === "mv") { ST.mv = a.dataset.m; save(); $("#mvc").innerHTML = ventChild(); dzDraw(); $('#mvc [data-m="' + ST.mv + '"]').focus(); }
+    else if (t === "dz") { DZ = a.dataset.k; dzDraw(); $('#mvt [aria-pressed="true"]').focus({ preventScroll: true }); }
     else if (t === "psave") savePatient(); else if (t === "dob") dobAsk();
     else if (t === "pclear") { forget(); save(); $("#patient").close(); chrome(); route(true); }
     else if (t === "zone") { if (!$("#patient").open) openPatient(); $("#pw").value = a.dataset.w; $("#perr").textContent = ""; preview(); }

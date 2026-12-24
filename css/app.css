@@ -194,15 +194,6 @@ dialog { width: min(560px, 100vw); max-width: none; max-height: 92dvh; padding: 
 .phi { display: block; width: auto; max-width: 100%; height: auto; max-height: 460px; margin: 10px auto 0; background: #fff; border-radius: 10px; } .phc { margin: 6px 0 12px; font-size: .9375rem; } .ph2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; } .cred { margin: 8px 0 0; font-size: .75rem; line-height: 1.45; color: var(--ink2, inherit); opacity: .85; overflow-wrap: anywhere; } .cred a { text-decoration: underline; }
 .pha { display: block; min-height: 0; } .ev .pts a { overflow-wrap: anywhere; }
 /* Ventilator settings by disease: whole table on wide screens, one card per disease on phones */
-#s-disease .tb table { min-width: 0; } #s-disease .tb th, #s-disease .tb td { min-width: 0; }
-@media (max-width: 1279px) {
-  #s-disease .tb { border: 0; background: none; overflow: visible; } #s-disease table, #s-disease tbody { display: block; } #s-disease thead { display: none; }
-  #s-disease tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 12px; padding: 14px 16px; margin-bottom: 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-  #s-disease tr > * { display: block; padding: 0; border: 0; max-width: none; background: none; text-align: left; } #s-disease tr > :first-child { grid-column: 1 / -1; font-size: 1.0625rem; font-weight: 650; }
-  #s-disease tr > :nth-child(5) { grid-column: 1; } #s-disease tr > :nth-child(6) { grid-column: 2 / -1; }
-  #s-disease tr > :nth-child(n+2)::before { display: block; font-size: .8125rem; font-weight: 400; color: var(--ink2); }
-  #s-disease tr > :nth-child(2)::before { content: "Volume"; } #s-disease tr > :nth-child(3)::before { content: "PEEP cmH₂O"; } #s-disease tr > :nth-child(4)::before { content: "Rate /min"; } #s-disease tr > :nth-child(5)::before { content: "Ti, I:E"; } #s-disease tr > :nth-child(6)::before { content: "Target"; } #s-disease .pc tr > :nth-child(7) { grid-column: 1 / -1; } #s-disease .pc tr > :nth-child(2)::before { content: "Pressure above PEEP"; } #s-disease .pc tr > :nth-child(3)::before { content: "Volume to aim for"; } #s-disease .pc tr > :nth-child(4)::before { content: "PEEP cmH₂O"; } #s-disease .pc tr > :nth-child(5)::before { content: "Rate /min"; } #s-disease .pc tr > :nth-child(6)::before { content: "Ti, I:E"; } #s-disease .pc tr > :nth-child(7)::before { content: "Target"; }
-}
 .quick + .muted { margin-top: 12px; } .kid h3 { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 1rem; } .kid h3 a { color: inherit; } .kid h3 + .quick { margin-top: 10px; } .kid .call { margin-top: 14px; }
 #s-vitals .tb table, #s-modes .tb table { min-width: 0; } #s-vitals .tb th, #s-vitals .tb td, #s-modes .tb th, #s-modes .tb td { min-width: 0; padding: 9px 8px; } #s-modes .tb table { font-size: .875rem; }
 @media (max-width: 480px) { #s-vitals .tb table { font-size: .8125rem; } #s-vitals .tb th, #s-vitals .tb td { padding: 9px 6px; } }
@@ -339,3 +330,4 @@ h1 + .filter { margin-top: 14px; }
 @media print { .vgp { display: none; } }
 
 .mv-l { margin: 16px 0 8px; font-weight: 600; font-size: .9375rem; } .seg.mv button { padding: 8px 6px; align-content: center; } .seg.mv b { font-size: 1rem; } .seg.mv small { font-size: .75rem; font-weight: 450; } .seg.mv button[aria-pressed="true"] { background: var(--acc); color: var(--on-acc); }
+.vd { margin-top: 14px; } .kid.vd h3 { margin: 0 0 4px; padding: 0; border: 0; font-size: 1.125rem; } .vd dl { margin: 0; } .vd dl div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); } .vd dl div:first-child { border-top: 0; } .vd dt { color: var(--ink2); font-size: .9375rem; } .vd dd { margin: 0; font-weight: 600; }
