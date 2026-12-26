@@ -3,7 +3,7 @@
 var APP = {
   name: "Sanad",
   tagline: "PICU bedside reference",
-  version: "1.26.6",
+  version: "1.27.0",
   updated: "December 2026",
   email: "sajjad.alkadhem@gmail.com",   // developer contact, shown at the foot of the home page
   store: "sanad.v1",
