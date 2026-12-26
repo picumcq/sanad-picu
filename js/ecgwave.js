@@ -168,6 +168,15 @@ var ECGWAVE = (function () {
     s.m.forEach(function (q) { if (q[0] !== i) return; var x = Math.max(9, Math.min(PW - 9, q[1] * px)), v = q[2] * k, up = q[2] >= f(q[1]) ? 1 : -1, best = null; [0, -4, 4, -8, 8, -12, 12].forEach(function (dx) { for (var n = 0; n < 60; n++) { var c = Math.abs(dx) * 1.2 + n * 2, X = x + dx, V = v + up * n * 2; if (best && c >= best[0]) return; if (X > 8 && X < PW - 8 && clear(X - 8.5, X + 8.5, V - 8.5, V + 8.5)) { best = [c, X, V]; return; } } }); if (best) { x = best[1]; v = best[2]; } box.push([x - 9, x + 9, v - 9, v + 9]); hi = Math.max(hi, v + 10); lo = Math.min(lo, v - 10); out.m.push([x, v, q[3]]); });
     out.hi = hi; out.lo = -lo; return out;
   }
+  /* rows for other pages: [title, right-hand note, row, caption] */
+  function board(list) {
+    return '<div class="cwa ecgp">' + list.map(function (q, i) {
+      var r = q[2], u = PW / (r.ms / 40), px = PW / r.ms, f = live(r, i), hi = 0, lo = 0, m; for (m = 0; m <= r.ms; m += 3) { hi = Math.max(hi, f(m)); lo = Math.min(lo, f(m)); }
+      var up = Math.ceil(hi * 10 + 1.5), h = (up + Math.ceil(-lo * 10 + 1.5)) * u;
+      return '<div class="cws"><p><b>' + q[0] + "</b><span>" + q[1] + "</span></p>" + K().svg((h + 2).toFixed(0), paper(1, h, u) + pth0(line(f, r.ms, px, 1 + up * u, u * 10), r.ms), q[0] + ". " + q[3]) + "<p>" + q[3] + "</p></div>";
+    }).join("") + '<p class="cwn">25 mm/s · 10 mm/mV</p></div>';
+  }
+  function pth0(d, ms) { return K().pth(d, "var(--ec-ink)", ms > 1500 ? 1.25 : 1.6); }
   function draw(k) {
     var Z = K(), Q = Z.C1, tx = Z.tx, pth = Z.pth, s = C[k], y = 2, o = "", top = "";
     s.rows.forEach(function (r, i) {
@@ -186,5 +195,5 @@ var ECGWAVE = (function () {
     return '<div class="vg"><div class="vgp" role="group" aria-label="Pick a pattern">' + keys.map(function (k, i) { return '<button type="button" data-vg="' + k + '" aria-pressed="' + !i + '">' + D[k].chip + "</button>"; }).join("") + "</div>" +
       keys.map(function (k, i) { var s = D[k], pts = !s.m.length; return '<div class="vgc" data-k="' + k + '"' + (i ? " hidden" : "") + '><p class="vgh">' + s.h + "</p>" + dr(k) + (pts ? '<ul class="pts">' : "<ol>") + s.n.map(function (n) { return "<li><span>" + bold(n) + "</span></li>"; }).join("") + (pts ? "</ul>" : "</ol>") + (s.d ? '<p class="vgd"><b>Do</b><span>' + bold(s.d) + "</span></p>" : "") + (s.no ? '<p class="vgd no"><b>Don’t</b><span>' + bold(s.no.replace(/^Do not (.)/, function (_, c) { return c.toUpperCase(); })) + "</span></p>" : "") + (s.x ? '<p class="muted small">' + s.x + "</p>" : "") + "</div>"; }).join("") + "</div>";
   }
-  return { C: C, SETS: SETS, wrap: wrap, vn: vn, through: through, tiles: tiles, draw: draw, set: function (k) { return wrap(C, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = wrap(C, draw, s.k)); }, note: "Simulated from the intervals shown, not recorded from a child. 1 small square is 40 ms and 0.1 mV. Orange marks what is wrong." }; }) };
+  return { C: C, SETS: SETS, wrap: wrap, vn: vn, through: through, tiles: tiles, board: board, reg: reg, sum: sum, ps: ps, add: add, draw: draw, set: function (k) { return wrap(C, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = wrap(C, draw, s.k)); }, note: "Simulated from the intervals shown, not recorded from a child. 1 small square is 40 ms and 0.1 mV. Orange marks what is wrong." }; }) };
 })();

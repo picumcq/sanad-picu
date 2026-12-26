@@ -23,7 +23,7 @@ var QTC = (function () {
     var gap = rr - q, sg = Math.max(0.35, Math.min(1.5, q * 0.12)), beats = [], k;
     for (k = -1; k < 4; k++) beats.push(lead + k * rr);
     function g(x, m, w) { var d = (x - m) / w; return Math.exp(-d * d / 2); }
-    function y(x) { var z = 0; beats.forEach(function (r) { var on = r - 1; z += 0.13 * g(x, on - Math.min(2.6, gap * 0.5), Math.min(0.75, gap * 0.16)) - 0.1 * g(x, r - 0.62, 0.2) + g(x, r, 0.27) - 0.24 * g(x, r + 0.62, 0.22) + 0.27 * g(x, on + q - 2 * sg, sg); }); return base - z * amp; }
+    function y(x) { var z = 0; beats.forEach(function (r) { var on = r - 1; z += 0.13 * g(x, on - Math.min(2.6, gap * 0.5), Math.min(0.75, gap * 0.16)) - 0.1 * g(x, r - 0.62, 0.2) + g(x, r, 0.27) - 0.24 * g(x, r + 0.62, 0.22) + 0.27 * g(x, on + q - 2 * sg, x < on + q - 2 * sg ? sg * 1.4 : sg); }); return base - z * amp; }
     var d = ""; for (var x = 0; x <= N; x += 0.08) d += (d ? "L" : "M") + (x * c).toFixed(1) + " " + y(x).toFixed(1);
     var r0 = lead * c, r1 = (lead + rr) * c, q0 = (lead - 1) * c, q1 = (lead - 1 + q) * c, top = 27, bot = H - 27, px = (lead - 1 + q - 2 * sg) * c, pk = base - 0.27 * amp;
     function br(a, b, yy, cls, t, up) { var e = '<path class="' + cls + '" d="M' + a.toFixed(1) + " " + yy + "H" + b.toFixed(1) + '"/>', m = (b - a) / c, j; for (j = 0; j <= m + 0.01; j++) e += '<path class="' + cls + ' tk" d="M' + (a + j * c).toFixed(1) + " " + (yy - (j % 5 ? 3 : 5)) + "v" + (j % 5 ? 6 : 10) + '"/>'; e += '<path class="' + cls + ' tk" d="M' + b.toFixed(1) + " " + (yy - 5) + 'v10"/>'; var mid = Math.max(86, Math.min(W - 86, (a + b) / 2)); return e + '<text class="' + cls + '" text-anchor="middle" x="' + mid.toFixed(1) + '" y="' + (up ? yy - 10 : yy + 20) + '">' + t + "</text>"; }
