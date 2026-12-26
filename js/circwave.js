@@ -87,7 +87,7 @@ var CIRCWAVE = (function () {
     var ln = function (a) { return a.map(function (p, i) { return (i ? "L" : "M") + X[i] + " " + y(p).toFixed(1); }).join(""); }, c = v[1] ? C1.h : C1.g;
     if (v[1]) o += pth(ln(v[1]), C1.m, 1.8, 'stroke-dasharray="5 4"') + [1, 2, 3].map(function (i) { return dot(X[i], y(v[1][i]), 3, C1.b, C1.m, 1.6); }).join("");
     o += '<path d="' + ln(v[0]) + "L322 " + y(0) + "H58Z" + '" style="fill:' + c + '" opacity=".1"/>' + pth(ln(v[0]), c, 2.8) + [1, 2, 3].map(function (i) { return dot(X[i], y(v[0][i]), 4.2, c, C1.b, 1.8); }).join("");
-    if (eff) { var mid = function (a) { return (a[2] + a[3]) / 2; }, E0 = eff[0], m = mid(v[0]); o += pth("M190 " + y(E0).toFixed(1) + "H256", C1.e, 3) + pth("M223 " + y(m).toFixed(1) + "V" + y(E0).toFixed(1), C1.e, 1.6, 'stroke-dasharray="2 2"') + dot(223, y(E0), 3, C1.e, C1.b, 1) + tx(223, y(E0) + 12, "effluent", C1.e, "middle", 10, 1); }
+    if (eff) { var mid = function (a) { return (a[2] + a[3]) / 2; }, E0 = eff[0], m = mid(v[0]); o += pth("M190 " + y(E0).toFixed(1) + "H256", C1.e, 3) + pth("M223 " + y(m).toFixed(1) + "V" + y(E0).toFixed(1), C1.e, 1.6, 'stroke-dasharray="2 2"') + dot(223, y(E0), 3, C1.e, C1.b, 1) + tx(223, y(E0) + 12, "effluent", C1.e, "middle", 10, 1).replace('style="', 'stroke-width="3" style="paint-order:stroke;stroke:' + C1.b + ';'); }
     return o;
   }
   function satline(a, b) {
@@ -124,12 +124,12 @@ var CIRCWAVE = (function () {
     /* fluids */
     o += pth("M256 110H318", ec, 2.6) + arr(300, 110, 0, ec) + (plain ? tx(334, 100, "Effluent", ec, "end", 11, 1) : "") + pth("M318 152H256", C1.d, 2.6) + arr(278, 152, 180, C1.d) + tx(334, 168, "Dialysate", C1.d, "end", 11, 1);
     /* chamber with air detector and clamp */
-    o += box(140, 176, 22, 28, 4, C1.b, stop || at === "ret" ? C1.h : C1.k, 1.5) + '<rect x="141" y="' + (stop ? 194 : 183) + '" width="20" height="' + (stop ? 9 : 20) + '" rx="2" style="fill:' + C1.a + '" opacity=".35"/>' + tx(151, 220, "Chamber", C1.k, "middle", 11) + pth("M112 180V200", stop ? C1.h : C1.k, stop ? 5 : 1.6, stop ? "" : 'stroke-dasharray="4 12"') + tx(104, 220, "Clamp", stop ? C1.h : C1.k, "middle", 11, stop ? 1 : 0);
+    o += box(140, 176, 22, 28, 4, C1.b, stop || at === "ret" ? C1.h : C1.k, 1.5) + '<rect x="141" y="' + (stop ? 194 : 183) + '" width="20" height="' + (stop ? 9 : 20) + '" rx="2" style="fill:' + C1.a + '" opacity=".35"/>' + tx(154, 220, "Chamber", C1.k, "middle", 11) + pth("M112 180V200", stop ? C1.h : C1.k, stop ? 5 : 1.6, stop ? "" : 'stroke-dasharray="4 12"') + tx(110, 220, "Clamp", stop ? C1.h : C1.k, "middle", 11, stop ? 1 : 0);
     if (!plain) o += dot(96, 70, 3.6, C1.b, C1.k) + dot(200, 70, 3.6, C1.b, C1.k) + dot(90, 190, 3.6, C1.b, C1.k) + dot(280, 110, 3.6, C1.b, C1.k) + val(104, 41, "Access", r.a, was(b.a), 40) + val(200, 41, "Filter", r.f, was(b.f), 40) + val(106, 156, "Return", r.r, was(b.r), 40) + val(300, 84, "Effluent", r.e, was(b.e), 40);
-    if (!at) o += badge(96, 92, 1) + badge(188, 92, 2) + badge(83, 212, 3) + badge(280, 130, 4);
+    if (!at) o += badge(96, 92, 1) + badge(188, 92, 2) + badge(84, 210, 3) + badge(280, 130, 4);
     if (at === "acc") o += narrow(84, 70) + badge(84, 94, 1);
     if (at === "ret") o += [[147, 192, 4], [155, 197, 4.5], [152, 187, 3]].map(function (q) { return dot(q[0], q[1], q[2], C1.h, "none"); }).join("") + badge(180, 200, 1);
-    if (at === "off") o += cut(88, 190) + badge(83, 212, 1);
+    if (at === "off") o += cut(88, 190) + badge(84, 210, 1);
     if (hot) o += badge(272, 131, 1);
     if (stop) o += [[147, 182, 2.4], [154, 187, 3], [149, 190, 1.8], [156, 180, 1.6]].map(function (q) { return dot(q[0], q[1], q[2], C1.b, C1.h, 1.3); }).join("") + badge(180, 200, 1) + badge(94, 172, 2);
     if (at === "leak") o += badge(300, 82, 1);
