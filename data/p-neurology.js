@@ -65,7 +65,7 @@ Object.assign(PATHWAY_CONTENT, {
 >> Drug | Dose
 > Levetiracetam | **60 mg/kg IV (max 4500 mg)**
 > Fosphenytoin | **20 mg PE/kg IV (max 1500 mg PE)**
-> Valproate | **40 mg/kg IV (max 3000 mg)** ;; Not under 2 years, or in liver or mitochondrial disease
+> Valproate | **20–40 mg/kg IV (max 3000 mg)** ;; Not under 2 years, or in liver or mitochondrial disease
 4. Call anesthetics / PICU early — by second-line failure, prepare for RSI and intubation.
 5. Third line: RSI and continuous infusion, e.g. **midazolam infusion** titrated to seizure suppression on continuous EEG, per local protocol.
 6. Treat the cause in parallel: antimicrobials, electrolyte correction, antidotes as indicated.
