@@ -203,5 +203,5 @@ var VENTWAVE = (function () {
     w.querySelectorAll("[data-vg]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
     w.querySelectorAll(".vgc").forEach(function (c) { c.hidden = c.dataset.k !== b.dataset.vg; });
   });
-  return { run: run, strip: strip, def: def, S: S, PV: PV, FV: FV, SETS: SETS, set: set, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = set(s.k)); }, note: "Simulated, not recorded from a patient: a 20 kg child on a lung model with tissue recoil, circuit, valve and heartbeat. Shaded bands mark inspiration. Grey is the breath before, colour is this child, red is the effort of the child. In the loops, dashed is normal." }; }) };
+  return { run: run, strip: strip, def: def, slim: slim, S: S, PV: PV, FV: FV, SETS: SETS, set: set, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = set(s.k)); }, note: "Simulated, not recorded from a patient: a 20 kg child on a lung model with tissue recoil, circuit, valve and heartbeat. Shaded bands mark inspiration. Grey is the breath before, colour is this child, red is the effort of the child. In the loops, dashed is normal." }; }) };
 })();
