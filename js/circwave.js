@@ -158,5 +158,5 @@ var CIRCWAVE = (function () {
     { id: "ck-press", title: "Pressure alarms on the circuit", k: ["ckn", "cka", "ckr", "ckd", "ckt", "ckg", "cktr"], ids: ["ckrt"], note: "Example values at a fixed blood flow. Orange marks a change of 40 mmHg or more. TMP is the distance from the blood line down to the effluent line." },
     { id: "ck-safe", title: "Safety alarms and fluids", k: ["ckair", "ckb", "ckf"], ids: ["ckrt"], note: "The screen names differ between machines; the causes do not." }
   ];
-  return { C: ALL, SETS: SETS, draw: draw, solve: solve, VV0: VV0, VA0: VA0, eval: eval_, ck: ck, set: function (k) { return ECGWAVE.wrap(ALL, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(ALL, draw, s.k)); }, note: s.note }; }) };
+  return { kit: { C1: C1, tx: tx, pth: pth, box: box, dot: dot, arr: arr, badge: badge, svg: svg, kv: kv, cap: cap, narrow: narrow, neg: neg }, C: ALL, SETS: SETS, draw: draw, solve: solve, VV0: VV0, VA0: VA0, eval: eval_, ck: ck, set: function (k) { return ECGWAVE.wrap(ALL, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(ALL, draw, s.k)); }, note: s.note }; }) };
 })();
