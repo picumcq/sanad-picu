@@ -35,11 +35,13 @@ var FIGURES = (function () {
 
   function status() {
     var A = [[0, 5, Q.m, "Stabilize", ["Airway, O₂, glucose, IV access", "Note the start time"]], [5, 20, Q.v, "Benzodiazepine", ["Lorazepam 0.1 mg/kg IV, or", "midazolam 0.2 mg/kg IM or IN", "Repeat once after 5–10 min"]], [20, 40, Q.p, "One second-line agent", ["Levetiracetam 60 mg/kg, or", "fosphenytoin 20 mg PE/kg, or", "valproate 20–40 mg/kg"]], [40, 60, Q.a, "Refractory", ["RSI, midazolam infusion,", "continuous EEG"]]];
-    var x = function (m) { return 10 + m * 5.3; }, o = "", i;
-    A.forEach(function (a) { o += '<rect x="' + f1(x(a[0]) + (a[0] ? 1 : 0)) + '" y="22" width="' + f1((a[1] - a[0]) * 5.3 - 2) + '" height="16" rx="3" style="fill:' + a[2] + '"/>'; });
+    var B = ["24", "hours", "Super-refractory (SRSE)", "on anesthesia, or seizures return on weaning", ["Add ketamine; EEG stays on", "Hunt the cause: MRI, CSF, antibodies", "No cause by 72 h: steroids or IVIG", "By day 7: ketogenic diet"]];
+    var x = function (m) { return 10 + m * 4.1; }, o = "", i;
+    A.forEach(function (a) { o += '<rect x="' + f1(x(a[0]) + (a[0] ? 1 : 0)) + '" y="22" width="' + f1((a[1] - a[0]) * 4.1 - 2) + '" height="16" rx="3" style="fill:' + a[2] + '"/>'; });
     for (i = 0; i <= 60; i += 5) o += pth("M" + f1(x(i)) + " 42v" + (i % 10 ? 3 : 5), Q.m, 1);
     [0, 5, 20, 40, 60].forEach(function (m) { o += mid(x(m), 59, m, Q.k, 12, 1); }); o += tx(10, 13, "Minutes from the start of the seizure", Q.m, "start", 11);
-    return card(svg(64, o, "Status epilepticus timeline: stabilize at 0 minutes, benzodiazepine at 5, second-line agent at 20, anesthesia by 40 minutes.") + rows(A.map(function (a) { return ['<b style="color:' + a[2] + '">' + a[0] + "</b><small>min</small>", a[3], "", a[4]]; }), "n"));
+    o += pth("M260 30H276", Q.m, 1.6, 'stroke-dasharray="2.500 3.500"') + '<rect x="280" y="22" width="54" height="16" rx="3" style="fill:' + Q.k + '"/>' + mid(307, 59, "24 h", Q.k, 12, 1);
+    return card(svg(64, o, "Status epilepticus timeline: stabilize at 0 minutes, benzodiazepine at 5, second-line agent at 20, anesthesia by 40 minutes, super-refractory after 24 hours of anesthesia.") + rows(A.map(function (a) { return ['<b style="color:' + a[2] + '">' + a[0] + "</b><small>min</small>", a[3], "", a[4]]; }).concat([['<b>' + B[0] + "</b><small>" + B[1] + "</small>", B[2], B[3], B[4]]]), "n"));
   }
 
   /* ---------- Lungs ---------- */
@@ -147,7 +149,7 @@ var FIGURES = (function () {
 
   var T = "AHA/AAP PALS 2025", S = "Simulated traces, not recorded from a child.", L = {
     arrest: ["Cardiac arrest sequence", arrest, ["cardiac-arrest"], "Redrawn from the sequence in " + T + "."],
-    status: ["Status epilepticus clock", status, ["status-epilepticus"], "Times count from seizure onset."],
+    status: ["Status epilepticus clock", status, ["status-epilepticus", "super-refractory-se"], "Minutes count from seizure onset. The 24 hours count from the start of anesthetic drugs."],
     palsy: ["Stroke or Bell palsy", function () { return ART.palsy; }, ["peds-stroke"], "Ask the child to raise both eyebrows, close the eyes tightly and smile."],
     needle: ["Needle decompression sites", function () { return ART.needle; }, ["tension-pneumothorax"], "Go in just above the lower rib of the space, then place a chest drain. Schematic, not to scale."],
     pards: ["pARDS severity and limits", pards, ["pards"], "PALICC-2, 2023."],
