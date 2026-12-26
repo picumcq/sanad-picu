@@ -4,26 +4,23 @@
    CKRT: roller pumps at fixed flow, so each resistance changes only the pressures before it.
    Saturations, PaO2 and pulse pressure on the ECMO cards are typical examples, not calculated. */
 var CIRCWAVE = (function () {
-  var YE = "#ffd34e", G = "#5fe3b0", GR = "#a9c3d4", TX = "#ffffff", RD = "#ff8a80", W = 340;
-  function tx(x, y, s, c, a, z, b) { return '<text x="' + (+x).toFixed(1) + '" y="' + (+y).toFixed(1) + '" font-size="' + (z || 11) + '" text-anchor="' + (a || "start") + '"' + (b ? ' font-weight="650"' : "") + ' style="fill:' + (c || TX) + '">' + s + "</text>"; }
-  function pth(p, c, w, x) { return '<path d="' + p + '" fill="none" stroke="' + c + '" stroke-width="' + (w || 1.8) + '" stroke-linejoin="round" stroke-linecap="round" ' + (x || "") + "/>"; }
+  /* Colors live in app.css (.cwa) so light and dark each have their own: vein, art, mid blood; hot = what is wrong; eff, dia = fluids. */
+  var W = 340, C1 = { k: "var(--cw-ink)", m: "var(--cw-mute)", l: "var(--cw-line)", v: "var(--cw-vein)", a: "var(--cw-art)", p: "var(--cw-mid)", h: "var(--cw-hot)", t: "var(--cw-hott)", ht: "var(--cw-hots)", e: "var(--cw-eff)", d: "var(--cw-dia)", g: "var(--cw-ok)", b: "var(--cw-bg)", s: "var(--cw-sunk)" };
+  function tx(x, y, s, c, a, z, b) { return '<text x="' + (+x).toFixed(1) + '" y="' + (+y).toFixed(1) + '" font-size="' + (z || 11) + '" text-anchor="' + (a || "start") + '"' + (b ? ' font-weight="' + (b === 1 ? 650 : b) + '"' : "") + ' style="fill:' + (c === C1.h ? C1.t : c || C1.k) + '">' + s + "</text>"; }
+  function pth(p, c, w, x) { return '<path d="' + p + '" fill="none" style="stroke:' + c + '" stroke-width="' + (w || 1.4) + '" stroke-linejoin="round" ' + (x || "") + "/>"; }
+  function box(x, y, w, h, r, f, s, sw) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + r + '" style="fill:' + f + ";stroke:" + (s || "none") + '" stroke-width="' + (sw || 1.3) + '"/>'; }
+  function dot(x, y, r, f, s, sw) { return '<circle cx="' + (+x).toFixed(1) + '" cy="' + (+y).toFixed(1) + '" r="' + r + '" style="fill:' + f + ";stroke:" + s + '" stroke-width="' + (sw || 1.4) + '"/>'; }
+  function arr(x, y, a, c) { return '<path d="M5 0L-4.500 -4V4Z" style="fill:' + c + '" transform="translate(' + x + " " + y + ") rotate(" + a + ')"/>'; }
   function neg(v) { return v < 0 ? "−" + -v : "" + v; }
-  function badge(x, y, n) { return ECGWAVE.badge(x, y, n); }
-  var DARK = ["#08245c", "#2566d6", "#a9ccff"], RED = ["#5e0709", "#e5322e", "#ffb5ab"], MID = ["#2d1452", "#7d45b8", "#d3b4f7"], VEN = ["#43102a", "#b43b66", "#f5b0c6"], YEL = ["#5a4709", "#d9b532", "#fff0a8"], BLU = ["#123a56", "#4c97cc", "#c4e4fa"], PNK = ["#5a1a1e", "#c8554e", "#ffb9ae"], VIO = ["#3d2352", "#9a6cc0", "#dfc6f2"];
-  function hose(d, c, w) { w = w || 8; return pth(d, c[1], w + 6, 'opacity=".16"') + pth(d, "#020b14", w + 3) + pth(d, c[0], w + 1.4) + pth(d, c[1], w - 1) + '<g transform="translate(-' + (w * 0.12).toFixed(1) + " -" + (w * 0.14).toFixed(1) + ')">' + pth(d, c[2], w * 0.34, 'opacity=".35"') + pth(d, c[2], w * 0.15, 'opacity=".95"') + "</g>"; }
-  function flow(x, y, a, c) { return '<path d="M-6 -1.300H0V-4.200L6.500 0L0 4.200V1.300H-6Z" stroke="#0b1c2c" stroke-width=".5" fill="' + (c || "#fff") + '" transform="translate(' + x + " " + y + ") rotate(" + a + ')"/>'; }
-  function ring(x, y, r) { return '<circle cx="' + x + '" cy="' + y + '" r="' + (r || 15) + '" fill="#ff5a4d" fill-opacity=".16" stroke="#ff5a4d" stroke-width="2" stroke-dasharray="5 3"/>'; }
-  function cross(x, y) { return pth("M" + (x - 6) + " " + (y - 6) + "l12 12M" + (x + 6) + " " + (y - 6) + "l-12 12", "#ff5a4d", 3.4); }
-  var DEFS = '<defs><radialGradient id="cwBg" cx=".5" cy=".42" r=".85"><stop offset="0" stop-color="#0a2c45"/><stop offset="1" stop-color="#020f1b"/></radialGradient><linearGradient id="cwS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fa"/><stop offset=".5" stop-color="#c2ced3"/><stop offset="1" stop-color="#7d8e95"/></linearGradient><linearGradient id="cwH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d9ea5"/><stop offset=".25" stop-color="#f2f6f7"/><stop offset=".7" stop-color="#b9c6cb"/><stop offset="1" stop-color="#72838a"/></linearGradient><linearGradient id="cwG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6b4f"/><stop offset=".35" stop-color="#7fdcb3"/><stop offset="1" stop-color="#1c5c45"/></linearGradient><linearGradient id="cwF" x1="0" y1="0" x2="0" y2="1"><stop offset=".82" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="cwM"><rect x="0" y="40" width="110" height="175" fill="url(#cwF)"/></mask><radialGradient id="cwP" cx=".36" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#cbd6da"/><stop offset="1" stop-color="#6d7f86"/></radialGradient></defs>';
-  function frame(h) { return DEFS + '<rect width="' + W + '" height="' + h + '" rx="12" fill="url(#cwBg)"/><rect x="1" y="1" width="' + (W - 2) + '" height="' + (h - 2) + '" rx="11" fill="none" stroke="#5f8fbf" stroke-width="1.300" opacity=".75"/>'; }
-  function child() { return '<image href="img/ec-kid.webp" x="15" y="34" width="73" height="208"/>'; }
-  /* A reading: name, value now, value before. It lights up when it moved enough to matter. */
-  function pill(x, y, name, now, was, lim, w, sfx) {
-    w = w || 68; var num = typeof now === "number", d = num && was != null ? now - was : 0, on = num ? was != null && Math.abs(d) >= lim : was != null && now !== was, c = on ? "#ffb3b3" : TX, o = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="33" rx="7" fill="' + (on ? "#3d1018" : "#06212f") + '" stroke="' + (on ? "#ff4d55" : "#3a7f93") + '" stroke-width="' + (on ? 1.6 : 1.1) + '"/>'; if (on) o = '<rect x="' + (x - 2) + '" y="' + (y - 2) + '" width="' + (w + 4) + '" height="37" rx="9" fill="#ff4d55" opacity=".22"/>' + o;
-    o += tx(x + 6, y + 12, name, on ? "#ffdcdc" : GR, "start", 10); o += tx(x + 6, y + 27, (num ? neg(now) : now) + (sfx || ""), c, "start", 14, 1);
-    if (on) { var up = d > 0; if (num) o += '<path d="' + (up ? "M0 4L4.500 -3.500L9 4Z" : "M0 -3.500L4.500 4L9 -3.500Z") + '" fill="#ff6b70" transform="translate(' + (x + w - 14) + " " + (y + 22) + ')"/>'; if (num && name.replace("₂", "").length * 5.4 + ("was " + neg(was)).length * 4.7 + 15 < w) o += tx(x + w - 5, y + 12, "was " + neg(was), "#f0b9bb", "end", 9.5); }
-    return o;
-  }
+  function badge(x, y, n) { return dot(x, y, 8.5, C1.k, C1.b, 1.5) + tx(x, y + 3.8, n, C1.b, "middle", 11, 1); }
+  function svg(h, o, label) { return '<svg viewBox="0 0 ' + W + " " + h + '" role="img" aria-label="' + label.replace(/\*\*/g, "").replace(/"/g, "") + '">' + o + "</svg>"; }
+  /* name, value now, value before, change that counts; centered on x, value baseline at y */
+  function val(x, y, name, now, was, lim) { var on = was != null && Math.abs(now - was) >= lim; return (on ? box(x - 27, y - 32, 54, 47, 8, C1.ht) : "") + tx(x, y - 19, name, on ? C1.h : C1.m, "middle", 10.5, on ? 1 : 0) + tx(x, y - 1, neg(now), on ? C1.h : C1.k, "middle", 17, 1) + (on ? tx(x, y + 11, "from " + neg(was), C1.m, "middle", 9.8) : ""); }
+  function pump(x, y, c, dir) { return dot(x, y, 16, C1.b, c, 1.8) + '<path d="M-7.500 -9L14.500 0L-7.500 9Z" style="fill:' + C1.s + ";stroke:" + c + '" stroke-width="1.500" stroke-linejoin="round" transform="translate(' + x + " " + y + ") rotate(" + (dir || 0) + ')"/>'; }
+  function narrow(x, y) { return box(x - 13, y - 13, 26, 26, 6, C1.ht) + pth("M" + (x - 8) + " " + (y - 9) + "Q" + x + " " + (y - 1.500) + " " + (x + 8) + " " + (y - 9) + "M" + (x - 8) + " " + (y + 9) + "Q" + x + " " + (y + 1.500) + " " + (x + 8) + " " + (y + 9), C1.h, 2.2); }
+  function cut(x, y) { return box(x - 9, y - 9, 18, 18, 5, C1.ht) + pth("M" + (x - 5) + " " + (y + 6) + "l4 -12M" + (x + 1) + " " + (y + 6) + "l4 -12", C1.h, 2.2); }
+  function kv(list) { return '<div class="cwk">' + list.map(function (q) { var on = q[2] != null && (typeof q[1] === "number" ? Math.abs(q[1] - q[2]) >= q[3] : q[1] !== q[2]); return "<div" + (on ? ' class="h"' : "") + "><span>" + q[0] + "</span><b>" + (typeof q[1] === "number" ? neg(q[1]) : q[1]) + (q[4] && typeof q[1] === "number" ? "<small>" + q[4] + "</small>" : "") + "</b><i>" + (on ? "from " + neg(q[2]) : "") + "</i></div>"; }).join("") + "</div>"; }
+  function cap(s, two) { return '<p class="cwc"><span>' + s + "</span>" + (two ? '<em class="b">before</em><em class="n">now</em>' : "") + "</p>"; }
 
   /* ---------- ECMO ---------- */
   var VV0 = { cvp: 8, Rd: 12, Rm: 12.5, Rr: 36.75, H: 280 }, VA0 = { va: 1, cvp: 8, Rd: 12, Rm: 12.5, Rr: 23.75, H: 280, svr: 22.6, nat: 0.3 };
@@ -54,34 +51,50 @@ var CIRCWAVE = (function () {
     vapump: { va: 1, chip: "Pump stop", h: "Flow reversed: clamp the return line", o: { H: 0, svr: 45, nat: 1 }, s: [18, "–"], at: "pump", back: 1, m: [1], n: ["**Blood runs backward** from the aorta to the vein. A centrifugal pump has no valve."], d: "**Clamp the return line** (and the left ventricle vent). Ventilator full, epinephrine, CPR if no output. Hand crank for power or console failure. **Speed up first, then unclamp.**", no: "Do not leave the line open, and do not unclamp at low speed." }
   };
   function ecmo(k) {
-    var s = E[k], H = 304, r = eval_(s), b = eval_({ va: s.va }), o = frame(H) + child(), norm = k === "vv" || k === "va", at = s.at, sat = s.s || [], bad = s.gas, dr = at === "rec" ? ["#5e0709", "#d2504f", "#ffc4bc"] : DARK, rt = bad ? DARK : at === "oxy" ? MID : RED, bk = s.back ? 180 : 0, y = 236;
-    /* lines */
-    o += hose("M46 176V226Q46 236 56 236H150", dr) + hose("M182 236H214", dr) + hose("M238 206V36Q238 26 228 26H92Q82 26 82 36V84Q82 92 74 92H60", rt);
-    o += (r.flow ? flow(100, y, bk) + flow(200, y, bk) + flow(238, 100, s.back ? 90 : -90) + flow(200, 26, s.back ? 0 : 180) + flow(82, 60, s.back ? -90 : 90) : "");
-    /* pump */
-    o += '<circle cx="166" cy="236" r="23" fill="#0b1513"/><circle cx="166" cy="236" r="21.500" fill="url(#cwP)" stroke="#5d7078"/><circle cx="166" cy="236" r="14.500" fill="' + dr[1] + '" stroke="' + dr[0] + '"/>'; for (var i = 0; i < 6; i++) o += '<path d="M166 236q7 -3 6 -12" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" opacity=".85" transform="rotate(' + i * 60 + ' 166 236)"/>'; o += '<circle cx="166" cy="236" r="3" fill="#f6f9fa"/>';
-    /* oxygenator: a diamond with fibers */
-    o += '<g transform="translate(238 236)"><path d="M0 -31L31 0L0 31L-31 0Z" fill="url(#cwS)" stroke="#5d7078" stroke-linejoin="round"/><path d="M0 -23L23 0L0 23L-23 0Z" fill="' + dr[1] + '"/><path d="M0 -23L23 0L0 23Z" fill="' + rt[1] + '"/>'; for (i = -4; i <= 4; i++) { var h = 21 - Math.abs(i) * 4.6; o += '<path d="M' + i * 4.6 + " " + -h + "V" + h + '" stroke="#fff" stroke-width="1" opacity=".45"/>'; } if (at === "oxy") o += '<path d="M-14 3q4 -8 9 -3t8 2q4 6 -2 10t-10 1q-7 -3 -5 -10z" fill="#140507"/><path d="M4 -13q5 -3 8 2t-3 6q-6 0 -5 -8z" fill="#140507"/>'; o += "</g>";
-    /* sweep gas */
-    o += '<rect x="190" y="118" width="17" height="44" rx="7" fill="url(#cwG)" stroke="#0e3b2b"/><rect x="194.500" y="110" width="8" height="9" rx="2" fill="url(#cwS)"/>' + tx(198, 176, "gas", GR, "middle", 10);
-    o += bad ? pth("M203 114H214V178", "#7fdcb3", 2.4) + pth("M217 208l5 10", "#7fdcb3", 2.4) + cross(214, 192) : pth("M203 114H214V200L222 218", "#7fdcb3", 2.4);
-    /* faults */
-    if (at === "drain") o += pth("M52 226q6 -5 12 0t12 0t12 0t12 0t12 0", "#ffd34e", 1.6) + pth("M52 247q6 5 12 0t12 0t12 0t12 0t12 0", "#ffd34e", 1.6) + ring(46, 200, 13) + badge(24, 200, 1);
-    if (at === "ret") o += '<path d="M229 62l18 10M229 74l18 -10" stroke="#050b0a" stroke-width="5"/>' + cross(238, 68) + ring(238, 68, 15) + badge(214, 68, 1);
-    if (at === "oxy") o += ring(238, 236, 34) + badge(238, 276, 1);
-    if (at === "pump") o += cross(166, 236) + ring(166, 236, 27) + badge(166, 203, 1);
-    if (at === "gas") o += ring(214, 192, 13) + badge(191, 196, 1);
-    if (at === "rec") o += pth("M66 100Q84 136 56 168", RED[2], 3) + '<path d="M50 174l3 -11l8 6z" fill="' + RED[2] + '"/>' + badge(84, 134, 1);
-    if (at === "child") o += ring(52, 118, 24) + badge(84, 118, 1);
-    if (norm) o += badge(118, y - 18, 1) + badge(199, y - 18, 2) + badge(256, 84, 3);
-    /* readings */
-    var B = s.va ? [15, 380] : [88, 65, 380], w = norm ? null : 1, was = function (v) { return w ? v : null; };
-    o += pill(62, 262, "P1", r.p1, was(b.p1), 20) + pill(136, 262, "P2", r.p2, was(b.p2), 15) + pill(268, 220, "Drop", r.dp, was(b.dp), 20) + pill(258, 118, "P3", r.p3, was(b.p3), 15);
-    o += pill(102, 38, "Flow", r.flow, was(b.flow), 0.3, 82, " L");
-    if (s.va) o += pill(102, 76, "MAP", r.map, was(b.map), 10, 82) + pill(102, 114, "Pulse", norm ? B[0] : sat[0], was(B[0]), 6, 82) + pill(102, 152, "PaO₂ after", norm ? B[1] : sat[1], was(B[1]), 80, 82);
-    else o += pill(102, 76, "SpO₂", norm ? B[0] : sat[0], was(B[0]), 6, 82, "%") + pill(102, 114, "Sat before", norm ? B[1] : sat[1], was(B[1]), 10, 82, "%") + pill(102, 152, "PaO₂ after", norm ? B[2] : sat[2], was(B[2]), 80, 82);
-    o += tx(334, 30, s.va ? "to the artery" : "to the vein", TX, "end", 10.5);
-    return [H, o];
+    var s = E[k], r = eval_(s), b = eval_({ va: s.va }), norm = k === "vv" || k === "va", at = s.at, sat = s.s || [], back = s.back, L = s.chip + ": " + s.h + ". " + s.n.join(" "), was = function (v) { return norm ? null : v; };
+    var dc = at === "rec" ? C1.a : C1.v, rc = s.gas ? C1.v : at === "oxy" ? C1.p : C1.a, Y = 176, o = "", hc = at === "child";
+    o += box(12, 40, 62, 172, 8, hc ? C1.ht : C1.s, hc ? C1.h : C1.m, hc ? 2 : 1.2) + tx(43, 30, "Child", C1.k, "middle", 12, 1) + tx(43, 62, s.va ? "Carotid" : "Jugular", C1.m, "middle", 10.5) + tx(43, 75, s.va ? "artery" : "vein", C1.m, "middle", 10.5) + tx(43, 180, "Femoral", C1.m, "middle", 10.5) + tx(43, 193, "vein", C1.m, "middle", 10.5);
+    o += pth("M238 140V66H74", rc, 3.4) + pth("M74 " + Y + "H126M158 " + Y + "H214", dc, 3.4);
+    if (r.flow) o += arr(156, 66, back ? 0 : 180, rc) + arr(238, 124, back ? 90 : -90, rc) + arr(203, Y, back ? 180 : 0, dc) + (at === "drain" ? "" : arr(88, Y, back ? 180 : 0, dc));
+    o += pump(142, Y, at === "pump" ? C1.h : C1.k, back ? 180 : 0) + tx(142, 208, "Pump", C1.k, "middle", 11);
+    /* oxygenator: rectangle with a diagonal, blood side by color */
+    o += '<path d="M214 140H262L214 212Z" style="fill:' + dc + '" opacity=".16"/><path d="M262 140V212H214Z" style="fill:' + rc + '" opacity=".2"/>' + box(214, 140, 48, 72, 3, "none", at === "oxy" ? C1.h : C1.k, at === "oxy" ? 2.4 : 1.6) + pth("M214 212L262 140", at === "oxy" ? C1.h : C1.k, 1.1);
+    if (at === "oxy") o += [[226, 160, 4.5], [234, 170, 6], [227, 180, 3.5], [246, 182, 5], [240, 192, 3.5], [250, 166, 3]].map(function (q) { return dot(q[0], q[1], q[2], C1.h, "none"); }).join("");
+    o += tx(238, 227, "Oxygenator", C1.k, "middle", 11);
+    o += pth("M306 200H268", C1.g, 1.8) + arr(268, 200, 180, C1.g) + tx(310, 203.500, "Gas", C1.g, "start", 11, 1);
+    /* measuring points */
+    o += pth("M104 162V172M186 162V172M242 104H252", C1.m, 1) + dot(104, Y, 3.6, C1.b, C1.k) + dot(186, Y, 3.6, C1.b, C1.k) + dot(238, 104, 3.6, C1.b, C1.k);
+    o += val(104, 144, "P1", r.p1, was(b.p1), 20) + val(184, 144, "P2", r.p2, was(b.p2), 15) + val(286, 108, "P3", r.p3, was(b.p3), 15);
+    if (at === "drain") o += narrow(84, Y) + badge(84, 200, 1);
+    if (at === "ret") o += narrow(196, 66) + badge(196, 42, 1);
+    if (at === "oxy") o += badge(278, 170, 1);
+    if (at === "pump") o += pth("M131 165l22 22M153 165l-22 22", C1.h, 2.6) + badge(170, 198, 1);
+    if (at === "gas") o += cut(288, 200) + badge(288, 178, 1);
+    if (at === "rec") o += pth("M43 86V160", C1.a, 3) + arr(43, 160, 90, C1.a) + badge(43, 122, 1);
+    if (hc) o += badge(43, 122, 1);
+    if (norm) o += badge(104, 196, 1) + badge(186, 196, 2) + badge(222, 104, 3);
+    var h = '<div class="cwa">' + svg(236, o, L), B = s.va ? [15, 380] : [88, 65, 380], sv = norm ? B : sat;
+    h += ["gas", "rec", "child"].indexOf(at) > -1 && !s.va ? cap("Oxygen saturation, %", 1) + svg(136, satline([sat[1], s.gas ? 47 : 100, sat[0]], [65, 100, 88]), "Saturation before the oxygenator, after it, and in the child") : cap("Circuit pressure, mmHg", !norm) + svg(158, profile([[8, r.p1, r.p2, r.p3, s.va ? r.map : 8], norm ? null : [8, b.p1, b.p2, b.p3, s.va ? b.map : 8]], { drain: 0, pump: 1, oxy: 2, ret: 3 }[at], ["Child", "P1", "P2", "P3", "Child"], ["drainage", "pump", "oxygenator", "return"]), "Pressure from the child through the circuit and back");
+    h += kv(s.va ? [["Flow", r.flow, was(b.flow), 0.3, " L"], ["Drop", r.dp, was(b.dp), 20], ["MAP", r.map, was(b.map), 10], ["Pulse", sv[0], was(B[0]), 6]] : [["Flow", r.flow, was(b.flow), 0.3, " L"], ["Drop", r.dp, was(b.dp), 20], ["SpO₂", sv[0], was(B[0]), 6, "%"], ["PaO₂ after", sv[2], was(B[2]), 80]]);
+    return h + "</div>";
+  }
+  /* B: the shape of the line is the diagnosis. v = [now, before]; bad = index of the faulty part */
+  function profile(v, bad, names, parts, eff) {
+    var X = [58, 122, 190, 256, 322], z = eff ? 0.168 : 0.21, y0 = eff ? 73 : 90, y = function (p) { return y0 - p * z; }, o = "", T = [C1.v, C1.m, C1.p, C1.a];
+    parts.forEach(function (q, i) { o += '<rect x="' + X[i] + '" y="12" width="' + (X[i + 1] - X[i]) + '" height="112" style="fill:' + (i === bad ? C1.h : T[i]) + '" opacity="' + (i === bad ? 0.2 : 0.07) + '"/>' + tx((X[i] + X[i + 1]) / 2, 153, q, i === bad ? C1.h : C1.m, "middle", 10, i === bad ? 1 : 0); });
+    (eff ? [-200, -100, 0, 100, 200, 300] : [-100, 0, 100, 200, 300]).forEach(function (p) { o += pth("M58 " + y(p).toFixed(1) + "H322", p ? C1.l : C1.m, p ? 0.8 : 1) + tx(50, y(p) + 3.500, neg(p), C1.m, "end", 10); });
+    names.forEach(function (q, i) { o += tx(X[i], 139, q, i && i < 4 ? C1.k : C1.m, i === 4 ? "end" : "middle", 11, i && i < 4 ? 1 : 0).replace('x="322.0"', 'x="334"'); });
+    var ln = function (a) { return a.map(function (p, i) { return (i ? "L" : "M") + X[i] + " " + y(p).toFixed(1); }).join(""); }, c = v[1] ? C1.h : C1.g;
+    if (v[1]) o += pth(ln(v[1]), C1.m, 1.8, 'stroke-dasharray="5 4"') + [1, 2, 3].map(function (i) { return dot(X[i], y(v[1][i]), 3, C1.b, C1.m, 1.6); }).join("");
+    o += '<path d="' + ln(v[0]) + "L322 " + y(0) + "H58Z" + '" style="fill:' + c + '" opacity=".1"/>' + pth(ln(v[0]), c, 2.8) + [1, 2, 3].map(function (i) { return dot(X[i], y(v[0][i]), 4.2, c, C1.b, 1.8); }).join("");
+    if (eff) { var mid = function (a) { return (a[2] + a[3]) / 2; }, E0 = eff[0], m = mid(v[0]); o += pth("M190 " + y(E0).toFixed(1) + "H256", C1.e, 3) + pth("M223 " + y(m).toFixed(1) + "V" + y(E0).toFixed(1), C1.e, 1.6, 'stroke-dasharray="2 2"') + dot(223, y(E0), 3, C1.e, C1.b, 1) + tx(223, y(E0) + 12, "effluent", C1.e, "middle", 10, 1); }
+    return o;
+  }
+  function satline(a, b) {
+    var X = [84, 190, 296], y = function (v) { return 104 - (v - 40) * 1.4; }, o = "", ln = function (q) { return q.map(function (v, i) { return (i ? "L" : "M") + X[i] + " " + y(v).toFixed(1); }).join(""); };
+    [40, 60, 80, 100].forEach(function (v) { o += pth("M58 " + y(v) + "H322", C1.l, 0.8) + tx(50, y(v) + 3.500, v, C1.m, "end", 10); }); ["Before oxygenator", "After", "Child"].forEach(function (n, i) { o += tx(X[i] + (i ? 0 : 12), 124, n, C1.k, "middle", 11, 1); });
+    o += pth(ln(b), C1.m, 1.8, 'stroke-dasharray="5 4"') + b.map(function (v, i) { return dot(X[i], y(v), 3, C1.b, C1.m, 1.6); }).join("") + pth(ln(a), C1.h, 2.8);
+    return o + a.map(function (v, i) { return dot(X[i], y(v), 4.2, v === b[i] ? C1.g : C1.h, C1.b, 1.8) + (v === b[i] ? "" : tx(X[i] + (i - 1) * 10, y(v) + (i === 1 ? -9 : 4), v, C1.h, ["end", "middle", "start"][i], 12.5, 1)); }).join("");
   }
 
   /* ---------- CKRT ---------- */
@@ -97,84 +110,52 @@ var CIRCWAVE = (function () {
     cktr: { chip: "Clog or clot?", h: "Follow two lines, not one", m: [1, 2], n: ["**Clogging:** TMP climbs alone.", "**Clotting:** TMP and drop climb together."], x: "Example trends. Both start from the values at the beginning of the set." },
     ckair: { chip: "Air", h: "Pumps stop, return clamp shuts", m: [1, 2], at: "air", n: ["**Air in the chamber.** Loose connection, empty bag or syringe, poor priming.", "**The clamp is the last barrier** between the air and the child."], d: "Find the source and remove the air by the screen steps. Air along the whole return line: change the set. If air reached the child: clamp, 100% oxygen, resuscitate.", no: "Do not open the clamp to restart the flow." },
     ckb: { chip: "Blood leak", h: "Effluent red or brown", m: [1], at: "leak", n: ["**A torn membrane, or only a colored effluent:** myoglobin, free hemoglobin, bilirubin, hydroxocobalamin, bubbles or a dirty detector."], d: "Send effluent for a red cell count. **Cells present: stop and change the set.** Return of the blood by unit policy.", no: "Do not override it without a cell count." },
-    ckf: { chip: "Where fluids enter", h: "Citrate, replacement, dialysate, calcium", m: [1, 2, 3, 4, 5], at: "fluid", n: ["**Citrate** before the pump: it takes up calcium, so the circuit cannot clot.", "**Fluid before the filter** thins the blood. The filter lasts longer; clearance drops a little.", "**Dialysate** runs against the blood: small molecules leave by diffusion.", "**Fluid after the filter** clears more but thickens the blood.", "**Calcium** goes back to the child by a separate central line."], x: "Heparin, if used, goes in at the citrate point and needs no calcium line." }
+    ckf: { chip: "Where fluids enter", h: "Citrate, replacement, dialysate, calcium", m: [1, 2, 3, 4, 5], at: "fluid", n: ["**Citrate** before the pump: it takes up calcium, so the circuit clots less.", "**Fluid before the filter** thins the blood. The filter lasts longer; clearance drops a little.", "**Dialysate** runs against the blood: small molecules leave by diffusion.", "**Fluid after the filter** clears more but thickens the blood.", "**Calcium** goes back to the child by a separate central line."], x: "Heparin, if used, goes in at the citrate point and needs no calcium line." }
   };
   function ckrt(k) {
     if (k === "cktr") return trend();
-    var s = C[k], H = 304, r = ck(s.o), b = ck({}), at = s.at, o = frame(H) + child(), i, stop = at === "air", fl = at === "fluid", ef = at === "leak" ? PNK : YEL, was = function (v) { return s.o ? v : null; };
-    o += hose("M56 92H66Q74 92 74 84V34Q74 24 84 24H218Q226 24 226 32V58", VEN) + hose(at === "off" ? "M226 180V206Q226 216 216 216H98" : "M226 180V206Q226 216 216 216H96Q86 216 86 206V108Q86 101 78 101H60", RED);
-    /* effluent */
-    o += hose("M242 166H258Q266 166 266 174V196", ef, 6) + '<path d="M250 206h32q4 0 4 5v48q0 6 -6 6h-28q-6 0 -6 -6v-48q0 -5 4 -5z" fill="#e9f1f3" fill-opacity=".16" stroke="#b9cbd3"/><path d="M247 224h38v35q0 5 -5 5h-28q-5 0 -5 -5z" fill="' + ef[1] + '" opacity=".85"/><circle cx="266" cy="186" r="10" fill="url(#cwP)" stroke="#5d7078"/>' + pth("M260 186h12", "#5d7078", 3) + tx(266, 277, "effluent", GR, "middle", 10);
-    /* dialysate */
-    if (!fl) o += hose("M194 262V170Q194 156 202 156H212", BLU, 5) + '<path d="M180 250h28v26q0 5 -5 5h-18q-5 0 -5 -5z" fill="' + BLU[1] + '" stroke="' + BLU[2] + '" stroke-width="1"/>' + tx(194, 294, "dialysate", GR, "middle", 10);
-    /* blood pump */
-    o += '<circle cx="146" cy="24" r="16" fill="#0b1513"/><circle cx="146" cy="24" r="14.500" fill="url(#cwP)" stroke="#5d7078"/><rect x="133.500" y="20" width="25" height="8" rx="4" fill="#64767d"/><circle cx="137.500" cy="24" r="3" fill="#f2f6f7"/><circle cx="154.500" cy="24" r="3" fill="#f2f6f7"/>';
-    /* filter */
-    o += '<rect x="210" y="58" width="32" height="122" rx="7" fill="#17262a" stroke="#8fa4ab" stroke-width="1.500"/>'; for (i = 0; i < 6; i++) { var c = at === "clot" ? (i % 5 ? "#3a0a0d" : "#a8332f") : "#d23b34"; o += '<path d="M' + (214.5 + i * 4.6) + ' 70V168" stroke="' + c + '" stroke-width="2.800" stroke-linecap="round"/>'; if (at === "clog") o += '<path d="M' + (212.2 + i * 4.6) + ' 74V164" stroke="#f3cf57" stroke-width="1.300" stroke-dasharray="2.500 2"/>'; }
-    if (at === "clot") o += '<path d="M213 92q8 -7 15 0t11 3q-2 14 -13 12t-13 -4zM213 132q7 -5 13 1t13 -2v12q-13 6 -26 0z" fill="#140507"/>';
-    o += '<rect x="206" y="52" width="40" height="14" rx="4" fill="url(#cwS)" stroke="#5d7078"/><rect x="206" y="172" width="40" height="14" rx="4" fill="url(#cwS)" stroke="#5d7078"/>';
-    /* deaeration chamber and clamp */
-    o += '<path d="M146 198q0 -5 5 -5h12q5 0 5 5v33q0 6 -6 6h-10q-6 0 -6 -6z" fill="#e9f1f3" fill-opacity=".14" stroke="#b9cbd3"/><path d="M147 ' + (stop ? 220 : 206) + "h20v" + (stop ? 11 : 25) + 'q0 5 -5 5h-10q-5 0 -5 -5z" fill="' + RED[1] + '"/>'; if (stop) o += [[153, 203, 2.4], [160, 208, 3], [155, 212, 1.8], [162, 199, 1.6], [130, 216, 1.8], [138, 215, 2.2]].map(function (p) { return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + p[2] + '" fill="#dff3ff" stroke="#fff" stroke-width=".700"/>'; }).join("");
-    o += '<rect x="112" y="' + (stop ? 206 : 201) + '" width="8" height="' + (stop ? 20 : 8) + '" rx="2" fill="' + (stop ? "#ff5a4d" : "url(#cwS)") + '" stroke="#5d7078"/>' + (stop ? "" : '<rect x="112" y="223" width="8" height="8" rx="2" fill="url(#cwS)" stroke="#5d7078"/>');
-    if (!stop) o += flow(100, 24, 0) + flow(186, 24, 0) + flow(186, 216, 180) + (at === "off" ? "" : flow(86, 160, -90));
-    if (at === "acc") o += cross(74, 52) + ring(74, 52, 13) + badge(56, 34, 1);
-    if (at === "ret") o += '<path d="M147 222q6 -8 11 -1t9 -3v14q0 5 -5 5h-10q-5 0 -5 -5z" fill="#140507"/>' + ring(157, 215, 25) + badge(130, 196, 1);
-    if (at === "off") o += '<path d="M60 101h12" stroke="' + RED[1] + '" stroke-width="6" stroke-linecap="round"/>' + [[92, 224], [87, 233], [94, 240], [89, 250]].map(function (p, j) { return '<path d="M' + p[0] + " " + p[1] + 'q-4.500 6 0 8.500q4.500 -2.500 0 -8.500z" fill="#d23b34" opacity="' + (1 - j * 0.15) + '"/>'; }).join("") + ring(88, 218, 14) + badge(112, 240, 1);
-    if (at === "clot" || at === "clog") o += '<rect x="203" y="49" width="46" height="140" rx="10" fill="none" stroke="#ff5a4d" stroke-width="2" stroke-dasharray="5 3"/>' + badge(200, 118, 1);
-    if (at === "air") o += ring(157, 210, 23) + badge(182, 196, 1) + badge(116, 240, 2);
-    if (at === "leak") o += ring(266, 240, 30) + badge(302, 226, 1);
-    if (fl) {
-      var bag = function (x, y, c, w) { return '<path d="M' + x + " " + y + "h" + (w || 26) + "v22q0 5 -5 5h" + (10 - (w || 26)) + 'q-5 0 -5 -5z" fill="' + c[1] + '" stroke="' + c[2] + '" stroke-width="1"/>'; };
-      o += hose("M112 72V32", YEL, 4) + bag(99, 72, YEL) + tx(112, 112, "citrate", GR, "middle", 10) + hose("M178 72V32", BLU, 4) + bag(165, 72, BLU) + tx(178, 112, "before", GR, "middle", 10) + hose("M290 122H242", BLU, 4) + bag(290, 109, BLU) + tx(303, 149, "dialysate", GR, "middle", 10) + hose("M194 262V224", BLU, 4) + bag(181, 252, BLU) + tx(194, 294, "after", GR, "middle", 10) + hose("M30 262V112Q30 106 38 104", VIO, 4) + bag(17, 252, VIO) + tx(30, 294, "calcium", GR, "middle", 10);
-      o += badge(132, 86, 1) + badge(198, 86, 2) + badge(303, 98, 3) + badge(216, 266, 4) + badge(52, 266, 5); return [H, o];
-    }
-    if (stop || at === "leak") return [H, o + (stop ? tx(146, 56, "stopped", RD, "middle", 11, 1) + cross(146, 24) : "")];
-    o += pill(98, 46, "Access", r.a, was(b.a), 40, 90) + pill(98, 92, "Return", r.r, was(b.r), 40, 90) + pill(98, 138, "Effluent", r.e, was(b.e), 40, 90) + pill(259, 46, "Filter", r.f, was(b.f), 40, 77) + pill(259, 84, "Drop", r.d, was(b.d), 40, 77) + pill(259, 122, "TMP", r.t, was(b.t), 40, 77);
-    if (!at) o += badge(196, 62, 1) + badge(296, 36, 2) + badge(196, 108, 3) + badge(196, 146, 4);
-    return [H, o];
+    var s = C[k], r = ck(s.o), b = ck({}), at = s.at, o = "", stop = at === "air", fl = at === "fluid", plain = fl || stop || at === "leak", was = function (v) { return s.o ? v : null; }, L = s.chip + ": " + s.h + ". " + s.n.join(" "), ec = at === "leak" ? C1.h : C1.e;
+    o += box(12, 44, 62, 168, 8, C1.s, C1.m, 1.2) + tx(43, 34, "Child", C1.k, "middle", 12, 1) + tx(43, 118, "Dialysis", C1.m, "middle", 10.5) + tx(43, 131, "catheter", C1.m, "middle", 10.5);
+    o += pth("M74 70H120M152 70H234V94", C1.v, 3.4) + (at === "off" ? pth("M234 166V190H96", C1.a, 3.4) + pth("M74 190H80", C1.a, 3.4) : pth("M234 166V190H74", C1.a, 3.4));
+    if (!stop) o += arr(170, 70, 0, C1.v) + arr(196, 190, 180, C1.a);
+    o += pump(136, 70, stop ? C1.h : C1.k) + tx(136, 100, stop ? "Stopped" : "Pump", stop ? C1.h : C1.k, "middle", 11, stop ? 1 : 0);
+    /* filter: hollow fibers */
+    var hot = at === "clot" || at === "clog"; o += box(212, 94, 44, 72, 4, C1.b, hot ? C1.h : C1.k, hot ? 2.4 : 1.6); for (var i = 0; i < 5; i++) o += pth("M" + (218 + i * 8) + " 98V162", at === "clot" ? C1.h : C1.a, at === "clot" ? 5 : 3, at === "clog" ? 'opacity=".45"' : "") + (at === "clog" ? pth("M" + (221.5 + i * 8) + " 99V162", C1.h, 1.8, 'stroke-dasharray="3 2.500"') : ""); o += tx(206, 134, "Filter", C1.k, "end", 11);
+    /* fluids */
+    o += pth("M256 110H318", ec, 2.6) + arr(300, 110, 0, ec) + (plain ? tx(334, 100, "Effluent", ec, "end", 11, 1) : "") + pth("M318 152H256", C1.d, 2.6) + arr(278, 152, 180, C1.d) + tx(334, 168, "Dialysate", C1.d, "end", 11, 1);
+    /* chamber with air detector and clamp */
+    o += box(140, 176, 22, 28, 4, C1.b, stop || at === "ret" ? C1.h : C1.k, 1.5) + '<rect x="141" y="' + (stop ? 194 : 183) + '" width="20" height="' + (stop ? 9 : 20) + '" rx="2" style="fill:' + C1.a + '" opacity=".35"/>' + tx(151, 220, "Chamber", C1.k, "middle", 11) + pth("M112 180V200", stop ? C1.h : C1.k, stop ? 5 : 1.6, stop ? "" : 'stroke-dasharray="4 12"') + tx(104, 220, "Clamp", stop ? C1.h : C1.k, "middle", 11, stop ? 1 : 0);
+    if (!plain) o += dot(96, 70, 3.6, C1.b, C1.k) + dot(200, 70, 3.6, C1.b, C1.k) + dot(90, 190, 3.6, C1.b, C1.k) + dot(280, 110, 3.6, C1.b, C1.k) + val(104, 41, "Access", r.a, was(b.a), 40) + val(200, 41, "Filter", r.f, was(b.f), 40) + val(106, 156, "Return", r.r, was(b.r), 40) + val(300, 84, "Effluent", r.e, was(b.e), 40);
+    if (!at) o += badge(96, 92, 1) + badge(188, 92, 2) + badge(83, 212, 3) + badge(280, 130, 4);
+    if (at === "acc") o += narrow(84, 70) + badge(84, 94, 1);
+    if (at === "ret") o += [[147, 192, 4], [155, 197, 4.5], [152, 187, 3]].map(function (q) { return dot(q[0], q[1], q[2], C1.h, "none"); }).join("") + badge(180, 200, 1);
+    if (at === "off") o += cut(88, 190) + badge(83, 212, 1);
+    if (hot) o += badge(272, 131, 1);
+    if (stop) o += [[147, 182, 2.4], [154, 187, 3], [149, 190, 1.8], [156, 180, 1.6]].map(function (q) { return dot(q[0], q[1], q[2], C1.b, C1.h, 1.3); }).join("") + badge(180, 200, 1) + badge(94, 172, 2);
+    if (at === "leak") o += badge(300, 82, 1);
+    if (fl) o += [[98, "citrate", 1, C1.e, 70, 44], [188, "before filter", 2, C1.d, 70, 44]].map(function (q) { return pth("M" + q[0] + " 46V64", q[3], 2.6) + arr(q[0], 61, 90, q[3]) + tx(q[0], 38, q[1], C1.k, "middle", 11) + badge(q[0], 18, q[2]); }).join("") + badge(306, 134, 3) + pth("M196 228V197", C1.d, 2.6) + arr(196, 201, -90, C1.d) + tx(208, 224, "after filter", C1.k, "start", 11) + badge(276, 220, 4) + pth("M43 232V216", C1.p, 2.6) + arr(43, 216, -90, C1.p) + tx(52, 234, "calcium, central line", C1.k, "start", 11) + badge(24, 230, 5);
+    var h = '<div class="cwa">' + svg(fl ? 242 : 230, o, L); if (plain) return h + "</div>";
+    h += cap("Circuit pressure, mmHg", !!s.o) + svg(158, profile([[5, r.a, r.f, r.r, at === "off" ? 0 : 5], s.o ? [5, b.a, b.f, b.r, 5] : null], { acc: 0, clot: 2, clog: 2, ret: 3, off: 3 }[at], ["Child", "Access", "Filter", "Return", "Child"], ["catheter", "pump", "filter", "return"], [r.e, s.o ? b.e : null, b.t]), "Pressure from the catheter through the filter and back; TMP is the distance from the blood line to the effluent line");
+    return h + kv([["Drop, filter − return", r.d, was(b.d), 40], ["TMP, blood to effluent", r.t, was(b.t), 40]]) + "</div>";
   }
   function trend() {
-    var H = 208, o = frame(H);
-    [["Clogging", 34, function (t) { return 80 + 190 * Math.pow(t / 5, 1.7); }, function (t) { return 70 + 3 * t; }, 1], ["Clotting", 202, function (t) { return 80 + 200 * Math.pow(t / 5, 2); }, function (t) { return 70 + 165 * Math.pow(t / 5, 2.2); }, 2]].forEach(function (q) {
-      var x0 = q[1], X = function (t) { return x0 + t * 24; }, Y = function (v) { return 168 - v * 0.44; }, l = function (f) { var d = "", t; for (t = 0; t <= 5.01; t += 0.125) d += (t ? "L" : "M") + X(t).toFixed(1) + " " + Y(f(t)).toFixed(1); return d; };
-      o += tx(x0 + 4, 20, q[0], "#fff", "start", 13, 1); [0, 100, 200, 300].forEach(function (v) { o += pth("M" + x0 + " " + Y(v) + "h122", "#3a6a86", v ? 0.6 : 1.2) + tx(x0 - 5, Y(v) + 3.5, v, GR, "end", 10); }); [0, 1, 2, 3, 4, 5].forEach(function (t) { o += tx(X(t), 182, t, GR, "middle", 10); }); o += tx(x0 + 60, 198, "hours", GR, "middle", 10);
-      o += pth(l(q[2]), RD, 2.4) + pth(l(q[3]), "#7cc0ff", 2.4) + tx(X(2.6), Y(q[2](3)) - 14, "TMP", RD, "end", 11.5, 1) + tx(X(4.9), Y(q[3](q[4] === 1 ? 5 : 3.4)) + 17, "Drop", "#7cc0ff", "end", 11.5, 1) + badge(x0 + 112, q[4] === 1 ? 16 : 16, q[4]);
+    var H = 186, o = "";
+    [["Clogging", 38, function (t) { return 80 + 190 * Math.pow(t / 5, 1.7); }, function (t) { return 70 + 3 * t; }, 1], ["Clotting", 206, function (t) { return 80 + 200 * Math.pow(t / 5, 2); }, function (t) { return 70 + 165 * Math.pow(t / 5, 2.2); }, 2]].forEach(function (q) {
+      var x0 = q[1], X = function (t) { return x0 + t * 23.6; }, Y = function (v) { return 148 - v * 0.38; }, l = function (f) { var d = "", t; for (t = 0; t <= 5.01; t += 0.125) d += (t ? "L" : "M") + X(t).toFixed(1) + " " + Y(f(t)).toFixed(1); return d; };
+      o += badge(x0 + 8, 14, q[4]) + tx(x0 + 22, 18, q[0], C1.k, "start", 13, 1); [0, 100, 200, 300].forEach(function (v) { o += pth("M" + x0 + " " + Y(v) + "h122", v ? C1.l : C1.m, v ? 0.8 : 1) + tx(x0 - 6, Y(v) + 3.500, v, C1.m, "end", 10); }); [0, 1, 2, 3, 4, 5].forEach(function (t) { o += tx(X(t), 162, t, C1.m, "middle", 10); }); o += tx(x0 + 60, 178, "hours", C1.m, "middle", 10.5);
+      o += pth(l(q[2]), C1.h, 2.8) + pth(l(q[3]), C1.v, 2.8) + tx(X(2.7), Y(q[2](3)) - 12, "TMP", C1.h, "end", 12, 1) + tx(X(4.9), Y(q[3](q[4] === 1 ? 5 : 3.4)) + 18, "Drop", C1.v, "end", 12, 1);
     });
-    return [H, o];
+    return '<div class="cwa">' + svg(H, o, "Clogging: TMP rises alone. Clotting: TMP and drop rise together.") + "</div>";
   }
 
-  /* ---------- Flat arterial trace on VA ---------- */
-  var F = {
-    flv: { chip: "Left ventricle full", h: "Big ventricle, valve shut, wet lungs", lv: 1.26, la: 1.34, rv: 0.98, ra: 1.05, z: 1, shut: 1, img: "full", r: ["8–14", "same", "same"], m: [1, 2], n: ["**The ventricle cannot open its valve** against the pump. Blood keeps coming from the lungs, so it stretches.", "**Edema or blood from the tube.** Smoke on echo: clot can form."], d: "**Flow down** to the least that keeps lactate and SvO₂ good. MAP low-normal, milrinone or low epinephrine, PEEP 8–12. No answer in hours: vent the left side.", no: "Do not raise the flow." },
-    ftam: { chip: "Tamponade", h: "Chambers squeezed, CVP high", lv: 1, la: 0.95, rv: 0.86, ra: 0.86, z: 0.76, fluid: 1, img: "tamp", r: ["high", "more −", "falls"], m: [1], n: ["**Blood or clot around the heart.** Drainage fails too: P1 more negative, flow down. Chest drains that suddenly stop are the warning."], d: "Surgeon now. Clear the drains, echo, open or drain the chest.", no: "Do not keep giving volume and wait." },
-    femp: { chip: "Empty heart", h: "Small chambers, CVP low", lv: 0.9, la: 0.95, rv: 0.92, ra: 0.95, z: 0.8, img: "empty", r: ["low", "more −", "falls"], m: [1], n: ["**Not enough blood in the child.** The drainage line shakes."], d: "Volume or red cells. Look for bleeding: chest, belly, cannula sites." },
-    fmuch: { chip: "Too much flow", h: "The pump takes everything", lv: 0.98, la: 1, rv: 1, ra: 1, z: 0.9, img: "much", r: ["low", "same", "high"], m: [1], n: ["**Little blood is left for the heart to eject.** SvO₂ is high and lactate normal. Lungs are clear."], d: "Lower the flow in steps under echo and watch the pulse return." }
-  };
-  function flat(k) {
-    var s = F[k], H = 238, o = frame(H), i, d = "", z = 0.62, fr = 'width="' + 236 * z + '" height="' + 252 * z + '"', wet = k === "flv", lung = '<image href="img/ec-lung.webp" width="' + 100 * z + '" height="' + 252 * z + '"' + (wet ? ' filter="url(#cwW)"' : "") + "/>";
-    if (wet) o += '<defs><filter id="cwW"><feColorMatrix type="matrix" values=".5 .5 .4 0 .28 .5 .5 .4 0 .32 .5 .5 .4 0 .36 0 0 0 1 0"/></filter></defs>';
-    o += '<g transform="translate(18 8)">' + lung + '</g><g transform="translate(' + (18 + 290 * z) + ' 8) scale(-1 1)">' + lung + "</g>";
-    if (wet) for (i = 0; i < 18; i++) o += '<circle cx="' + (i % 2 ? 180 + (i * 7) % 16 : 26 + (i * 5) % 18) + '" cy="' + (84 + (i * 23) % 40) + '" r="' + (1.4 + i % 3 * 0.7) + '" fill="#f58f8a" stroke="#fff" stroke-width=".4"/>';
-    if (s.fluid) o += '<defs><radialGradient id="cwT" cx=".5" cy=".45" r=".6"><stop offset=".6" stop-color="#5c0a10"/><stop offset="1" stop-color="#a51e25"/></radialGradient></defs><path d="M110 50C150 44 178 78 172 118C167 150 146 172 116 172C80 172 50 146 48 110C46 76 72 54 110 50Z" fill="url(#cwT)" stroke="#f0a8a0" stroke-width="2"/>';
-    o += '<g transform="translate(' + (18 + 150 * z) + ' 112) scale(' + s.z + ') translate(' + -150 * z + ' -104)"><image href="img/ec-' + s.img + '.webp" ' + fr + "/></g>";
-    if (k === "flv") o += badge(139, 126, 1) + badge(188, 78, 2); if (k === "ftam") o += badge(64, 146, 1); if (k === "femp" || k === "fmuch") o += badge(132, 122, 1);
-    /* aortic valve seen from above */
-    o += '<image href="img/ec-' + (s.shut ? "shut" : "open") + '.webp" x="26" y="174" width="56" height="56"/>' + tx(92, 198, "Aortic valve", GR, "start", 11) + tx(92, 215, s.shut ? "stays shut" : "still opens", s.shut ? "#ffb3b3" : "#8ff0c8", "start", 14, 1);
-    /* trace and readings */
-    var X0 = 224, y = function (v) { return 92 - v * 0.62; }; o += '<rect x="216" y="14" width="114" height="66" rx="8" fill="#06212f" stroke="#3a7f93"/>' + tx(X0, 29, "Arterial pressure", GR, "start", 10.5) + tx(X0, 45, "Pulse below 10", "#ffb3b3", "start", 12.5, 1); for (i = 0; i <= 98; i++) { var ph = i % 24.5 / 24.5, w = Math.exp(-Math.pow((ph - 0.25) / 0.12, 2)); d += (i ? "L" : "M") + (X0 + i) + " " + y(34 + w * 8).toFixed(1); } o += pth(d, "#ff6b70", 2);
-    [["CVP", s.r[0]], ["P1", s.r[1]], ["Flow", s.r[2]]].forEach(function (q, j) { var hot = q[1] !== "same" && q[1] !== "8–14", Y = 90 + j * 46; o += (hot ? '<rect x="214" y="' + (Y - 2) + '" width="118" height="42" rx="10" fill="#ff4d55" opacity=".22"/>' : "") + '<rect x="216" y="' + Y + '" width="114" height="38" rx="8" fill="' + (hot ? "#3d1018" : "#06212f") + '" stroke="' + (hot ? "#ff4d55" : "#3a7f93") + '" stroke-width="1.300"/>' + tx(X0, Y + 14, q[0], hot ? "#ffdcdc" : GR, "start", 10.5) + tx(X0, Y + 30, { "8–14": "Normal or up", same: "Unchanged", "more −": "More negative", high: "High", low: "Low", falls: "Falls" }[q[1]], hot ? "#ffb3b3" : TX, "start", 13, 1); });
-    return [H, o];
-  }
-
-  var ALL = {}; [[E, ecmo], [C, ckrt], [F, flat]].forEach(function (g) { Object.keys(g[0]).forEach(function (k) { g[0][k].fn = g[1]; ALL[k] = g[0][k]; }); });
-  function draw(k) { var s = ALL[k], r = s.fn(k); return '<svg viewBox="0 0 ' + W + " " + r[0] + '" role="img" aria-label="' + (s.chip + ": " + s.h + ". " + s.n.join(" ")).replace(/\*\*/g, "").replace(/"/g, "") + '">' + r[1].replace(/(id="|url\(#)(cw\w+)/g, "$1$2-" + k) + "</svg>"; } // own ids: a gradient inside a hidden card does not paint
-  var EN = "Pressures and flow are calculated for a 20 kg child. SpO₂, PaO₂ and pulse are examples. A red box has moved. Blue is dark blood, red is bright, purple is in between.";
+  var ALL = {}; [[E, ecmo], [C, ckrt]].forEach(function (g) { Object.keys(g[0]).forEach(function (k) { g[0][k].fn = g[1]; ALL[k] = g[0][k]; }); });
+  function draw(k) { return ALL[k].fn(k); }
+  var EN = "Pressures in mmHg and flow in L/min are calculated for a 20 kg child; SpO₂, PaO₂ and pulse pressure are examples. Orange marks what changed. Blue is dark blood, red is bright, purple is in between.";
   var SETS = [
     { id: "vv-press", title: "Flow alarms on the circuit", k: ["vv", "vvdrain", "vvret", "vvclot", "vvpump"], ids: ["ecmo-vv"], note: EN },
     { id: "vv-sat", title: "SpO₂ low, pressures normal", k: ["vvgas", "vvrec", "vvdem"], ids: ["ecmo-vv"], note: EN },
     { id: "va-press", title: "Flow and BP alarms on the circuit", k: ["va", "vadrain", "vahigh", "varet", "vaclot", "vavaso", "vapump"], ids: ["ecmo-va"], note: EN },
-    { id: "va-flat", title: "Flat arterial trace: four causes", k: ["flv", "ftam", "femp", "fmuch"], ids: ["ecmo-va"], note: "The console gives no alarm for these. Only echo separates them." },
-    { id: "ck-press", title: "Pressure alarms on the circuit", k: ["ckn", "cka", "ckr", "ckd", "ckt", "ckg", "cktr"], ids: ["ckrt"], note: "Example values at a fixed blood flow. A red box has moved by 40 mmHg or more." },
+    { id: "ck-press", title: "Pressure alarms on the circuit", k: ["ckn", "cka", "ckr", "ckd", "ckt", "ckg", "cktr"], ids: ["ckrt"], note: "Example values at a fixed blood flow. Orange marks a change of 40 mmHg or more. TMP is the distance from the blood line down to the effluent line." },
     { id: "ck-safe", title: "Safety alarms and fluids", k: ["ckair", "ckb", "ckf"], ids: ["ckrt"], note: "The screen names differ between machines; the causes do not." }
   ];
   return { C: ALL, SETS: SETS, draw: draw, solve: solve, VV0: VV0, VA0: VA0, eval: eval_, ck: ck, set: function (k) { return ECGWAVE.wrap(ALL, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(ALL, draw, s.k)); }, note: s.note }; }) };
