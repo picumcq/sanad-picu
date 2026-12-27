@@ -75,6 +75,16 @@ var ALGOS = (function () {
 ? No LAP line? || Yes || Echo now: septum, valve, collection || No
 ? Second crisis on nitric oxide? || Yes || Look for a residual lesion ;; ECMO team || No
 = Quiet 24 h before you lighten sedation` },
+    { ids: ["abdominal-compartment"], title: "Tense belly to decompression", src: "Consensus 2013 (pediatric definitions and accepted statements) and Rogers' Textbook, chapter 100. The order of steps is our teaching layout.", t: `
+* Tense belly, or shock, oliguria or rising ventilator pressure in a child at risk
+> **Bladder pressure:** flat, end of expiration, 30–60 s after the saline
+% Reading || 10 mmHg or less | Repeat every 4–6 h while at risk ;; Look for another cause || Above 10, organs well | **Abdominal hypertension** ;; Bowel, wall, position, fluid balance ;; Repeat within hours || Above 10, new failing organ | **Compartment syndrome** ;; Call surgery now
+? Bleeding, dead bowel or perforation? || Yes || Theatre now ;; Resuscitate on the way || No
+> Together: empty the bowel, sedate and try paralysis, hold the MAP, stop boluses
+? Free fluid on ultrasound? || Yes || Catheter drain, by BP ;; Measure again || No
+? Organs recovering and pressure falling? || Yes || Keep measuring ;; Zero or negative balance || No
+! **Decompressive laparotomy.** Do not wait for a certain number. In the PICU if too sick to move
+= Open abdomen, pressure checked under the dressing, early closure` },
     { ids: ["chylothorax"], title: "Chylothorax by drain volume", src: "Chylothorax Work Group algorithm, version 2.0, March 28, 2024; Johns Hopkins All Children's Hospital pathway, June 2025; Lion 2022 (under Sources).", t: `
 * Within 30 days of surgery: milky drain, or above 20 mL/kg/day from 24 h after the chest is closed
 > Send fluid. **One is enough:** triglyceride above 110 mg/dL, lymphocytes above 80%, chylomicrons, or triglyceride above serum
