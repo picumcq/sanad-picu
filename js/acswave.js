@@ -1,17 +1,15 @@
 "use strict";
 /* Abdominal compartment syndrome: what the pressure does, how to measure it, how to take it off, in the shared card style.
-   The two bodies and the bladder trace are teaching examples. Cardiac index and bed position values are published results, named on each card. */
+   The two bodies and the bladder trace are teaching examples. The other values are examples. */
 var ACSWAVE = (function () {
   var Z = CIRCWAVE.kit, Q = Z.C1, tx = Z.tx, pth = Z.pth, box = Z.box, dot = Z.dot, arr = Z.arr, badge = Z.badge, svg = Z.svg, kv = Z.kv, cap = Z.cap;
   var C = {
     acbody: { chip: "The body", h: "One pressure, five organs", m: [1, 2, 3, 4, 5], n: ["**Lungs:** the diaphragm is pushed up. Volumes fall, plateau pressure climbs, CO₂ rises.", "**Heart:** the squeezed vena cava returns less blood. Output falls although the CVP reads high.", "**Kidneys:** vein and artery are both pressed. Urine falls early.", "**Gut and liver:** poor flow, swelling, lactate. The swelling raises the pressure again.", "**Brain:** chest pressure holds back the neck veins, and ICP rises."], x: "Example values for a ventilated child." },
-    acgrade: { chip: "The scale", h: "A child reaches trouble earlier", m: [], n: ["**Abdominal hypertension** in a child starts above 10 mmHg, in an adult at 12.", "**Compartment syndrome** in a child: above 10 mmHg **with a new failing organ**. In an adult: above 20.", "Do not read a child on the adult scale: 14 mmHg is grade II here, grade I there."], x: "Definitions: consensus 2013. Child grades: review 2025. One other study starts grade IV above 18." },
+    acgrade: { chip: "The scale", h: "A child reaches trouble earlier", m: [], n: ["**Abdominal hypertension** in a child starts above 10 mmHg, in an adult at 12.", "**Compartment syndrome** in a child: above 10 mmHg **with a new failing organ**. In an adult: above 20.", "Do not read a child on the adult scale: 14 mmHg is grade II here, grade I there."], x: "Definitions: consensus 2013. Child grades: review 2025." },
     acapp: { chip: "APP", h: "Perfusion pressure = MAP − bladder pressure", m: [1, 2, 3], n: ["**Now:** MAP 65 looks fine, but only 45 is left to push blood through the belly.", "**Take pressure off:** 20 down to 12 gives 53. This also frees the lungs and the veins.", "**Raise the MAP** with a vasopressor: also 53, but the squeeze is still there. Use it to buy time."] },
-    acci: { chip: "Heart output", h: "Every step up costs cardiac output", m: [], n: ["Measured by echo in **24 children,** median age 3.5 months, while the belly was pressed by hand for a short time.", "The fall begins at grade I. At grade IV one third is gone."], x: "Median and middle half of the children. J Pediatr (Rio J) 2021. In real disease the pressure lasts for hours." },
     acloop: { chip: "The loop", h: "Why it feeds itself", m: [], n: ["Each turn adds swelling, and swelling adds pressure.", "**Another bolus** lifts the BP for minutes, then leaks into the gut wall and the peritoneum."], d: "Break the loop at the pressure, not at the BP alone." },
     acset: { chip: "Set-up", h: "The bladder is the window", m: [1, 2, 3, 4], n: ["**Flat on the back,** calm, no straining.", "**Clamp the drain,** then instill saline: 1 mL/kg, at least 3 mL, never above 25 mL.", "**Zero at the mid-axillary line,** where it crosses the iliac crest.", "**Read** after 30–60 s, at the end of expiration. **Open the clamp again.**"], no: "Do not count the saline as urine. Take it off the hourly output." },
     acread: { chip: "Reading", h: "Wait, then read the low points", m: [1, 2], n: ["**Wait 30–60 s.** The bladder muscle tightens on the saline and reads falsely high.", "**Read at the end of expiration:** the low points, here 14 mmHg. Each breath pushes the line up."], x: "Simulated trace, ventilated child, 20 breaths a minute. On a water column divide cmH₂O by 1.36." },
-    acbed: { chip: "Position", h: "Bending at the hips raises the pressure", m: [], n: ["**Measure flat.** If the head must stay up, always use the same angle and follow the trend.", "**To protect the lungs, tilt the whole bed** instead of folding the child at the hips.", "**Prone** can also raise it: keep the belly free, and measure."], x: "Means, mmHg. Children: 77, flat and 30°. Adults: 25, mean of 15°, 30° and 45°." },
     acways: { chip: "Four ways", h: "Lower it without a knife", m: [1, 2, 3, 4], n: ["**Empty the bowel:** stomach tube on free drainage, rectal tube, feeds stopped.", "**Loosen the wall:** pain relief, sedation, a short trial of paralysis, no tight dressing or eschar.", "**Drain free fluid** by ultrasound, slowly.", "**Less fluid in:** no more boluses that do not help. Zero or negative balance once stable."], d: "Measure again after each step. Surgeon already at the bedside." },
     acopen: { chip: "Open abdomen", h: "Temporary closure, layer by layer", m: [1, 2, 3, 4], n: ["**Smooth sheet with holes** over the bowel, tucked far to the sides. Nothing sticks to the gut.", "**Foam** fills the gap.", "**Clear film** seals it to dry skin.", "**Suction:** drains fluid and pulls the edges together."], no: "Do not let foam touch bowel: it can cause a fistula." }
   };
@@ -76,14 +74,6 @@ var ACSWAVE = (function () {
     o += pth("M22 " + Y(0) + "H326", Q.m, 1);
     return cap("What is left to push blood, mmHg") + svg(212, o, "MAP 65 minus 20 leaves 45. Lowering the pressure to 12, or raising MAP to 73, leaves 53") + '<div class="cwl2"><span><i style="background:var(--cw-ok);opacity:.45"></i>Perfusion pressure</span><span><i style="background:var(--cw-hot)"></i>Bladder pressure</span></div>';
   };
-  P.acci = function () {
-    var D = [["Before", 3.65, 3.12, 4.03], ["I", 3.38, 3.04, 3.73], ["II", 3.16, 2.7, 3.53], ["III", 2.89, 2.38, 3.22], ["IV", 2.42, 1.91, 2.79]], X = function (i) { return 66 + i * 60; }, Y = function (v) { return 150 - (v - 1.5) * 46; }, o = "";
-    [2, 3, 4].forEach(function (v) { o += pth("M38 " + Y(v) + "H324", Q.l, 0.9) + tx(32, Y(v) + 3.5, v, Q.m, "end", 10.5); });
-    D.forEach(function (d, i) { var c = i ? Q.h : Q.g; o += pth("M" + X(i) + " " + Y(d[2]) + "V" + Y(d[3]) + "M" + (X(i) - 5) + " " + Y(d[2]) + "h10M" + (X(i) - 5) + " " + Y(d[3]) + "h10", Q.m, 1.4); });
-    o += pth(D.map(function (d, i) { return (i ? "L" : "M") + X(i) + " " + Y(d[1]).toFixed(1); }).join(""), Q.h, 2.6);
-    D.forEach(function (d, i) { o += dot(X(i), Y(d[1]), 5, i ? Q.h : Q.g, Q.b, 1.8) + halo(tx(X(i) + 9, Y(d[1]) - 6, (Math.round(d[1] * 10 + 1e-6) / 10).toFixed(1), i ? Q.h : Q.g, "start", 12.5, 1)) + tx(X(i), 168, d[0], Q.k, "middle", 11.5, 1); });
-    return cap("Cardiac index, L/min/m²") + svg(188, o + tx(216, 183, "grade of pressure", Q.m, "middle", 10.5), "Cardiac index falls from 3.65 before to 3.38, 3.16, 2.89 and 2.42 at grades I to IV");
-  };
   P.acloop = function () {
     var N = [[170, 28, "Belly pressure up", 1], [270, 92, "Veins squeezed", 0, "less blood to the heart"], [252, 172, "Gut starved of blood", 0, "lactate rises"], [74, 172, "Leaky, swollen gut", 0, "fluid in the peritoneum"]], o = "";
     o += pth("M232 34Q262 42 268 68", Q.h, 2.6) + arr(268.5, 71, 80, Q.h) + pth("M272 116Q272 134 264 147", Q.h, 2.6) + arr(262.5, 150, 118, Q.h) + pth("M184 178H146", Q.h, 2.6) + arr(143, 178, 180, Q.h) + pth("M58 148Q46 74 100 38", Q.h, 2.6) + arr(103, 36, -35, Q.h);
@@ -120,19 +110,6 @@ var ACSWAVE = (function () {
     [0, 20, 40, 60, 80].forEach(function (t) { o += tx(X(t), 172, t, Q.m, "middle", 10.5); });
     return cap("Bladder pressure, mmHg") + svg(190, o + tx(181, 186, "seconds", Q.m, "middle", 10.5), "After the saline the pressure is falsely high for 30 to 60 seconds, then steady. It is read at the end of expiration, 14 mmHg");
   };
-  P.acbed = function () {
-    var o = "", D = [["Flat", 60, "8.4", "9.8"], ["Whole bed tilted", 172, "–", "10.4"], ["Head up, hips bent", 284, "10.6", "14.9"]];
-    /* the same small child on three beds: head to the left */
-    function kid() { return dot(-34, -8, 6, Q.s, Q.m, 1.4) + shape("M-27 -2Q-26 -11 -16 -12Q0 -15 8 -11Q20 -10 34 -8Q42 -8 42 -3Q42 0 38 0H-27Z", Q.s, Q.m, 1.4); }
-    function bed() { return box(-46, 1, 92, 6, 3, Q.b, Q.k, 1.5); }
-    o += '<g transform="translate(60 56)">' + kid() + bed() + pth("M-34 8V28M34 8V28", Q.k, 1.6) + "</g>";
-    o += '<g transform="translate(172 54) rotate(14)">' + kid() + bed() + "</g>" + pth("M172 62V84M156 84H188", Q.k, 1.6);
-    o += '<g transform="translate(284 56)">' + shape("M4 0Q4 -10 12 -11Q24 -10 34 -8Q42 -8 42 -3Q42 0 38 0Z", Q.s, Q.m, 1.4) + box(2, 1, 44, 6, 3, Q.b, Q.k, 1.5) + '<g transform="rotate(32 2 2)">' + dot(-34, -8, 6, Q.s, Q.m, 1.4) + shape("M-27 -2Q-26 -11 -16 -12Q-4 -14 6 -10L6 0H-27Z", Q.s, Q.m, 1.4) + box(-46, 1, 48, 6, 3, Q.b, Q.k, 1.5) + "</g>" + pth("M10 8V28M36 8V28", Q.k, 1.6) + dot(8, -10, 8, Q.h, "none").replace("/>", ' opacity=".4"/>') + "</g>";
-    D.forEach(function (d, i) { o += tx(d[1], 106, d[0], Q.k, "middle", 11, 1); });
-    o += pth("M8 118H332M8 150H332", Q.l, 1) + tx(8, 131, "Children", Q.m, "start", 10.5) + tx(8, 163, "Adults", Q.m, "start", 10.5);
-    D.forEach(function (d, i) { var hot = i === 2; o += tx(d[1] + (i ? 0 : 20), 141, d[2], hot ? Q.h : Q.k, "middle", 17, 1) + tx(d[1] + (i ? 0 : 20), 174, d[3], hot ? Q.h : Q.k, "middle", 17, 1); });
-    return cap("Bladder pressure by position, mmHg") + svg(182, o, "Flat 8.4 in children and 9.8 in adults; whole bed tilted 10.4 in adults; head up with bent hips 10.6 in children and 14.9 in adults");
-  };
   P.acways = function () {
     var T = 1.12, o = at(86, 2, trunk(1, { fluid: 1 }), T), x = function (v) { return 86 + v * T; }, y = function (v) { return 2 + v * T; };
     /* stomach and tube */
@@ -166,8 +143,8 @@ var ACSWAVE = (function () {
   };
   function draw(k) { return '<div class="cwa">' + P[k]() + "</div>"; }
   var ids = ["abdominal-compartment"], SETS = [
-    { id: "ac-what", title: "What the pressure does", k: ["acbody", "acgrade", "acapp", "acci", "acloop"], ids: ids, note: "Orange marks what is wrong." },
-    { id: "ac-measure", title: "Measure it through the bladder", k: ["acset", "acread", "acbed"], ids: ids },
+    { id: "ac-what", title: "What the pressure does", k: ["acbody", "acgrade", "acapp", "acloop"], ids: ids, note: "Orange marks what is wrong." },
+    { id: "ac-measure", title: "Measure it through the bladder", k: ["acset", "acread"], ids: ids },
     { id: "ac-treat", title: "Take the pressure off", k: ["acways", "acopen"], ids: ids }
   ];
   return { C: C, SETS: SETS, draw: draw, mark: function (v) { return '<div class="cwa">' + cap("On the child’s scale, mmHg") + scale(v) + "</div>"; }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(C, draw, s.k)); }, note: s.note }; }) };
