@@ -364,8 +364,9 @@ Repeat ammonia every 4 h during therapy to judge trajectory, not just the peak.`
 7. Reintroduce protein/essential amino acids by 24–48 h with dietetics and the metabolic team, even if by NG essential amino acid mixture.`,
     escalation: `Escalate to PICU and the regional metabolic center immediately for any encephalopathic child or ammonia >250 micromol/L.
 Dialysis/CVVHD thresholds:
-- Ammonia **>500 micromol/L**, or
-- **>250 micromol/L** with encephalopathy, coma, or failure to fall within 4–6 h of medical therapy
+- **Moderate or severe encephalopathy**, coma or cerebral edema with ammonia **>150 micromol/L**
+- Ammonia that stays **>400 micromol/L** in spite of medical therapy
+- A rapid rise to **>300 micromol/L** within a few hours that drugs do not control
 - Arrange transfer and vascular access early: do not wait for the number to force it.
 Continuous modalities (CVVHD/high-dose CVVHDF) are preferred to prevent rebound; intermittent hemodialysis clears fastest in larger children — center decision.
 Neuroprotective PICU care for coma: avoid hyperthermia, treat seizures, monitor for cerebral edema.`,
@@ -375,6 +376,7 @@ Neuroprotective PICU care for coma: avoid hyperthermia, treat seizures, monitor 
 • A delayed or mishandled ammonia sample causing false reassurance or false alarm
 • Waiting for confirmatory metabolic results before starting scavengers and dextrose
 • Late dialysis referral — ammonia exposure time, not the peak alone, drives brain injury`,
-    sources: `Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis. 2019;42:1192-1230. DOI: 10.1002/jimd.12100. PMID: 30982989.`
+    sources: `Raina R, Bedoyan JK, Lichter-Konecki U, et al. Consensus guidelines for management of hyperammonaemia in paediatric patients receiving CKRT. Nat Rev Nephrol. 2020;16(8):471-482. DOI: 10.1038/s41581-020-0267-8. PMID: 32269302.
+Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis. 2019;42:1192-1230. DOI: 10.1002/jimd.12100. PMID: 30982989.`
   }
 });
