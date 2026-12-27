@@ -47,15 +47,14 @@
       var x = +v.x, ebv = v.w * (v.w < 5 ? 80 : 70), pv = ebv * (1 - v.hct / 100), ex = pv * x, qb = Math.min(120, v.bf * v.w), rate = ex / (v.h * 60), take = rate / (qb * (1 - v.hct / 100)) * 100, top = v.tech === "c" ? 80 : 30;
       var pc = v.set / ebv * 100, alb = v.fl === "a" ? ex : v.fl === "m" ? ex * 2 / 3 : 0, pl = ex - alb, ca = alb * 0.01 + pl * 0.008, n = function (a) { return Dose.num(Math.round(a)); }, L = [];
       L.push("**Plasma volume:** " + n(pv) + " mL (blood volume " + n(ebv) + " mL).", "**This session removes:** about " + r1((1 - Math.exp(-x)) * 100, 0) + "% of what is in the plasma.");
-      L.push("**Replace with:** " + [alb ? n(alb) + " mL of albumin 5% (" + r1(alb / 250, 1) + " × 250 mL)" : "", pl ? n(pl) + " mL of plasma" : ""].filter(Boolean).join(", then ") + ".");
       L.push("**Prime:** the set holds " + r1(pc, 0) + "% of blood volume. " + (pc > 15 ? "Prime with red cells, and do not rinse them back." : pc > 10 ? "Prime with red cells or albumin." : v.w < 20 ? "Saline is possible, but under 20 kg many units still use red cells, above all if anemic or unstable." : "A saline prime is enough unless anemic or unstable."));
       L.push("**Blood flow:** " + n(qb) + " mL/min" + (qb < v.bf * v.w ? " (kept at 120)" : "") + ". **Plasma rate:** " + n(rate * 60) + " mL/h, which takes " + r1(take, 0) + "% of the plasma passing through" + (take > top ? ". **Too fast:** a " + (v.tech === "c" ? "centrifuge takes about 80" : "membrane should stay below 30") + "% at most. Run for at least " + Dose.num(Math.ceil(ex / (qb * (1 - v.hct / 100) * top / 100) / 60 * 4) / 4) + " h, or raise the blood flow." : ". Within reach of the machine."));
-      if (v.tech === "c") L.push("**ACD-A, 1 part to 15 parts blood:** " + r1(qb / 15, 1) + " mL/min to start.");
-      else L.push("**Anticoagulant:** heparin by your unit protocol, or none if the child bleeds. TMP below 100 mmHg.");
-      L.push("**Calcium gluconate 10%:** about " + r1(ca, 1) + " mL over the session, " + r1(ca / v.h, 1) + " mL/h by a separate line. Change it by the ionized calcium.");
       if (v.fl === "a") L.push("Albumin only: fibrinogen falls by about two-thirds. Below 150 mg/dL, or with daily sessions, add plasma.");
       if (x > 1.5) L.push("2 volumes doubles the citrate and the plasma. Specialist decision."); if (v.w >= 60) L.push("Obesity: this overestimates blood volume. Use the machine's own estimate from height and weight.");
-      return { headline: ["Exchange", n(ex) + " mL"], lines: L };
+      var S = ["| Order | Amount |", "| Plasma to exchange | **" + n(ex) + " mL** over " + Dose.num(v.h) + " h |"];
+      if (alb) S.push("| Replace with albumin 5% | " + n(alb) + " mL (" + r1(alb / 250, 1) + " × 250 mL)" + (pl ? ", first" : "") + " |"); if (pl) S.push("| Replace with plasma | " + n(pl) + " mL" + (alb ? ", at the end" : "") + " |");
+      S.push("| Blood flow | " + n(qb) + " mL/min |", "| Plasma rate | " + n(rate * 60) + " mL/h |", v.tech === "c" ? "| ACD-A, 1 part to 15 of blood | " + r1(qb / 15, 1) + " mL/min to start |" : "| Anticoagulant | Heparin by unit protocol, or none if bleeding. TMP below 100 mmHg |", "| Calcium gluconate 10%, separate line | " + r1(ca / v.h, 1) + " mL/h, about " + r1(ca, 1) + " mL in all. Change by the ionized calcium |");
+      return { headline: ["Exchange", n(ex) + " mL"], set: S.join("\n"), lines: L };
     }, formula: "Plasma volume = blood volume × (1 − hematocrit); blood volume 80 mL/kg under 5 kg, 70 mL/kg above. Removed = 1 − e^(−volumes). Share taken = plasma rate ÷ (blood flow × (1 − hematocrit)). Calcium: 1 mL per 100 mL of albumin, 0.8 mL per 100 mL of plasma.",
     source: [ASFA, GOLD, MEMB, ELSO, ZHAO, LU].join("\n") });
   /* Two spaces, vessels and tissue; share = part inside the vessels, half = half-life in days, back = part of the gap closed each hour. */
