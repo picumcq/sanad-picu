@@ -69,7 +69,7 @@ Dexamethasone works for 36–72 h; nebulized epinephrine only buys 2 h.`,
 a: `Croup is usually extubated in 3–5 days, epiglottitis in 24–48 h, once afebrile with a leak.
 Recurrent, prolonged or very early croup (under 6 months) needs airway endoscopy for subglottic stenosis or hemangioma.
 Hib epiglottitis: check vaccines and arrange contact prophylaxis.` },
-"foreign-body": { n: `Peak age 1–3 years; nuts and seeds are the most common. About 1 in 4 have a normal chest X-ray, because most objects are radiolucent.
+"foreign-body": { n: `Peak age 1–3 years; nuts and seeds are the most common. A normal chest X-ray does not exclude it: most objects are radiolucent.
 Button battery in the esophagus: removal within 2 h.
 Choking, conscious infant: 5 back blows then 5 chest thrusts. From 1 year: back blows and abdominal thrusts.`,
 m: `Keep an effective cough going: do not interfere with it.
@@ -106,7 +106,7 @@ a: `Sudden fall after intubation, DOPE: Displaced, Obstructed, Pneumothorax, Equ
 Cannot intubate: supraglottic airway, call for help, then front-of-neck access as a last step.
 Record the view, the blade, the tube size and the number of attempts for the next team.` },
 "pertussis": { n: `White count above 30 × 10⁹/L with rising heart rate is high risk; above 50–100 × 10⁹/L with pulmonary hypertension is often fatal.
-Most deaths are under 3 months of age.
+Highest risk: under 3 months of age.
 Infectious from the onset of catarrh to 5 days after starting an effective macrolide, or 21 days untreated.`,
 m: `Record each spell: length, color, heart rate, lowest SpO₂ and how it ended.
 White count every 6–12 h while rising. Echocardiogram for unexplained tachycardia above 180/min or rising oxygen need.
@@ -227,9 +227,9 @@ Loss means malnutrition, infection and clotting, not just fluid.
 Medium-chain fats enter the portal vein directly, so they reduce lymph flow while still feeding the child.`,
 a: `Typical ladder: low-fat MCT feed for 5–7 days, then nil by mouth with parenteral nutrition and octreotide, then lymphatic imaging with embolization or duct ligation at about 2–4 weeks.
 Treat any obstruction or raised right heart pressure first.
-Low-fat diet: 2 to 6 weeks by center and anatomy. The study behind the short course left out Fontan patients.` },
+Low-fat diet: 2 to 6 weeks by center and anatomy. The short course was not tested in Fontan patients.` },
 "svt": { n: `Infant above 220/min, child above 180/min, fixed rate, absent or abnormal P waves, sudden start and stop.
-Success of adenosine is about 80–95% when given fast into a large proximal vein.
+Adenosine works best when given fast into a large proximal vein.
 Synchronized shock: 0.5–1 J/kg, then 2 J/kg.`,
 m: `Run a 12-lead before, and a continuous strip during, every maneuver: the strip is the diagnosis.
 In long-standing SVT check liver, gas, lactate and echo for tachycardia-induced failure.
@@ -290,7 +290,7 @@ If the crisis breaks through: atrial septostomy or ECMO in a specialist center.
 Look for the reason: residual lesion, pulmonary vein stenosis, airway disease, thrombus.` },
 "duct-dependent": { n: `Collapse typically at 3–14 days of life. Hyperoxia test: PaO₂ below 100–150 mmHg in 100% oxygen suggests a cyanotic lesion.
 Pre- to post-ductal difference above 3% SpO₂, or arm–leg systolic gap above 20 mmHg, is abnormal.
-Apnea on prostaglandin in about 10–12%, mostly in the first hours and at higher dose.`,
+Apnea on prostaglandin: mostly in the first hours and at higher dose.`,
 m: `Balanced single-ventricle circulation: SpO₂ 75–85%, PaCO₂ 40–45 mmHg, lactate falling.
 Femoral pulses, urine, gut signs and BP after starting; side effects are fever, flushing and low BP.
 Two secure lines for prostaglandin. Never let the infusion stop.`,
@@ -302,12 +302,12 @@ Intubate for transport if there is apnea, a high dose or a long journey.
 Clear plan with the cardiac center: diagnosis by echo, timing, limits and family transport.` },
 "kawasaki": { n: `Fever 5 days or more with 4 of 5: eyes, lips and mouth, rash, hands and feet, node 1.5 cm or more.
 Coronary z-score: 2–2.5 dilation, 2.5–5 small, 5–10 medium, 10 or more (or 8 mm or more) giant.
-Resistance: fever 36 h or more after the end of IVIG, in 10–20%.`,
+Resistance: fever 36 h or more after the end of IVIG.`,
 m: `Echo at diagnosis, 1–2 weeks and 4–6 weeks; twice a week if z-score is above 2.5 and growing.
 Hemoglobin 2–5 days after IVIG for hemolysis (blood groups A, B, AB). ESR is falsely high after IVIG: follow CRP.
 BP and lactate: Kawasaki shock can look like toxic shock.`,
 w: `Inflammation of medium arteries destroys the elastic wall, which then widens over weeks 2–6.
-IVIG within 10 days lowers aneurysm risk from about 25% to about 4%.
+IVIG within 10 days lowers the risk of aneurysms.
 Young infants show few signs yet have the most aneurysms. Unexplained fever for 7 days under 6 months deserves an echo and markers.`,
 a: `Live vaccines (MMR, varicella) wait 11 months after IVIG. Give influenza vaccine while on aspirin; avoid ibuprofen with it.
 Giant aneurysm: aspirin plus anticoagulation, for life in most.
@@ -364,7 +364,7 @@ Seizure prevention for 7 days. Start feeding within 72 h.
 Steroids are harmful in TBI. Ask whether the history explains the injury.` },
 "status-epilepticus": { n: `Treat at 5 min. Second-line by 20 min. Refractory by 40 min: failure of one benzodiazepine course and one second-line drug.
 Benzodiazepine: two full doses in total, counting those given before arrival.
-Second-line drugs stop about half of episodes, with no clear winner.`,
+No second-line drug is clearly better than the others.`,
 m: `Glucose at once; sodium, calcium, magnesium, drug levels.
 Continuous EEG if the child is not waking 30–60 min after movements stop, or is paralyzed.
 Watch breathing after the second benzodiazepine, and BP during phenytoin, barbiturate and propofol.`,
@@ -404,7 +404,7 @@ Treat BP in ischemic stroke only if well above the 95th centile or for thromboly
 m: `Neuro checks every 15 min for 2 h, then hourly for 24 h.
 SpO₂ above 94%, temperature below 37.5 °C, glucose 4–10 mmol/L, head flat unless ICP is raised.
 Infarct over half of the middle cerebral territory: swelling peaks at day 2–4. Discuss craniectomy in the first 24 h, or repeat imaging over 72 h.`,
-w: `About half of childhood strokes are ischemic, half hemorrhagic. Main causes: arteriopathy, heart disease, sickle cell disease, dissection, infection and clotting disorders.
+w: `Main causes: arteriopathy, heart disease, sickle cell disease, dissection, infection and clotting disorders.
 The penumbra is kept alive by collateral flow, so avoid hypotension and hyperventilation.
 Mimics are common: migraine, post-ictal weakness, functional, demyelination. MRI with diffusion sorts them.`,
 a: `Sickle cell stroke: transfuse first, not thrombolysis. Hemoglobin below 100 g/L: simple transfusion at once, then exchange.
@@ -412,7 +412,7 @@ Search: vessel imaging head and neck, echo with bubble study, thrombophilia, inf
 Prevention continues for at least 2 years in most arteriopathies. Start rehabilitation in the first 48 h.` },
 "gbs-weakness": { n: `20/30/40 rule: consider intubation when vital capacity is below 20 mL/kg, maximal inspiratory pressure weaker than −30, expiratory below 40 cmH₂O, or a fall above 30%.
 CSF protein is high with few cells, but often normal in week 1.
-Lowest point by 2–4 weeks; about 1 in 5 children need ventilation.`,
+Lowest point by 2–4 weeks: keep measuring vital capacity until then.`,
 m: `Vital capacity or counting in one breath, cough, neck flexion and swallow every 4 h. SpO₂ and gas change late.
 Continuous ECG and BP for autonomic swings. Use short-acting drugs and small doses.
 Bladder, bowel, pain, skin, eyes and clot prevention.`,
@@ -446,7 +446,7 @@ Quiet, withdrawn delirium is more common than agitation and is usually missed.`,
 a: `Under 5 days: wean quickly. Longer: reduce 10–20% of the original dose each day, changing to enteral methadone or lorazepam.
 Never wean opioid and benzodiazepine at the same time.
 Delirium bundle: parents, daylight, night sleep, glasses and hearing aids, early mobility, fewer restraints and tubes. Drugs come last.` },
-"vp-shunt-emergencies": { n: `Failure is most common in the first year: about 30–40%. Infection is mostly within 6 months.
+"vp-shunt-emergencies": { n: `Failure is most common in the first year. Infection is mostly within 6 months.
 Shunt tap: opening pressure above 20–25 cmH₂O suggests distal block; no flow suggests proximal block.
 Infected CSF can have few cells. Culture for 10–14 days for Cutibacterium.`,
 m: `Listen to the parents: "this is how it was last time" has high predictive value.

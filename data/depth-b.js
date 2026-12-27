@@ -122,7 +122,7 @@ a: `Stop protein, but only for 24–48 h; then restart essential amino acids or 
 Send before treatment: plasma amino acids, acylcarnitines, urine organic and orotic acids.
 Avoid valproate and steroids. Prefer hemodialysis or high-dose CRRT; peritoneal dialysis is slow.
 Plan with a metabolic center and give the family an emergency letter.` },
-"dka-cerebral-edema": { n: `Clinically apparent in 0.3–0.9% of DKA. Usually in the first 12 h of treatment, but may be present at arrival.
+"dka-cerebral-edema": { n: `Usually in the first 12 h of treatment, but may be present at arrival.
 Diagnostic: abnormal pain response, posturing, cranial nerve palsy or abnormal breathing.
 Major: changing consciousness, heart rate fall above 20/min, incontinence. Minor: vomiting, headache, lethargy, diastolic BP above 90, age below 5.
 One diagnostic, or two major, or one major with two minor: treat.`,
@@ -131,10 +131,10 @@ Mannitol 0.5 g/kg and 3% saline 2.5 mL/kg carry the same osmotic load.
 Repeat after 30 min if there is no response. The effect fades at about 2 h.`,
 w: `Dehydration, low PaCO₂ and acidosis reduce brain perfusion; reperfusion then causes vasogenic edema.
 Risk: high urea, low PaCO₂, severe acidosis, new diabetes, young age, bicarbonate use.
-The PECARN FLUID trial found no difference between fast and slow fluids of 0.45% or 0.9% saline in neurological outcome.`,
+Within the usual DKA protocols, neither a faster rate nor the type of saline has been shown to cause it.`,
 a: `Treat first, then scan. CT may be normal early and is mainly to exclude thrombosis, stroke or bleeding.
 Avoid intubation unless forced. If intubated, do not let PaCO₂ rise abruptly above the level the child was keeping.
-Mortality was about 20% in older series and may now be lower; many survivors have deficits: arrange neuropsychology follow-up.` },
+Arrange neuropsychology follow-up.` },
 "euglycemic-dka-hhs": { n: `HHS: glucose above 33 mmol/L, pH above 7.30, bicarbonate above 15, few ketones, effective osmolality above 320 mOsm/kg.
 Effective osmolality = 2 × Na + glucose (mmol/L).
 Resolved: osmolality below 300, glucose below 15 mmol/L, urine at least 0.5 mL/kg/h, and mental state back to normal.
@@ -172,7 +172,7 @@ Glucose use consumes thiamine. Without it, lactate rises and Wernicke disease or
 a: `Give thiamine before the first dextrose or feed.
 Start at about 25–50% of goal energy and increase by 10–20% a day if electrolytes are stable. Dextrose in IV fluid counts.
 If phosphate falls, correct it and hold or halve energy; do not stop feeding completely for long.` },
-"febrile-infant": { n: `Fever: 38.0 °C or more, or below 36 °C. Bacterial infection in about 10% of febrile infants under 60 days, mostly urinary.
+"febrile-infant": { n: `Fever: 38.0 °C or more, or below 36 °C. Bacterial infection is mostly urinary.
 Raised markers: procalcitonin above 0.5 ng/mL, CRP above 20 mg/L, neutrophils above 4000/µL, temperature above 38.5 °C.
 CSF white cells: above about 15–20/µL under 28 days or above 9–10/µL at 29–60 days is abnormal.`,
 m: `Observe feeding, tone, perfusion and apnea every hour in the first 6 h.
@@ -185,8 +185,7 @@ a: `0–21 days: full septic screen, lumbar puncture, IV antibiotics and admissi
 22–28 and 29–60 days: use markers to decide, with shared decisions if normal.
 Avoid ceftriaxone in the first month with jaundice or IV calcium. Shock with a big liver or weak femoral pulses: start prostaglandin while testing.` },
 "toxic-shock": { n: `Staphylococcal: fever 38.9 °C or more, diffuse red rash, hypotension, three or more organs, later peeling at 1–2 weeks.
-Streptococcal: positive culture, hypotension and two or more organs; soft tissue pain is typical.
-Mortality is higher in streptococcal disease; children do better than adults.`,
+Streptococcal: positive culture, hypotension and two or more organs; soft tissue pain is typical.`,
 m: `Look everywhere for the source: tampon, nasal pack, small burn, wound, surgical site, sinus, chickenpox lesion.
 CK, clotting, creatinine, calcium and albumin every 6–12 h.
 Mark the edge of any redness; pain beyond the redness means necrotizing infection.`,
@@ -216,13 +215,12 @@ Malaria: parasite count every 12 h, glucose every 1–2 h, hemoglobin and gas.
 Hemolysis can appear 1–4 weeks after artesunate: check hemoglobin weekly for a month.`,
 w: `Dengue leak is short and reabsorbs quickly. Overfilling late causes pulmonary edema; stop IV fluid when it ends.
 Bleeding comes from low platelets, vasculopathy and long shock. Platelets are given for bleeding, not for a number.
-In falciparum malaria sticky red cells block small vessels. Bolus fluid raised mortality in the FEAST trial, so be cautious.`,
+In falciparum malaria sticky red cells block small vessels. Be cautious with bolus fluid.`,
 a: `Dengue: no ibuprofen, aspirin, or IM injection. Falling hematocrit with shock means bleeding: give blood.
 Malaria: artesunate at least 24 h, then a full oral combination course. Add ceftriaxone as bacteremia is common.
 Take a travel history in every febrile child and notify public health.` },
-"meningococcal": { n: `Non-blanching rash with fever in an ill child: treat within minutes. Up to 1 in 5 start with a blanching rash or none.
-Poor signs: shock without meningitis, low or normal CRP and white count, low platelets, base deficit above 10, rapid purpura.
-Mortality about 10%, higher in purpura fulminans.`,
+"meningococcal": { n: `Non-blanching rash with fever in an ill child: treat within minutes. Some start with a blanching rash or none.
+Poor signs: shock without meningitis, low or normal CRP and white count, low platelets, base deficit above 10, rapid purpura.`,
 m: `Mark the purpura and time it. Limb perfusion and compartment signs hourly.
 Glucose, potassium, calcium, clotting and fibrinogen every 4–6 h.
 Echo: myocardial depression is common.`,
@@ -233,7 +231,7 @@ a: `Delay lumbar puncture in shock, spreading purpura or low platelets; send blo
 Involve plastic and vascular teams early; amputation is decided late, once tissue has declared itself.
 Prophylaxis for close contacts within 24 h. Test complement if recurrent or unusual, and review hearing.` },
 "invasive-fungal": { n: `Risk: neutrophils below 500/µL for over 10 days, high-dose steroid, transplant, central line, broad antibiotics, parenteral nutrition, abdominal surgery.
-Each day without treatment in candidemia raises mortality.
+Candidemia: start treatment the same day.
 Beta-D-glucan and galactomannan support the diagnosis but do not exclude it.`,
 m: `Blood cultures daily until clear. Eye examination and echo in candidemia.
 Chest and sinus CT for fever above 96 h in neutropenia.
@@ -404,7 +402,7 @@ Pain: regular paracetamol, then opioid. Morphine is acceptable.
 Fever or gas in a collection after 10 days: infected necrosis; use a carbapenem and a step-up drain, ideally after 4 weeks.
 Recurrent: genetics, sweat test and MRCP.` },
 "surgical-abdomen": { n: `Green vomit in an infant is malrotation with volvulus until proved otherwise: contrast study or OR within the hour.
-Intussusception: 3 months–3 years; target sign above 2.5–3 cm on ultrasound; air enema works in 80–90%.
+Intussusception: 3 months–3 years; target sign above 2.5–3 cm on ultrasound; air enema if the child is stable.
 Abdominal pressure above 10 mmHg with new organ dysfunction = compartment syndrome.`,
 m: `Repeated examination by the same person, after analgesia: opioid does not hide surgical signs.
 Lactate, gas, glucose and potassium every 4 h. A normal lactate does not exclude ischemia.
@@ -417,8 +415,7 @@ Contraindications to enema: peritonitis, perforation, shock.
 Post-operative: watch for short bowel, abdominal pressure, sepsis and re-look at 24–48 h.
 Medical mimics: DKA, lower lobe pneumonia, sickle crisis, HUS, vasculitis, adrenal crisis.` },
 "necrotizing-enterocolitis": { n: `Modified Bell: I suspected; II definite, with pneumatosis or portal gas; III advanced, with shock or perforation.
-Peak at 29–33 weeks corrected age in preterms. In term infants think of heart disease, sepsis, polycythemia or Hirschsprung disease.
-Mortality about 20–30%, up to 50% with surgery.`,
+Peak at 29–33 weeks corrected age in preterms. In term infants think of heart disease, sepsis, polycythemia or Hirschsprung disease.`,
 m: `Film every 6–8 h in the first 48 h, with a lateral decubitus view for free air. Ultrasound adds perfusion and fluid.
 Platelets, gas, lactate, CRP and sodium every 6–12 h. Rapid platelet fall suggests gangrene.
 Girth, abdominal wall color and aspirates.`,
@@ -427,11 +424,10 @@ In duct-dependent and shunt circulation, diastolic steal starves the gut.
 Third-space loss is large, so shock may be missed until lactate climbs.`,
 a: `Nil by mouth with parenteral nutrition for 7–14 days; antibiotics for 7–14 days.
 Surgery: free air, fixed loop, abdominal wall redness, or decline despite full care. A peritoneal drain can be a bridge.
-Late: stricture at 3–8 weeks (up to a third), short bowel, cholestasis and developmental delay. Breast milk is the best prevention.` },
+Late: stricture at 3–8 weeks, short bowel, cholestasis and developmental delay. Breast milk is the best prevention.` },
 "sickle-cell": { n: `Acute chest syndrome: new infiltrate with fever, cough, chest pain, wheeze or hypoxia. It often starts 1–3 days after a pain crisis.
 Severe: SpO₂ below 90% on oxygen, two or more lobes, falling hemoglobin or platelets below 200 × 10⁹/L.
-Exchange goal: HbS below 30%, hemoglobin about 100 g/L and never above 110 before HbS falls.
-Stroke: about 10% by 20 years without screening.`,
+Exchange goal: HbS below 30%, hemoglobin about 100 g/L and never above 110 before HbS falls.`,
 m: `SpO₂ against the child's own baseline, target 95% or above. Respiratory rate and chest pain every 2–4 h.
 Hemoglobin, reticulocytes, platelets, bilirubin and creatinine every 12–24 h. Extended red cell match (Rh, Kell).
 Pain and sedation score. Incentive spirometry every 2 h while awake.
@@ -459,7 +455,7 @@ Early dialysis: potassium above 6.5 or rising, phosphate above 3 mmol/L, anuria 
 Highest risk is 12–72 h after chemotherapy, but it may be present before.` },
 "leukostasis": { n: `White count usually above 100 × 10⁹/L in AML and above 300–400 in ALL. Symptoms can occur at lower values in AML.
 Lungs: hypoxia, infiltrates. Brain: headache, confusion, visual loss, bleeding.
-Early mortality is highest in the first week, mainly from intracranial bleeding.`,
+The first week is the most dangerous, mainly from intracranial bleeding.`,
 m: `Neurological checks hourly. SpO₂ by oximeter: PaO₂ can be falsely low because white cells use oxygen in the tube; put the sample on ice.
 Automated platelet counts can be falsely high due to cell fragments: ask for a smear.
 Clotting, fibrinogen, and tumor lysis bloods every 6 h.`,
@@ -489,7 +485,7 @@ Heparin has a place in clear thrombosis or purpura fulminans with specialist adv
 Low platelets with fragments and normal clotting: think TTP, HUS or TAMOF and consider plasma exchange.` },
 "febrile-neutropenia": { n: `Neutrophils below 500/µL (or falling to that within 48 h) with 38.3 °C once, or 38.0 °C for 1 h.
 Antibiotic within 60 min of arrival.
-Bacteremia in about 10–25%. High risk: AML, high-risk ALL, transplant, below 100/µL for over 7 days, mucositis, shock.`,
+High risk: AML, high-risk ALL, transplant, below 100/µL for over 7 days, mucositis, shock.`,
 m: `Full examination daily: mouth, perineum, line, skin folds, belly. No rectal temperature or enema.
 Culture every line lumen and peripheral blood. Repeat daily while febrile.
 Right lower quadrant pain: ultrasound for typhlitis; bowel wall above 3 mm.`,
@@ -612,10 +608,10 @@ Serotonin toxicity usually ends in 24 h; NMS takes 7–14 days. Wait at least 2 
 Avoid physical restraint and avoid chlorpromazine and haloperidol.` },
 "malignant-hyperthermia": { n: `First sign: rising EtCO₂ that does not respond to more ventilation. Then tachycardia, masseter or body rigidity, acidosis. Fever may be late.
 Triggers: volatile agents and suxamethonium only.
-Mortality below 5–10% with dantrolene, over 70% without.`,
+Early dantrolene saves life.`,
 m: `EtCO₂, core temperature, gas and potassium every 15–30 min in the acute phase.
 CK every 6–8 h (peak 12–24 h), urine color, clotting, compartments.
-Relapse in about 20–25%, mostly within 24 h: PICU for at least 24–48 h.`,
+Relapse comes mostly within 24 h: PICU for at least 24–48 h.`,
 w: `A faulty ryanodine receptor empties calcium into the muscle cell. Contraction does not stop: oxygen, ATP and heat run away, then the cell breaks.
 Dantrolene closes that channel, so give it before cooling and laboratory results.
 Calcium-channel blockers with dantrolene can cause severe hyperkalemia: avoid them.`,
@@ -635,7 +631,7 @@ ECMO buys time. It needs a reversible disease or a next step.`,
 a: `Call early: transfer before collapse is far safer. Send weight, OI, lactate, vasoactives, ventilator days, head scan and family wishes.
 Relative contraindications: lethal condition, large intracranial bleed, long unsupported arrest, long injurious ventilation.
 Drops in flow with chatter: volume, tension, tamponade, cannula position.
-Survival is about 60–70% for respiratory and 50% for cardiac runs; follow development.` },
+After ECMO: follow development.` },
 "transfusion": { n: `Stable, not bleeding: transfuse below 70 g/L. Not severe lung disease or shock: 70 g/L is safe. Biventricular repaired heart 70, single ventricle stage 1–2 90, uncorrected cyanotic 70–90 g/L.
 10 mL/kg of red cells raises hemoglobin by about 20–25 g/L.
 Volume (mL) ≈ weight × desired rise (g/L) × 0.4. Aim no more than 20 g/L above the trigger.

@@ -29,7 +29,7 @@ Do not delay treatment for venom identification — management is by clinical gr
 8. Intubate for refractory pulmonary edema or falling GCS — anticipate hemodynamic instability at induction.
 9. Antivenom: early, where a product matched to local scorpions exists, with toxicology and epinephrine ready.
 - The proof is strongest for Centruroides in the Americas, and weaker elsewhere.
-- In a 2025 Egyptian trial, adding prazosin to antivenom cut the vials needed from 9 to 6.
+- Prazosin added to antivenom can lower the number of vials needed.
 - **No** routine steroids, antihistamines or lytic cocktails.`,
     escalation: `PICU for any grade III–IV envenomation, pulmonary edema, arrhythmia, or need for inotrope / prazosin dosing.
 Escalate to inotrope / vasopressor support and mechanical ventilation for cardiogenic shock unresponsive to dobutamine.
@@ -317,7 +317,7 @@ Involve the poison center — both syndromes are clinical diagnoses; drug levels
 7. Severe hyperthermia / rigidity unresponsive to benzodiazepines: intubate and paralyze with a NON-depolarizing agent (avoid succinylcholine — hyperkalemia risk); avoid physical restraint, which worsens hyperthermia and lactic acidosis.
 8. NMS only, on specialist advice:
 - **Dantrolene 1–2.5 mg/kg IV**, repeated by response (total max 10 mg/kg), and/or bromocriptine PO/NG as toxicology advises.
-- In 405 published cases these drugs lowered deaths only in **severe** NMS.
+- These drugs are for **severe** NMS.
 - ECT is a specialist option when drugs fail.
 9. Avoid antipsychotics for agitation in serotonin syndrome, and avoid bromocriptine in serotonin syndrome (it is serotonergic). Treat hyperkalemia and DIC complications as they arise.`,
     escalation: `PICU for temperature >39 °C, rigidity, reduced GCS, rhabdomyolysis, or need for paralysis / ventilation.
@@ -368,7 +368,7 @@ Check the anesthetic machine / circuit as a differential only in parallel with t
 > Acidosis | Sodium bicarbonate, by gas and K⁺
 6. Acidosis and arrhythmias: sodium bicarbonate **1–2 mmol/kg IV** for severe metabolic acidosis; treat arrhythmias per PALS but AVOID calcium channel blockers with dantrolene (hyperkalemia / myocardial depression interaction).
 7. Protect kidneys: aggressive fluids to urine output ≥2 mL/kg/h; forced alkaline diuresis per MH protocol advice.
-8. After stabilization: dantrolene maintenance **1 mg/kg IV every 4–6 h** (or infusion per protocol) for at least 24 h — recrudescence occurs in ~25% of cases.
+8. After stabilization: dantrolene maintenance **1 mg/kg IV every 4–6 h** (or infusion per protocol) for at least 24 h — it can come back.
 9. Admit to PICU, continue monitoring EtCO₂, temperature, potassium and CK for 24–48 h.`,
     escalation: `Immediate senior anesthesiologist + PICU involvement; MH is a team emergency — allocate a dedicated team member to reconstituting dantrolene (it is slow to mix).
 MH hotline / national MH unit advice for refractory cases, recrudescence and family follow-up pathway.

@@ -36,7 +36,7 @@
   add("dornase", "Dornase alfa (Pulmozyme)", ["Dornase alfa (Pulmozyme)"], [
     ["Cystic fibrosis, from 3 months: 2.5 mg nebulized once a day. Data under 5 years are limited.", "From 5 years some need 2.5 mg twice a day.", "Not per kg. No set dose under 3 months."],
     ["2.5 mL ampoule of 1 mg/mL. Do not dilute or mix with another drug.", "Keep in the fridge, away from light.", "Salbutamol before may help. Physiotherapy is part of the treatment."],
-    ["No change for kidney or liver disease."], ["Allergy to dornase alfa or to products made in hamster (CHO) cells.", "Without cystic fibrosis it is off-label, and AARC 2015 advises against it in hospital.", "In the PICU, one trial after heart surgery cut ventilation by about 1 day. Other evidence is weak."], ["Voice change, sore throat, laryngitis. These settle without a dose change.", "Sudden mucus release can block a small tube: suction ready."]], HL + "dornase alfa entry.\nPulmozyme (dornase alfa) prescribing information, Genentech.\nStrickland SL, Rubin BK, Haas CF, et al. AARC clinical practice guideline. Respir Care. 2015;60(7):1071-1077. DOI: 10.4187/respcare.04165. PMID: 26113566.\nden Hollander B, Linssen RSN, Cortjens B, et al. Use of dornase alfa in the paediatric intensive care unit. Eur J Hosp Pharm. 2022;29(3):123-128. DOI: 10.1136/ejhpharm-2020-002507. PMID: 33122405.");
+    ["No change for kidney or liver disease."], ["Allergy to dornase alfa or to products made in hamster (CHO) cells.", "Without cystic fibrosis it is off-label, and AARC 2015 advises against it in hospital.", "In the PICU the evidence is weak."], ["Voice change, sore throat, laryngitis. These settle without a dose change.", "Sudden mucus release can block a small tube: suction ready."]], HL + "dornase alfa entry.\nPulmozyme (dornase alfa) prescribing information, Genentech.\nStrickland SL, Rubin BK, Haas CF, et al. AARC clinical practice guideline. Respir Care. 2015;60(7):1071-1077. DOI: 10.4187/respcare.04165. PMID: 26113566.\nden Hollander B, Linssen RSN, Cortjens B, et al. Use of dornase alfa in the paediatric intensive care unit. Eur J Hosp Pharm. 2022;29(3):123-128. DOI: 10.1136/ejhpharm-2020-002507. PMID: 33122405.");
   add("saline-neb", "Hypertonic Saline, Nebulized (3% and 7%)", ["3% saline nebulizer", "7% saline nebulizer"], [
     ["Bronchiolitis, admitted, to 18 months: 4 mL of 3% every 2 h for 3 doses, every 4 h for 5 doses, then every 6 h.", "Cystic fibrosis, from 2 years: 4 mL of 7% once or twice a day. Use 3–5% if 7% is not tolerated."],
     ["Ready-made vials. Salbutamol first.", "First 7% dose under observation."],
@@ -102,7 +102,7 @@
 > **Alteplase (tPA)**, fixed dose | **4 mg** in 40 mL 0.9% saline ;; Clamp 1 h ;; Every 24 h, 3 doses
 > **Alteplase (tPA)**, by weight | **0.1 mg/kg (max 3 mg)** in 10–30 mL 0.9% saline ;; Clamp 45–60 min ;; Every 8 h, 9 doses
 > **Urokinase** | Under 1 year: **10,000 units** in 10 mL 0.9% saline ;; 1 year and over: **40,000 units** in 40 mL ;; Clamp 4 h ;; Every 12 h, 6 doses
-The large alteplase trial enrolled children from 6 months. Below that, agree the dose with surgery or pulmonology.
+**Under 6 months:** agree the dose with surgery or pulmonology.
 1. Drain in place and open, position seen on imaging. Give analgesia first: it can hurt.
 2. Instill through the drain, clamp for the time above, and let the child move.
 3. Stay close. Open the clamp at once for distress, falling SpO₂ or severe pain.
@@ -113,7 +113,7 @@ The large alteplase trial enrolled children from 6 months. Below that, agree the
 > Air leak | Bronchopleural fistula, drain still bubbling
 > Clamping not tolerated | Unstable, or worse each time the drain is closed
 > Bleeding or high risk of it | Recent surgery or stroke, uncorrected coagulopathy
-**DNase (dornase alfa):** 5 mg after each alteplase dose gave no benefit in a trial of 97 children. Not routine.`],
+**DNase (dornase alfa):** not routine with alteplase.`],
     ["fluid", "Pleural fluid", `Take blood protein, LDH and glucose at the same time. Collect the pH sample without air, in a heparinized syringe.
 ---
 >> Test | Normal | Transudate | Exudate
@@ -138,7 +138,7 @@ Normal volume is a few mL: 0.26 mL for each kg, with 75% macrophages and 23% lym
 > Transudate | Heart failure, nephrotic syndrome, low albumin, liver disease
 > Mostly neutrophils | Bacterial infection
 > Mostly lymphocytes | TB, lymphoma, chylothorax ;; Send cytology, TB culture and PCR
-> ADA above 40 U/L | TB possible: sensitivity 89%, specificity only 58% in children. Empyema raises it too
+> ADA above 40 U/L | TB possible, but not proof: empyema raises it too
 > Triglycerides above 110 mg/dL (1.24 mmol/L) | **Chylothorax.** Below 50 mg/dL makes it unlikely
 > Hematocrit above half of the blood value | **Hemothorax**
 > High amylase | Pancreatitis or esophageal rupture

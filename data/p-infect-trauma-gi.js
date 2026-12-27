@@ -51,7 +51,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
   "toxic-shock": {
     presentation: `Acute fever, diffuse macular erythroderma (sunburn-like), hypotension and multisystem involvement — staphylococcal (menstrual / wound / post-surgical focus) or streptococcal (often with soft-tissue infection or necrotizing fasciitis).
 • Desquamation, especially palms and soles, follows 1–2 weeks later and is not needed for early diagnosis.
-• Streptococcal TSS carries high mortality and often bacteremia; staphylococcal TSS is usually toxin-mediated with negative blood cultures.
+• Streptococcal TSS is more severe, often with bacteremia; staphylococcal TSS is usually toxin-mediated with negative blood cultures.
 • Mucosal hyperemia, vomiting / diarrhea, confusion, renal and hepatic dysfunction, coagulopathy and thrombocytopenia are typical.
 • Treat as septic shock from the first minute: ABCDE, early antibiotics, source control.`,
     differentials: `• Septic shock from another focus — meningococcemia, pneumonia, intra-abdominal sepsis

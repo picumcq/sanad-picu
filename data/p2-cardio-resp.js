@@ -278,7 +278,7 @@ Once intubated: expect heavy secretion burden — chart suction frequency, secre
 >> Cover | Give
 > MRSA | **Vancomycin 15 mg/kg IV q6h (max 2.5 g per dose, then by level)**
 > Third-generation cephalosporin | **Ceftriaxone 50 mg/kg IV (max 2 g)** once daily
-- The most common germ in a 2019 series was methicillin-sensitive S. aureus: step down when cultures allow.
+- Step down when cultures allow.
 5. Nebulized epinephrine and corticosteroids may be tried while OR is prepared, but a poor response is expected — do not let repeated nebulizers delay the airway.
 6. In PICU: humidified ventilation, frequent suctioning and tube-patency vigilance; a blocked tube from pseudomembrane is the main ongoing risk.
 7. Repeat bronchoscopy may be needed for persistent obstruction or failure to wean; extubate only when secretions thin, an air leak returns and the airway has been re-inspected if in doubt.`,

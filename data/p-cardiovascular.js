@@ -136,7 +136,7 @@ FBC, coagulation, U&E, ionized calcium, magnesium, glucose; drain volumes charte
 >> Drug | Rate
 > Milrinone, first line | **0.33–0.75 mcg/kg/min**, no bolus if BP is low
 > Levosimendan, where stocked | **0.05–0.2 mcg/kg/min** for 24–48 h
-- Both roughly halve low output after surgery, with no clear fall in deaths (Cochrane 2024). Levosimendan had more side effects.
+- Both lower the risk of low output after surgery. Levosimendan has more side effects.
 3. Add low-dose **epinephrine 0.02–0.05 mcg/kg/min** for hypotension or poor contractility; norepinephrine if vasodilation predominates.
 4. Correct the milieu: ionized calcium, **magnesium**, potassium and glucose in range; keep hemoglobin per lesion-specific target.
 5. Reduce oxygen consumption: adequate sedation, treat fever, consider neuromuscular blockade in severe LCOS.
@@ -217,7 +217,6 @@ Dietitian review from day one — losses are a nutritional emergency, not just a
 - Above 10 mL/kg/day after 4–5 days on the diet.
 4. **Octreotide** infusion: start 1 mcg/kg/h, step up daily, up to 10 mcg/kg/h. Review at 48–72 h.
 - Two North American pathways start at 3 mcg/kg/h. The 2024 Work Group doubles it daily to 10.
-- In newborns it worked in about half; 14% had side effects.
 - Consensus steps go by the drain volume a day: try the fat-modified feed first, add drugs sooner if output is high (2022).
 5. Replace immunoglobulin and fat-soluble vitamins if losses are prolonged; monitor lymphopenia and infection risk.
 6. Treat any central venous thrombosis (anticoagulation) and optimize venous pressures — a leak will not seal against high downstream pressure.

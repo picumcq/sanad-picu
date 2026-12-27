@@ -388,7 +388,7 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunized or born to unimmunized mothers.
 • Presentation: coryza, then paroxysmal coughing fits, apnea, cyanosis and post-tussive vomiting; infants may have apnea WITHOUT cough or whoop.
-• Hallmark laboratory clue: marked lymphocytosis — WBC can exceed **50 × 10⁹/L**; hyperleukocytosis drives pulmonary hypertension and is the main mortality predictor.
+• Hallmark laboratory clue: marked lymphocytosis — WBC can exceed **50 × 10⁹/L**; hyperleukocytosis drives pulmonary hypertension: act early.
 • Severity markers: apnea needing stimulation/ventilation, pneumonia, seizures, pulmonary hypertension, WBC rising rapidly or > 50 × 10⁹/L with cardiorespiratory compromise.
 • Suspect it in any apnoeic young infant in season, even afebrile — and notify public health.`,
     differentials: `• Bronchiolitis / viral LRTI (wheeze and crackles dominate, lymphocytosis absent)
@@ -418,7 +418,7 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
 > 30 or more and rising | Counts as severe (2024 consensus): PICU, repeat often
 > Over 50 and rising | Plan exchange now
 > Over 70–100 | Exchange, and discuss ECMO early
-- These cut-offs are expert consensus, not trial results.
+- These cut-offs are expert consensus.
 6. Treat co-infection and complications: antibiotics for secondary pneumonia, anticonvulsants for seizures, careful fluids and nutrition (small NG feeds; paroxysms cause vomiting and aspiration).
 7. Offer macrolide post-exposure prophylaxis to close contacts per public health advice, and check household immunization status.`,
     escalation: `• Apnea, rising WBC, pneumonia or any oxygen requirement in an infant < 3 months → PICU/HDU.

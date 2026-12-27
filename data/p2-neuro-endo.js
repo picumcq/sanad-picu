@@ -212,7 +212,7 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
     pitfalls: `• Waiting for CT confirmation before giving mannitol or hypertonic saline — clinical treatment saves brain.
 • Attributing headache and vomiting to the DKA itself as it evolves during treatment.
 • Aggressive hyperventilation after intubation worsening cerebral ischemia.
-• Relying on the sodium trend. A large prospective study found no link between falling sodium and brain injury: watch the child, not the number.
+• Relying on the sodium trend. Watch the child, not the number.
 • Giving bicarbonate for acidosis in DKA, which increases cerebral edema risk.`,
     sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoacidosis: natural history, radiographic findings, and early identification. Diabetes Care. 2004.`

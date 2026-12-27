@@ -45,10 +45,10 @@
       ["handover", "Ten things to hear", "1. Diagnosis, operation, and anything unexpected\n2. Bypass, cross-clamp and circulatory arrest times\n3. Echo at the end: residual shunt, gradient, leak, function\n4. Rhythm coming off bypass; which wires, what settings\n5. Vasoactive drugs and the last change\n6. Bleeding, products, protamine, clotting tests\n7. Lines and drains, and where the tips are\n8. Airway, lungs, nitric oxide, pulmonary pressure\n9. Targets for this lesion: SpO₂, BP, CVP or LAP, Hb\n10. What would make the surgeon want a call"],
       ["signals", "Read the monitor", "| Signal | Tells you | Trap |\n| Arterial wave | Stroke volume, swing | Narrow pulse pressure = low output or tamponade |\n| CVP | Right filling, atrial waves | High is not always full; cannon waves = lost AV synchrony |\n| LAP | Left filling, mitral leak | LAP up and BP down = pump, valve or tamponade |\n| ScvO₂ | Delivery against demand | Compare with SaO₂; a gap above 30% is worrying |\n| NIRS | Regional flow | Falls before lactate rises |\n| Lactate | Whole-body flow | The slope matters more than the number |\n| Atrial ECG | P and QRS relation | Separates JET, SVT and block in seconds |"],
       ["lung", "Ventilate the physiology", "| Heart | Do | Avoid |\n| Stiff or failing right ventricle (TOF) | Lowest mean pressure, early extubation | High PEEP |\n| Weak left ventricle | Positive pressure helps | Early extubation that unmasks failure |\n| PH risk | pH 7.40 or above, PaCO₂ 35–40, full lungs | Collapse and overdistension |\n| Glenn | PaCO₂ about 45, low PEEP, head up | Hyperventilation |\n| Fontan | Breathing alone, short inspiration, low PEEP | High mean pressure |\n| Norwood or shunt | Use FiO₂ and CO₂ to balance flow | High FiO₂ when SpO₂ is already high |"],
-      ["evidence", "What trials changed", "• Milrinone at 75 mcg/kg then 0.75 mcg/kg/min cut low output from 25.9% to 11.7% after two-ventricle repair. Levosimendan does as well in the 2024 Cochrane network.\n• Methylprednisolone in the pump (STRESS) and nitric oxide in the oxygenator (NITRIC): no benefit. Not routine.\n• Tight glucose control: no benefit, more risk. Avoid low glucose.\n• Red cells: stable two-ventricle repair, hold above Hb 70 g/L; single ventricle, hold above 90 g/L."]
+      ["evidence", "Routine or not?", "• **To prevent low output** after two-ventricle repair: milrinone 75 mcg/kg, then 0.75 mcg/kg/min. Levosimendan is an alternative.\n• **Not routine:** methylprednisolone in the pump, nitric oxide in the oxygenator.\n• **No tight glucose control.** Avoid low glucose.\n• Red cells: stable two-ventricle repair, hold above Hb 70 g/L; single ventricle, hold above 90 g/L."]
     ]
   }, {
-    n: "Low output peaks at 6–18 h. Urine below 1 mL/kg/h, capillary refill above 3 s, narrow pulse pressure.\nVIS = dopamine + dobutamine + 100 × epinephrine + 10 × milrinone + 10,000 × vasopressin (units/kg/min) + 100 × norepinephrine. Above 20 in 24 h goes with bad outcome.\nAKI in 54% of newborns; chylothorax in about 4%.",
+    n: "Low output peaks at 6–18 h. Urine below 1 mL/kg/h, capillary refill above 3 s, narrow pulse pressure.\nVIS = dopamine + dobutamine + 100 × epinephrine + 10 × milrinone + 10,000 × vasopressin (units/kg/min) + 100 × norepinephrine. Above 20 in 24 h goes with bad outcome.",
     m: "Continuous: ECG, arterial line, CVP, SpO₂, NIRS, core-to-toe temperature.\nHourly: drains in mL/kg, urine, lactate trend, pacing capture.\nDaily: pacing thresholds, weight, chest film, line review, feeding plan.",
     w: "Bypass wakes inflammation: capillaries leak, vessels dilate, platelets fail.\nThe clamp leaves the muscle stunned in both squeeze and relaxation.\nThe lung lining makes less nitric oxide, so any stress can close the pulmonary vessels.",
     a: "Day 1: negative balance if stable, sedation down, chest drains reviewed, feed started when lactate is normal.\nFailed plan twice: repeat the echo or go to the catheter lab. Do not add a third drug first.\nTell the family what tonight usually looks like."
@@ -78,7 +78,7 @@
     pitfalls: "• Testing the underlying rhythm by switching off. Lower the rate slowly instead.\n• VVI pacing in a stiff heart: output falls without the atrial kick.\n• Pulling wires while thresholds rise.\n• Trusting the monitor's heart rate: it counts spikes. Watch the arterial wave.",
     sources: src("block"), extra: [["box", "Pacing box problems", "| You see | Cause | Do |\n| Spike, no QRS | Failure to capture | Raise mA, check cables, swap polarity of the two wires, correct K⁺ and acidosis, use a skin electrode as positive |\n| No spike | Failure to pace: oversensing, battery, loose cable | Set asynchronous, change battery, cable, box |\n| Spikes on top of beats | Failure to sense | Lower the mV number (more sensitive) |\n| Fast paced rhythm | Tracking atrial tachycardia, or pacemaker loop | Lower the upper rate, or go to DVI or VVI |\n### Find the thresholds\n• **Capture:** pace 10–20/min above the child's rate, lower mA until a QRS drops. That mA is the threshold; set 2–3 times higher.\n• **Sensing:** set the rate below the child's, raise the mV number until the sense light stops. Set half of that value."]]
   }, {
-    n: "High-grade block in 2.7% of operations; 1% need a permanent pacemaker.\n94% of blocks that recover do so by day 10; 90% by day 12 in the second series.\nHighest risk: ccTGA 27%, Konno 20%, mitral replacement 16%.",
+    n: "Most blocks that recover do so by day 10 to 12.\nHighest risk: ccTGA, Konno, mitral replacement.",
     m: "Arterial pressure wave with every paced beat.\nThresholds once a shift, written on the chart.\nDaily look at the wire sites, and a rhythm strip after every change.",
     w: "The conduction bundle runs along the edge of a perimembranous VSD. A stitch may cut it, or only bruise it.\nSwelling settles in days, which is why waiting works.\nScar around the wire tip raises the threshold after days 4–5.",
     a: "Conduction returns: keep the wires at least 48 h, record a 24 h ECG.\nDischarge plan after any block: ECG follow-up, since late block can return.\nRemove wires with platelets above 50–100 and watch 4 h for tamponade."
@@ -93,7 +93,7 @@
     pitfalls: "• Waiting for the OR to open the chest.\n• Hyperventilation: worse in Glenn, Fontan and low output.\n• Large epinephrine doses on fresh aortic sutures after return of flow.\n• No plan before a risky sedation.",
     sources: src("pals") + "\nTopjian AA, Raymond TT, Atkins D, et al. Pediatric basic and advanced life support. Circulation. 2020;142(16 Suppl 2):S469-523. DOI: 10.1161/CIR.0000000000000901\nSperotto F, et al. ECMO for failure to wean from bypass. Crit Care Explor. 2020. DOI: 10.1097/CCE.0000000000000183"
   }, {
-    n: "Arrest happens in about 7 per 1,000 admissions with heart disease, ten times the rate of other children.\nDiastolic target: 25 mmHg in infants, 30 in children.\nECMO to leave bypass: 55% hospital mortality.",
+    n: "Diastolic target during compressions: at least 25 mmHg in infants and 30 mmHg in children.",
     m: "During CPR: diastolic pressure and end-tidal CO₂ every cycle.\nAfter: temperature 36–37.5 °C, glucose, lactate, EEG.\nLook for the cause again within the first hour.",
     w: "In these hearts the coronary or the shunt often fails first, and compressions cannot fix that.\nA patient with a passive lung circulation needs venous return and low chest pressure, both lost in CPR.",
     a: "Echo at once, then catheter lab or OR if a lesion is found.\nHead imaging or ultrasound before and after ECMO.\nTeam talk the same day: could we have moved to ECMO an hour earlier?"
@@ -111,7 +111,7 @@
     do: "1. Feel both femoral pulses at once and chart it.\n2. Avoid large volumes; the left ventricle now faces a high afterload.\n3. Falling output at 6–12 h: **milrinone 0.25–0.5 mcg/kg/min**, without a load in a preterm.\n4. Low diastolic pressure: epinephrine 0.02–0.05 mcg/kg/min; hydrocortisone if refractory.\n5. Keep PEEP up: lost lung volume is common after a left thoracotomy.\n6. Give pain relief: a regional block helps breathing.",
     call: "Absent leg pulses: call the surgeon now.\nStridor or aspiration: laryngoscopy before you blame prematurity.\nOxygen failure with low BP: echo for left ventricular failure.",
     pit: "• Treating the 8 h collapse with fluid.\n• Missing aortic ligation because the arm BP is fine.\n• Feeding before the voice is checked.",
-    n: "Vocal cord palsy 7.9% overall, 11.2% in preterms.\nPost-ligation syndrome: 6–12 h, mostly below 1 kg and under 28 days.\nWide pulse pressure should vanish at once after closure.",
+    n: "Vocal cord palsy can follow, most of all in preterms: listen to the cry.\nPost-ligation syndrome: 6–12 h, mostly below 1 kg and under 28 days.\nWide pulse pressure should vanish at once after closure.",
     m: "Four-limb BP and foot SpO₂ hourly for 4 h.\nLactate, urine, and echo again at 6–12 h in preterms.\nChest film for the clip, lung and effusion.",
     w: "The duct was an escape route. When it closes, preload falls and afterload jumps in the same minute, and the preterm muscle cannot follow.",
     a: "Speech and language assessment before oral feeding if the cry is weak.\nDevice: echo for left PA and aortic narrowing at 24 h." });
@@ -123,7 +123,7 @@
     do: "1. Wake and examine all limbs.\n2. Slow junctional rhythm: pace the atrium (AAI).\n3. Avoid high volumes: the small left ventricle has not worked fully before.\n4. Remove drains and lines early; walk on day 1.",
     call: "Focal signs: CT and neurology at once; ask about air and hyperbaric oxygen.\nCyanosis: echo today.\nDevice: new murmur, arrhythmia or chest pain means it may have moved.",
     pit: "• Sending a child home without a plan for late effusion at 1–3 weeks.\n• Calling low SpO₂ atelectasis without a bubble study.",
-    n: "Shunt size depends on hole size and how stiff each ventricle is.\nLate effusion in up to one in ten.\nSinus node trouble follows sinus venosus repair most.",
+    n: "Shunt size depends on hole size and how stiff each ventricle is.\nAn effusion can come late.\nSinus node trouble follows sinus venosus repair most.",
     m: "Rhythm strip each shift. Upper body swelling.\nLeft atrial pressure or edema after closing a large defect in an older child.",
     w: "The left atrium was opened, so air can reach the brain. The sinus node sits next to the SVC cut.",
     a: "Echo at 1–2 weeks for effusion.\nAspirin for about 6 months after a device or patch, by unit policy." });
@@ -134,7 +134,7 @@
     do: "1. Check the wires: capture and sensing, first hour.\n2. Large or late defect: PH precautions for 24 h, nitric oxide at hand.\n3. **Milrinone 0.25–0.75 mcg/kg/min** if output is low.\n4. JET: warm drugs down, magnesium, cool, pace, amiodarone. See its page.\n5. Block: AV-sequential pacing, wait to day 10–12.\n6. Extubate early if PA pressure is low.",
     call: "Leak with Qp:Qs above 1.5, or low output that does not fit: talk to the surgeon.\nFever with a new murmur later: endocarditis.",
     pit: "• Blaming the lungs for failure to wean when a leak remains.\n• Permanent pacemaker in week one.",
-    n: "High-grade block 2.7–3.4%; permanent pacemaker 1–1.9%.\nJET comes within 72 h.\nMean PA pressure should be below half of systemic.",
+    n: "Watch for high-grade block.\nJET comes within 72 h.\nMean PA pressure should be below half of systemic.",
     m: "Rhythm, lactate, PA or right ventricular pressure by echo.\nA loud new murmur daily.",
     w: "Before repair the left ventricle was overfilled and had an easy exit to the lungs. After closure it must push everything into the body.\nOver-circulated lungs learned to constrict.",
     a: "Diuretic for 2–4 weeks if the heart was large.\nECG at follow-up; late block can happen." });
@@ -146,7 +146,7 @@
     do: "1. Sedate well for the first night. Pre-oxygenate and give a bolus before suction.\n2. Avoid large boluses: they stretch the fresh valve ring.\n3. **Milrinone 0.5–0.75 mcg/kg/min** with low afterload; add low-dose epinephrine if weak.\n4. Keep pH 7.40 or above and lungs open. Nitric oxide 20 ppm for crises.\n5. Keep AV synchrony by pacing if needed.\n6. Trisomy 21: smaller airway, slow heart rate with dexmedetomidine, higher sedation need.",
     call: "Severe valve leak or residual VSD: back to the OR early gives the best result.\nCrises that nitric oxide does not stop: ECMO.",
     pit: "• 20 mL/kg boluses for low BP.\n• High systolic pressure: it drives the leak.\n• Missing a narrow valve after cleft closure (high LAP, no murmur).",
-    n: "Keep LAP below 8–12 mmHg.\nRepair after 6 months brings more fixed PH.\nReoperation for the left valve in about one in ten.",
+    n: "Keep LAP below 8–12 mmHg.\nRepair after 6 months brings more fixed PH.\nThe left valve may leak or narrow later.",
     m: "LAP and CVP on the same scale; new murmur every shift.\nPA pressure against systemic during care.",
     w: "The new left valve is made from tissue that never was a mitral valve. Volume and pressure pull it apart.\nTrisomy 21 lungs have fewer, more reactive vessels.",
     a: "ACE inhibitor when stable if the valve leaks.\nSleep and airway review before discharge in trisomy 21." });
@@ -158,7 +158,7 @@
     do: "1. Deep sedation, often with a relaxant, for 24–48 h.\n2. Nitric oxide ready; ventilate to pH 7.40–7.50.\n3. Give volume in 5 mL/kg steps. LAP of 8–10 may be the limit.\n4. Keep the heart rate up, 140–170/min; stroke volume is fixed.\n5. Milrinone with low-dose epinephrine.\n6. Wean nitric oxide slowly. Watch LAP as it falls.",
     call: "PH beyond 48 h: image the veins.\nLow output or crises on full treatment: early ECMO.",
     pit: "• Nitric oxide with obstructed veins: more flow, more edema.\n• Slow heart rate from sedation.",
-    n: "Vein narrowing appears in 10–15%, mostly in the first 6 months.\nLeft atrial pressure target 6–10 mmHg.",
+    n: "Vein narrowing appears mostly in the first 6 months.\nLeft atrial pressure target 6–10 mmHg.",
     m: "LAP, lactate, chest film for edema.\nEcho of vein flow before extubation and before discharge.",
     w: "The left heart grew small because little blood reached it. The lung vessels grew thick muscle because their exit was blocked.",
     a: "Monthly echo for 6 months.\nRecurrent narrowing: early referral for sutureless repair." });
@@ -194,19 +194,19 @@
     do: "1. Avoid tachycardia. Treat pain; consider esmolol if the heart is squeezing hard.\n2. Keep preload: small volume steps before inotropes. High-dose epinephrine worsens muscular obstruction.\n3. Low pressure with a good heart: **norepinephrine** to protect coronary flow.\n4. Control systolic BP for the suture line.\n5. Block after muscle cut: pace, wait to day 10–12.\n6. **Williams:** keep diastolic up, treat every sedation, suction and extubation as a coronary event, with the ECMO team told first.",
     call: "ST change, ventricular ectopy or rising troponin: coronary imaging.\nNew harsh murmur: echo today.\nMechanical valve: anticoagulation plan before the first evening.",
     pit: "• Inotrope for a small, hard-squeezing ventricle.\n• Ketamine or propofol bolus alone in Williams.\n• Missing high calcium in Williams.",
-    n: "Heart block after Konno about 20%.\nDiastolic below 30–35 mmHg in a thick heart is dangerous.\nSubaortic membrane often grows back.",
+    n: "Heart block is common after Konno.\nDiastolic below 30–35 mmHg in a thick heart is dangerous.\nSubaortic membrane often grows back.",
     m: "Continuous ST monitoring.\nDaily listen for a new murmur.\nBP target written by the surgeon.",
     w: "Thick muscle has long coronary paths and high needs. It fills only in long diastole, so tachycardia cuts supply and raises demand together.",
     a: "INR teaching for mechanical valves.\nEndocarditis prophylaxis advice.\nWilliams: anesthetic alert in the record." });
   L("op-tof", "Tetralogy of Fallot Repair", { src: ["jet"], lim: "milr amio mag cagl vol5",
     op: "• VSD patch, muscle cut below the valve, and often a patch across the valve ring.\n• A small atrial hole may be left as a relief valve.",
-    see: "**Stiff right ventricle:** high CVP, low output, big liver, effusions, ascites, clear lungs.\nJET in about one in five.",
+    see: "**Stiff right ventricle:** high CVP, low output, big liver, effusions, ascites, clear lungs.\nJET is common.",
     alt: "| | Stiff RV | JET | Residual VSD | Residual outflow gradient |\n| CVP | High | High, cannon waves | High | High |\n| SpO₂ | May be 85–92 with an atrial hole | Normal | High | Normal or low |\n| Clue | Forward PA flow in diastole | V faster than A | Murmur, oxygen step-up | Loud ejection murmur |",
     test: "Atrial ECG. Echo: diastolic forward flow in the PA, right ventricular pressure, VSD, outflow gradient.\nRight ventricular pressure above two thirds of systemic needs review.",
     do: "1. Accept CVP **10–14 mmHg**. The stiff ventricle needs it.\n2. Lowest mean airway pressure: PEEP 4–5, short inspiration, early extubation.\n3. Keep the atrial kick: sinus rhythm or atrial pacing.\n4. **Milrinone 0.25–0.75 mcg/kg/min**; keep epinephrine low.\n5. JET: stop fuel, magnesium, cool to 34–35.5 °C, pace above it, amiodarone.\n6. Drain a tense abdomen: it helps kidney and lungs.\n7. SpO₂ 85–90% through the atrial hole with falling lactate is fine. Leave it.",
     call: "Residual VSD in a stiff right heart is badly tolerated: surgeon early.\nLow output that stays: repeat echo, catheter lab, ECMO.",
     pit: "• Diuresing a CVP of 13 at 6 h.\n• PEEP of 10 for a SpO₂ of 88.\n• Beta-agonist nebulizers during JET.",
-    n: "JET about 22%.\nStiff physiology lasts 2–4 days.\nExpect a free pulmonary leak after a patch across the ring.",
+    n: "Stiff physiology lasts 2–4 days.\nExpect a free pulmonary leak after a patch across the ring.",
     m: "CVP wave shape, liver size, drain and ascites volume.\nMg²⁺ high-normal, K⁺ 4–5, ionized Ca²⁺ above 1.1.\nLactate every 2 h.",
     w: "The right ventricle was thick and has been cut, patched and stunned. It fills only under pressure. With each breath out the atrium pushes blood straight through to the lung artery: spontaneous breathing is its best friend.",
     a: "Diuretics from day 2–3 when output is steady.\n22q11 test if not done.\nLater: valve replacement for the leak." });
@@ -218,7 +218,7 @@
     do: "1. Keep prostaglandin running until another flow source is proven.\n2. Balance flow: SpO₂ 75–85%, diastolic above 30 mmHg, lactate falling.\n3. Circular shunt: raise lung resistance (FiO₂ down, PaCO₂ up), lower systemic resistance, then close or narrow the duct or shunt.\n4. Muscular outflow spasm: volume, slow the heart, stop inotropes.\n5. Keep the right ventricle full in coronary dependence. Avoid diuresis and low CVP.",
     call: "ST change or low output after decompression: surgeon and cardiologist in minutes.\nHigh SpO₂, low diastolic, acidosis: control the duct or shunt now.",
     pit: "• Celebrating SpO₂ of 95%.\n• Opening the right ventricle without knowing the coronaries.",
-    n: "Target SpO₂ 75–85%, Qp:Qs near 1.\nRight-ventricle-dependent coronaries in roughly one in ten.",
+    n: "Target SpO₂ 75–85%, Qp:Qs near 1.\nLook for right-ventricle-dependent coronaries.",
     m: "Diastolic pressure and ST segments continuously.\nLactate and NIRS every 1–2 h.",
     w: "A blind right ventricle builds very high pressure and pushes blood backwards into the coronaries. Let the pressure out, and that muscle has no supply.",
     a: "Try off prostaglandin with a plan and 24–48 h of monitoring.\nInterstage home monitoring if a shunt or stent remains." });
@@ -227,10 +227,10 @@
     see: "| | Too much lung flow | Too little lung flow |\n| SpO₂ | High, above 85–90% | Low, below 70% |\n| Diastolic BP | Low, below 30 | Normal or high |\n| Lactate | Rises | Late rise |\n| Lungs | Wet, big heart | Dark, clear |\n| Murmur | Loud | **Soft or gone** |",
     alt: "• Sudden desaturation: shunt clot or kink, blocked tube, pneumothorax\n• Slow desaturation: low BP, low Hb, lung disease, narrow PA\n• Shock with high SpO₂: overflow",
     test: "Listen to the shunt on arrival and every hour. Echo with color for shunt and PA flow.\nGas, lactate, Hb, coagulation, ECG for ischemia.\nQp:Qs = (SaO₂ − SvO₂) ÷ (pulmonary vein SaO₂ − PA SaO₂). Use 95–99% for the vein and the arterial value for the PA.",
-    do: "1. First 5–10 min: tube, chest movement, **diastolic pressure**, murmur, drains.\n2. No arterial line or cuff on the shunt side: it reads low.\n3. Heparin when bleeding settles, usually **10 units/kg/h** by protocol, then aspirin 3–5 mg/kg/day.\n- Shunts blocked in 8% overall in a 2025 review. No regimen was clearly best.\n4. **Overflow:** FiO₂ to 0.21, PaCO₂ 45–50, Hb above 130 g/L, milrinone to lower systemic resistance, and tell the surgeon that a clip may be needed.\n5. **Underflow:** check the tube and lungs, raise the BP with volume and norepinephrine, FiO₂ up, consider nitric oxide.\n6. **Sudden loss of murmur and SpO₂:** hand-ventilate, **heparin 100 units/kg IV (max 5,000 units)**, 10 mL/kg volume, raise BP, call for catheter lab, OR or ECMO. See the steps below.\n7. Feed only when lactate, diastolic pressure and NIRS are good.",
+    do: "1. First 5–10 min: tube, chest movement, **diastolic pressure**, murmur, drains.\n2. No arterial line or cuff on the shunt side: it reads low.\n3. Heparin when bleeding settles, usually **10 units/kg/h** by protocol, then aspirin 3–5 mg/kg/day.\n- No regimen is clearly best.\n4. **Overflow:** FiO₂ to 0.21, PaCO₂ 45–50, Hb above 130 g/L, milrinone to lower systemic resistance, and tell the surgeon that a clip may be needed.\n5. **Underflow:** check the tube and lungs, raise the BP with volume and norepinephrine, FiO₂ up, consider nitric oxide.\n6. **Sudden loss of murmur and SpO₂:** hand-ventilate, **heparin 100 units/kg IV (max 5,000 units)**, 10 mL/kg volume, raise BP, call for catheter lab, OR or ECMO. See the steps below.\n7. Feed only when lactate, diastolic pressure and NIRS are good.",
     call: "Lost murmur: this is a minutes emergency.\nDiastolic below 25–30 mmHg with ST change or rising lactate: surgeon now.",
-    pit: "• Chasing SpO₂ of 95%.\n• Dehydration, diuretics and a high hematocrit: clot.\n• Treating a clot as bronchospasm.\n• Adding clopidogrel by routine: the trial showed no gain.",
-    n: "Target SpO₂ 75–85%, diastolic above 30 mmHg.\nClopidogrel added to aspirin: 19.1% against 20.5% events, no difference.\nHb usually 130–150 g/L while the lungs depend on the shunt.",
+    pit: "• Chasing SpO₂ of 95%.\n• Dehydration, diuretics and a high hematocrit: clot.\n• Treating a clot as bronchospasm.\n• Adding clopidogrel by routine: no gain.",
+    n: "Target SpO₂ 75–85%, diastolic above 30 mmHg.\nClopidogrel added to aspirin: no gain.\nHb usually 130–150 g/L while the lungs depend on the shunt.",
     m: "Murmur, SpO₂ and diastolic pressure hourly.\nLactate every 2–4 h; cerebral and renal NIRS.\nHydration: never let the child run dry.",
     w: "Flow follows tube width, tube length and the pressure difference. Lung resistance falls in the first days, so the same tube carries more each day.\nThe coronaries fill in diastole, exactly when the shunt steals.",
     a: "Teach parents: fever, vomiting, poor feeding or blue spells need same-day review.\nHome SpO₂ and weight until the next stage.",
@@ -243,7 +243,7 @@
     do: "1. Read **lactate, NIRS, SvO₂ and diastolic pressure** before SpO₂.\n2. **Milrinone 0.5–0.75 mcg/kg/min** to open the body circulation, with low-dose epinephrine.\n3. Lungs steal: FiO₂ to 0.21, PaCO₂ 45–50, Hb 130–150 g/L. Then look for an arch narrowing, then clip the shunt.\n4. Lungs starve: check the tube and lungs, raise BP, FiO₂ up, nitric oxide, image the shunt.\n5. Keep heart rate 140–170/min and a warm periphery.\n6. Sedate deeply for 24 h; minimal handling.\n7. Close the chest when lactate and balance allow, often day 2–4.\n8. Sudden desaturation and no murmur: blocked shunt. Heparin 100 units/kg, raise BP, ECMO.",
     call: "Lactate rising on two drugs: ECMO before arrest.\nTricuspid leak, arch gradient or poor function: catheter lab or OR.",
     pit: "• SpO₂ of 92% read as good news.\n• Pure oxygen for transport.\n• Fast feeding: necrotizing enterocolitis.\n• Norepinephrine as the first drug: it pushes flow to the lungs.",
-    n: "Qp:Qs near 1 gives the best delivery; delivery falls before SpO₂ warns you.\nSurvival without transplant at 12 months: 74% with Sano, 64% with BTT; equal by 3–6 years.\nBTT has lower diastolic pressure than Sano.",
+    n: "Qp:Qs near 1 gives the best delivery; delivery falls before SpO₂ warns you.\nBTT has lower diastolic pressure than Sano.",
     m: "SaO₂ minus SvO₂ every 2–4 h.\nCerebral and renal NIRS trend; urine; abdomen.\nArm–leg gradient daily.",
     w: "Total output is fixed, and it splits by resistance. Oxygen and low CO₂ open the lungs and take blood from the brain, gut and coronaries.",
     a: "Interstage program: home SpO₂, daily weight, early call line.\nStage 2 at 3–6 months." });
@@ -279,7 +279,7 @@
     do: "1. Keep LAP low, 5–8 mmHg. Volume in 5 mL/kg steps only.\n2. **Milrinone 0.5–0.75 mcg/kg/min**, low-dose epinephrine if needed.\n3. Mean BP just enough for age: high afterload stretches the ventricle and the stitches.\n4. Nitroglycerin is used in some centers for coronary flow.\n5. Correct calcium, potassium, magnesium.\n6. Plan staff, blood tests and echo for hours 6–18.",
     call: "Any ischemia sign: echo and surgeon at once, then angiography or revision.\nLow output at the low point despite support: ECMO before arrest. The left ventricle recovers in days.",
     pit: "• Volume for low BP with LAP of 14.\n• Norepinephrine on an ischemic ventricle.\n• Calling ectopy an electrolyte problem and waiting.",
-    n: "One in four newborns fell below 2 L/min/m² at the low point.\nIntact septum: switch within 2–4 weeks, before the left ventricle weakens.",
+    n: "Intact septum: switch within 2–4 weeks, before the left ventricle weakens.",
     m: "LAP, ST segments, lactate every 1–2 h.\nCompare ECGs, not reports.",
     w: "The left ventricle worked at lung pressure until yesterday. Today it faces the body, with moved coronaries.\nA stretched ventricle presses on them.",
     a: "Stop lines and extubate at 24–72 h.\nLater: coronary narrowing, neo-aortic root, branch PAs." });
@@ -291,7 +291,7 @@
     do: "1. Keep wires until conduction is clearly stable, and the spare box at the bed.\n2. Pace both chambers in order.\n3. Lower afterload: milrinone, then an ACE inhibitor.\n4. Avoid large volumes.\n5. Atrial arrhythmia: cardiovert early; the systemic ventricle needs the kick.",
     call: "Block that stays: permanent pacing, resynchronization considered.\nBaffle signs: imaging today.",
     pit: "• Early wire removal.\n• Ventricular-only pacing.\n• Reading the ECG as an old infarct: septal Q waves are reversed.",
-    n: "AV block 27% in a large series.\nWithout surgery about 2% each year develop block.",
+    n: "AV block is common at surgery: keep the pacing wires ready.\nIt can also come years later.",
     m: "Every shift: pacing thresholds, QRS width, a new AV valve murmur, upper body swelling.",
     w: "The conduction bundle runs an unusual long path in front of the outflow. It is fragile even before the surgeon arrives.",
     a: "Lifelong rhythm follow-up. ACE inhibitor or beta-blocker by the heart failure team." });
@@ -303,7 +303,7 @@
     do: "1. Leak repair: afterload down early with milrinone, then an ACE inhibitor.\n2. Stenosis: heart rate low-normal, sinus rhythm, avoid volume.\n3. PH bundle for 24–48 h.\n4. Diuretic for LAP above 12–15.\n5. Prosthesis: heparin when drains slow, then warfarin with the target set by valve type.",
     call: "LAP rising with PH: echo for a residual lesion.\nMuffled click, new gradient or shock: valve clot. Echo or fluoroscopy now.",
     pit: "• Trusting the ejection fraction before repair.\n• Tachycardia after stenosis relief.\n• A day without anticoagulation.",
-    n: "Heart block after replacement about 16%.\nMean gradient above 5–8 mmHg at a normal rate is significant in a child.",
+    n: "Heart block can follow replacement.\nMean gradient above 5–8 mmHg at a normal rate is significant in a child.",
     m: "LAP and heart rate hourly, valve clicks each shift, INR or anti-Xa by protocol.",
     w: "A leaking valve lets the ventricle empty into a low-pressure atrium. That flatters its function. Closing the leak shows the truth.",
     a: "Before discharge: INR teaching, dental care and endocarditis prophylaxis advice." });
@@ -327,7 +327,7 @@
     do: "1. Open the lungs and lower their resistance: oxygen, nitric oxide 20 ppm, pH above 7.40.\n2. Volume 5 mL/kg at a time, watching the **left** ventricle on echo. If it shrinks, stop.\n3. Milrinone; low mean airway pressure.\n4. Forward flow appears: wean prostaglandin with care, and close the duct if a circular shunt is present.\n5. SVT: adenosine, cardioversion, amiodarone.\n6. Leave the chest open if the heart is squeezed.",
     call: "Circular shunt with acidosis: close the duct or shunt today.\nLow output on support: ECMO or surgical exclusion.",
     pit: "• Boluses for low BP.\n• Prostaglandin forever: it feeds the circular shunt.\n• Digoxin or verapamil with a delta wave.",
-    n: "Accessory pathway in about one in five.\nHighest-risk newborn group in many series.",
+    n: "Accessory pathways are common: look for pre-excitation.\nNewborns are the highest-risk group.",
     m: "Left ventricular size on daily echo, SpO₂ difference, rhythm.",
     w: "The leaking right side swells and pushes the septum on the left ventricle. More fluid means more swelling and less left output.",
     a: "Rhythm mapping before or during later surgery.\nWatch for block and SVT after cone repair." });
@@ -339,7 +339,7 @@
     do: "1. Plan extubation with ENT, by day, with a smaller tube and epinephrine nebulizer ready.\n2. Dexamethasone **0.5 mg/kg IV (max 10 mg)** from 6–12 h before if the airway is at risk.\n3. CPAP 5–10 cmH₂O splints a soft airway.\n4. Humidify, physiotherapy, gentle suction to a measured depth only.\n5. Slide tracheoplasty: neck flexed as the surgeon asks, minimal cuff, no blind suction.",
     call: "Failed extubation: bronchoscopy before the next try.\nSevere malacia: aortopexy or tracheostomy discussion.\nAir leak after tracheoplasty: surgeon at once.",
     pit: "• Salbutamol for malacia: it may soften the airway more.\n• Deep suction on a fresh tracheal suture line.",
-    n: "Malacia improves over 6–24 months.\nComplete tracheal rings in about half of slings.",
+    n: "Malacia improves over 6–24 months.\nA sling often comes with complete tracheal rings.",
     m: "Work of breathing, voice quality, safe swallow, and drain fluid color each shift.",
     w: "The cartilage grew under pressure and stayed soft. Removing the ring takes the pressure away but does not give the cartilage back.",
     a: "Airway plan and basic life support for parents.\nSwallow assessment." });

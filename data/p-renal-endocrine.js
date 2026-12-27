@@ -57,7 +57,7 @@ FBC, CRP, cultures and stool studies if febrile, bloody stool or sepsis is suspe
 Urine output and urinalysis once catheterized or passing urine.
 Reassess deficit clinically after each bolus — capillary refill, heart rate, mental state, urine output.`,
     treatment: `1. Shock: **balanced crystalloid or 0.9% sodium chloride 20 mL/kg IV/IO** rapidly; reassess and repeat **20 mL/kg** if shock persists.
-- Balanced fluid is a good first choice: it probably shortens the stay a little (Cochrane 2023).
+- Balanced fluid is a good first choice.
 2. After **40–60 mL/kg** without response, treat as refractory shock — look for sepsis, blood loss or another cause, and involve PICU.
 3. Replace the remaining deficit over **24 h** (48 h if hypernatremic) plus maintenance and ongoing losses, usually with 0.9% sodium chloride with potassium once urine is passed.
 4. Start oral/NG rehydration as soon as tolerated: oral rehydration solution **75 mL/kg over 4 h** for moderate dehydration, small frequent volumes.
@@ -66,7 +66,7 @@ Reassess deficit clinically after each bolus — capillary refill, heart rate, m
 7. Recheck electrolytes and gas at 4–6 h and after any rapid sodium shift.`,
     escalation: `Escalate to PICU for shock needing >40–60 mL/kg, altered consciousness, severe electrolyte disturbance, hypernatremia, AKI, or age <3 months with severe dehydration.
 Surgical review urgently for bilious vomiting, abdominal distension, blood per rectum or peritonism.
-Severe malnutrition: go slower and follow WHO principles, oral or NG first. In a 2025 trial, IV rehydration gave the same survival as oral, with no fluid overload seen.`,
+Severe malnutrition: go slower and follow WHO principles, oral or NG first.`,
     pitfalls: `• Under-resuscitating shock while waiting for blood results
 • Rapid correction of hypernatremic dehydration — seizures and cerebral edema; aim sodium fall ≤0.5 mmol/L/h
 • Adding potassium before urine output is established

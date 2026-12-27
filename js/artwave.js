@@ -85,7 +85,7 @@ var ARTWAVE = (function () {
     cpr: { chip: "CPR and ROSC", h: "Watch the diastolic pressure", num: false, H: 1, line: [30, "Goal 30 (infant 25)"], p: [[function () {
       var b = [[0.06, 1], [0.66, 1]], i; for (i = 0; i < 6; i++) b.push([2.3 + i * 0.545, 0.72, 0.22]); for (i = 0; i < 4; i++) b.push([5.75 + i * 0.5, 0.9 + i * 0.05]);
       return sim({ T: 7.4, p0: 58, beats: b, Rt: function (t) { return t < 1.2 ? 1.12 : t < 2.3 ? 0.62 : t < 5.7 ? 1.1 : 1.2; } }); }, 7.4, 0, ""]], kv: function (D) { return [["CPR diastolic", Math.round(Math.min.apply(null, D[0].slice(2200, 2750))), 0], ["Goal, child", 30, 0], ["First ROSC beat", Math.round(Math.max.apply(null, D[0].slice(2875, 3100))), 0]]; }, lab: [[1.6, "Arrest"], [3.8, "CPR"], [6.5, "ROSC"]], m: [[0, 3.38, -17, 1], [0, 5.88, 14, 2]],
-      n: ["**Diastolic during release:** 25 or more in an infant and 30 or more in a child went with better survival.", "**Sudden rise with organized beats:** return of circulation. Finish the cycle, then check."], d: "Diastolic too low: push harder, let the chest rise fully, change the compressor, give epinephrine. See **Cardiac arrest**." }
+      n: ["**Diastolic during release:** aim for 25 or more in an infant and 30 or more in a child.", "**Sudden rise with organized beats:** return of circulation. Finish the cycle, then check."], d: "Diastolic too low: push harder, let the chest rise fully, change the compressor, give epinephrine. See **Cardiac arrest**." }
   };
   var SETS = [
     { id: "art-line", title: "Can I trust the line?", k: ["normal", "over", "under", "flush", "level", "distal"], ids: ["arterial-line"] },

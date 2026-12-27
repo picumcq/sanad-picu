@@ -118,11 +118,11 @@ Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infection
 - Intrathecal antitoxin is not recommended (2025 review).
 4. Wound care: thorough debridement and cleaning of the entry wound after immunoglobulin has been given, removing necrotic tissue and foreign material.
 5. Stop further toxin: **metronidazole 7.5 mg/kg IV q6h (max 500 mg/dose)** for 7–10 days.
-- Penicillin is the fallback. Later trials found no difference in deaths.
+- Penicillin is the fallback.
 6. Control spasms and rigidity: **diazepam 0.1–0.2 mg/kg IV per dose, titrated and repeated**, or a scheduled regimen per local protocol.
 - If spasms threaten ventilation: midazolam infusion, neuromuscular blockade and full ventilation.
 7. Autonomic storms: first look for a trigger (pain, retention, hypoxia).
-- **Magnesium sulfate infusion**, by level and reflexes, with opioids. It cut spasms, ventilation and stay, but not deaths.
+- **Magnesium sulfate infusion**, by level and reflexes, with opioids. It reduces spasms.
 - Short-acting drugs on senior advice. A long-acting beta-blocker can cause collapse.`,
     escalation: `• PICU for all generalized tetanus — the course is measured in weeks, with tracheostomy, nutrition and rehabilitation planned early.
 • Anesthetic / ENT support for the difficult, spasm-prone airway.
@@ -332,7 +332,7 @@ Symptomatic malignant spinal cord compression in children: a single-center exper
 - Blood is pooled in the spleen, not lost or hemolyzed alone.
 • Typically in young children with HbSS whose spleen has not yet autoinfarcted; also occurs in older children with HbSC and sickle-beta thalassemia.
 • Hypovolemia and hypovolemic shock can develop fast; pallor, tachycardia, abdominal pain and a rapidly enlarging spleen are the bedside clues.
-• It recurs in up to half of cases, so every episode changes the long-term plan.
+• It often recurs, so every episode changes the long-term plan.
 • ABCDE, urgent hemoglobin and crossmatch, hematology involved from the start.`,
     differentials: `• Aplastic crisis (parvovirus B19) — hemoglobin drop with reticulocytopenia, not reticulocytosis, and no acute splenic enlargement
 • Hyperhemolysis and accelerated hemolysis in acute chest syndrome or infection
@@ -435,7 +435,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 4. Transfuse and correct coagulopathy for bleeding, falling platelets or planned surgery; keep the platelet and hemoglobin trends under daily review.
 5. Pneumoperitoneum, peritonitis, a fixed loop, or worse despite full medical care: **surgery early**, not at collapse.
 >> Extremely low birth weight | First operation
-> NEC likely | Laparotomy is probably better: death or disability 69% against 85% with a drain (2021 trial)
+> NEC likely | Laparotomy is probably better than a drain
 > Isolated perforation likely | Laparotomy or drain: no clear difference
 - A drain can also be a bridge in a baby too unstable for theater.
 6. Post-operative care: anticipate prolonged ventilation and ileus, central-line parenteral nutrition with meticulous line care, liver-protective nutrition strategies, and early dietetic / neonatal follow-up for short bowel and cholestasis.
