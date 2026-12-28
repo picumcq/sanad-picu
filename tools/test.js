@@ -362,7 +362,7 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   // a section id is also a class name: it must not be one the app styles as a layout of its own
   { const css = fs.readFileSync(__dirname + "/../css/app.css", "utf8").replace(/\/\*[\s\S]*?\*\//g, ""), OK = ["steps", "cases", "off"]; for (const p of o.PATHWAYS) for (const x of C(p.id).extra || []) assert(OK.includes(x[0]) || !new RegExp("\\." + x[0] + "(?![\\w-])").test(css), p.id + " section id is a style name: " + x[0]); }
   // the arrest log: facts are worked out from the events alone
-  const src = fs.readFileSync(__dirname + "/../js/codeblue.js", "utf8"), body = src.match(/  function facts\(\) \{[\s\S]*?\n  \}/)[0], run = (log, t) => new Function("asc", "now", body + "; return facts();")(() => log, () => t), at = (s, k, v) => ({ t: s * 1000, k, v });
+  const AR = require("./load.js").ARREST, run = (log, t) => AR.facts(log, t), at = (s, k, v) => ({ t: s * 1000, k, v });
   let f = run([at(0, "start"), at(10, "rhythm", "vf"), at(20, "shock"), at(140, "pause"), at(150, "rhythm", "vf"), at(152, "shock"), at(155, "resume"), at(160, "epi"), at(300, "rosc")], 400000);
   assert(f.shocks === 2 && f.epi === 1 && f.first === "vf" && f.pauses === 1 && f.longest === 15 && f.arrest === 300 && f.ccf === 95 && !f.wait && f.epiAt === 160000);
   f = run([at(0, "start"), at(30, "rhythm", "pvt")], 60000); assert(f.wait && f.kind === "s" && f.arrest === 60 && f.shocks === 0);
@@ -407,4 +407,38 @@ console.log("total:", n, "assertions");
 }
 { // 1.37.1: the Sources part holds references only; pitfalls, next steps and links are read while acting
   const a = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"); assert(/if \(k === "sources"\) return "src"; if \(\["next", "pitfalls", "related"\]\.indexOf\(k\) > -1\) return "act"/.test(a)); assert.strictEqual((a.match(/return "src"/g) || []).length, 1); console.log("version 1.37.1 checks: ok");
+}
+
+{ // 1.38: arrest decisions, input safety, one drug structure, evidence, atlas, boards
+  const assert = require("assert"), G = require("./load.js"), AR = G.ARREST, K = Object.keys(AR.RH), at = (s, k, v) => ({ t: s * 1000, k, v }), app = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"), cb = require("fs").readFileSync(__dirname + "/../js/codeblue.js", "utf8");
+  // every rhythm to every rhythm: the shock follows the latest rhythm only, whatever happened before
+  for (const a of K) for (const b of K) for (const shocked of [0, 1]) for (const epi of [0, 1]) {
+    const L = [at(0, "start"), at(20, "rhythm", a)]; if (shocked) L.push(at(25, "shock")); if (epi) L.push(at(30, "epi")); L.push(at(145, "rhythm", b)); const f = AR.facts(L, 146000), n = AR.next(f, 146000, () => "24 J"), g = AR.guard("shock", f, 146000), s = AR.shockable(b);
+    assert.equal(f.kind, s ? "s" : "n"); assert.equal(f.wait, s, a + ">" + b); if (s) { assert.equal(n.a, "shock"); assert.equal(g, null); } else { assert.notEqual(n.a, "shock", a + ">" + b); assert(!/shock now/i.test(n.txt)); assert(/not shockable/.test(g.t)); assert(AR.guard("m-amio", f, 146000)); assert.equal(n.a, epi ? "pause" : "epi", a + ">" + b + epi); }
+  }
+  const seq = (L, t) => { const f = AR.facts(L, t * 1000); return [f, AR.next(f, t * 1000, n => "E" + n), a => AR.guard(a, f, t * 1000)]; };
+  let [f, n, g] = seq([at(0, "start")], 5); assert.equal(n.a, "rhythm"); assert(/No rhythm/.test(g("shock").t));
+  // refractory VF: shock, shock, epinephrine, shock, amiodarone
+  const vf = [at(0, "start"), at(10, "rhythm", "vf")]; [f, n, g] = seq(vf, 12); assert(/E0/.test(n.txt) && !g("shock") && /second shock/.test(g("epi").t));
+  vf.push(at(15, "shock")); [f, n, g] = seq(vf, 40); assert.equal(n.a, "e-acc"); assert(/ago/.test(g("shock").t)); [f, n] = seq(vf, 121); assert(/charge to E1/.test(n.txt)); [f, n, g] = seq(vf, 140); assert(/Check rhythm/.test(n.txt) && /not confirmed/.test(g("shock").t));
+  vf.push(at(140, "rhythm", "vf"), at(143, "shock")); [f, n, g] = seq(vf, 150); assert.equal(n.a, "epi"); assert.equal(g("epi"), null); assert(/third shock/.test(g("m-amio").t)); vf.push(at(155, "epi"), at(270, "rhythm", "pvt"), at(272, "shock")); [f, n, g] = seq(vf, 280); assert.equal(n.a, "m-amio"); assert.equal(g("m-lido"), null); assert(/ago/.test(g("epi").t));
+  vf.push(at(285, "amio")); [f, n, g] = seq(vf, 340); assert.equal(n.a, "epi"); assert.equal(g("epi"), null); assert(/already given/.test(g("m-lido").t)); vf.push(at(395, "rhythm", "pea")); [f, n, g] = seq(vf, 400); assert.equal(n.a, "epi"); assert(/PEA/.test(g("shock").t)); // VF to PEA
+  vf.push(at(402, "epi"), at(520, "rhythm", "vf")); [f, n, g] = seq(vf, 521); assert(n.a === "shock" && /E3/.test(n.txt)); // back to VF: the energy continues
+  [f, n, g] = seq([at(0, "start"), at(5, "rhythm", "asy"), at(8, "epi")], 60); assert.equal(n.a, "pause"); assert(/interval/.test(g("epi").x)); assert(g("m-ca").pick && g("m-bic").pick && g("m-atr")); [f, n, g] = seq([at(0, "start"), at(5, "rhythm", "asy"), at(100, "rhythm", "asy"), at(8, "epi"), ].sort((a, b) => a.t - b.t), 190); assert.equal(n.a, "epi"); assert.equal(g("epi"), null);
+  [f, n] = seq([at(0, "start"), at(5, "rhythm", "vf"), at(6, "pause")], 14); assert.equal(n.a, "resume"); [f] = seq([at(0, "start"), at(5, "rhythm", "vf"), at(60, "rosc"), at(90, "rearrest")], 95); assert(f.kind === null && f.arrest === 65);
+  assert(!/[^.]confirm\(/.test(cb), "a browser alert would stop the clocks and the metronome"); assert(/visibilitychange/.test(cb) && /ed\.old|\.old"/.test(cb));
+  // patient card
+  assert(/APP\.patientHours \* 36e5 \|\| CodeBlue\.running\(\)/.test(app) && /data-act="newpt"/.test(app) && /CodeBlue\.correct/.test(app)); assert(G.RANGE.check("Weight (kg)", 0.05) && G.RANGE.check("pH", 72) && !G.RANGE.check("pH", 7.2) && G.RANGE.check("Hematocrit (%)", 300));
+  G.CORE_CALCS.concat(G.LIB_CALCS).forEach(c => assert(G.CALC_GROUPS.some(x => x.id === c.group), c.id + " group"));
+  // one drug structure
+  G.DRUGS.forEach(d => { const x = G.DRUGX[d.id]; assert(x && x.ind && x.mon, d.id); if (d.category !== "Respiratory") assert(x.crrt && x.ecmo, d.id + " CKRT and ECMO"); if (["amiodarone", "valproate", "ceftriaxone", "linezolid"].includes(d.id)) assert(x.inter, d.id); });
+  // evidence: neither epinephrine nor norepinephrine is presented as the preferred first agent
+  Object.keys(G.EVID.rows).forEach(id => { const e = G.EVID.by(id); assert(G.PATHWAYS.some(p => p.id === id) && e && e.rows.length > 1, id); e.rows.forEach(r => assert(G.EVID.names[r[0]] && r[1] && r[2], id)); assert(/DOI|PMID/.test(e.ref[2]), id); });
+  const ss = JSON.stringify([G.PATHWAY_CONTENT["septic-shock"], G.DEPTH["septic-shock"], G.DRUG_CONTENT.norepinephrine, G.DRUG_CONTENT["epinephrine-inf"]]); assert(/insufficient to prefer either/.test(ss) && !/first-line vasopressor|epinephrine is preferred|Norepinephrine is preferred/.test(ss)); assert(G.EVID.by("septic-shock").rows.some(r => r[0] === "n" && /Epinephrine or norepinephrine/.test(r[1])));
+  Object.keys(G.CASES).forEach(id => assert(G.PATHWAYS.some(p => p.id === id) && G.CASES[id].split("\n").every(l => l.split(" | ").length === 2), id));
+  // atlas: every figure in one category
+  const cat = G.ATLAS.CATS.flatMap(c => c.figs); assert.equal(new Set(cat).size, cat.length); G.FIGURES.forEach(f => { assert(G.ATLAS.catOf(f.id), f.id); assert(G.ATLAS.kind(f)[1]); if (/^(ecg|art|vent-m|hf)/.test(f.id)) assert.equal(G.ATLAS.kind(f)[0], "sim"); }); assert.equal(cat.length, G.FIGURES.length);
+  // doses agree between chapters, limits, emergency sheet and drug pages
+  const ok = new Set(require("./consistency-ok.json").reviewed), odd = require("./consistency.js")().map(x => x.slice(0, 3).join(" | ")).filter(x => !ok.has(x)); assert.deepEqual(odd, []);
+  const v = require("./verify.js"); console.log("version 1.38 checks: ok. Independent calculations: " + v.checks + ". Calculator edge cases: " + v.runs + " over " + v.calcs + " tools, " + v.flagged + " stopped by the range check");
 }

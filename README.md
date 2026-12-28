@@ -1,6 +1,6 @@
 # Sanad PICU
 
-Pediatric intensive care at the bedside: 144 pathways, 165 drugs, 155 calculators, 22 scores, an arrest timer and a weight-based emergency sheet. Installs on a phone and works offline.
+Pediatric intensive care at the bedside: 185 pathways, 165 drugs, 167 calculators, 32 scores, an arrest timer, daily boards, a visual atlas and a weight-based emergency sheet. Installs on a phone and works offline.
 
 Live: https://sanadpicu.pages.dev/ (mirror: https://picumcq.github.io/sanad-picu/)
 
@@ -20,6 +20,12 @@ No build step. Open `index.html` through any local web server.
 | Monitor, key numbers, why, next steps | `data/depth-a.js`, `data/depth-b.js` |
 | Scores and calculators | `data/s-*.js`, `data/c-lib-*.js` |
 | The change log shown in the app | `data/revisions.js` |
+| Extra regimens, input ranges, electrolyte and exchange prescriptions | `data/n-safe.js` |
+| Indication, monitoring, interactions, newborn, CKRT and ECMO for each drug | `data/n-drugx.js` |
+| Guideline grades and educational cases | `data/n-evid.js`, `data/n-cases.js` |
+| Arrest decisions | `js/arrestcore.js` (rules), `js/codeblue.js` (page) |
+| Rounding, fluid and cardiac boards | `js/boardcore.js` (arithmetic), `js/boards.js` (page) |
+| Atlas categories, comparison and self-test | `js/atlas.js` |
 | Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams) |
 
 Before publishing:
@@ -29,8 +35,10 @@ node tools/test.js
 node tools/stamp.js
 ```
 
+`test.js` also runs `verify.js` (every calculator recalculated independently, at its limits, with missing values and wrong units) and `consistency.js` (doses compared between chapters, limits, emergency sheet and drug pages). The human part is described in `tools/CLINICAL-REVIEW.md`.
+
 `stamp.js` rebuilds `sw.js`, so installed copies pick up the new version.
 
 ## Privacy
 
-Weight and age stay in the browser and are forgotten after four hours. Nothing is sent anywhere.
+Weight and age stay in the browser. After four hours they are set aside until a clinician confirms the same patient, and after twelve they are deleted. Arrest records are kept for 24 hours and boards for 48 hours, without a name. Nothing is sent anywhere.

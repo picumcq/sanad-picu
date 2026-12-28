@@ -196,7 +196,7 @@ function addAlgo(id, title, t) {
 > **Balanced crystalloid 10–20 mL/kg (max 1,000 mL)**, reassess after each bolus, up to 40–60 mL/kg in the first hour
 ! Hepatomegaly, crackles or rising oxygen requirement: stop fluid
 ? Shock persists? || No || Monitor, repeat lactate, source control || Yes
-% Vasoactive, start peripherally || Cold shock | **Epinephrine 0.05–0.3 mcg/kg/min** || Warm shock | **Norepinephrine 0.05–0.3 mcg/kg/min**
+% Start a vasoactive infusion peripherally. Either agent is acceptable first; choose by physiology || Myocardial dysfunction, low output | **Epinephrine 0.05–0.3 mcg/kg/min** || Low systemic vascular resistance | **Norepinephrine 0.05–0.3 mcg/kg/min**
 > Arterial line, echo, correct glucose, calcium and potassium. Source control
 ? Catecholamine-resistant? || Yes || Second agent by echo: vasopressin or milrinone ;; Adrenal insufficiency suspected: **hydrocortisone 2 mg/kg IV (max 100 mg)** || No
 ? Respiratory failure or altered consciousness? || Yes || Intubate with vasoactive running. **No etomidate** || No
@@ -223,7 +223,7 @@ function addAlgo(id, title, t) {
 ? Converted? || Yes || 12-lead ECG, observe || No
 > **Adenosine 0.1 mg/kg IV (max 6 mg)**, rapid flush, record the strip
 > No response: **0.2 mg/kg IV (max 12 mg)**, then a third dose of 0.3 mg/kg IV (max 12 mg)
-? Still in SVT, or immediate recurrence? || Yes || Electrophysiology advice ;; **Amiodarone 5 mg/kg IV (max 300 mg)** over 20–60 min, or **procainamide 15 mg/kg IV** over 30–60 min ;; Not both || No
+? Still in SVT, or immediate recurrence? || Yes || **Synchronized cardioversion** if adenosine fails ;; Electrophysiology advice: **procainamide 15 mg/kg IV** over 30–60 min ;; If not available, **amiodarone 5 mg/kg IV (max 300 mg)** over 30–60 min. Not both || No
 ! Irregular wide-complex rhythm (pre-excited atrial fibrillation): no adenosine, no AV nodal blocker
 = Correct electrolytes. Cardiology: prophylaxis, assessment for WPW`);
 
@@ -408,8 +408,8 @@ function addAlgo(id, title, t) {
 > MRI with vessel imaging. If delayed: CT and CT angiography
 ? Sickle cell disease? || Yes || **Transfuse without waiting for MRI** ;; Hb below 100 g/L: simple transfusion, then exchange ;; Above 100 g/L: exchange || No
 % Imaging || Arterial ischemia | Continue below || Hemorrhage | Neurosurgery, correct coagulopathy, head 30° ;; Urgent vessel imaging || Venous sinus thrombosis | Anticoagulate in most cases, treat the infection, monitor vision || Normal | Migraine, postictal deficit, functional
-? Large-vessel occlusion? || Yes || **Thrombectomy center immediately** || No
-> No routine thrombolysis outside a specialist protocol
+? Large-vessel occlusion? || Yes || **Thrombectomy center immediately** ;; From 6 years: within 6 h, or up to 24 h with salvageable tissue ;; Under 6 years: an option in a center with pediatric experience || No
+> Stroke neurologist decides on **IV alteplase**: within 4.5 h of onset, from 28 days, disabling deficit, hemorrhage excluded
 > Hemorrhage excluded: **aspirin 3–5 mg/kg PO (max 300 mg)**, unless dissection or cardioembolism requires anticoagulation
 ! Avoid hypotension, especially in moyamoya. Treat temperature above 38 °C
 ? Falling GCS or large MCA infarction? || Yes || PICU, ICP management, neurosurgery || No
@@ -447,7 +447,7 @@ function addAlgo(id, title, t) {
 ? GCS 8 or less, pupillary change or bradycardia? || Yes || **3% saline 2–5 mL/kg IV (max 250 mL)** or mannitol 0.25–1 g/kg IV (max 100 g) ;; Intubate, emergency tap or external drain || No
 > CT or rapid MRI, compared with previous. Shunt series
 ! **Unchanged ventricles do not exclude malfunction**
-? Fever, abdominal signs, wound changes, or surgery within 6 months? || Yes || Shunt tap by neurosurgery, blood culture ;; **Vancomycin 20 mg/kg IV q6h plus cefepime 50 mg/kg IV q8h (max 2 g)** || No
+? Fever, abdominal signs, wound changes, or surgery within 6 months? || Yes || Shunt tap by neurosurgery, blood culture ;; **Vancomycin 20 mg/kg IV q6h (max 2.5 g) plus cefepime 50 mg/kg IV q8h (max 2 g)** || No
 % Conclusion || Malfunction | Urgent revision. NPO, crossmatch || Infection | Remove hardware, external drain, antibiotics || Neither, still symptomatic | Admit, repeat examination and imaging
 ? Sudden deterioration while waiting? || Yes || Treat as herniation, operating room || No
 = Repeated malfunction: consider alternative CSF diversion`);

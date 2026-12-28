@@ -384,7 +384,8 @@ Review active infusions: neuromuscular blockade must have worn off (train-of-fou
 • Escalating doses without documented distress.
 • Asking parents to decide alone.
 • Leaving the bedside after extubation.`,
-    sources: `Weise KL, Okun AL, Carter BS, et al. Guidance on Forgoing Life-Sustaining Medical Treatment. Pediatrics. 2017;140(3):e20171905. DOI: 10.1542/peds.2017-1905. PMID: 28847979.
+    sources: `Derrington S, Broden Arciprete EG, Lin MC, et al. Society of Critical Care Medicine 2026 Guidelines on the Care and Management of Pediatric and Neonatal Intensive Care Patients at the End of Life. Pediatr Crit Care Med. 2026;27(4):518-536. DOI: 10.1097/PCC.0000000000003914. PMID: 41860325. (Abstract read.)
+Weise KL, Okun AL, Carter BS, et al. Guidance on Forgoing Life-Sustaining Medical Treatment. Pediatrics. 2017;140(3):e20171905. DOI: 10.1542/peds.2017-1905. PMID: 28847979.
 Cremer R, de Saint Blanquat L, Birsan S, et al. Withholding and withdrawing treatment in pediatric intensive care. Update of the GFRUP recommendations. Arch Pediatr. 2021;28(4):325-337. DOI: 10.1016/j.arcped.2021.03.004. PMID: 33875345.
 ${SCCM} (Ethics and end-of-life care.)
 ${FZB}

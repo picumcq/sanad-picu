@@ -204,8 +204,11 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 - Treat a lasting hyperglycemia to 7.8–10 mmol/L (140–180 mg/dL), and avoid below 3.3 (60 mg/dL).
 - Treat hypotension firmly, especially with moyamoya or another narrowed artery.
 2. Urgent stroke / neurology and hematology consultation — treatment decisions in pediatric stroke are specialist-led.
-3. Thrombolysis is generally NOT recommended in children outside specialist consultation and protocol settings; do not give adult-protocol alteplase routinely.
-4. Mechanical thrombectomy may be considered in selected children with large-vessel occlusion at an experienced center — early referral is essential.
+3. **IV alteplase may be considered** within 4.5 h of onset, from 28 days to 18 years, for a disabling deficit with ischemic stroke confirmed and hemorrhage excluded (AHA/ASA 2026).
+- Decision and dose by the stroke neurologist. Efficacy in children is not established
+4. **Thrombectomy for large-vessel occlusion**, by an operator with pediatric experience. Refer immediately:
+- From 6 years: within 6 h, or up to 24 h if imaging shows salvageable tissue
+- 28 days to 6 years: a reasonable option in selected children
 5. Arterial ischemic stroke, hemorrhage excluded: **aspirin 3–5 mg/kg PO (max 300 mg)** daily
 - Unless specialists choose anticoagulation for a cardioembolic source or dissection
 6. Sickle cell stroke: transfuse within hours, even before the MRI, with hematology.
@@ -235,7 +238,7 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • Forgetting cardiac sources: undiagnosed congenital heart disease and endocarditis.`,
     sources: `Ferriero DM, Fullerton HJ, Bernard TJ, et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association / American Stroke Association. Stroke. 2019;50(3):e51-e96. DOI: 10.1161/STR.0000000000000183. (Full text read.)
 Royal College of Paediatrics and Child Health. Stroke in childhood: clinical guideline for diagnosis, management and rehabilitation. 2017.
-Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. DOI: 10.1161/STR.0000000000000513. PMID: 41582814. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
+Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. DOI: 10.1161/STR.0000000000000513. PMID: 41582814. (Pediatric recommendations read in the AHA news release and the International Pediatric Stroke Organization summary, not in the full text.)`
   },
   "gbs-weakness": {
     presentation: `Guillain–Barré syndrome: progressive, symmetric, ascending flaccid weakness with areflexia over days to 4 weeks, often 1–3 weeks after a respiratory or GI infection.

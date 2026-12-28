@@ -26,8 +26,10 @@ ECG and chest radiograph; consider CT or surgical review if an occult source (ab
 2. Fluid bolus **10–20 mL/kg** balanced crystalloid (max per bolus per local policy), reassess after each bolus
 - Stop if hepatomegaly, crackles or worsening oxygen requirement
 3. If fluid-refractory, start vasoactive support — do not delay for central access; peripheral or IO infusion is acceptable initially.
-4. **Epinephrine 0.05–0.3 mcg/kg/min** infusion for cold shock
-- **Norepinephrine 0.05–0.3 mcg/kg/min** for warm shock, titrated to perfusion and age-appropriate MAP
+4. Vasoactive infusion, chosen by physiology and titrated to perfusion and age-appropriate MAP:
+- Low cardiac output: **epinephrine 0.05–0.3 mcg/kg/min**
+- Low systemic vascular resistance: **norepinephrine 0.05–0.3 mcg/kg/min**
+- In septic shock neither is established as the preferred first agent
 5. Give broad-spectrum antibiotics within 1 hour if sepsis is possible, after blood cultures if this does not delay them.
 6. Correct hypocalcemia, hypokalemia and hypoglycemia — all worsen myocardial performance.
 7. Reassess phenotype with echo and escalate early (see Escalation) if perfusion does not improve.`,
@@ -69,7 +71,12 @@ Reassess fluid responsiveness and overload signs after every bolus.`,
 2. Fluid boluses **10–20 mL/kg** balanced crystalloid, reassessing after each
 - Up to **40–60 mL/kg in the first hour** where intensive care is available and there are no signs of overload
 3. Fluid-refractory shock → start vasoactive infusion peripherally or via IO while central access is secured.
-4. Cold shock: **epinephrine 0.05–0.3 mcg/kg/min**. Warm shock: **norepinephrine 0.05–0.3 mcg/kg/min**. Titrate to perfusion, capillary refill and MAP.
+4. **Epinephrine or norepinephrine, 0.05–0.3 mcg/kg/min.** Evidence is insufficient to prefer either as the first agent (SSC 2026). Choose by physiology:
+>> Dominant finding | Common choice in practice
+> Myocardial dysfunction, low cardiac output | Epinephrine
+> Low systemic vascular resistance | Norepinephrine
+---
+- Titrate to perfusion, capillary refill and MAP
 5. Catecholamine-resistant shock with suspected or proven adrenal insufficiency:
 - **Hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h
 6. Correct glucose, ionized calcium and potassium; transfuse if hemoglobin is low with ongoing poor oxygen delivery per local threshold.
@@ -293,14 +300,17 @@ Adenosine response is itself diagnostic: termination suggests AV-node-dependent 
 - **adenosine 0.2 mg/kg IV** (max **12 mg**)
 - Still in SVT: a third dose, **adenosine 0.3 mg/kg IV (max 12 mg)**, and expert help
 5. Unstable: **synchronized cardioversion 0.5–1 J/kg** under sedation if it does not delay the shock; if unsuccessful, **2 J/kg**.
-6. Recurrent or refractory. Do not stack drugs without electrophysiology advice:
+6. Adenosine fails: **synchronized cardioversion** without delay. Atrial flutter: cardioversion first.
+7. Recurrent or refractory, with electrophysiology advice. One drug, not both:
 >> Drug | Dose
-> Amiodarone | **5 mg/kg IV (max 300 mg)** over 20–60 min ;; Then **5–15 mcg/kg/min**
-> Procainamide | **15 mg/kg IV** over 30–60 min
+> Procainamide, first choice | **15 mg/kg IV** over 30–60 min
+> Amiodarone, second choice | **5 mg/kg IV (max 300 mg)** over 30–60 min, never faster in SVT ;; Then **5–15 mcg/kg/min**
 > Sotalol | Per cardiology
-7. After conversion: 12-lead ECG, correct electrolytes, cardiology review for prophylaxis and WPW risk assessment.`,
+8. Tachycardia-induced cardiomyopathy: slow the rate first with expert advice. Cardioversion can precipitate collapse, so have pacing and ECMO support ready.
+9. After conversion: 12-lead ECG, correct electrolytes, cardiology review for prophylaxis and WPW risk assessment.`,
     escalation: `Any unstable SVT → resuscitation team and cardiology immediately.
 Failure of two adenosine doses or immediate recurrence → cardiology / electrophysiology before further drug stacking.
+Cardiogenic shock from SVT: inotropic support, early positive-pressure support, avoid vasopressors before rhythm control, and contact the ECMO center.
 SVT with heart failure or cardiomyopathy → PICU admission and urgent rhythm control.
 Wide-complex or irregular pre-excited rhythms → specialist management; avoid AV nodal blockade in pre-excited AF.`,
     pitfalls: `• Adenosine given slowly or without a rapid flush — it is metabolized within seconds and is ineffective
@@ -308,7 +318,8 @@ Wide-complex or irregular pre-excited rhythms → specialist management; avoid A
 • Verapamil in infants — can cause cardiovascular collapse; not a pediatric SVT drug
 • Treating sinus tachycardia from sepsis / hypovolemia as SVT
 • Sedating for cardioversion while the unstable child waits — shock first if sedation would delay`,
-    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885. — tachycardia with a pulse algorithm.`
+    sources: `Breinig S, Amadieu R, Béranger A, et al. Clinical practice guidelines: management of non-post-operative supraventricular tachycardia in neonates and children hospitalized in a PICU. Ann Intensive Care. 2026;16:100160. DOI: 10.1016/j.aicoj.2026.100160. PMID: 42861350.
+Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885. — tachycardia with a pulse algorithm.`
   },
   "bradycardia-block": {
     presentation: `Bradycardia with poor perfusion is a pre-arrest state in children — the most common cause is hypoxia, not primary cardiac disease.

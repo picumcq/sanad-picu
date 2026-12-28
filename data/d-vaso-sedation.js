@@ -23,7 +23,8 @@ Extravasation causes tissue necrosis; splanchnic and digital ischemia at high/pr
 > Start | **0.1 mcg/kg/min**
 > Usual | **0.05–1 mcg/kg/min**
 > Highest, with the attending | **2 mcg/kg/min**
-Predominantly alpha-1 vasoconstriction with modest beta-1 inotropy — first-line vasopressor for fluid-refractory warm/distributive (e.g. septic) shock.
+Predominantly alpha-1 vasoconstriction with modest beta-1 inotropy: selected when low systemic vascular resistance dominates.
+In septic shock, evidence is insufficient to prefer norepinephrine or epinephrine as the first agent (SSC 2026).
 Central access preferred; dilute peripheral infusion via a large proximal vein is acceptable short-term with close site monitoring.`,
     preparation: `Standardized concentration commonly **0.05–0.1 mg/mL** (e.g. 5–10 mg in 100 mL, or per local standardized chart) in 5% dextrose or 0.9% sodium chloride.
 Use the dilute end (0.05 mg/mL) peripherally; higher concentrations centrally per local policy.

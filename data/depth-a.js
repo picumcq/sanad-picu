@@ -182,10 +182,11 @@ Document the first lactate, time of antibiotics and time of vasoactive start.` }
 Antibiotics: within 1 h in shock, within 3 h when sepsis is possible but there is no shock.
 Vasoactive-Inotropic Score above 15–20 indicates severe shock.`,
 m: `Capillary refill, pulse volume and extremity temperature to guide therapy; lactate every 1–2 h until it is falling.
-MAP between the 5th and 50th percentile for age, or higher, is a reasonable goal.
+MAP goal: at least the 5th percentile for age. Evidence is insufficient to choose the 5th or the 50th percentile as target (SSC 2026).
 Glucose, ionized calcium and potassium every 2–4 h. Serial echo is more informative than a single central venous pressure.`,
-w: `Children, especially infants, often have myocardial depression with high systemic vascular resistance, so epinephrine is preferred in cold shock.
-Norepinephrine is preferred in vasodilatory shock
+w: `Children, especially infants, often have myocardial depression with high systemic vascular resistance, which is the physiological reason epinephrine is often chosen for low cardiac output.
+Norepinephrine raises systemic vascular resistance and is often chosen when vasodilation dominates
+This is physiological reasoning, not a guideline recommendation: evidence is insufficient to prefer either as the first agent
 Capillary leak persists for 24–48 h; fluid given later mainly contributes to edema.
 Fluid beyond volume responsiveness increases the risk of respiratory failure and AKI.`,
 a: `Source control as soon as safe, ideally within 6–12 h: drainage, debridement, removal of infected catheters.
