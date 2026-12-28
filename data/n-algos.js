@@ -176,6 +176,19 @@ var ALGOS = (function () {
 % Severity || Mild | Vancomycin orally 10 mg/kg (max 125 mg) every 6 h ;; or metronidazole orally || Severe | Vancomycin orally 10 mg/kg (max 500 mg) every 6 h || Fulminant | Vancomycin by tube, and by rectum with ileus ;; Metronidazole IV ;; PICU and surgeon
 ? Improved in 3–5 days? || No || Assess colonic drug delivery ;; CT, GI, infectious diseases || Yes
 = 10-day course complete, no repeat test, isolation until 48 h of normal stool` },
+    { ids: ["procedural-sedation"], title: "Procedural sedation: from request to discharge", src: "AAP/AAPD 2019, reaffirmed 2025; Korean guideline 2026; Harriet Lane 2026 (under Sources). The sequence is a teaching layout.", t: `
+* Procedure requested in a spontaneously breathing child
+? Achievable with distraction, sucrose, topical or local anesthesia? || Yes || No sedative || No
+? ASA III–V, difficult airway, OSA, mediastinal mass, or unstable? || Yes || **Anesthesiology first** ;; Controlled environment or secured airway || No
+? Fasted: clear liquids 2 h, human milk 4 h, formula or light meal 6 h? || No || Elective: delay ;; Urgent: weigh the risk, lightest effective sedation || Yes
+> Consent, SOAPME, second clinician, SpO₂, ECG, BP, **capnography**. Rescue drugs drawn up. Time-out
+% Goal || Painful | **Ketamine 1 mg/kg IV (max 150 mg)** ;; Or midazolam, then fentanyl ;; Plus local anesthesia || Painless, still | **Dexmedetomidine 2–3 mcg/kg IN (max 200 mcg)** ;; Or propofol by a credentialed team || Anxiolysis | **Midazolam 0.2 mg/kg IN (max 10 mg)** or 0.5 mg/kg PO (max 20 mg)
+> Wait for the peak, score depth (UMSS), then repeat a smaller dose if required
+? Capnogram lost, SpO₂ below 90% or apnea? || Yes || **Stop.** 100% oxygen, jaw thrust ;; Chest effort present: CPAP, treat as obstruction or laryngospasm ;; No effort: bag-mask ventilation, reversal || No
+? Maximum planned dose reached, conditions inadequate? || Yes || Stop, recover, involve anesthesiology || No
+! Procedure ends: **stimulus gone, highest risk of apnea.** Remain at the bedside
+> Observations every 5 min until awakening, then every 10–15 min
+= Aldrete 9 or more, awake 20 min unstimulated, room-air SpO₂ and consciousness at baseline` },
     { ids: ["thyroid-storm"], title: "Thyroid storm: treatment sequence", src: "Rogers' Textbook ch. 109, European guideline 2022, Japanese guideline 2016 (under Sources).", t: `
 * Hyperpyrexia, marked tachycardia and altered mental status with goiter or known Graves disease
 > TSH, free T4 and T3, cortisol, CBC, liver function tests, cultures. **Do not wait for them**

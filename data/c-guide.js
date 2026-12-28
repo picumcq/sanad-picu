@@ -1,6 +1,9 @@
 "use strict";
 /* Under each tool and score: [how to interpret, good to know, extra references]. Empty first item = a plain unit or volume sum with nothing to interpret. */
 var GUIDE = {
+  "sedation-plan": ["The first dose is a starting dose. Wait for the peak, reassess depth, then repeat.\nMaximum planned dose reached without adequate conditions: stop and involve anesthesiology.", "Draw up rescue drugs before the sedative.\nThe plan does not replace the airway assessment or ASA classification."],
+  "umss": ["Moderate sedation corresponds to 2, deep sedation to 3.\nA score of 4 requires immediate airway assessment.", "Assess immediately before each dose and every 5–10 min.\nKetamine produces dissociation: the scale does not describe its depth."],
+  "aldrete": ["9 or more: proceed to the discharge checklist.\nAny item of 0: assess the patient immediately.", "Record a baseline score before sedation."],
   /* ---------- Respiratory ---------- */
   oi: [">> OI, on a ventilator | PARDS\n> Below 4 | Below the PARDS threshold\n> 4 to below 16 | Mild to moderate\n> 16 or above | Severe", "Grade it at least 4 hours after the diagnosis, not on the first blood gas.\nMean airway pressure is in cmH₂O. A higher pressure for the same PaO₂ raises OI, which P/F does not show.\nMonitor the trend after recruitment, prone position or nitric oxide.\nMany centers discuss ECMO when OI stays above 40; use your center's limit."],
   osi: [">> OSI, on a ventilator | PARDS\n> Below 5 | Below the PARDS threshold\n> 5 to below 12 | Mild to moderate\n> 12 or above | Severe", "For use without arterial access.\nOnly valid when SpO₂ is 97% or less: reduce FiO₂ first, then measure.\nPoor perfusion, motion artifact and dark skin pigmentation reduce SpO₂ accuracy. Obtain a blood gas when the result affects management."],

@@ -210,8 +210,9 @@ Tolerance, dependence and withdrawal with prolonged use; metabolite accumulation
     source: `DailyMed: MORPHINE SULFATE injection — US FDA product label, Hospira, Inc., revised 2021.` },
   "ketamine": { dosePerKg: 1.5,
     infusion: `>> Use | Dose
-> RSI or procedure, IV | **1.5 mg/kg**, range 1–2
-> No IV access, IM | 4–5 mg/kg, per procedural sedation protocol
+> RSI, IV | **1.5 mg/kg**, range 1–2
+> Procedural sedation, IV | **1 mg/kg** over 60 s, then 0.5 mg/kg as required
+> No IV access, IM | 4 mg/kg once, repeat 2–4 mg/kg after 10–15 min
 > Sedation during mechanical ventilation | **0.1–0.5 mg/kg/h**, added to another drug
 > Severe asthma | Load 0.5–1 mg/kg ;; Then **0.5–2 mg/kg/h**, with a benzodiazepine for emergence
 Dissociative agent: maintains airway reflexes and blood pressure better than most sedatives, but apnea still occurs — full monitoring and airway skills are mandatory.`,
