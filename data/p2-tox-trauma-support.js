@@ -3,18 +3,18 @@
 Object.assign(PATHWAY_CONTENT, {
   "scorpion-envenomation": {
     presentation: `Endemic in Saudi Arabia and the Gulf — medically important species include Leiurus quinquestriatus and Androctonus crassicauda; most stings cause local pain only.
-Severe envenomation (grades III–IV) is an autonomic storm: initial cholinergic phase (vomiting, sweating, salivation, priapism, bradycardia) then adrenergic phase (hypertension, tachycardia, hyperglycemia).
+Severe envenomation (grades III–IV) is an autonomic storm: initial cholinergic phase (vomiting, diaphoresis, salivation, priapism, bradycardia) then adrenergic phase (hypertension, tachycardia, hyperglycemia).
 Life threats are catecholamine myocarditis with cardiogenic shock and pulmonary edema, typically within 1–4 h of the sting.
 Small children are at highest risk — same venom load in a smaller body. Assess ABCDE and grade severity on arrival.`,
     differentials: `• Organophosphate poisoning — cholinergic signs but no sting history, miosis and bronchorrhea dominate
-• Snake bite envenoming — local swelling / fang marks, coagulopathy or neurotoxicity
+• Snake bite envenoming — local edema / fang marks, coagulopathy or neurotoxicity
 • Acute myocarditis of viral cause
 • Cardiogenic pulmonary edema from congenital heart disease
 • Anaphylaxis — urticaria, bronchospasm, angioedema
 • Pheochromocytoma / sympathomimetic toxicity (rare)`,
     investigations: `Bedside: continuous ECG, BP and SpO₂ monitoring, strict fluid balance, frequent GCS / perfusion checks.
-Labs: blood gas, glucose (hyperglycemia common), U&E, troponin, CK, FBC, coagulation.
-ECG: tachy- or bradyarrhythmia, ST changes, prolonged QT. Chest X-ray if respiratory signs — pulmonary edema.
+Laboratory: blood gas, glucose (hyperglycemia common), U&E, troponin, CK, CBC, coagulation.
+ECG: tachy- or bradyarrhythmia, ST changes, prolonged QT. Chest radiograph if respiratory signs — pulmonary edema.
 Echocardiogram in any severe grade — quantifies myocardial dysfunction and guides inotrope choice.
 Do not delay treatment for venom identification — management is by clinical grade, not species confirmation.`,
     treatment: `1. ABCDE, continuous monitoring, IV access; grade severity and involve PICU and toxicology / poison center early in grades III–IV.
@@ -22,7 +22,7 @@ Do not delay treatment for venom identification — management is by clinical gr
 3. Alpha blockade is the cornerstone. Give it early: **prazosin 30 mcg/kg (max 0.5 mg) PO/NG per dose**.
 - Repeat after 3 h by response, then every 6 h, usually no more than 4 doses.
 - Go on until hands and feet are warm and dry.
-4. Watch for first-dose hypotension after prazosin — lie flat, give **0.9% saline 10 mL/kg IV** if hypotensive and no pulmonary edema.
+4. Monitor for first-dose hypotension after prazosin — lie flat, give **0.9% saline 10 mL/kg IV** if hypotensive and no pulmonary edema.
 5. Pulmonary edema / cardiogenic shock: high-flow O₂, CPAP if tolerated, and **dobutamine infusion 5–15 mcg/kg/min IV** titrated to perfusion; add prazosin for afterload reduction.
 6. Hypertension with pulmonary edema: prazosin first; avoid pure beta blockade, which leaves alpha vasoconstriction unopposed.
 7. Bradycardia with hypotension: **atropine 0.02 mg/kg (min 0.1 mg, max 0.5 mg) IV**; treat hyperglycemia only if severe.
@@ -48,18 +48,18 @@ Isbister GK, Bawaskar HS. Scorpion envenomation. N Engl J Med. 2014;371(5):457-4
   },
   "snake-bite": {
     presentation: `Envenoming syndromes: neurotoxic (descending flaccid paralysis, ptosis, ophthalmoplegia, bulbar failure), hemotoxic (spontaneous bleeding, incoagulable blood, shock), cytotoxic (painful progressive swelling, blistering, necrosis) or mixed — vipers predominate in Saudi Arabia / the Gulf.
-Severity markers: swelling crossing joints or involving >half the limb, neuro signs, bleeding, hypotension, reduced consciousness.
+Severity markers: edema crossing joints or involving >half the limb, neurological signs, bleeding, hypotension, reduced consciousness.
 ABCDE first — respiratory paralysis and shock kill before local effects do.
-Record bite time, snake description / photo if safe, first aid applied, and progression of swelling (mark the edge hourly).`,
+Record bite time, snake description / photo if safe, first aid applied, and progression of edema (mark the margin hourly).`,
     differentials: `• Scorpion envenomation — autonomic storm rather than paralysis / coagulopathy
 • Cellulitis or necrotizing soft tissue infection at the bite site
 • Compartment syndrome from other trauma
 • Anaphylaxis to antivenom mimicking envenoming progression
 • Guillain–Barré syndrome / myasthenia in delayed neurotoxic presentations
 • DIC / sepsis causing coagulopathy in a bitten child`,
-    investigations: `Bedside: neuro observations, respiratory function (single-breath count, bulbar signs), swelling measurement and marking, urine color / output.
-20-minute whole blood clotting test (20WBCT): 2 mL venous blood in a clean dry glass tube, left undisturbed 20 min — failure to clot indicates coagulopathy (viper).
-Labs: FBC, PT/APTT, fibrinogen, D-dimer, U&E, CK, LFT, blood gas, group and crossmatch; repeat coagulation 6-hourly after antivenom.
+    investigations: `Bedside: neurological observations, respiratory function (single-breath count, bulbar signs), edema measurement and marking, urine color / output.
+20-minute whole blood coagulation test (20WBCT): 2 mL venous blood in a clean dry glass tube, left undisturbed 20 min — failure to clot indicates coagulopathy (viper).
+Laboratory: CBC, PT/APTT, fibrinogen, D-dimer, U&E, CK, LFT, blood gas, type and crossmatch; repeat coagulation 6-hourly after antivenom.
 ECG and renal function in severe cases; compartment pressure measurement only if compartment syndrome is genuinely suspected.
 Do not apply a tourniquet for investigations, and do not wait for species identification to treat.`,
     treatment: `1. ABCDE: immobilize the child and the bitten limb at heart level; remove rings / constrictions; analgesia **paracetamol 15 mg/kg (max 1 g)** — avoid NSAIDs if coagulopathy possible.
@@ -68,7 +68,7 @@ Do not apply a tourniquet for investigations, and do not wait for species identi
 > Neurotoxic, cobra or krait type | Pressure immobilization bandage per WHO guidance; its value is debated (BMJ 2022)
 > Viper | Immobilize and splint only
 3. Contact the poison center / regional snakebite service immediately — antivenom choice and dose are product- and region-specific.
-4. Antivenom indications: systemic envenoming — neurotoxicity, coagulopathy / spontaneous bleeding, cardiovascular instability, or severe rapidly progressive local swelling.
+4. Antivenom indications: systemic envenoming — neurotoxicity, coagulopathy / spontaneous bleeding, cardiovascular instability, or severe rapidly progressive local edema.
 5. Antivenom dose is set by the product and regional protocol. **Do not scale it down by weight:** the venom load is the same, so a child gets the adult first dose.
 - Give by IV infusion, with **epinephrine drawn up and ready**.
 6. Before and during antivenom:
@@ -77,13 +77,13 @@ Do not apply a tourniquet for investigations, and do not wait for species identi
 7. Supportive care: **0.9% saline 10–20 mL/kg IV** for hypotension; blood products only for active bleeding — they do not correct venom coagulopathy while venom is unneutralized.
 8. Neurotoxic respiratory failure: early intubation and ventilation; anticholinesterase (neostigmine) trial only on specialist advice for postsynaptic neurotoxicity.
 9. Wound care, tetanus prophylaxis, antibiotics only for necrosis / secondary infection; surgical review for necrosis — fasciotomy is rarely needed (see Pitfalls).`,
-    escalation: `PICU for neurotoxicity, coagulopathy with bleeding, shock, severe swelling, or any child receiving antivenom.
+    escalation: `PICU for neurotoxicity, coagulopathy with bleeding, shock, severe edema, or any child receiving antivenom.
 Transfer early to a center stocking the regional antivenom if not available locally — do not delay transfer awaiting deterioration.
 Nephrology for oliguric acute kidney injury; surgical team for necrosis / debridement decisions.
-Repeat antivenom per protocol if coagulopathy persists at 6 h or neuro signs progress — decided with the poison center.`,
+Repeat antivenom per protocol if coagulopathy persists at 6 h or neurological signs progress — decided with the poison center.`,
     pitfalls: `• Applying arterial tourniquets, incising or sucking the wound — worsens local injury and delays care
 • Reducing the antivenom dose for a child by weight — venom load, not body weight, sets the dose
-• Performing fasciotomy for a tense swollen limb before coagulopathy is corrected and true compartment syndrome is confirmed by pressure measurement — most swelling settles with antivenom and elevation
+• Performing fasciotomy for a tense limb before coagulopathy is corrected and true compartment syndrome is confirmed by pressure measurement — most edema resolves with antivenom and elevation
 • Giving FFP / platelets to correct numbers while venom remains unneutralized
 • Missing bulbar neurotoxicity — the child who cannot swallow or lift the head needs airway protection before respiratory arrest`,
     sources: `Ralph R, Faiz MA, Sharma SK, et al. Managing snakebite. BMJ. 2022;376:e057926. DOI: 10.1136/bmj-2020-057926. PMID: 34996773.
@@ -93,16 +93,16 @@ Warrell DA. Snake bite. Lancet. 2010;375(9708):77-88.`
   "heat-stroke": {
     presentation: `Core temperature >40 °C with CNS dysfunction (delirium, seizures, coma) after heat exposure or exertion — a time-critical emergency where outcome depends on minutes spent above 40 °C.
 Classic (passive) heat stroke affects infants and children in hot vehicles / environments; exertional heat stroke affects adolescents in sport.
-Skin may be hot and dry or sweating; absence of sweating is not required.
+Skin may be hot and dry or diaphoresis; absence of diaphoresis is not required.
 Multiorgan injury follows: rhabdomyolysis, DIC, acute kidney injury, liver injury, ARDS.`,
     differentials: `• Sepsis / meningoencephalitis with fever
 • Malignant hyperthermia or neuroleptic malignant syndrome
 • Serotonin syndrome
 • Thyroid storm
-• Sympathomimetic / anticholinergic poisoning (e.g. atropine-like agents impair sweating)
+• Sympathomimetic / anticholinergic poisoning (e.g. atropine-like agents impair diaphoresis)
 • Intracranial catastrophe presenting with hyperthermia and coma`,
     investigations: `Bedside: continuous CORE temperature (rectal / esophageal probe — tympanic and axillary readings mislead), ECG, SpO₂, glucose.
-Labs: blood gas, U&E, creatinine, LFT, CK (serial), coagulation / DIC screen, FBC, lactate, calcium, phosphate.
+Laboratory: blood gas, U&E, creatinine, LFT, CK (serial), coagulation / DIC screen, CBC, lactate, calcium, phosphate.
 Urinalysis and urine output — myoglobinuria; troponin if chest pain / ECG changes.
 CT head if focal neurology or coma persists after cooling; cultures before antibiotics if sepsis cannot be excluded.
 Reassess temperature continuously during cooling — overshoot hypothermia is common once cooling stops.`,
@@ -140,7 +140,7 @@ Lightning: cardiac arrest, tympanic rupture, keraunoparalysis, cataracts (late).
 • Arrhythmia from other causes (myocarditis, channelopathy, poisoning)
 • Compartment syndrome from fracture / crush rather than electrical injury`,
     investigations: `Bedside: continuous ECG monitoring — mandatory for high voltage, transthoracic pathway, loss of consciousness, or abnormal ECG.
-Labs: CK (serial), U&E, creatinine, calcium, phosphate, blood gas, potassium; urinalysis for myoglobin (dark urine, dipstick blood-positive without red cells).
+Laboratory: CK (serial), U&E, creatinine, calcium, phosphate, blood gas, potassium; urinalysis for myoglobin (dark urine, dipstick blood-positive without red blood cells).
 ECG on arrival for all significant exposures; troponin if chest pain / ECG abnormality.
 Examine and document entry / exit wounds, neurovascular status of limbs, and compartment firmness — repeat serially.
 Imaging for associated trauma (fall / thrown), spine and long bones as indicated; ophthalmology and ENT review after lightning.`,
@@ -156,11 +156,11 @@ Imaging for associated trauma (fall / thrown), spine and long bones as indicated
     escalation: `PICU / burns center for high-voltage injury, arrhythmia, rhabdomyolysis with renal impairment, compartment syndrome or large deep burns.
 Surgical escalation for fasciotomy, debridement of necrotic muscle, or amputation decisions — involve burns / plastics early.
 Nephrology for oliguric renal failure or refractory hyperkalemia from rhabdomyolysis.
-Lightning arrest: prolonged resuscitation is worthwhile — outcomes after lightning cardiac arrest are better than most arrest causes.`,
+Lightning arrest: prolonged resuscitation is indicated.`,
     pitfalls: `• Judging severity by the entry / exit wounds — deep muscle and nerve injury is hidden
 • Under-resuscitating rhabdomyolysis and losing renal function — urine output is the target, not a fixed fluid rate
 • Discharging a high-voltage / transthoracic exposure without ECG monitoring
-• Missing compartment syndrome as swelling evolves over 24–48 h
+• Missing compartment syndrome as edema evolves over 24–48 h
 • Forgetting delayed oral commissure bleeding advice after a toddler cord-bite burn`,
     sources: `American Burn Association. Advanced Burn Life Support Provider Manual: 2018 Update. American Burn Association; 2018.
 Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.`
@@ -176,18 +176,18 @@ Intermediate syndrome (24–96 h): proximal and respiratory muscle weakness afte
 • Guillain–Barré syndrome in delayed weakness presentations
 • Sepsis / bronchiolitis mimicking bronchorrhea in infants`,
     investigations: `Bedside: continuous ECG / SpO₂, glucose, pupils, secretion burden, respiratory effort and GCS.
-Labs: blood gas, U&E, amylase (pancreatitis occurs), CK; ECG for QT prolongation / arrhythmia.
-Red cell / plasma cholinesterase levels confirm exposure retrospectively — never delay atropine for results.
-Chest X-ray if aspiration suspected; save samples and involve the poison center from the outset.
+Laboratory: blood gas, U&E, amylase (pancreatitis occurs), CK; ECG for QT prolongation / arrhythmia.
+Red blood cell / plasma cholinesterase levels confirm exposure retrospectively — never delay atropine for results.
+Chest radiograph if aspiration suspected; save samples and involve the poison center from the outset.
 Document exposure agent, concentration, route, time and estimated amount if known.`,
     treatment: `1. Protect staff (gloves, aprons), remove and bag contaminated clothing, wash skin with soap and water; ABCDE with suction immediately available.
 2. Airway / breathing: high-flow O₂, aggressive suctioning of secretions; intubate early for respiratory failure — use a non-depolarizing blocker (e.g. rocuronium); AVOID succinylcholine (blocked plasma cholinesterase prolongs paralysis for hours).
 3. Atropine, until the chest is dry:
 >> Phase | Dose
 > First dose | **0.02–0.05 mg/kg IV (max 2 mg)**
-> Every 5 min | **Double** the last dose until the chest is dry, breathing is easier and perfusion recovers
+> Every 5 min | **Double** the last dose until bronchorrhea resolves, work of breathing decreases and perfusion recovers
 > Then infuse | 10–20% of the loading dose per hour, to effect
-- A fast heart and large pupils are **not** end points.
+- Tachycardia and large pupils are **not** end points.
 4. Oxime early, before aging: **pralidoxime 20–50 mg/kg (max 2 g) IV over 15–30 min**, then infusion **10–20 mg/kg/h IV** — per poison center advice; benefit is greatest within the first hours.
 5. Seizures / severe agitation, one of:
 - **diazepam 0.15–0.2 mg/kg (max 10 mg) IV**
@@ -195,7 +195,7 @@ Document exposure agent, concentration, route, time and estimated amount if know
 - Benzodiazepines are also neuroprotective in OP poisoning. Avoid phenytoin.
 6. Hypotension: **0.9% saline 10 mL/kg IV** boluses and vasoactive support as needed; correct hypoxia before treating bradycardia with more atropine alone.
 7. Activated charcoal **1 g/kg (max 50 g) PO/NG** only within 1 h and only with a protected airway, on poison center advice.
-8. Continue atropine infusion with daily review — premature weaning causes relapse of secretions; watch for intermediate syndrome weakness for at least 96 h.`,
+8. Continue atropine infusion with daily review — premature weaning causes relapse of secretions; monitor for intermediate syndrome weakness for at least 96 h.`,
     escalation: `PICU for any symptomatic OP poisoning — respiratory support, atropine infusion and seizure risk mandate critical care.
 Early poison center / toxicology involvement for oxime duration, atropine weaning and intermediate syndrome planning.
 Prolonged ventilation planning if intermediate syndrome or OP-induced delayed neuropathy develops; physiotherapy and nutrition support.
@@ -219,7 +219,7 @@ Both impair oxygen delivery while standard pulse oximetry misleads: it reads car
 • Hemoglobin M / congenital methemoglobinemia in chronic mild cyanosis`,
     investigations: `Co-oximetry on blood gas is mandatory — request carboxyhemoglobin and methemoglobin fractions explicitly; standard calculated saturations are meaningless.
 CO: lactate, troponin, ECG (ischemia), CK, glucose; consider CT head if focal signs persist.
-MetHb: level as percentage, FBC (hemolysis), G6PD status if known / send sample before methylene blue where possible.
+MetHb: level as percentage, CBC (hemolysis), G6PD status if known / send sample before methylene blue where possible.
 Compare SpO₂ with co-oximeter SaO₂ — the gap is the diagnostic clue.
 Exposure history for the whole family; check co-residents and involve environmental / civil defense services for the source.`,
     treatment: `1. ABCDE. CO poisoning: **100% oxygen via non-rebreather mask** (or FiO₂ 1.0 if intubated) immediately and continuously — this shortens carboxyhemoglobin half-life from ~4–6 h in air to under 1 h.
@@ -244,7 +244,7 @@ Hematology advice for G6PD-deficient or congenital cases.`,
     pitfalls: `• Reassurance from a normal SpO₂ in CO poisoning — pulse oximetry cannot distinguish carboxyhemoglobin
 • Treating cyanosis with escalating FiO₂ while missing the saturation gap of methemoglobinemia
 • Giving methylene blue in G6PD deficiency — hemolysis without benefit
-• Stopping O₂ in CO poisoning as soon as the child looks better, before carboxyhemoglobin has cleared
+• Stopping O₂ in CO poisoning as soon as symptoms improve, before carboxyhemoglobin has cleared
 • Missing rebound methemoglobinemia from long-acting oxidants after a good initial response`,
     sources: `Weaver LK. Carbon monoxide poisoning. N Engl J Med. 2009.
 Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023. (methaemoglobinaemia section).`
@@ -252,7 +252,7 @@ Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focuse
   "cyanide-poisoning": {
     presentation: `Suspect in smoke inhalation from enclosed fires (burning plastics / furnishings) with soot in the airway, altered consciousness and severe lactic acidosis out of proportion to burns.
 Other sources: industrial exposure, nitroprusside infusion (prolonged / high dose), cyanogenic foods / compounds, deliberate ingestion.
-Signs: rapid collapse, seizures, coma, cardiovascular instability, bitter-almond odor (unreliably detected). Lactate >8–10 mmol/L in a fire victim is a strong pointer.
+Signs: rapid collapse, seizures, coma, cardiovascular instability, bitter-almond odor (unreliably detected). Lactate >8–10 mmol/L in a fire victim strongly suggests cyanide toxicity.
 Cyanide blocks cellular oxygen use — venous blood stays red, tissues cannot extract oxygen. Treat on suspicion; do not wait for levels.`,
     differentials: `• Carbon monoxide poisoning — frequently coexists in smoke inhalation
 • Methemoglobinemia causing refractory cyanosis
@@ -262,12 +262,12 @@ Cyanide blocks cellular oxygen use — venous blood stays red, tissues cannot ex
     investigations: `Blood gas with lactate (serial), co-oximetry for carboxyhemoglobin and methemoglobin in every fire victim.
 U&E, glucose, CK, troponin, ECG; blood cyanide level if available — result returns far too late to guide treatment.
 Assess burn injury, inhalation injury (bronchoscopy where indicated) and trauma alongside the toxicology.
-High anion gap metabolic acidosis with high lactate and normal / high mixed venous saturation supports the diagnosis.
+High anion gap metabolic acidosis with hyperlactatemia and normal / high mixed venous saturation supports the diagnosis.
 Involve the poison center immediately on suspicion.`,
     treatment: `1. Remove from exposure, staff safety, ABCDE with **100% oxygen** — high-flow O₂ is itself part of antidote therapy.
-2. Antidote of choice, above all after smoke: **hydroxocobalamin 70 mg/kg (max 5 g) IV over 15 min**.
+2. Antidote of choice, especially after smoke: **hydroxocobalamin 70 mg/kg (max 5 g) IV over 15 min**.
 - Severe or lasting toxicity: a second dose, with poison center advice.
-- Draw bloods first if it costs no time. It colors the blood and disturbs lab tests and co-oximetry.
+- Obtain blood samples first if this causes no delay. It colors the blood and disturbs lab tests and co-oximetry.
 - Red urine and skin are harmless.
 3. Adjunct: **sodium thiosulfate 25% 1.65 mL/kg (max 50 mL) IV** — safe in smoke inhalation and commonly given with hydroxocobalamin.
 4. AVOID nitrite-based antidotes (amyl nitrite / sodium nitrite) in smoke inhalation or coexisting CO poisoning — induced methemoglobinemia further destroys oxygen-carrying capacity.
@@ -282,7 +282,7 @@ ECMO discussion for refractory cardiogenic shock from combined smoke-inhalation 
     pitfalls: `• Waiting for a cyanide level — treatment is clinical and time-critical
 • Using nitrite antidotes in a fire victim with carbon monoxide poisoning
 • Attributing a lactate of 10 mmol/L in a fire victim to burns / hypovolemia alone
-• Delaying hydroxocobalamin because of its red discoloration or lab interference — warn the lab instead
+• Delaying hydroxocobalamin because of its red discoloration or lab interference — warn the laboratory instead
 • Forgetting nitroprusside as a cyanide source in your own PICU patient`,
     sources: `Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023. (cyanide section).
 Baud FJ, Barriot P, Toffis V, et al. Elevated blood cyanide concentrations in victims of smoke inhalation. N Engl J Med. 1991;325(25):1761-1766. PMID: 1944484.`
@@ -299,7 +299,7 @@ Both kill by hyperthermia and rhabdomyolysis — temperature control and sedatio
 • Sympathomimetic poisoning (cocaine / amphetamines)
 • Thyroid storm; dystonic reaction / oculogyric crisis (no fever, normal reflexes)`,
     investigations: `Bedside: core temperature (continuous), ECG, glucose, focused neuro exam — clonus, reflexes, tone, pupils, bowel sounds, skin (wet vs dry).
-Labs: CK (serial), U&E, creatinine, LFT, coagulation, blood gas, lactate, FBC; urinalysis for myoglobin.
+Laboratory: CK (serial), U&E, creatinine, LFT, coagulation, blood gas, lactate, CBC; urinalysis for myoglobin.
 Full drug reconciliation — prescribed, over-the-counter, herbal (St John wort) and recreational; ask specifically about recent changes and combinations.
 CT head / LP only if infection or structural cause genuinely suspected, after temperature control is underway.
 Involve the poison center — both syndromes are clinical diagnoses; drug levels do not confirm them.`,
@@ -346,7 +346,7 @@ Family history of anesthetic deaths / MH, or personal history of exertional heat
 • Thyroid storm; pheochromocytoma crisis
 • Equipment failure — exhausted CO₂ absorber, ventilator malfunction mimicking rising EtCO₂`,
     investigations: `Bedside: continuous EtCO₂, core temperature, ECG; call for help and the MH cart immediately — investigations never precede dantrolene.
-Labs: blood gas (mixed respiratory / metabolic acidosis), potassium, ionized calcium, CK (serial, peaks late), coagulation / DIC screen, LFT, renal function.
+Laboratory: blood gas (mixed respiratory / metabolic acidosis), potassium, ionized calcium, CK (serial, peaks late), coagulation / DIC screen, LFT, renal function.
 Urine color / myoglobin; document peak temperature, EtCO₂ and total dantrolene dose.
 After the crisis: referral for MH registry, genetic testing and in-vitro contracture testing per national pathway; counsel the family and issue an MH alert.
 Check the anesthetic machine / circuit as a differential only in parallel with treatment.`,
@@ -356,21 +356,21 @@ Check the anesthetic machine / circuit as a differential only in parallel with t
 - Hyperventilate with **100% oxygen at high fresh gas flows**.
 - Insert activated charcoal filters / change circuit per MH protocol.
 2. Call for help, declare MH, contact the national MH hotline / on-call service early for real-time advice.
-3. **Dantrolene 2.5 mg/kg IV** at once, as fast as possible:
+3. **Dantrolene 2.5 mg/kg IV** immediately, as rapidly as possible:
 - Repeat every 10–15 min until EtCO₂, heart rate and rigidity fall.
 - The total may need to pass **10 mg/kg**. Do not stop because the first dose seems to fail.
 - Each 20 mg vial needs 60 mL of sterile water. Put several people on mixing.
 4. Active cooling above 38.5 °C: cold IV fluids, ice packs, surface cooling. **Stop at 38–38.5 °C** to avoid overshoot.
-5. Treat high K⁺:
->> Aim | Give
-> Protect the heart, if ECG changes | **Calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)**
+5. Treat hyperkalemia:
+>> Goal | Give
+> Myocardial protection, with ECG changes | **Calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)**
 > Shift K⁺ | **Insulin 0.1 units/kg IV (max 5 units)** ;; with **dextrose 0.5 g/kg (max 25 g)**
 > Acidosis | Sodium bicarbonate, by gas and K⁺
 6. Acidosis and arrhythmias: sodium bicarbonate **1–2 mmol/kg IV** for severe metabolic acidosis; treat arrhythmias per PALS but AVOID calcium channel blockers with dantrolene (hyperkalemia / myocardial depression interaction).
 7. Protect kidneys: aggressive fluids to urine output ≥2 mL/kg/h; forced alkaline diuresis per MH protocol advice.
 8. After stabilization: dantrolene maintenance **1 mg/kg IV every 4–6 h** (or infusion per protocol) for at least 24 h — it can come back.
 9. Admit to PICU, continue monitoring EtCO₂, temperature, potassium and CK for 24–48 h.`,
-    escalation: `Immediate senior anesthesiologist + PICU involvement; MH is a team emergency — allocate a dedicated team member to reconstituting dantrolene (it is slow to mix).
+    escalation: `Immediate senior anesthesiologist + PICU involvement; MH is a team emergency — allocate a dedicated team member to reconstituting dantrolene (reconstitution is slow).
 MH hotline / national MH unit advice for refractory cases, recrudescence and family follow-up pathway.
 Nephrology for rhabdomyolysis renal failure; hematology for DIC.
 All susceptible families: registry registration, alert documentation, and trigger-free anesthetic plan for future procedures.`,
@@ -397,8 +397,8 @@ TRALI: acute hypoxemia with bilateral infiltrates within 6 h, WITHOUT fluid over
 • Hemolysis from the underlying disease (e.g. sickle cell hyperhemolysis) rather than the unit`,
     investigations: `Clerical check FIRST: patient identity, unit label, compatibility form — most fatal hemolytic reactions are identification errors.
 Return the unit and giving set to the blood bank; do NOT discard them.
-Labs: FBC, repeat group and crossmatch, direct antiglobulin test (DAT), LDH, bilirubin, haptoglobin, plasma free hemoglobin, U&E, coagulation / DIC screen, blood gas.
-Chest X-ray and BNP / echo help separate TRALI (normal filling pressures) from TACO (raised); strict fluid balance review.
+Laboratory: CBC, repeat type and crossmatch, direct antiglobulin test (DAT), LDH, bilirubin, haptoglobin, plasma free hemoglobin, U&E, coagulation / DIC screen, blood gas.
+Chest radiograph and BNP / echo help separate TRALI (normal filling pressures) from TACO (raised); strict fluid balance review.
 Cultures from patient and unit if bacterial contamination suspected; report every significant reaction to the blood bank / hemovigilance system.`,
     treatment: `1. STOP the transfusion immediately. Keep IV access with **0.9% saline through NEW giving set**; ABCDE and call for senior help.
 2. Clerical check at the bedside and inform the blood bank urgently — another patient may be at risk from a paired / swapped unit.

@@ -5,7 +5,7 @@ Object.assign(PATHWAY_CONTENT, {
     presentation: `Respiratory failure is failure of oxygenation, ventilation, or both — any age, most often bronchiolitis, pneumonia, sepsis or upper airway obstruction.
 • Signs: tachypnea, recession, grunting, nasal flaring, tracheal tug, poor air entry, altered consciousness.
 • Severity markers: apnea, bradycardia, silent chest, exhaustion, SpO₂ not maintained despite escalating O₂, rising CO₂ with acidosis.
-• Type 1: hypoxemic (low PaO₂, normal/low PaCO₂). Type 2: hypercapnic (high PaCO₂, pH falling).
+• Type 1: hypoxemic (low PaO₂, normal/hypocapnia). Type 2: hypercapnic (hypercapnia, pH falling).
 • Do a rapid ABCDE, apply O₂, get continuous SpO₂, ECG and capnography monitoring, and senior help early.`,
     differentials: `• Upper airway obstruction — croup, epiglottitis, foreign body, anaphylaxis
 • Lower airway — bronchiolitis, asthma, pneumonia / empyema
@@ -15,25 +15,25 @@ Object.assign(PATHWAY_CONTENT, {
 • Cardiac — duct-dependent lesion, myocarditis, decompensated congenital heart disease
 • Metabolic — severe acidosis (DKA, salicylate) driving compensatory hyperventilation`,
     investigations: `• Bedside: SpO₂, respiratory rate and work of breathing trend, continuous ECG/BP, end-tidal or transcutaneous CO₂ on NIV.
-• Blood gas (capillary/arterial): pH, PaCO₂, PaO₂, lactate, glucose — a rising CO₂ with **pH < 7.25** despite NIV is an intubation trigger, not a number to watch.
+• Blood gas (capillary/arterial): pH, PaCO₂, PaO₂, lactate, glucose — a rising CO₂ with **pH < 7.25** despite NIV is an indication for intubation, not for observation.
 • CXR after stabilization: consolidation, hyperinflation, pneumothorax, tube position.
-• FBC, U&E, CRP, blood culture, viral PCR / respiratory panel if infection suspected.
+• CBC, U&E, CRP, blood culture, viral PCR / respiratory panel if infection suspected.
 • Consider echo if cardiac cause, pulmonary hypertension or poor response to support.
 • Reassess after every escalation — response within 30–60 min decides the next step.`,
     treatment: `1. Position upright if tolerated, give O₂ to target **SpO₂ 92–96%** (88–92% in chronic hypercapnia; in cyanotic heart disease use the lesion-specific target, often 75–85%, with cardiology).
-2. Low-flow O₂ failing → high-flow nasal cannula (HFNC): **2 L/kg/min** for the first 10 kg plus 0.5 L/kg/min for each kg above, max ~50 L/min; reassess work of breathing and gas in 1–2 h.
+2. Low-flow O₂ failing → high-flow nasal cannula (HFNC): **2 L/kg/min** for the first 10 kg plus 0.5 L/kg/min for each kg above, max ~50 L/min; reassess work of breathing and blood gas in 1–2 h.
 3. HFNC failing, or significant hypercapnia → CPAP **5–8 cmH₂O** or BiPAP (IPAP 10–16 / EPAP 5–8 cmH₂O) with a fitted mask and NG tube on free drainage.
 4. Treat the cause in parallel: antibiotics, bronchodilators, steroids or fluid as the pathway directs — support alone does not fix the driver.
 5. Correct dehydration cautiously: oral/NG feeds if safe, otherwise IV maintenance; avoid fluid overload, which worsens oxygenation.
 6. Intubate (see RSI pathway) for: apnea, exhaustion, GCS falling, refractory hypoxemia, or **pH < 7.25 and worsening** despite maximal NIV.
 7. After intubation: lung-protective ventilation, tidal volume **4–8 mL/kg**, adequate PEEP, sedation, capnography, CXR to confirm tube position.`,
     escalation: `• No improvement after 1–2 h on HFNC, or any apnea / rising CO₂ → start CPAP/NIV and call PICU.
-• NIV failure, recurrent apnea, hemodynamic instability or falling GCS → intubate; do not persist with NIV in a tiring child.
+• NIV failure, recurrent apnea, hemodynamic instability or falling GCS → intubate; do not persist with NIV in a fatiguing child.
 • Refractory hypoxemia on conventional ventilation → discuss HFOV / ECMO referral early with the retrieval / ECMO center.
 • Any child needing FiO₂ > 0.6, CPAP ≥ 8 cmH₂O or BiPAP belongs in PICU, not a ward.`,
-    pitfalls: `• Sedating an obstructed or tiring child to "settle" them — removes their drive and precipitates arrest.
+    pitfalls: `• Sedating an obstructed or fatiguing child for agitation — removes their drive and precipitates arrest.
 • Persisting with a failing modality out of reluctance to intubate; exhaustion is a late, pre-arrest sign.
-• High-flow O₂ masking a rising CO₂ — saturation can look fine while pH falls; get a gas.
+• High-flow O₂ masking a rising CO₂ — saturation can remain normal while pH falls; get a gas.
 • Fluid overload from repeated boluses worsening pulmonary edema and oxygenation.
 • Missing pneumothorax after starting positive pressure — sudden deterioration needs immediate exclusion.`,
     sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.
@@ -52,13 +52,13 @@ Emeriaud G et al. Executive Summary of the Second International Guidelines for t
 • Foreign body (sudden onset, no prodrome, focal signs)
 • Sepsis in the febrile young infant — do not anchor on bronchiolitis alone`,
     investigations: `• Diagnosis is clinical; investigations are for severity and to exclude other causes.
-• Continuous SpO₂; blood gas only if severe, apnoeic or failing on support — expect raised CO₂ before hypoxemia worsens.
+• Continuous SpO₂; blood gas only if severe, apneic or failing on support — expect raised CO₂ before hypoxemia worsens.
 • Nasopharyngeal aspirate / PCR for RSV and other viruses — cohorting and epidemiology, does not change management.
-• CXR only if severe, atypical or deteriorating: usually hyperinflation and patchy atelectasis; avoid routine films.
-• FBC/CRP do not reliably separate viral from bacterial disease — do not start antibiotics on numbers alone.
+• CXR only if severe, atypical or deteriorating: usually hyperinflation and patchy atelectasis; avoid routine radiographs.
+• CBC/CRP do not reliably separate viral from bacterial disease — do not start antibiotics based on laboratory values alone.
 • Blood glucose and U&E if dehydrated or IV fluids running.`,
     treatment: `1. Supportive care is the treatment: minimal handling, cluster observations, nurse head-up.
-2. O₂ to keep **SpO₂ ≥ 92%** under 6 weeks or with a heart, lung or other condition. In a healthy infant from 6 weeks, start oxygen when SpO₂ stays below **90%** (Australasian guideline 2025). Start low-flow, escalate to HFNC **2 L/kg/min** if work of breathing or O₂ need rises.
+2. O₂ to maintain **SpO₂ ≥ 92%** under 6 weeks or with cardiac, pulmonary or other comorbidity. In a healthy infant from 6 weeks, start oxygen when SpO₂ stays below **90%** (Australasian guideline 2025). Start low-flow, escalate to HFNC **2 L/kg/min** if work of breathing or O₂ need rises.
 3. Apnea, HFNC failure or rising CO₂ → CPAP **5–7 cmH₂O** in PICU/HDU.
 4. Fluids: small frequent oral/NG feeds if safe; if respiratory rate > 60 or feeding < 50–75% of usual, give NG or IV fluids at **2/3 maintenance** and monitor sodium (SIADH is common).
 5. Suction only if secretions obstruct the nose/airway — routine deep suction worsens edema and apnea.
@@ -81,16 +81,16 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
     presentation: `Severe acute asthma unresponsive to initial bronchodilators — a life-threatening emergency at any age > 12 months.
 • Signs: severe recession, widespread wheeze or silent chest, inability to speak/feed, tachycardia, exhaustion.
 • Severity markers: SpO₂ < 92% in air, PEF < 33% best/predicted (if measurable), silent chest, cyanosis, hypotension, altered consciousness.
-• A normal or rising PaCO₂ in a tiring asthmatic is ominous — it signals failure to ventilate, not improvement.
+• A normal or rising PaCO₂ in a fatiguing asthmatic child is ominous — it signals failure to ventilate, not improvement.
 • Continuous monitoring, ABCDE, and PICU involvement from the start.`,
     differentials: `• Anaphylaxis (urticaria, angioedema, stridor, hypotension — treat with IM epinephrine)
 • Foreign body (sudden, monophonic/focal wheeze, no prior asthma)
 • Croup / upper airway obstruction (stridor, barking cough, upper airway noise)
 • Pneumonia / pneumothorax (focal signs, asymmetry — pneumothorax can complicate asthma itself)
 • Bronchiolitis (infant, first episode, viral prodrome)
-• Vocal cord dysfunction / dysfunctional breathing (older child, inspiratory noise, normal gases)`,
+• Vocal cord dysfunction / dysfunctional breathing (older child, inspiratory stridor, normal blood gases)`,
     investigations: `• Continuous SpO₂, ECG (arrhythmia risk with β₂-agonists and hypoxia), BP.
-• Blood gas: expect low PaCO₂ first; normal/high PaCO₂, **pH < 7.25** or lactate rise = severe, pre-intubation picture.
+• Blood gas: expect hypocapnia first; normal/hypercapnia, **pH < 7.25** or lactate rise = severe, impending respiratory failure.
 • U&E — hypokalemia and hypomagnesemia from salbutamol; glucose often high.
 • CXR only if focal signs, asymmetry, subcutaneous emphysema or deterioration — exclude pneumothorax / consolidation.
 • PEF if the child can do it and it does not delay treatment; never delay bronchodilators for tests.
@@ -107,7 +107,7 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 > Vomiting or severe | **Methylprednisolone 2 mg/kg IV (max 80 mg)** load ;; Then 2 mg/kg/day, divided every 6–12 h
 - Daily maximum of methylprednisolone: 60 mg under 12 years, 80 mg from 12 years.
 3. **Magnesium sulfate 25–75 mg/kg IV (max 2 g)** over 20 min — give early in severe attacks.
-4. IV salbutamol if the response is poor:
+4. IV salbutamol if the response is inadequate:
 >> Phase | Dose
 > Load, over 10 min | **15 mcg/kg IV (max 250 mcg)**
 > Infusion | **1–2 mcg/kg/min**, titrated ;; Up to 5 mcg/kg/min in PICU, with ECG and K⁺ monitoring
@@ -118,15 +118,15 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 > Infusion, over 12 years | 0.5 mg/kg/h
 - Check levels.
 - The 2025 AARC/PALISI guideline makes no recommendation for or against aminophylline, high flow or heliox. It suggests continuous over intermittent salbutamol, IV magnesium, IV salbutamol, and BiPAP over oxygen alone.
-6. Consider NIV (BiPAP) in PICU for the tiring but protecting child while infusions run — a bridge, not a substitute for intubation if deteriorating.
-7. Intubate for exhaustion, falling GCS, refractory hypoxia or rising CO₂: most experienced operator, **ketamine 1–2 mg/kg IV** induction, ventilate slowly with long expiratory time and permissive hypercapnia; watch for breath-stacking and pneumothorax.`,
+6. Consider NIV (BiPAP) in PICU for the fatiguing child with a protected airway while infusions run — a bridge, not a substitute for intubation if deteriorating.
+7. Intubate for exhaustion, falling GCS, refractory hypoxia or rising CO₂: most experienced operator, **ketamine 1–2 mg/kg IV** induction, ventilate slowly with long expiratory time and permissive hypercapnia; monitor for breath-stacking and pneumothorax.`,
     escalation: `• Needing IV bronchodilator infusions, magnesium without response, or NIV → PICU.
 • Rising PaCO₂, pH < 7.25, silent chest or drowsiness → prepare for intubation immediately.
-• Post-intubation hypotension: disconnect briefly to allow exhalation, give fluid bolus **10 mL/kg**, reduce rate — think breath-stacking and pneumothorax.
+• Post-intubation hypotension: disconnect briefly to allow exhalation, give fluid bolus **10 mL/kg**, reduce rate — consider dynamic hyperinflation and pneumothorax.
 • Refractory cases: discuss ketamine infusion, terbutaline or ECMO with the PICU/ECMO center early, before arrest.`,
     pitfalls: `• Delaying magnesium and steroids while repeating nebulizers that are not working.
 • Sedation without intubation readiness — loss of airway and drive in a hypercapnic child.
-• Ventilating too fast after intubation: breath-stacking → hypotension and pneumothorax. Allow full exhalation.
+• Excessive ventilator rate after intubation: dynamic hyperinflation → hypotension and pneumothorax. Allow full exhalation.
 • Forgetting potassium: salbutamol and aminophylline drive K⁺ down — check and replace.
 • Aminophylline loading in a child already on theophylline → toxicity (arrhythmia, seizures); omit the load and check a level.`,
     sources: `White BR, Miller AG, Baker J, et al. AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma. Respir Care. 2025;70(5):593-609. DOI: 10.1089/respcare.12897. PMID: 40323974. (Recommendations read in the abstract.)
@@ -137,8 +137,8 @@ British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. 
     presentation: `pARDS (PALICC-2, 2023): acute hypoxemic respiratory failure within 7 days of a clinical insult, with new infiltrate(s) on imaging, not fully explained by cardiac failure or fluid overload.
 • Severity by oxygenation on invasive ventilation: stratify at least 4 h after diagnosis. Mild/moderate **OI 4–< 16** (OSI 5–< 12); severe **OI ≥ 16** (OSI ≥ 12). OSI only when SpO₂ ≤ 97%.
 • Triggers: pneumonia, sepsis, aspiration, trauma, transfusion, pancreatitis, near-drowning.
-• Signs: refractory hypoxemia out of proportion to auscultation, stiff lungs, high ventilator pressures.
-• Non-invasive support with worsening oxygenation can meet "at risk / possible pARDS" criteria — escalate rather than watch.`,
+• Signs: refractory hypoxemia out of proportion to auscultation, poorly compliant lungs, high ventilator pressures.
+• Non-invasive support with worsening oxygenation can meet "at risk / possible pARDS" criteria — escalate rather than observe.`,
     differentials: `• Cardiogenic pulmonary edema / fluid overload (echo, BNP, response to diuresis)
 • Lobar collapse / mucus plugging (sudden, focal — bronchoscopy may help)
 • Pneumonia without ARDS physiology (better compliance, lower OI)
@@ -149,7 +149,7 @@ British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. 
 • CXR / lung ultrasound: bilateral or unilateral infiltrates; ultrasound helps track effusion and recruitment.
 • Echo: exclude cardiac cause, assess pulmonary hypertension and right ventricular function, guide fluids.
 • Microbiology: tracheal aspirate, blood cultures, viral PCR including influenza / RSV.
-• FBC, U&E, LFT, coagulation, CRP/procalcitonin; conservative fluid balance charting is itself a monitor.
+• CBC, U&E, LFT, coagulation, CRP/procalcitonin; conservative fluid balance charting is itself a monitor.
 • CT only if it will change management (e.g. surgical focus) and the child is transportable.`,
     treatment: `1. Lung-protective ventilation:
 >> Setting | Limit
@@ -158,7 +158,7 @@ British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. 
 > Driving pressure | **≤ 15 cmH₂O** where measurable
 2. PEEP: titrate to oxygenation and compliance, typically **10–15 cmH₂O** in moderate–severe pARDS per PALICC-2 PEEP/FiO₂ tables; avoid derecruitment.
 3. Targets: **SpO₂ 92–97%** in mild/moderate pARDS; in severe pARDS accept **< 92%** once PEEP is optimized, but avoid < 88% and > 97%. Permissive hypercapnia to **pH ≥ 7.20**.
-4. Conservative fluids once resuscitated: aim neutral-to-negative balance; diurese if overloaded, avoid unnecessary boluses.
+4. Conservative fluids once resuscitated: target neutral-to-negative balance; diurese if overloaded, avoid unnecessary boluses.
 5. Prone positioning may be considered for refractory hypoxemia — PALICC-2 found too little evidence to recommend for or against it. Trained team, tube and lines secured first.
 6. Neuromuscular blockade (e.g. **vecuronium 0.1 mg/kg IV bolus, then infusion**) for ventilator dyssynchrony or severe hypoxemia in the first 48 h; ensure deep sedation first.
 7. Treat the cause: early appropriate antibiotics, source control; steroids are NOT routine — consider only for a specific indication (e.g. refractory septic shock, Pneumocystis, late fibroproliferative phase per consultant decision).
@@ -170,7 +170,7 @@ British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. 
 • New hypotension or desaturation: exclude tube displacement, pneumothorax and plugging before escalating pressures.`,
     pitfalls: `• Large tidal volumes "to correct CO₂" — ventilator-induced lung injury; accept hypercapnia within pH limits.
 • Chasing SpO₂ 100% with high FiO₂ and pressures instead of accepting 88–92% in severe disease.
-• Fluid creep from maintenance, drug infusions and boluses worsening lung water.
+• Unrecognized fluid accumulation from maintenance, drug infusions and boluses, worsening pulmonary edema.
 • Delayed ECMO referral — by the time OI is extreme and multi-organ failure set in, benefit is lost.
 • Forgetting the abdomen and nutrition: distension splints the diaphragm; ileus needs NG decompression.`,
     sources: `Emeriaud G et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. 2023.
@@ -178,11 +178,11 @@ Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extra
   },
   "upper-airway": {
     presentation: `Two distinct emergencies share this pathway — separate them clinically, do not instrument the airway to find out.
-• Croup (laryngotracheitis): 6 months–6 years, barking cough, inspiratory stridor, steeple sign; worse at night, low-grade fever, child usually well between coughing fits.
-• Epiglottitis: 2–7 years (now rarer post-Hib, also other bacteria), toxic, high fever, drooling, tripod position, soft/absent cough, thumbprint epiglottis — a pre-arrest picture.
+• Croup (laryngotracheitis): 6 months–6 years, barking cough, inspiratory stridor, steeple sign; worse at night, low-grade fever, child usually well between coughing episodes.
+• Epiglottitis: 2–7 years (now rarer post-Hib, also other bacteria), toxic, high fever, drooling, tripod position, soft/absent cough, thumbprint epiglottis — imminent airway obstruction.
 • Severity (croup, Westley): stridor at rest, recession, decreased air entry, altered consciousness = severe.
 • Keep the child calm, upright, with a parent; agitation worsens dynamic obstruction.`,
-    differentials: `• Bacterial tracheitis (toxic croup-like picture, poor response to epinephrine/steroids, thick secretions)
+    differentials: `• Bacterial tracheitis (toxic croup-like presentation, poor response to epinephrine/steroids, thick secretions)
 • Foreign body (sudden stridor/cough, no fever or prodrome)
 • Anaphylaxis (angioedema, urticaria, exposure history)
 • Retropharyngeal / peritonsillar abscess (fever, neck stiffness, drooling, trismus)
@@ -190,9 +190,9 @@ Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extra
 • Inhaled thermal / chemical injury (history, soot, singed hairs)`,
     investigations: `• Clinical diagnosis first: in suspected epiglottitis, NO tongue depressor, NO direct inspection, NO cannula attempts that distress the child until the airway team is present.
 • Continuous SpO₂; blood gas only if severe and obtainable without distress — hypercapnia is late.
-• Neck X-ray only in a stable, atypical child with the airway team nearby: steeple (croup) vs thumbprint (epiglottitis); never send an unstable child alone to radiology.
+• Neck radiograph only in a stable, atypical child with the airway team nearby: steeple (croup) vs thumbprint (epiglottitis); never send an unstable child alone to radiology.
 • Flexible nasendoscopy / OR laryngoscopy by ENT–anesthesia is the definitive test for epiglottitis and tracheitis.
-• After the airway is secured: blood cultures, FBC/CRP, then imaging as needed.
+• After the airway is secured: blood cultures, CBC/CRP, then imaging as needed.
 • Westley score documents croup severity and response to treatment.`,
     treatment: `1. Calm, upright, parent-held; continuous monitoring; summon anesthesia + ENT early for any severe or epiglottitis-suspected case.
 2. Croup — **dexamethasone 0.6 mg/kg PO/IV (max 16 mg)**; improvement usually within 1–3 h. (Prednisolone 1–2 mg/kg PO is an alternative.)
@@ -206,9 +206,9 @@ Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extra
 • Intubated croup usually needs 24–72 h; plan extubation when an air leak returns and steroids given.
 • Failed intubation in epiglottitis → rigid bronchoscopy or surgical airway by ENT — this is why they are present from the start.`,
     pitfalls: `• Inspecting the throat or forcing a cannula in epiglottitis — can convert partial to complete obstruction.
-• Sending a drooling, tripod child unescorted to X-ray or CT.
+• Sending a drooling, tripod child unescorted to radiograph or CT.
 • Discharging a croup child immediately after epinephrine — obstruction recurs as it wears off; observe.
-• Assuming all post-Hib-era epiglottitis is gone; also consider it in older / vaccinated children with the classic picture.
+• Assuming all post-Hib-era epiglottitis is gone; also consider it in older / vaccinated children with the classic presentation.
 • Undersized-team intubation attempts on the ward instead of a controlled OR intubation.`,
     sources: `Westley CR et al. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. Am J Dis Child. 1978;132:484-487. PMID: 347921.
 Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.`
@@ -225,12 +225,12 @@ Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 20
 • Pneumonia (fever, gradual, no sudden onset)
 • Esophageal foreign body (drooling, dysphagia — can compress the trachea and mimic airway FB)
 • Retropharyngeal abscess (fever, neck stiffness, toxic)`,
-    investigations: `• Stable child: CXR inspiratory ± expiratory / lateral decubitus films — look for air trapping, hyperinflation of one lung, atelectasis; most food bodies are radiolucent.
+    investigations: `• Stable child: CXR inspiratory ± expiratory / lateral decubitus radiographs — assess for air trapping, hyperinflation of one lung, atelectasis; most food bodies are radiolucent.
 • A normal CXR does NOT exclude a foreign body — sensitivity is limited, especially < 24 h.
 • CT chest with contrast only if it will change the plan and bronchoscopy is not already indicated; it must not delay the OR in a symptomatic child.
 • Flexible bronchoscopy can be diagnostic where expertise exists; rigid bronchoscopy is diagnostic AND therapeutic and is the gold standard.
-• Bloods only as pre-anesthetic work-up; keep the child nil by mouth once suspicion is firm.
-• Decision threshold: witnessed choking + any persistent sign or focal film finding → bronchoscopy.`,
+• Blood tests only as preanesthetic evaluation; keep the child NPO once suspicion is firm.
+• Decision threshold: witnessed choking + any persistent sign or focal radiograph finding → bronchoscopy.`,
     treatment: `1. Complete obstruction with an ineffective cough (2025 AHA/AAP). Call for help:
 >> Child | Do
 > [0-1] Infant, conscious | Cycles of **5 back blows and 5 chest thrusts** ;; Never abdominal thrusts
@@ -238,14 +238,14 @@ Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 20
 > Unconscious | Start CPR
 2. NEVER blind finger sweep — it pushes the body deeper.
 3. Partial obstruction with effective cough: do not intervene physically; keep calm and upright, continuous monitoring, straight to definitive care.
-4. Nil by mouth, minimal distress, parent present; avoid sedation or airway instrumentation outside OR.
+4. NPO, minimal distress, parent present; avoid sedation or airway instrumentation outside OR.
 5. Arrange urgent rigid bronchoscopy under GA with ENT / pediatric surgery + anesthesia — the definitive treatment; have tracheostomy and smaller tubes available.
 6. After removal: observe for airway edema; **dexamethasone 0.6 mg/kg IV (max 16 mg)** if significant edema or multiple passes.
 7. Antibiotics only if there is established secondary infection, not routinely for removal alone.`,
     escalation: `• Any hypoxia, stridor at rest or deteriorating consciousness → immediate OR / resuscitation with the airway team, PICU informed.
 • Post-bronchoscopy: PICU/HDU if intubated, edematous or if a distal / fragmented body (e.g. peanut oil inflammation) is suspected.
 • Retained fragments cause recurrent pneumonia and bronchiectasis — re-bronchoscopy if symptoms or focal signs persist.
-• Transfer to a center with rigid bronchoscopy capability if not available locally — escorted, nil by mouth, monitored.`,
+• Transfer to a center with rigid bronchoscopy capability if not available locally — escorted, NPO, monitored.`,
     pitfalls: `• Reassurance from a normal CXR and normal examination — the commonest route to a retained body and bronchiectasis.
 • Treating unilateral wheeze as "asthma" for weeks without revisiting the choking history.
 • Blind finger sweeps and premature intubation attempts that convert partial to complete obstruction.
@@ -258,7 +258,7 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
     presentation: `Community-acquired pneumonia complicated by parapneumonic effusion or empyema — usually S. pneumoniae, S. aureus or S. pyogenes.
 • Course: several days of fever, cough and breathlessness, then persisting fever and worsening distress despite 48–72 h of antibiotics.
 • Signs: reduced air entry and dullness on one side, splinting, scoliosis away from the effusion, tachypnea, hypoxia.
-• Severity markers: mediastinal shift, large effusion (> 1/2 hemithorax), respiratory failure, sepsis, necrotizing change / pneumatoceles (think S. aureus / MRSA).
+• Severity markers: mediastinal shift, large effusion (> 1/2 hemithorax), respiratory failure, sepsis, necrotizing change / pneumatoceles (consider S. aureus / MRSA).
 • Effusion in a child failing to improve on antibiotics is empyema until proven otherwise.`,
     differentials: `• Simple parapneumonic effusion (early, free-flowing, may still resolve with antibiotics alone)
 • Lung abscess / necrotizing pneumonia (air–fluid level within parenchyma, not pleura)
@@ -268,7 +268,7 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 • Transudates: cardiac failure, nephrotic syndrome, hypoalbuminemia (usually bilateral, non-febrile course)`,
     investigations: `• Chest ultrasound is the key test: confirms effusion, size, septations/loculations and marks a safe drain site. Do this before any drain.
 • CXR: effusion size, mediastinal shift, parenchymal necrosis, pneumatoceles, air leak.
-• Bloods: FBC, CRP trend, U&E, blood culture; pleural fluid (if sampled) for Gram stain, culture, pneumococcal PCR and cell count with differential.
+• Laboratory: CBC, CRP trend, U&E, blood culture; pleural fluid (if sampled) for Gram stain, culture, pneumococcal PCR and cell count with differential.
 • Fluid pH, glucose, protein and LDH rarely change care in clear parapneumonic effusion (IDSA 2011). Send them when the cause is in doubt. See Pleural fluid.
 • Sputum / tracheal aspirate culture if intubated; viral PCR to exclude co-infection.
 • CT chest with contrast only for suspected necrosis/abscess, failure to improve, or pre-surgical planning.
@@ -282,15 +282,15 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
 4. Moderate or large effusion, respiratory compromise or ongoing sepsis: ultrasound-guided **small-bore drain, 12 Fr or less**, with an underwater seal, under sedation or anesthesia with analgesia.
 5. Loculated effusion or empyema:
 - **Drain plus intrapleural alteplase (tPA) first**, rather than surgery (IDSA/PIDS 2026).
-- Alteplase **4 mg in 40 mL 0.9% saline** through the drain, clamp 1 h, once a day for 3 days. See Fibrinolytics for the other regimens.
+- Alteplase **4 mg in 40 mL 0.9% saline** through the drain, clamp 1 h, once daily for 3 days. See Fibrinolytics for the other regimens.
 - tPA alone is preferred to tPA with DNase.
 - Fibrinolysis unsuitable or failing: VATS.
 6. Analgesia and physiotherapy: regular **paracetamol 15 mg/kg q6h (max 1 g/dose)** plus opioid as needed — a splinting, painful child does not ventilate or clear secretions.
 7. Step down to oral antibiotics when afebrile 24–48 h, drain out and improving; total course usually 2–4 weeks, guided by CRP and imaging.`,
-    escalation: `• Respiratory failure, mediastinal shift or septic physiology → PICU; drain urgently, do not wait for the full antibiotic course to "work".
+    escalation: `• Respiratory failure, mediastinal shift or septic physiology → PICU; drain urgently, do not defer until completion of the antibiotic course.
 • No improvement 48–72 h after drain ± fibrinolytic, or bronchopleural fistula / trapped lung → pediatric surgery for VATS / decortication.
 • Necrotizing pneumonia with air leak or hemoptysis → PICU, surgical and interventional radiology discussion.
-• Persistent fever after apparent resolution: re-image — look for a second loculation, abscess or wrong organism.`,
+• Persistent fever after apparent resolution: re-image — assess for a second loculation, abscess or wrong organism.`,
     pitfalls: `• Inserting a drain without ultrasound — wrong site, solid organ injury, or draining consolidated lung.
 • Persisting with antibiotics alone for a large loculated empyema; fever will not settle until the pleural space is drained.
 • Large-bore drains and excessive suction: small-bore pigtails with fibrinolysis are as effective and better tolerated.
@@ -304,7 +304,7 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
     presentation: `Rapid sequence intubation in PICU: a planned, rehearsed procedure for a child who needs a definitive airway for respiratory failure, airway protection or raised ICP.
 • Indications: refractory hypoxemia/hypercapnia, exhaustion or apnea, GCS ≤ 8 or falling, airway obstruction, status epilepticus, shock needing controlled ventilation.
 • Predict difficulty: small mouth, micrognathia, midface hypoplasia, neck immobility, obesity, known syndrome, previous difficult intubation.
-• A failed airway in a child desaturates fast — pre-oxygenation and a declared Plan B/C (supraglottic airway, second operator, ENT/surgical help) come before drugs.
+• A failed airway in a child desaturates rapidly — pre-oxygenation and a declared Plan B/C (supraglottic airway, second operator, ENT/surgical help) come before drugs.
 • Use a checklist and a trained team: intubator, assistant, drugs, monitoring — brief roles out loud.`,
     differentials: `• This pathway is procedural; the "differential" is why intubation is hard or risky here:
 • Full stomach / recent feed — aspiration risk (modified RSI, suction ready)
@@ -319,7 +319,7 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 • Blood gas, glucose and electrolytes immediately before if time allows — hypoglycemia and hypokalemia change drug choices.
 • CXR and capnography AFTER intubation confirm position; never rely on auscultation alone.
 • Document: drugs, doses, attempts, best view, tube size/depth, capnography trace.`,
-    treatment: `1. Pre-oxygenate 3 min with 100% O₂ by bag-mask (gentle assisted breaths if apnoeic); leave nasal cannula O₂ on during laryngoscopy for apnoeic oxygenation; position head-up/sniffing, suction under the pillow.
+    treatment: `1. Pre-oxygenate 3 min with 100% O₂ by bag-mask (gentle assisted breaths if apneic); leave nasal cannula O₂ on during laryngoscopy for apneic oxygenation; position head-up/sniffing, suction under the pillow.
 2. Optimize physiology first:
 - Shocked: fluid bolus **10 mL/kg**.
 - Collapse likely: draw up push-dose epinephrine, **1 mcg/kg IV (max 10 mcg)** from a labeled 10 mcg/mL dilution, per local protocol.
@@ -328,15 +328,15 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 4. Induction. Reduce doses in shock:
 >> Child | Give
 > Unstable, or asthma | **Ketamine 1–2 mg/kg IV (max 150 mg)**
-> Stable, well filled | **Fentanyl 1–2 mcg/kg IV (max 100 mcg)** ;; plus **propofol 1–2 mg/kg IV**
+> Stable, euvolemic | **Fentanyl 1–2 mcg/kg IV (max 100 mcg)** ;; plus **propofol 1–2 mg/kg IV**
 5. Paralyze:
 >> Drug | Dose
 > Rocuronium, preferred | **1.2 mg/kg IV (max 100 mg)**
 > [0-2] Suxamethonium, under 2 years | **2 mg/kg IV (max 150 mg)**
 > [2-] Suxamethonium, from 2 years | **1 mg/kg IV (max 150 mg)**
 > Vecuronium, if neither is at hand | **0.15–0.2 mg/kg IV (max 10 mg)**, wait 1–3 min
-- No suxamethonium with high K⁺, burns over 24 h old, or neuromuscular disease.
-- Cisatracurium and atracurium are too slow here. See Paralytic agents.
+- No suxamethonium with hyperkalemia, burns over 24 h old, or neuromuscular disease.
+- Cisatracurium and atracurium have too slow an onset. See Paralytic agents.
 6. Intubate at 45–60 s, later after vecuronium, with video laryngoscopy available; confirm with sustained waveform capnography, bilateral air entry and SpO₂; secure the tube and note depth.
 7. Post-intubation: sedation/analgesia infusion, CXR, blood gas at 15–30 min, set lung-protective settings, NG tube, eye and pressure care.
 8. Cannot intubate, cannot oxygenate: supraglottic airway, call ENT/anesthesia, prepare needle cricothyrotomy in the older child as a last resort — oxygenation, not intubation, is the goal.`,
@@ -352,25 +352,25 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
     extra: [["agents", "Paralytic agents", `Give the induction drug first: a paralyzed child can be awake.
 ### For rapid intubation
 >> Drug | Dose, onset and duration
-> **Rocuronium**, first choice | 1.2 mg/kg IV (max 100 mg) ;; Works in 30–90 s, lasts 30–45 min, longer in infants
-> [0-2] **Suxamethonium**, under 2 years | 2 mg/kg IV (max 150 mg) ;; Works in 30–60 s, lasts 4–6 min
-> [2-] **Suxamethonium**, from 2 years | 1 mg/kg IV (max 150 mg) ;; Works in 30–60 s, lasts 4–6 min
-> **Suxamethonium**, no IV line | 3–4 mg/kg IM (max 150 mg) ;; Works in 3–4 min, lasts 10–30 min
-> **Vecuronium**, if neither is at hand | 0.15–0.2 mg/kg IV (max 10 mg) ;; Works in 1–3 min, lasts 30–40 min or more
-### Too slow for rapid intubation
+> **Rocuronium**, first choice | 1.2 mg/kg IV (max 100 mg) ;; Onset 30–90 s, duration 30–45 min, longer in infants
+> [0-2] **Suxamethonium**, under 2 years | 2 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
+> [2-] **Suxamethonium**, from 2 years | 1 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
+> **Suxamethonium**, no IV line | 3–4 mg/kg IM (max 150 mg) ;; Onset 3–4 min, duration 10–30 min
+> **Vecuronium**, if neither is at hand | 0.15–0.2 mg/kg IV (max 10 mg) ;; Onset 1–3 min, duration 30–40 min or more
+### Onset too slow for rapid sequence intubation
 For a planned, fasted intubation, or to stay paralyzed afterward.
 >> Drug | Dose, onset and duration
-> [0.0833-2] **Cisatracurium**, 1–23 months | 0.15 mg/kg IV ;; Works in about 2 min, lasts 45 min
-> [2-] **Cisatracurium**, from 2 years | 0.1–0.15 mg/kg IV ;; Works in 2–3 min, lasts 30 min or more
-> [0.0833-2] **Atracurium**, 1 month to 2 years | 0.3–0.4 mg/kg IV over 1 min ;; Works in 2–3 min, lasts 35–45 min
-> [2-] **Atracurium**, from 2 years | 0.4–0.5 mg/kg IV over 1 min ;; Works in 2–3 min, lasts 35–45 min
+> [0.0833-2] **Cisatracurium**, 1–23 months | 0.15 mg/kg IV ;; Onset about 2 min, duration 45 min
+> [2-] **Cisatracurium**, from 2 years | 0.1–0.15 mg/kg IV ;; Onset 2–3 min, duration 30 min or more
+> [0.0833-2] **Atracurium**, 1 month to 2 years | 0.3–0.4 mg/kg IV over 1 min ;; Onset 2–3 min, duration 35–45 min
+> [2-] **Atracurium**, from 2 years | 0.4–0.5 mg/kg IV over 1 min ;; Onset 2–3 min, duration 35–45 min
 ### Which one
 >> Child | Choose
-> **High K⁺, burn, crush, spinal cord injury, muscle disease, past malignant hyperthermia** | Rocuronium ;; **Never suxamethonium**
-> **Kidney or liver failure** | Rocuronium once is fine, but it lasts longer ;; Cisatracurium to stay paralyzed
+> **Hyperkalemia, burn, crush, spinal cord injury, muscle disease, past malignant hyperthermia** | Rocuronium ;; **Never suxamethonium**
+> **Renal or hepatic failure** | Rocuronium once is fine, but it lasts longer ;; Cisatracurium to stay paralyzed
 > **Asthma or unstable BP** | Not atracurium: it releases histamine
-> **Myasthenia or weak muscles** | Call anesthesia first ;; Small dose, watch the twitches
-> **Difficult airway expected** | Think again before any paralysis ;; Sugammadex counted and ready
+> **Myasthenia or weak muscles** | Call anesthesia first ;; Small dose, monitor the twitches
+> **Difficult airway expected** | Reconsider before any neuromuscular blockade ;; Sugammadex counted and ready
 > **Seizures** | Paralysis hides them: EEG as soon as possible
 ### Reversal
 >> After | Give
@@ -390,7 +390,7 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
 • Presentation: coryza, then paroxysmal coughing fits, apnea, cyanosis and post-tussive vomiting; infants may have apnea WITHOUT cough or whoop.
 • Hallmark laboratory clue: marked lymphocytosis — WBC can exceed **50 × 10⁹/L**; hyperleukocytosis drives pulmonary hypertension: act early.
 • Severity markers: apnea needing stimulation/ventilation, pneumonia, seizures, pulmonary hypertension, WBC rising rapidly or > 50 × 10⁹/L with cardiorespiratory compromise.
-• Suspect it in any apnoeic young infant in season, even afebrile — and notify public health.`,
+• Suspect it in any apneic young infant in season, even afebrile — and notify public health.`,
     differentials: `• Bronchiolitis / viral LRTI (wheeze and crackles dominate, lymphocytosis absent)
 • Bacterial pneumonia / sepsis in the young infant
 • Gastro-esophageal reflux with apnea / apparent life-threatening event (BRUE)
@@ -398,13 +398,13 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
 • Metabolic disease presenting with apnea and encephalopathy
 • Other Bordetella / adenovirus / Mycoplasma infection — PCR panel helps separate`,
     investigations: `• Nasopharyngeal PCR for B. pertussis is the test of choice (pernasal swab / NPA); culture is slow and insensitive.
-• FBC with differential: lymphocytosis and total WBC trend every 12–24 h in severe disease — the trajectory guides leukoreduction decisions.
-• Blood gas, glucose (hypoglycemia in sick infants), U&E, CRP; blood culture to exclude co-infection.
-• CXR: perihilar infiltrates, atelectasis, pneumonia; look for air leak.
+• CBC with differential: lymphocytosis and total WBC trend every 12–24 h in severe disease — the trajectory guides leukoreduction decisions.
+• Blood gas, glucose (hypoglycemia in critically ill infants), U&E, CRP; blood culture to exclude co-infection.
+• CXR: perihilar infiltrates, atelectasis, pneumonia; assess for air leak.
 • Echo in any ventilated or hypoxemic infant: pulmonary hypertension and right heart strain change management and ECMO candidacy.
 • Continuous apnea / SpO₂ monitoring for ALL admitted young infants, even if currently well between episodes.`,
     treatment: `1. Admit, isolate (droplet precautions), continuous apnea and saturation monitoring; minimal handling — handling provokes paroxysms and apnea.
-2. Azithromycin early, PO or IV, once a day:
+2. Azithromycin early, PO or IV, once daily:
 >> Age | Dose
 > [0-0.5] Under 6 months | **10 mg/kg** on all 5 days
 > [0.5-] From 6 months | Day 1: **10 mg/kg (max 500 mg)** ;; Days 2–5: **5 mg/kg (max 250 mg)**
@@ -413,8 +413,8 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
 - Macrolide resistance or no response, with infectious diseases (2024 consensus): **co-trimoxazole** from 2 months; IV piperacillin or cefoperazone-sulbactam under 2 months or if severe.
 3. Supportive respiratory care: O₂, HFNC or CPAP for apnea/hypoxemia; suction only when needed, gently.
 4. Intubate and ventilate for recurrent apnea, exhaustion or refractory hypoxemia; expect labile pulmonary hypertension — avoid hypoxia, acidosis and agitation, consider inhaled nitric oxide for documented pulmonary hypertension.
-5. High white cells with failing heart or lungs: call hematology and PICU for exchange transfusion or leukapheresis. Do not wait for collapse.
->> White cells, × 10⁹/L | Action
+5. Leukocytosis with cardiac or respiratory failure: contact hematology and PICU for exchange transfusion or leukapheresis. Do not wait for cardiorespiratory collapse.
+>> Leukocytes, × 10⁹/L | Action
 > 30 or more and rising | Counts as severe (2024 consensus): PICU, repeat often
 > Over 50 and rising | Plan exchange now
 > Over 70–100 | Exchange, and discuss ECMO early
@@ -423,9 +423,9 @@ US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022;
 7. Offer macrolide post-exposure prophylaxis to close contacts per public health advice, and check household immunization status.`,
     escalation: `• Apnea, rising WBC, pneumonia or any oxygen requirement in an infant < 3 months → PICU/HDU.
 • WBC > 50 × 10⁹/L, pulmonary hypertension on echo, or ventilatory failure → consultant PICU + hematology discussion about exchange transfusion / leukoreduction the same day.
-• ECMO: outcomes in pertussis with hyperleukocytosis and pulmonary hypertension are poor, especially if leukoreduction has not been performed — refer EARLY, before irreversible pulmonary hypertension, and discuss candidacy honestly with the ECMO center.
+• ECMO: perform leukoreduction and refer EARLY, before irreversible pulmonary hypertension, and discuss candidacy with the ECMO center.
 • Deterioration is often sudden (apnea, pulmonary hypertensive crisis) — no unmonitored transfers within the hospital.`,
-    pitfalls: `• Discharging or ward-managing an apnoeic infant without continuous monitoring because they look well between episodes.
+    pitfalls: `• Discharging or ward-managing an apneic infant without continuous monitoring because of normal appearance between episodes.
 • Expecting antibiotics to stop the cough — paroxysms continue for weeks; counsel parents and treat for transmission control.
 • Missing the rising WBC trend: a single value underestimates risk — plot it, and act on trajectory plus physiology, not one number.
 • Erythromycin in the first month of life → infantile hypertrophic pyloric stenosis; use azithromycin.

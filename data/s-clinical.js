@@ -4,16 +4,16 @@ Object.assign(SCORE_DEFS, {
   "pews": {
     formula: `Brighton PEWS = Behavior (0–3) + Cardiovascular (0–3) + Respiratory (0–3) + 2 if nebulized bronchodilator used + 2 if persistent vomiting post-operatively. Total 0–13.`,
     note: `Score against age-appropriate ranges at rest (approx.):
->> Age | Heart rate | Breaths
+>> Age | Heart rate | Respiratory rate
 > [0-1] <1 yr | 110–150 | 30–40
 > [1-2] 1–2 yr | 100–150 | 25–35
 > [2-6] 2–6 yr | 95–140 | 25–30
 > [6-12] 6–12 yr | 80–120 | 20–25
 > [12-] >12 yr | 70–110 | 15–20
 ---
-What scores 3:
->> Part | Any of
-> Cardiovascular | Rate ≥20 above upper limit ;; Bradycardia ;; Capillary refill ≥5 s, or mottled-gray core
+Criteria for 3 points:
+>> Component | Any of
+> Cardiovascular | Rate ≥20 above upper limit ;; Bradycardia ;; Capillary refill ≥5 s, or mottled gray skin
 > Respiratory | Rate ≥20 above upper limit ;; Marked recession or grunting ;; FiO2 ≥0.6 or ≥8 L/min to keep saturations ≥92%
 ---
 Add 2 for continuous or frequent nebulized bronchodilator, and 2 for persistent post-operative vomiting.
@@ -59,7 +59,7 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
     ],
     bands: [
       [0, 2, "Mild croup — barking cough, no stridor at rest; supportive care, consider single-dose dexamethasone."],
-      [3, 5, "Moderate croup — stridor at rest and retractions; dexamethasone, observe, nebulized epinephrine if not settling."],
+      [3, 5, "Moderate croup — stridor at rest and retractions; dexamethasone, observe, nebulized epinephrine if no improvement."],
       [6, 11, "Severe croup — marked obstruction; nebulized epinephrine, senior / PICU review, prepare for possible intubation in the OR."],
       [12, 17, "Impending respiratory failure — emergency: senior anesthetic / ENT / PICU presence, prepare for definitive airway."]
     ]
@@ -112,7 +112,7 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
 
   "four": {
     formula: `FOUR score (Full Outline of UnResponsiveness) = Eye + Motor + Brainstem reflexes + Respiration, each 0–4. Total 0–16. Lower is worse.`,
-    note: `Unlike the GCS it has no verbal component, so it works in intubated patients, and it tests brainstem reflexes and breathing pattern. A total of 0 means no response in any domain — consider the brain death evaluation pathway in the right clinical context (after excluding confounders: sedation, paralysis, hypothermia, metabolic derangement). Score the best response.`,
+    note: `Unlike the GCS it has no verbal component, so it is applicable in intubated patients, and it tests brainstem reflexes and breathing pattern. A total of 0 means no response in any domain — consider the brain death evaluation pathway in the right clinical context (after excluding confounders: sedation, paralysis, hypothermia, metabolic derangement). Score the best response.`,
     max: 16,
     resultLabel: "FOUR score",
     items: [
@@ -121,14 +121,14 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
       { id: "motor", label: "Motor response", type: "select",
         options: [[4, "Thumbs up / fist / peace sign to command (4)"], [3, "Localizes to pain (3)"], [2, "Flexion response to pain (2)"], [1, "Extension response to pain (1)"], [0, "No response to pain, or generalized myoclonus status (0)"]] },
       { id: "brainstem", label: "Brainstem reflexes", type: "select",
-        options: [[4, "Pupil and corneal reflexes present (4)"], [3, "One pupil wide and fixed (3)"], [2, "Pupil or corneal reflexes absent (2)"], [1, "Pupil and corneal reflexes absent (1)"], [0, "Pupil, corneal and cough reflexes absent (0)"]] },
+        options: [[4, "Pupil and corneal reflexes present (4)"], [3, "One pupil dilated and fixed (3)"], [2, "Pupil or corneal reflexes absent (2)"], [1, "Pupil and corneal reflexes absent (1)"], [0, "Pupil, corneal and cough reflexes absent (0)"]] },
       { id: "respiration", label: "Respiration", type: "select",
         options: [[4, "Not intubated, regular breathing pattern (4)"], [3, "Not intubated, Cheyne–Stokes breathing (3)"], [2, "Not intubated, irregular breathing (2)"], [1, "Intubated, breathes above the ventilator rate (1)"], [0, "Intubated, breathes at ventilator rate, or apnea (0)"]] }
     ],
     bands: [
       [13, 16, "Relatively preserved responses — continue neuro-observations and treat the underlying cause."],
       [9, 12, "Impaired consciousness — senior review, neuroprotective measures, consider imaging / PICU."],
-      [1, 8, "Severe impairment — deep coma range; urgent PICU / neurosurgical review, protect airway and brain."],
+      [1, 8, "Severe impairment — deep coma range; urgent PICU / neurosurgical review, airway and neuroprotection."],
       [0, 0, "No response in any domain — exclude confounders (sedation, paralysis, hypothermia, metabolic), then consider formal brain death evaluation per local protocol."]
     ]
   },
@@ -161,7 +161,7 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
 
   "flacc": {
     formula: `FLACC = Face + Legs + Activity + Cry + Consolability, each 0–2. Total 0–10.`,
-    note: `For procedural / post-operative pain in children 2 months–7 years who cannot self-report; a revised version (r-FLACC) individualizes descriptors for children with cognitive impairment. Observe for 1–5 minutes. Score what you see, then treat and re-score.`,
+    note: `For procedural / post-operative pain in children 2 months–7 years who cannot self-report; a revised version (r-FLACC) individualizes descriptors for children with cognitive impairment. Observe for 1–5 minutes. Score findings, then treat and re-score.`,
     max: 10,
     resultLabel: "FLACC total",
     items: [
@@ -180,7 +180,7 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
       [0, 0, "Comfortable — no pain behavior observed."],
       [1, 3, "Mild pain / discomfort — non-pharmacological measures, consider simple analgesia."],
       [4, 6, "Moderate pain — give analgesia and re-score after it takes effect."],
-      [7, 10, "Severe pain — prompt analgesia, senior review if not settling, look for a cause."]
+      [7, 10, "Severe pain — prompt analgesia, senior review if persistent, assess for a cause."]
     ]
   },
 
@@ -223,14 +223,14 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
       ];
       var verdict = total >= 9
         ? "CAPD ≥9 — delirium present. Start the delirium bundle: treat causes (pain, sepsis, electrolytes, drugs), day–night routine, mobilize, family presence, review anticholinergics / benzodiazepines."
-        : "CAPD <9 — delirium not detected on this assessment. Keep screening each shift; hypoactive delirium is easy to miss.";
+        : "CAPD <9 — delirium not detected on this assessment. Keep screening each shift; hypoactive delirium is frequently missed.";
       return { total: total, max: 32, lines: lines, verdict: verdict };
     }
   },
 
   "wat1": {
     formula: `WAT-1 (Withdrawal Assessment Tool-1, Franck 2008): 10 items scored 0/1 from chart review and observation, plus time-to-calm scored 0/1/2. Total 0–12; ≥3 = withdrawal present.`,
-    note: `For iatrogenic withdrawal (opioids / benzodiazepines) in PICU. Items cover the previous 12 hours: check the chart for loose stools, vomiting and temperature, then do the 2-minute observation with a pre-stimulus SBS (State Behavioral Scale) score, a stimulus (voice, then touch) for startle and tone, and a post-stimulus time-to-calm. Start scoring once weaning begins; score twice daily. WAT-1 ≥3 has ~87% sensitivity / 88% specificity for withdrawal.`,
+    note: `For iatrogenic withdrawal (opioids / benzodiazepines) in PICU. Items cover the previous 12 hours: check the chart for diarrhea, vomiting and temperature, then do the 2-minute observation with a pre-stimulus SBS (State Behavioral Scale) score, a stimulus (voice, then touch) for startle and tone, and a post-stimulus time-to-calm. Start scoring once weaning begins; score twice daily. `,
     max: 12,
     resultLabel: "WAT-1 total",
     items: [
@@ -239,7 +239,7 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
       { id: "temperature", label: "Temperature >37.8 °C in the last 12 h", type: "check" },
       { id: "state", label: "State behavior: SBS ≥ +1 (restless / agitated) pre-stimulus, or difficult to rouse", type: "check" },
       { id: "tremors", label: "Tremors (any, spontaneous or on stimulus)", type: "check" },
-      { id: "sweating", label: "Sweating observed", type: "check" },
+      { id: "sweating", label: "Diaphoresis observed", type: "check" },
       { id: "movements", label: "Uncoordinated or repetitive movements (head turning, leg / arm flailing, torso arching)", type: "check" },
       { id: "yawning", label: "Yawning or sneezing (≥1 episode)", type: "check" },
       { id: "startle", label: "Startle to touch (moderate / severe)", type: "check" },

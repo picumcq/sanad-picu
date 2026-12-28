@@ -3,7 +3,7 @@
 Object.assign(SCORE_DEFS, {
   "kawasaki": {
     formula: `Fever ≥ 5 days + principal clinical features (complete ≥ 4 of 5; incomplete 2–3 of 5 + supplemental criteria) — AHA criteria.`,
-    note: `Fever is typically high-spiking and unremitting. If ≥ 4 principal features are present, the diagnosis can be made on day 4 of fever (occasionally earlier by experienced clinicians). Children with 2–3 features, and infants with prolonged unexplained fever, should be worked through the AHA incomplete Kawasaki algorithm, including echocardiography.`,
+    note: `Fever is typically high-grade and remittent. If ≥ 4 principal features are present, the diagnosis can be made on day 4 of fever (occasionally earlier by experienced clinicians). Children with 2–3 features, and infants with prolonged unexplained fever, should be worked through the AHA incomplete Kawasaki algorithm, including echocardiography.`,
     items: [
       { id: "fever5", label: "Fever ≥ 5 days", type: "check" },
       { id: "conjunctivitis", label: "Bilateral non-exudative conjunctival injection", type: "check" },
@@ -11,12 +11,12 @@ Object.assign(SCORE_DEFS, {
       { id: "oral", label: "Oral mucosal changes (red / cracked lips, strawberry tongue, oropharyngeal erythema)", type: "check" },
       { id: "extremity", label: "Extremity changes (erythema / edema of hands and feet, later periungual desquamation)", type: "check" },
       { id: "lymph", label: "Cervical lymphadenopathy ≥ 1.5 cm (usually unilateral)", type: "check" },
-      { id: "anemia", label: "Supplemental lab: anemia for age", type: "check" },
-      { id: "leukocytosis", label: "Supplemental lab: leukocytosis (WBC ≥ 15 × 10⁹/L)", type: "check" },
-      { id: "thrombocytosis", label: "Supplemental lab: thrombocytosis after day 7 (platelets ≥ 450 × 10⁹/L)", type: "check" },
-      { id: "alt", label: "Supplemental lab: raised ALT", type: "check" },
-      { id: "albumin_low", label: "Supplemental lab: albumin ≤ 3.0 g/dL", type: "check" },
-      { id: "pyuria", label: "Supplemental lab: sterile pyuria (≥ 10 WBC / high-power field)", type: "check" },
+      { id: "anemia", label: "Supplemental laboratory:  anemia for age", type: "check" },
+      { id: "leukocytosis", label: "Supplemental laboratory:  leukocytosis (WBC ≥ 15 × 10⁹/L)", type: "check" },
+      { id: "thrombocytosis", label: "Supplemental laboratory:  thrombocytosis after day 7 (platelets ≥ 450 × 10⁹/L)", type: "check" },
+      { id: "alt", label: "Supplemental laboratory:  raised ALT", type: "check" },
+      { id: "albumin_low", label: "Supplemental laboratory:  albumin ≤ 3.0 g/dL", type: "check" },
+      { id: "pyuria", label: "Supplemental laboratory:  sterile pyuria (≥ 10 WBC / high-power field)", type: "check" },
       { id: "echo_z", label: "Echocardiography positive: coronary artery z-score ≥ 2.5 (LAD or RCA), aneurysm, or ≥ 3 other suggestive features", type: "check" }
     ],
     compute: function (v) {
@@ -28,13 +28,13 @@ Object.assign(SCORE_DEFS, {
         verdict = "Fever ≥ 5 days not documented — Kawasaki criteria cannot be applied yet; reassess as the fever course evolves (diagnosis may still be made earlier if ≥ 4 features are present).";
       } else if (features >= 4) {
         verdict = "Complete Kawasaki disease — fever ≥ 5 days with ≥ 4 principal features. Criteria met.";
-        lines.push("Proceed to echocardiography, baseline labs and treatment (IVIG / aspirin per pathway) without waiting for supplemental criteria.");
+        lines.push("Proceed to echocardiography, baseline laboratory tests and treatment (IVIG / aspirin per pathway) without waiting for supplemental criteria.");
       } else if (features >= 2) {
         lines.push(v.echo_z ? "Echocardiogram is positive by AHA supplemental criteria." : "Echocardiogram not recorded as positive — obtain / review coronary z-scores.");
         if (labs >= 3 || v.echo_z) {
           verdict = "Incomplete Kawasaki disease — fever with 2–3 principal features, supported by supplemental laboratory criteria and / or a positive echocardiogram, per the AHA incomplete Kawasaki algorithm. Treat as Kawasaki disease.";
         } else {
-          verdict = "Possible incomplete Kawasaki disease — fever with 2–3 principal features but fewer than 3 supplemental laboratory criteria and no positive echocardiogram yet. Follow the AHA algorithm: check CRP / ESR and supplemental labs, obtain echocardiography, and reassess daily.";
+          verdict = "Possible incomplete Kawasaki disease — fever with 2–3 principal features but fewer than 3 supplemental laboratory criteria and no positive echocardiogram yet. Follow the AHA algorithm: check CRP / ESR and supplemental laboratory tests, obtain echocardiography, and reassess daily.";
         }
         lines.push("AHA supplemental threshold: ≥ 3 of the 6 laboratory criteria, or a positive echocardiogram, supports treatment in incomplete disease.");
       } else {
@@ -82,8 +82,8 @@ Object.assign(SCORE_DEFS, {
     }
   },
   "hlh2004": {
-    formula: `At least 5 of these 7 criteria, or a genetic or cell-function diagnosis of HLH together with signs of the disease.`,
-    note: `A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects), or absent perforin or defective cell killing (CD107a), makes the diagnosis in a child with signs of HLH, without 5 of 7. Do not delay treatment in a deteriorating child while waiting for sCD25 or genetic results.`,
+    formula: `At least 5 of these 7 criteria, or a genetic or functional diagnosis of HLH with clinical features of the disease.`,
+    note: `A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects), or absent perforin or impaired cytotoxic degranulation (CD107a), establishes the diagnosis in a child with clinical features of HLH, without 5 of 7. Do not delay treatment in a deteriorating child while waiting for sCD25 or genetic results.`,
     items: [
       { id: "fever", label: "Fever ≥ 38.5 °C", type: "check" },
       { id: "splenomegaly", label: "Splenomegaly, ≥ 2 cm below the costal margin", type: "check" },
@@ -100,10 +100,10 @@ Object.assign(SCORE_DEFS, {
       var lines = ["Criteria present: " + n + " of 7 (≥ 5 required)."];
       var verdict;
       if (n >= 5) {
-        verdict = "HLH criteria MET — ≥ 5 of 7 criteria. Urgent hematology involvement; look for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
+        verdict = "HLH criteria MET — ≥ 5 of 7 criteria. Urgent hematology involvement; assess for the trigger (infection, malignancy, rheumatologic disease, primary HLH) in parallel with treatment.";
       } else {
         verdict = "HLH criteria NOT yet met — fewer than 5 of 7 criteria documented.";
-        lines.push("HLH can evolve: repeat ferritin, blood counts, fibrinogen and triglycerides, and pursue sCD25, perforin / CD107a and marrow examination if suspicion remains high.");
+        lines.push("HLH can evolve: repeat ferritin, blood counts, fibrinogen and triglycerides, and pursue sCD25, perforin / CD107a and bone marrow examination if suspicion remains high.");
         lines.push("A molecular diagnosis consistent with HLH establishes the diagnosis independently of the 5-of-7 count.");
       }
       return { total: n, max: 7, lines: lines, verdict: verdict };
@@ -133,7 +133,7 @@ Object.assign(SCORE_DEFS, {
       lines.push("Chorea and indolent carditis may present months after the GAS infection and can be diagnosed without other criteria or proven GAS evidence — seek specialist advice.");
       var verdict;
       if (!v.gas) {
-        verdict = "Cannot diagnose ARF — evidence of a preceding group A streptococcal infection is required (except for chorea / indolent carditis presentations). Obtain ASO / anti-DNase B titres and throat culture if not already done.";
+        verdict = "Cannot diagnose ARF — evidence of a preceding group A streptococcal infection is required (except for chorea / indolent carditis presentations). Obtain ASO / anti-DNase B titers and throat culture if not already done.";
       } else if (major >= 2 || (major >= 1 && minor >= 2)) {
         verdict = "Revised Jones criteria MET for an initial episode of acute rheumatic fever — GAS evidence plus 2 major, or 1 major + 2 minor criteria.";
       } else if (v.recurrent && minor >= 3) {
@@ -192,8 +192,8 @@ Object.assign(SCORE_DEFS, {
       if (total >= 5) {
         verdict = "Score ≥ 5 — compatible with OVERT DIC. Repeat the score daily and treat the underlying cause; involve hematology.";
       } else {
-        verdict = "Score < 5 — not overt DIC at present (suggestive of non-overt DIC if the clinical picture fits). Repeat the score in 1–2 days.";
-        lines.push("A rising trend matters more than a single value — trend platelets, PT, fibrinogen and D-dimer.");
+        verdict = "Score < 5 — not overt DIC at present (suggestive of non-overt DIC if clinically consistent). Repeat the score in 1–2 days.";
+        lines.push("The trend is more informative than a single value — monitor platelets, PT, fibrinogen and D-dimer.");
       }
       return { total: total, max: 8, lines: lines, verdict: verdict };
     }
@@ -224,7 +224,7 @@ Object.assign(SCORE_DEFS, {
         lines.push("Maximize prevention / treatment now (hydration, urate-lowering therapy, electrolyte correction) and monitor closely for a clinical feature, which would upgrade this to clinical TLS.");
       } else {
         verdict = "Tumor lysis syndrome NOT met — fewer than 2 laboratory abnormalities documented in the window from 3 days before to 7 days after chemotherapy.";
-        lines.push("Continue TLS prophylaxis and scheduled electrolyte monitoring in at-risk patients; a single abnormality still needs correction in its own right (especially potassium).");
+        lines.push("Continue TLS prophylaxis and scheduled electrolyte monitoring in at-risk patients; a single abnormality still requires correction (especially potassium).");
       }
       return { total: lab, max: 4, lines: lines, verdict: verdict };
     }

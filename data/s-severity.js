@@ -64,7 +64,7 @@ Object.assign(SCORE_DEFS, {
   },
   "psofa": {
     formula: `pSOFA = sum of 6 organ subscores (each 0-4): respiratory + cardiovascular + coagulation + hepatic + renal + neurologic. Total 0-24.`,
-    note: `Use the worst value for each variable in the 24 h period. MAP and creatinine are scored against the selected age band. A rising pSOFA over time indicates worsening organ dysfunction and is associated with higher mortality.`,
+    note: `Use the worst value for each variable in the 24 h period. MAP and creatinine are scored against the selected age band. A rising pSOFA over time indicates worsening organ dysfunction.`,
     max: 24,
     resultLabel: "pSOFA score",
     items: [
@@ -124,7 +124,7 @@ Object.assign(SCORE_DEFS, {
       lines.push("Hepatic (bilirubin): " + v.bili + " / 4");
       lines.push("Renal (creatinine): " + renal + " / 4");
       lines.push("Neurologic (GCS): " + v.gcs + " / 4");
-      var verdict = "pSOFA uses the worst values of each 24 h period. A rising score indicates worsening organ dysfunction; higher scores are associated with higher PICU mortality. pSOFA is a severity / organ-dysfunction descriptor, not a diagnostic test and not a stand-alone treatment threshold.";
+      var verdict = "pSOFA uses the worst values of each 24 h period. A rising score indicates worsening organ dysfunction. pSOFA is a severity / organ-dysfunction descriptor, not a diagnostic test and not a stand-alone treatment threshold.";
       return { total: total, max: 24, lines: lines, verdict: verdict };
     }
   },
@@ -151,7 +151,7 @@ Object.assign(SCORE_DEFS, {
       { id: "paco2", label: "Respiratory — PaCO2 (mmHg)", type: "select",
         options: [[0, "≤58 (0)"], [1, "59-94 (1)"], [3, "≥95 (3)"]] },
       { id: "mv", label: "Respiratory — invasive mechanical ventilation", type: "check" },
-      { id: "wbc", label: "Hematologic — white cell count (x10^9/L)", type: "number",
+      { id: "wbc", label: "Hematologic — leukocytes (x10^9/L)", type: "number",
         hint: "2 points if WBC ≤2 x10^9/L; otherwise 0." },
       { id: "plt", label: "Hematologic — platelets (x10^9/L)", type: "select",
         options: [[0, "≥142 (0)"], [1, "77-141 (1)"], [2, "≤76 (2)"]] }

@@ -14,7 +14,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Viral infection — RSV, influenza, enterovirus, SARS-CoV-2
 • Osteomyelitis / septic arthritis, pneumonia, bacterial enteritis
 • Non-infective: overheating, metabolic disease, non-accidental injury`,
-    investigations: `• Catheter / suprapubic urine: urinalysis and culture in all infants in this pathway.
+    investigations: `• Catheter / suprapubic urine: urinalysis and culture in total infants in this pathway.
 • Blood culture before antibiotics, CBC, CRP and procalcitonin where available — AAP uses inflammatory markers to stratify 22–60 days.
 • Lumbar puncture: mandatory consideration at 8–21 days; guided by markers and appearance at 22–60 days; defer if unstable.
 • Blood gas, lactate, glucose, electrolytes, LFTs; consider HSV PCR and empiric cover if risk features.
@@ -126,7 +126,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
     pitfalls: `• Giving repeated large fluid boluses for cardiogenic shock — reassess after each small bolus and start inotropes early.
 • Anchoring on MIS-C and missing appendicitis, sepsis or TSS — investigate in parallel.
 • Omitting the baseline echocardiogram — coronary and function findings change antiplatelet and anticoagulation decisions.
-• Stopping aspirin / follow-up early because the child looks well — coronary changes can evolve after discharge.
+• Stopping aspirin / follow-up early because the child appears well — coronary changes can evolve after discharge.
 • Rapid IVIG infusion in a child with poor ventricular function causing fluid overload.`,
     sources: `Henderson LA et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children (MIS-C): Version 3. Arthritis Rheumatol. 2022;74:e1-e20. DOI: 10.1002/art.42062. PMID: 35118829.
 Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in Children (MIS-C): case definition (CSTE/CDC, 2023) and clinical guidance. CDC.`
@@ -137,7 +137,7 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
 - Warning signs: severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy, hepatomegaly, rising hematocrit with falling platelets.
 - Then: shock, effusions, severe bleeding or organ failure.
 • Severe malaria (usually Plasmodium falciparum): cerebral malaria (impaired consciousness / seizures), severe anemia, hypoglycemia, acidosis, jaundice, renal failure, pulmonary edema or shock.
-• Both can present as undifferentiated sepsis; a negative first malaria film does not exclude malaria.
+• Both can present as undifferentiated sepsis; a negative first malaria radiograph does not exclude malaria.
 • ABCDE, check glucose early and often in malaria.`,
     differentials: `• Bacterial sepsis / meningitis — treat in parallel until excluded
 • Typhoid / enteric fever, leptospirosis, rickettsial disease
@@ -145,10 +145,10 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
 • Acute viral hepatitis, chikungunya, Zika
 • Hemolytic uremic syndrome, immune thrombocytopenia
 • Diabetic ketoacidosis and other causes of acidosis / shock in a febrile child`,
-    investigations: `• Malaria: urgent thick / thin blood films and rapid antigen test, repeated if suspicion persists; species and parasitemia percentage guide severity and follow-up.
+    investigations: `• Malaria: urgent thick / thin blood smears and rapid antigen test, repeated if suspicion persists; species and parasitemia percentage guide severity and follow-up.
 • Dengue: NS1 antigen early, dengue serology later; serial hematocrit and platelets track plasma leakage.
 • CBC, U&E, LFTs, coagulation, blood gas and lactate, glucose (frequent), blood culture, urinalysis.
-• Blood film for hemolysis markers, G6PD status before primaquine (radical cure is a specialist decision, not a PICU emergency).
+• Peripheral smear for hemolysis markers, G6PD status before primaquine (radical cure is a specialist decision, not a PICU emergency).
 • Ultrasound for pleural effusion / ascites and gallbladder wall thickening in dengue leakage.
 • Head imaging only if focal signs or concern for another cause of coma — cerebral malaria is a clinical diagnosis after exclusion.`,
     treatment: `1. ABCDE, treat shock, check and correct glucose immediately; give empiric antibiotics if bacterial sepsis cannot be excluded.
@@ -156,7 +156,7 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
 >> Weight | Each dose
 > [0-20kg] Under 20 kg | **3 mg/kg**
 > [20-kg] From 20 kg | **2.4 mg/kg**
-- Strong suspicion: do not wait for the film. Involve infectious diseases.
+- Strong suspicion: do not wait for the radiograph. Involve infectious diseases.
 3. Continue artesunate until the child can swallow, then complete a full oral artemisinin-combination course per specialist advice; monitor for post-artesunate delayed hemolysis.
 4. Malaria supportive care:
 - Hypoglycemia: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**.
@@ -175,7 +175,7 @@ Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in
 • Immediate specialist input: infectious diseases / tropical medicine and hematology; notify infection control and public health per local rules.
 • Consider exchange transfusion only on specialist advice — it is not routine even at high parasitemia in the artesunate era.
 • Escalate respiratory support early for pulmonary edema / ARDS; involve ECMO center for refractory hypoxemia.`,
-    pitfalls: `• Sending the traveler home after one negative malaria test — repeat films and safety-net explicitly.
+    pitfalls: `• Sending the traveler home after one negative malaria test — repeat radiographs and safety-net explicitly.
 • Missing the dengue critical phase because fever has settled — leakage peaks as fever falls.
 • Over-transfusing fluids in dengue reabsorption or in malaria — both tip into pulmonary edema.
 • Transfusing platelets for a number in dengue without bleeding — not indicated and can harm.
@@ -185,7 +185,7 @@ World Health Organization. WHO guidelines for malaria, 10 September 2026. WHO; 2
   },
   "trauma-survey": {
     presentation: `Injured child assessed by simultaneous primary survey and resuscitation: <C>ABCDE — catastrophic hemorrhage, Airway with cervical spine protection, Breathing, Circulation, Disability, Exposure (formalized as xABCDE in ATLS 11th edition, 2025).
-• Children compensate then crash: tachycardia, delayed capillary refill and narrowed pulse pressure precede hypotension, which is a late, pre-arrest sign.
+• Children compensate, then decompensate abruptly: tachycardia, delayed capillary refill and narrowed pulse pressure precede hypotension, which is a late, pre-arrest sign.
 • Common severe patterns: head injury, thoracic injury, intra-abdominal bleeding (spleen / liver), pelvic and long-bone fractures, burns.
 • Activate the trauma team and major hemorrhage protocol early — before hypotension.
 • Reassess after every intervention; the primary survey repeats whenever the child deteriorates.`,
@@ -193,18 +193,18 @@ World Health Organization. WHO guidelines for malaria, 10 September 2026. WHO; 2
 • Obstructive shock — tension pneumothorax, cardiac tamponade
 • Neurogenic shock — spinal cord injury (hypotension with bradycardia, warm peripheries)
 • Cardiogenic — myocardial contusion (rare)
-• Distributive / other: sepsis, anaphylaxis — consider if the picture does not fit the injury
+• Distributive / other: sepsis, anaphylaxis — consider if clinical findings are inconsistent with the injury
 • Non-accidental trauma in the young or inconsistently explained injury — see safeguarding pathway`,
-    investigations: `• Bedside: continuous monitoring, glucose, blood gas with lactate and hemoglobin, group and crossmatch / emergency blood request, coagulation and fibrinogen, ionized calcium.
-• Trauma series imaging per mechanism and stability: chest and pelvis X-ray, eFAST for free fluid / tamponade / pneumothorax.
+    investigations: `• Bedside: continuous monitoring, glucose, blood gas with lactate and hemoglobin, type and crossmatch / emergency blood request, coagulation and fibrinogen, ionized calcium.
+• Trauma series imaging per mechanism and stability: chest and pelvis radiograph, eFAST for free fluid / tamponade / pneumothorax.
 • CT pan-scan (head, cervical spine, chest, abdomen / pelvis with contrast) for the stable or stabilized child with significant mechanism or findings.
 • Serial hemoglobin, lactate clearance and base deficit track resuscitation better than a single value.
 • Tetanus status, antibiotics for open wounds, and analgesia assessment run alongside, not instead of, resuscitation.`,
     treatment: `1. Control catastrophic external hemorrhage: direct pressure, tourniquet or hemostatic dressing; stabilize pelvis with a binder if pelvic fracture is suspected.
 2. Airway with C-spine protection; high-flow oxygen; treat tension pneumothorax immediately (needle / finger thoracostomy then chest drain), open pneumothorax with occlusive dressing and drain.
-3. Two large IV or IO lines, bloods, and early balanced transfusion, **red cells : plasma : platelets between 2:1:1 and 1:1:1**.
+3. Two large IV or IO lines, blood samples, and early balanced transfusion, **red blood cells : plasma : platelets between 2:1:1 and 1:1:1**.
 >> Product | Each round | Max
-> Red cells | 20 mL/kg | 4 units
+> Red blood cells | 20 mL/kg | 4 units
 > Plasma | 20 mL/kg | 4 units
 > Platelets | 15–20 mL/kg | 1 pack
 > Cryoprecipitate | 10 mL/kg | 2 pools
@@ -222,9 +222,9 @@ World Health Organization. WHO guidelines for malaria, 10 September 2026. WHO; 2
 • Transfer early to a major trauma center if local capability is exceeded — call before the child deteriorates.
 • PICU for secondary survey completion, neuroprotection, and post-resuscitation organ support.`,
     pitfalls: `• Treating hypotension as the trigger to start blood — in children it is a late sign; act on tachycardia, perfusion and mechanism.
-• Large-volume crystalloid resuscitation diluting clotting factors and worsening bleeding.
+• Large-volume crystalloid resuscitation diluting coagulation factors and worsening bleeding.
 • Forgetting calcium and warming during massive transfusion.
-• Applying permissive hypotension to traumatic brain injury — a single hypotensive episode worsens outcome.
+• Applying permissive hypotension to traumatic brain injury — a single hypotensive episode is harmful.
 • Missing non-accidental trauma because the resuscitation was the focus — document mechanism and inconsistencies factually.`,
     sources: `American College of Surgeons. Advanced Trauma Life Support (ATLS) Student Course Manual. 11th ed. 2025.
 Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI-CAB) — transfusion recommendations for trauma and traumatic brain injury. Pediatr Crit Care Med. 2022;23(13 Suppl 1):e14-e24. DOI: 10.1097/PCC.0000000000002855. PMID: 34989702. (Balanced red cell : plasma : platelet ratios of 1:1:1 to 2:1:1 may be considered in haemorrhagic shock.)
@@ -232,9 +232,9 @@ CRASH-2 Collaborators. Effects of tranexamic acid on death, vascular occlusive e
 Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition. Pediatr Crit Care Med. 2019.`
   },
   "burns": {
-    presentation: `Burn injury assessed by ABCDE with airway first: flame burns in enclosed spaces, singed nasal hairs, soot in the oropharynx, hoarseness or stridor predict inhalation injury and airway swelling.
+    presentation: `Burn injury assessed by ABCDE with airway first: flame burns in enclosed spaces, singed nasal hairs, soot in the oropharynx, hoarseness or stridor predict inhalation injury and airway edema.
 • Estimate depth and total body surface area (TBSA) with an age-adjusted chart (Lund–Browder); count only partial- and full-thickness burns in TBSA.
-• Children lose heat and fluid fast; shock in the first hours is burn shock, but early shock should also prompt a search for associated trauma or bleeding.
+• Children lose heat and fluid rapidly; shock in the first hours is burn shock, but early shock should also prompt a search for associated trauma or bleeding.
 • Circumferential full-thickness burns threaten limbs and ventilation.
 • Analgesia, warming and early burns-center contact are part of primary management, not afterthoughts.`,
     differentials: `• Inhalation injury / carbon monoxide and cyanide toxicity — enclosed-space fire, altered consciousness
@@ -244,16 +244,16 @@ Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic B
 • Electrical injury with deep tissue damage, arrhythmia and compartment syndrome despite small skin wounds
 • Chemical burns requiring specific decontamination`,
     investigations: `• Airway assessment continuously; early anesthetic / ENT review if inhalation injury is suspected.
-• Blood gas with carboxyhemoglobin and lactate (cyanide concern if high lactate with soot exposure), CBC, U&E, coagulation, group and save, CK for electrical / deep injury.
+• Blood gas with carboxyhemoglobin and lactate (cyanide concern if hyperlactatemia with soot exposure), CBC, U&E, coagulation, group and save, CK for electrical / deep injury.
 • Document TBSA, depth, mechanism, first aid given, tetanus status, weight (measured) — fluid calculations depend on an accurate weight.
 • ECG monitoring for electrical burns and hyperkalemia.
 • Bronchoscopy at the specialist center grades inhalation injury; chest imaging if respiratory signs.
 • Safeguarding screen on every pediatric burn.`,
     treatment: `1. Stop the burning process and remove non-adherent clothing and jewelry.
 - Cool with cool running water, ideally 20 min, within 3 h. No ice.
-- Cover with cling film / clean dressing.
+- Cover with cling radiograph / clean dressing.
 - Do not delay transfer for cooling.
-2. Airway: intubate early and electively for suspected inhalation injury, facial / oropharyngeal swelling or reduced consciousness — a swollen burned airway becomes impossible quickly; use an uncut tube.
+2. Airway: intubate early and electively for suspected inhalation injury, facial / oropharyngeal edema or reduced consciousness — progressive edema rapidly makes intubation impossible; use an uncut tube.
 3. Burns of 10% TBSA or more, balanced crystalloid by Parkland: **4 mL/kg × %TBSA** over 24 h.
 - First half in the first 8 h **from the time of injury**.
 - **Plus** maintenance fluid, with glucose per local practice.
@@ -312,18 +312,18 @@ Cartotto R et al. American Burn Association Clinical Practice Guidelines on Burn
 • Abdominal thrusts or attempts to drain water from the lungs — they delay ventilation and cause harm.
 • Stopping resuscitation early in hypothermia without considering ECLS and specialist advice.
 • Discharging a child who was hypoxemic or symptomatic without an observation period — delayed pulmonary edema occurs.
-• Forgetting to look for the precipitant (seizure, arrhythmia, intoxication, trauma) once breathing improves.`,
+• Forgetting to assess for the precipitant (seizure, arrhythmia, intoxication, trauma) once breathing improves.`,
     sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.; Djakow J, Turner NM, Skellett S, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation. 2025;215(Suppl 1):110767. DOI: 10.1016/j.resuscitation.2025.110767. PMID: 41117571. — drowning / special circumstances.
 World Health Organization. Global Report on Drowning: Preventing a Leading Killer. WHO, 2014.`
   },
   "non-accidental-trauma": {
     presentation: `Injury that is unexplained, inconsistently explained, or incompatible with the child's development — presentation may be the injury itself, collapse / apnea, seizures, or an incidental finding.
-• Red-flag bruising (TEN-4-FACESp) warrants full evaluation:
+• Red-flag ecchymosis (TEN-4-FACESp) warrants full evaluation:
 >> Child | Bruise
 > [0-0.3334] < 4 months | Any
 > [0-4] < 4 years | Torso, Ear or Neck
 > Any age | Frenulum, Angle of jaw, Cheek, Eyelids, Subconjunctiva, or Patterned
-- In older children, neck or torso bruising too.
+- In older children, neck or torso ecchymosis too.
 • Other flags: rib and metaphyseal fractures, retinal hemorrhages, subdural hemorrhage, patterned burns, oral injury in a non-mobile infant, delay in seeking care, changing histories.
 • Medical care of injuries comes first; safeguarding runs in parallel, not instead.
 • Document factually: verbatim history, who gave it, timing, and examination findings with body maps / photographs per local policy.`,
@@ -336,7 +336,7 @@ World Health Organization. Global Report on Drowning: Preventing a Leading Kille
     investigations: `• Skeletal survey in children < 2 years with suspected physical abuse, with follow-up / repeat imaging at about 2 weeks for occult fractures, reported by a pediatric radiologist.
 • Dilated retinal examination by ophthalmology where abusive head trauma is suspected.
 • Neuroimaging: CT head acutely if unstable / symptomatic; MRI brain (and spine as advised) for full assessment of abusive head trauma.
-• Labs: CBC, coagulation screen, U&E, LFTs, bone profile, vitamin D / PTH where indicated; consider bleeding-disorder testing guided by hematology.
+• Laboratory: CBC, coagulation screen, U&E, LFTs, bone profile, vitamin D / PTH where indicated; consider bleeding-disorder testing guided by hematology.
 • Photographs and body maps with consent / per statutory policy; preserve clothing or items if forensic relevance.
 • Assess siblings and other children in the household — their safety and possible examination are part of the work-up.`,
     treatment: `1. Treat injuries on their merits: ABCDE, analgesia, neurosurgical / surgical / ophthalmology referral as the injuries require.
@@ -351,8 +351,8 @@ World Health Organization. Global Report on Drowning: Preventing a Leading Kille
 • PICU for abusive head trauma with raised intracranial pressure, seizures or reduced consciousness — manage per neurotrauma principles.
 • Escalate to hospital management / statutory agencies if a child is at risk of removal from the ward against advice.`,
     pitfalls: `• Accepting a mechanism that does not match the injury or the child's developmental stage.
-• Bruising in a non-mobile infant dismissed as accidental — babies who do not cruise rarely bruise.
-• Incomplete skeletal survey or no follow-up films — occult fractures are missed.
+• Ecchymosis in a non-mobile infant dismissed as accidental — infants who do not cruise rarely bruise.
+• Incomplete skeletal survey or no follow-up radiographs — occult fractures are missed.
 • Leading questions or confrontational interviews that contaminate the history — document, do not interrogate.
 • Forgetting siblings, and forgetting that medical mimics must be tested for, not assumed.`,
     sources: `Pierce MC et al. Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics (TEN-4-FACESp). JAMA Network Open. 2021;4:e215832. DOI: 10.1001/jamanetworkopen.2021.5832. PMID: 33852003.
@@ -419,13 +419,13 @@ Squires JE, Alonso EM, Ibrahim SH, et al. North American Society for Pediatric G
 • Mallory–Weiss tear after forceful vomiting / retching
 • Esophagitis, Dieulafoy lesion, arteriovenous malformation
 • Swallowed blood — epistaxis, oral injury, maternal blood in the breastfed infant
-• Coagulopathy, and lower GI bleeding presenting fast enough to mimic an upper source`,
-    investigations: `• CBC serially, group and crossmatch, coagulation, U&E (urea disproportionately raised), LFTs, blood gas and lactate, glucose.
+• Coagulopathy, and lower GI bleeding rapid enough to mimic an upper source`,
+    investigations: `• CBC serially, type and crossmatch, coagulation, U&E (urea disproportionately raised), LFTs, blood gas and lactate, glucose.
 • Nasogastric aspirate may confirm an upper source but a negative aspirate does not exclude it — do not let it delay resuscitation or endoscopy decisions.
 • Review medications (NSAIDs, anticoagulants), liver history, and prior variceal surveillance.
 • Imaging is secondary: ultrasound with Doppler if portal hypertension is in question; CT angiography only for localizing obscure ongoing bleeding on specialist advice.
 • Plan endoscopy with gastroenterology — it is diagnostic and therapeutic.`,
-    treatment: `1. ABCDE, two large-bore IV / IO lines, continuous monitoring, keep nil by mouth, activate major hemorrhage support if unstable.
+    treatment: `1. ABCDE, two large-bore IV / IO lines, continuous monitoring, keep NPO, activate major hemorrhage support if unstable.
 2. Restrictive transfusion in the hemodynamically stable child: transfuse at **hemoglobin threshold 70 g/L**, targeting 70–90 g/L; transfuse on clinical grounds regardless of number if there is shock or ongoing major bleeding.
 3. Correct coagulopathy and thrombocytopenia for active bleeding / procedures per hematology; give **vitamin K** if liver disease or deficiency is possible.
 4. Suspected variceal bleeding:
@@ -450,10 +450,10 @@ Squires JE, Alonso EM, Ibrahim SH, et al. North American Society for Pediatric G
 Baveno VII consensus on portal hypertension (de Franchis et al., J Hepatol. 2022) — principles adapted for children.`
   },
   "severe-pancreatitis": {
-    presentation: `Acute pancreatitis — epigastric pain (may radiate to the back), vomiting and raised amylase / lipase (≥ 3 × upper limit of normal), with imaging where the picture is atypical.
+    presentation: `Acute pancreatitis — epigastric pain (may radiate to the back), vomiting and raised amylase / lipase (≥ 3 × upper limit of normal), with imaging where the presentation is atypical.
 • Pediatric causes differ from adults: trauma, medications (e.g. valproate, asparaginase, steroids), viral infection, structural anomalies, hypertriglyceridemia, gallstones, and systemic disease; alcohol is uncommon.
 • Severe disease: persistent organ failure > 48 h, local complications (fluid collections, necrosis), SIRS with capillary leak and third-space losses.
-• Watch for hypocalcemia, hypoglycemia / hyperglycemia, coagulopathy and pleural effusions.
+• Monitor for hypocalcemia, hypoglycemia / hyperglycemia, coagulopathy and pleural effusions.
 • ABCDE and early, reassessed fluid resuscitation are the core of first-day care.`,
     differentials: `• Peptic ulcer / gastritis, cholecystitis, biliary colic / choledocholithiasis
 • Appendicitis, intussusception, malrotation with volvulus — surgical abdomen mimics
@@ -467,14 +467,14 @@ Baveno VII consensus on portal hypertension (de Franchis et al., J Hepatol. 2022
 • MRCP on specialist advice for structural / biliary anatomy.
 • Review the drug chart for culprit medications and stop them.
 • Cultures and imaging for infected necrosis only if there is clinical deterioration or gas in a collection — typically a later (weeks) problem.`,
-    treatment: `1. ABCDE, monitoring, nil by mouth initially, antiemetics and adequate analgesia — **morphine 0.1 mg/kg IV (max 10 mg)** titrated; analgesia is not withheld for fear of sphincter spasm.
+    treatment: `1. ABCDE, monitoring, NPO initially, antiemetics and adequate analgesia — **morphine 0.1 mg/kg IV (max 10 mg)** titrated; analgesia is not withheld for fear of sphincter spasm.
 2. Early balanced crystalloid, by goals and not by a fixed rate:
-- Low volume: **bolus 10–20 mL/kg IV**.
+- Hypovolemia: **bolus 10–20 mL/kg IV**.
 - Then about **1.5–2 × maintenance**.
 - Reassess often: perfusion, urine 1 mL/kg/h or more, hematocrit and urea trends. Cut back as the child improves.
 3. Correct electrolytes, especially potassium, calcium and magnesium; treat symptomatic hypocalcemia.
 4. Early enteral nutrition: oral / nasogastric feeding as soon as tolerated, ideally within 24–72 h.
-- It protects the gut barrier and reduces infection.
+- It protects the bowel barrier and reduces infection.
 - Nasojejunal only if gastric feeding fails.
 - Parenteral nutrition is a last resort.
 5. No prophylactic antibiotics. Antibiotics only for documented or strongly suspected infected necrosis, cholangitis, or another defined infection, on gastroenterology / surgical advice.
@@ -485,7 +485,7 @@ Baveno VII consensus on portal hypertension (de Franchis et al., J Hepatol. 2022
 • Step-up approach for infected necrosis at a specialist center: antibiotics, then percutaneous / endoscopic drainage, then minimally invasive necrosectomy if needed — delayed until collections wall off where possible.
 • Transfer early if local gastroenterology / PICU capability is limited.`,
     pitfalls: `• Fixed high-rate fluids without reassessment — both under- and over-resuscitation worsen outcome.
-• Prolonged nil by mouth and late feeding — early enteral nutrition is treatment, not a risk.
+• Prolonged NPO and late feeding — early enteral nutrition is treatment, not a risk.
 • Prophylactic antibiotics for sterile necrosis — they do not prevent infection and select resistance.
 • Early routine CT — it rarely changes first-day management and underestimates necrosis before 72 h.
 • Missing the drug cause (asparaginase, valproate) and re-exposing the child.`,

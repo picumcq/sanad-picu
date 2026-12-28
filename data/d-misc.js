@@ -37,7 +37,7 @@ Object.assign(DRUG_CONTENT, {
 • Prior phenytoin-induced hepatotoxicity or serious rash.
 • Caution: hypotension, severe cardiac disease, porphyria.`,
     sideEffects: `• Hypotension and arrhythmias (bradycardia, AV block) with rapid infusion — the main acute risk.
-• Pruritus and paraesthesia (transient, rate-related), nystagmus, ataxia, dizziness.
+• Pruritus and paresthesia (transient, rate-related), nystagmus, ataxia, dizziness.
 • With ongoing phenytoin therapy: gingival hyperplasia, coarsened facies, Stevens–Johnson syndrome (risk higher with HLA-B*1502).`,
     source: `DailyMed: CEREBYX (fosphenytoin sodium) injection — US FDA product label, Pfizer Inc., label updated 2025 (pediatric status epilepticus loading dose 15-20 mg PE/kg at up to 2 mg PE/kg/min, max 150 mg PE/min).`
   },
@@ -89,8 +89,8 @@ Object.assign(DRUG_CONTENT, {
 • In chronic renal failure use with caution and monitor ionized calcium — risk of hypercalcemia and metastatic calcification with repeated dosing and concurrent vitamin D therapy.`,
     contraindications: `• Caution with digoxin therapy — calcium potentiates digoxin toxicity and arrhythmias; give slowly with ECG monitoring, or correct by other means first if possible.
 • Hypercalcemia.
-• Avoid rapid IV push in neonates (bradycardia / arrest risk).`,
-    sideEffects: `• Bradycardia, hypotension and arrhythmias with rapid administration; cardiac arrest if pushed fast.
+• Avoid rapid IV bolus in neonates (bradycardia / arrest risk).`,
+    sideEffects: `• Bradycardia, hypotension and arrhythmias with rapid administration; cardiac arrest with rapid injection.
 • Extravasation → tissue necrosis and calcinosis cutis.
 • Hypercalcemia with over-correction; chalky taste, flushing and a feeling of warmth during infusion.`,
     source: `DailyMed: CALCIUM GLUCONATE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2026.`
@@ -104,7 +104,7 @@ Object.assign(DRUG_CONTENT, {
     preparation: `• 8.4% solution = 1 mEq/mL; dilute 1:1 with sterile water or D5W in neonates to give 4.2% (0.5 mEq/mL) and to reduce osmolarity.
 • Incompatible with calcium salts (precipitation) and many catecholamines — use a separate line or flush thoroughly.
 • Indications are narrow: severe metabolic acidosis with hemodynamic compromise, life-threatening hyperkalemia, sodium-channel blocker toxicity, urine alkalinization.`,
-    renal: `• No renal dose adjustment — but bicarbonate IS the treatment often used for acidosis of renal failure; in oliguric renal failure watch for sodium and volume overload, and involve nephrology early regarding dialysis.`,
+    renal: `• No renal dose adjustment — but bicarbonate IS the treatment often used for acidosis of renal failure; in oliguric renal failure monitor for sodium and volume overload, and involve nephrology early regarding dialysis.`,
     contraindications: `• Inadequate ventilation / respiratory acidosis that is not being corrected — CO₂ retention will worsen intracellular acidosis.
 • Hypochloremic alkalosis, hypernatremia, hypocalcemia (correct calcium first or concurrently).
 • Not a routine arrest drug — reserve for specific indications.`,
@@ -136,7 +136,7 @@ Object.assign(DRUG_CONTENT, {
     infusion: `• DKA (ISPAD): soluble insulin infusion **0.1 units/kg/h**; **0.05 units/kg/h** for mild to moderate DKA or under 5 years. Start AFTER initial fluid resuscitation has begun (at least 1 h after fluids start).
 • HHS: **0.025–0.05 units/kg/h**, only once glucose falls by less than 3 mmol/L/h on fluids alone.
 • **NO insulin bolus in DKA or HHS** — boluses increase the risk of shock and hypokalemia.
-• High K⁺ is a separate use: one dose of **0.1 units/kg IV (max 5 units)** with dextrose 0.5 g/kg (max 25 g).
+• Hyperkalemia is a separate use: one dose of **0.1 units/kg IV (max 5 units)** with dextrose 0.5 g/kg (max 25 g).
 • Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to 17 mmol/L (300 mg/dL) in DKA rather than stopping insulin.`,
     preparation: `• Standard concentration: 1 unit/mL soluble (regular) insulin in 0.9% saline (e.g. 50 units in 50 mL).
 • Prime the giving set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
@@ -148,16 +148,16 @@ Object.assign(DRUG_CONTENT, {
 • Known insulin allergy (rare).`,
     sideEffects: `• Hypoglycemia — the most common harm; hourly glucose monitoring is mandatory.
 • Hypokalemia (insulin drives potassium intracellularly) — monitor and replace.
-• In HHS, early insulin drops glucose fast, pulls water out of the circulation and can cause collapse or clots.`,
+• In HHS, early insulin causes a rapid glucose fall with intracellular water shift, risking circulatory collapse and thrombosis.`,
     source: `ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (Horm Res Paediatr. 2026; DOI 10.1159/hrp/adaag078; PMID 43131056): full text read (accepted manuscript).`
   },
   "hydrocortisone": {
     dosePerKg: 2,
     infusion: `• Stress / adrenal crisis bolus: **2 mg/kg IV**, max **100 mg**.
-• Then **1 mg/kg q6h** IV, or **50–75 mg/m²/day** divided q6h, weaned as the child recovers.
+• Then **1 mg/kg q6h** IV, or **50–75 mg/m²/day** divided q6h, weaned with clinical recovery.
 • Use it for adrenal crisis, for known adrenal insufficiency under stress, and in catecholamine-resistant septic shock.
-- Septic shock: common practice, but the 2026 Surviving Sepsis update found too little evidence to advise for or against.`,
-    preparation: `• Reconstitute the powder vial with the supplied diluent or water for injection; may be given IV push over a few minutes or as a short infusion diluted in 0.9% saline or D5W.
+- Septic shock: common practice, but the 2026 Surviving Sepsis update found insufficient evidence for a recommendation.`,
+    preparation: `• Reconstitute the powder vial with the supplied diluent or water for injection; may be given by IV injection over a few minutes or as a short infusion diluted in 0.9% saline or D5W.
 • Do not delay the bolus in suspected adrenal crisis to wait for a cortisol level — draw blood first only if it causes no delay.
 • Compatible with most PICU infusions; give via a separate syringe/lumen where possible.`,
     renal: `• No renal dose adjustment.
@@ -179,13 +179,13 @@ Object.assign(DRUG_CONTENT, {
 • Keep IV calcium gluconate available as the antidote for magnesium toxicity.
 • Check renal function and magnesium level before repeat doses.`,
     renal: `• Renal adjustment IS required — magnesium is renally excreted.
-• In renal impairment reduce the dose (e.g. by ~50%), extend monitoring, and check levels before any repeat dose; accumulation causes respiratory depression and heart block.`,
-    contraindications: `• Heart block or significant bradycardia without pacing support.
+• In renal impairment reduce the dose (e.g. by ~50%), extend monitoring, and check levels before any repeat dose; accumulation causes respiratory depression and AV block.`,
+    contraindications: `• AV block or significant bradycardia without pacing support.
 • Severe renal failure (relative — use reduced dose only with senior advice and level monitoring).
 • Caution in myasthenia gravis (potentiates neuromuscular weakness) and with neuromuscular blockers.`,
-    sideEffects: `• Hypotension and flushing — especially with rapid push; slow the infusion.
+    sideEffects: `• Hypotension and flushing — especially with rapid injection; slow the infusion.
 • Respiratory depression, CNS depression, loss of deep tendon reflexes with high levels.
-• Bradycardia and heart block in toxicity — treat with IV calcium gluconate and stop the infusion.`,
+• Bradycardia and AV block in toxicity — treat with IV calcium gluconate and stop the infusion.`,
     source: `DailyMed: MAGNESIUM SULFATE injection — US FDA product label, Fresenius Kabi USA, LLC, revised 2017.`
   },
   "salbutamol": {
@@ -194,9 +194,9 @@ Object.assign(DRUG_CONTENT, {
 > IV load, over 10 min | **15 mcg/kg**
 > IV infusion, PICU only | **1–5 mcg/kg/min**, with ECG, BP and K⁺
 > Nebulized | **0.15 mg/kg**, min 2.5 mg, max 5 mg
-> Nebulized without a break | **0.5 mg/kg/h** in severe asthma
+> Continuous nebulization | **0.5 mg/kg/h** in severe asthma
 • Wean the IV infusion as air entry improves and switch to intermittent nebulizers / MDI with spacer.`,
-    preparation: `• IV: dilute in 0.9% saline or D5W to a standard PICU concentration and infuse via pump on a dedicated lumen; never IV push except the timed 10 min loading dose.
+    preparation: `• IV: dilute in 0.9% saline or D5W to a standard PICU concentration and infuse via pump on a dedicated lumen; never IV bolus except the timed 10 min loading dose.
 • Nebulized: drive with oxygen at 6–8 L/min; may be combined with ipratropium in acute severe asthma.
 • Check potassium, glucose and lactate at baseline and during infusion — interpret a rising lactate in context (often drug effect, not worsening shock).`,
     renal: `• No renal dose adjustment.
@@ -224,7 +224,7 @@ Object.assign(DRUG_CONTENT, {
     contraindications: `• Neonates ≤ 28 days: do NOT give with calcium-containing IV solutions (fatal ceftriaxone–calcium precipitation) — contraindicated in this combination.
 • Avoid in hyperbilirubinemic / premature neonates (displaces bilirubin — kernicterus risk).
 • Severe immediate hypersensitivity to cephalosporins or prior serious beta-lactam allergy.`,
-    sideEffects: `• Biliary sludge / pseudolithiasis (often reversible), diarrhea, raised liver enzymes.
+    sideEffects: `• Biliary sludge / pseudolithiasis (often reversible), diarrhea, elevated liver enzymes.
 • Rash, eosinophilia; rarely C. difficile colitis, hemolysis, Stevens–Johnson syndrome.
 • Pain at IM site; phlebitis with IV use.`,
     source: `DailyMed: CEFTRIAXONE for injection — US FDA product label, Hikma Pharmaceuticals USA Inc.`
@@ -233,19 +233,19 @@ Object.assign(DRUG_CONTENT, {
     dosePerKg: 15,
     infusion: `>> Infection | IV every 6 h
 > Serious MRSA | **15 mg/kg**, 60 mg/kg/day
-> Meningitis, pneumonia, heart valve or bone, 1 month–12 years | **20 mg/kg**
+> Meningitis, pneumonia, endocarditis or osteomyelitis, 1 month–12 years | **20 mg/kg**
 - Max 2.5 g per dose, then by level.
-• Infuse over **at least 1 h** (max rate ~10 mg/min) — faster infusion causes red man syndrome.
+• Infuse over **at least 1 h** (max rate ~10 mg/min) — faster infusion causes vancomycin infusion reaction.
 • **AUC-guided monitoring** is the standard: target AUC24/MIC 400–600; check levels and renal function, and involve pharmacy for dose individualization.`,
     preparation: `• Dilute in 0.9% saline or D5W to ≤ 5 mg/mL peripherally (up to 10 mg/mL centrally if fluid-restricted).
-• Give through a pump-controlled infusion; never IV push.
+• Give through a pump-controlled infusion; never IV bolus.
 • Incompatible with many beta-lactams in the same line — flush between drugs or use separate lumens.`,
     renal: `• Renal dose adjustment is ESSENTIAL — vancomycin is nephrotoxic and renally cleared.
 • Extend the dosing interval and individualize with levels/AUC and pharmacy input in any renal impairment; monitor creatinine daily and review concomitant nephrotoxins (aminoglycosides, loop diuretics, acyclovir).`,
     contraindications: `• Prior serious vancomycin hypersensitivity / DRESS / Stevens–Johnson syndrome.
 • Caution (not absolute): pre-existing renal impairment, hearing loss, concurrent nephrotoxic or ototoxic drugs.
-• Red man syndrome is rate-related, not a true allergy — slow the infusion and give an antihistamine rather than abandoning therapy.`,
-    sideEffects: `• Red man syndrome (flushing of face/neck/torso) with rapid infusion.
+• Vancomycin infusion reaction is rate-related, not IgE-mediated — slow the infusion and give an antihistamine rather than abandoning therapy.`,
+    sideEffects: `• Vancomycin infusion reaction (flushing of face/neck/torso) with rapid infusion.
 • Nephrotoxicity (risk rises with high AUC, prolonged course and other nephrotoxins) and ototoxicity.
 • Neutropenia and eosinophilia with prolonged courses; rare DRESS / linear IgA disease.`,
     source: `Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline of ASHP, IDSA, PIDS and SIDP (Rybak et al., 2020): AUC24/MIC target 400-600; children 60-80 mg/kg/day divided every 6-8 hours for serious MRSA infection.`
@@ -258,9 +258,9 @@ Object.assign(DRUG_CONTENT, {
 • Give as an IV infusion over 15–30 min; extended infusion (over 3 h) is used for less-susceptible organisms per local antimicrobial policy.`,
     preparation: `• Reconstitute and dilute in 0.9% saline or D5W; use promptly after preparation (limited stability, especially in dextrose).
 • Do not mix with other drugs in the same syringe or bag.
-• Review need daily — meropenem is a restricted broad-spectrum agent; de-escalate on culture results.`,
+• Review the indication daily — meropenem is a restricted broad-spectrum agent; de-escalate on culture results.`,
     renal: `• Renal dose adjustment IS required.
-• Kidney failure: confirm with pharmacy. An example:
+• Renal failure: confirm with pharmacy. Example:
 >> CrCl, mL/min | Give
 > 26–50 | Usual dose every 12 h
 > 10–25 | Half the dose every 12 h
@@ -269,7 +269,7 @@ Object.assign(DRUG_CONTENT, {
     contraindications: `• Severe immediate hypersensitivity to carbapenems; caution with prior anaphylaxis to penicillins/cephalosporins (cross-reactivity is low but real).
 • Caution in seizure disorders and CNS lesions (dose-related seizure risk, higher in renal failure).
 • Interaction: meropenem markedly lowers valproate levels — avoid the combination where possible (loss of seizure control).`,
-    sideEffects: `• Diarrhea, nausea, rash, raised liver enzymes.
+    sideEffects: `• Diarrhea, nausea, rash, elevated liver enzymes.
 • Seizures (uncommon; risk with CNS disease, high dose and renal failure).
 • C. difficile colitis; superinfection with resistant organisms or fungi on prolonged courses.`,
     source: `DailyMed: MEROPENEM for injection — US FDA product label, Sagent Pharmaceuticals, revised 2025.`

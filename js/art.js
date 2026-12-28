@@ -37,7 +37,7 @@ var ART = (function () {
     return o + "</g>";
   }
   var palsy = wrap(298, "Two faces, each raising the eyebrows and smiling. In stroke only the lower half of one side is weak and the forehead still wrinkles. In Bell palsy the whole side is weak, the forehead is smooth and the eye opens too wide.",
-    face(92, false) + face(268, true) + txt(92, 238, "Stroke (central)", "ftb") + txt(92, 256, "Forehead still wrinkles") + txt(92, 273, "Lower face droops") + txt(268, 238, "Bell palsy (peripheral)", "ftb") + txt(268, 256, "Forehead is smooth") + txt(268, 273, "Eye will not close fully") + '<rect x="103" y="283" width="12" height="10" rx="2" fill="@hx" stroke="@k"/>' + txt(121, 292, "Weak side of the face", "fts", "start"),
+    face(92, false) + face(268, true) + txt(92, 238, "Stroke (central)", "ftb") + txt(92, 256, "Forehead movement spared") + txt(92, 273, "Lower face droops") + txt(268, 238, "Bell palsy (peripheral)", "ftb") + txt(268, 256, "Forehead paralyzed") + txt(268, 273, "Incomplete eye closure") + '<rect x="103" y="283" width="12" height="10" rx="2" fill="@hx" stroke="@k"/>' + txt(121, 292, "Weak side of the face", "fts", "start"),
     '<clipPath id="pc"><path d="' + HEAD + '"/></clipPath>');
 
   /* ---------- Chest and needle sites ---------- */
@@ -75,7 +75,7 @@ var ART = (function () {
     o += '<ellipse cx="313" cy="104" rx="10" ry="17" fill="@b" stroke="@k" stroke-width="1.500"/><ellipse cx="313" cy="104" rx="5" ry="11" fill="@l"/><ellipse cx="313" cy="196" rx="10" ry="17" fill="@b" stroke="@k" stroke-width="1.500"/><ellipse cx="313" cy="196" rx="5" ry="11" fill="@l"/>';
     o += '<circle cx="318" cy="127" r="3.600" fill="@v"/><circle cx="318" cy="135" r="3.600" fill="@a"/><circle cx="318" cy="142.500" r="3" fill="@h"/></g>';
     o += line("M262 169H345", "@k", 4.6) + line("M262 169H345", "@b", 2.2) + el("M343 166.700L352 169L343 171.300Z", 'fill="@k"') + '<rect x="250" y="162" width="14" height="14" rx="2" fill="@k"/>';
-    o += txt(312, 66, "Side cut", "ftb") + txt(312, 242, "Vessels lie") + txt(312, 258, "under each rib") ;
+    o += txt(312, 66, "Side cut", "ftb") + txt(312, 242, "Neurovascular") + txt(312, 258, "under each rib") ;
     return wrap(338, "Front of the chest with the ribs shown. Site 1 is the second intercostal space in the mid-clavicular line. Site 2 is the fourth or fifth space in the anterior axillary line. An inset shows the needle passing over the top of the lower rib, away from the vessels under the rib above.",
       o + txt(10, 300, "1", "ftb", "start") + txt(26, 300, "2nd space, mid-clavicular line (MCL)", "ft", "start") + txt(10, 320, "2", "ftb", "start") + txt(26, 320, "4th or 5th space, anterior axillary line (AAL)", "ft", "start"),
       '<clipPath id="nc"><path d="' + body + '"/></clipPath><clipPath id="ni"><rect x="275" y="75" width="80" height="148" rx="7"/></clipPath>');
@@ -95,7 +95,7 @@ var ART = (function () {
       m(el("M-23 98C-28 118 -26 134 -23 150C-24 168 -21 182 -19 194C-20 199 -27 201 -29 204C-29 208 -22 209 -13 208C-9 207 -9 202 -9 196C-8 180 -6 166 -7 150C-5 134 -2 122 0 112V96Z", hot)) + el("M-8 18C-8 26 -12 28 -25 31C-28 46 -23 62 -22 74C-22 84 -25 92 -24 100C-16 108 -6 110 0 114C6 110 16 108 24 100C25 92 22 84 22 74C23 62 28 46 25 31C12 28 8 26 8 18Z", sk) + line("M-24 96C-14 104 14 104 24 96", "@k", 1) + '<circle cx="0" cy="80" r="1.300" fill="@k"/>' + head(19, 1) + "</g>";
     function n(x, y, s) { return '<text x="' + x + '" y="' + y + '" class="ftb" text-anchor="middle">' + s + "</text>"; }
     var o = baby + kid + n(94, 54, "18%") + n(94, 118, "36%") + n(73, 178, "14") + n(116, 178, "14") + txt(22, 122, "9%", "ftb") + txt(166, 122, "9%", "ftb") + n(262, 41, "10%") + n(262, 98, "36%") + n(247, 162, "18") + n(278, 162, "18") + txt(202, 108, "9%", "ftb") + txt(322, 108, "9%", "ftb");
-    o += txt(94, 268, "Infant", "ftb") + txt(262, 268, "About 10 years", "ftb") + '<rect x="34" y="280" width="12" height="10" rx="2" fill="@hx" stroke="@k"/>' + txt(52, 289, "Changes with age: the head shrinks, the legs grow", "fts", "start");
+    o += txt(94, 268, "Infant", "ftb") + txt(262, 268, "About 10 years", "ftb") + '<rect x="34" y="280" width="12" height="10" rx="2" fill="@hx" stroke="@k"/>' + txt(52, 289, "With age: smaller head, larger leg proportion", "fts", "start");
     return wrap(296, "Body surface area by region, front and back combined. Infant: head 18 percent, trunk 36, each arm 9, each leg 14. About ten years: head 10, trunk 36, each arm 9, each leg 18.", o);
   })();
 

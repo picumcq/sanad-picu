@@ -98,7 +98,7 @@
     // Henderson–Hasselbalch consistency check
     var expectedHco3 = 0.03 * pco2 * Math.pow(10, ph - 6.1);
     if (Math.abs(expectedHco3 - hco3) > 3) {
-      out.steps.push("Values are not fully consistent with Henderson–Hasselbalch (expected HCO₃⁻ ≈ " + round(expectedHco3, 1) + "). Check for a lab or transcription error.");
+      out.steps.push("Values are not fully consistent with Henderson–Hasselbalch (expected HCO₃⁻ ≈ " + round(expectedHco3, 1) + "). Check for a laboratory or transcription error.");
     }
     var acidemia = ph < 7.35, alkalemia = ph > 7.45;
     out.steps.push("pH " + ph + " → " + (acidemia ? "acidemia" : alkalemia ? "alkalemia" : "normal pH") + ".");

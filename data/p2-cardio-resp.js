@@ -9,7 +9,7 @@ Classic criteria: fever for **≥ 5 days** plus at least 4 of 5:
 - Polymorphous rash
 - Extremity changes: edema, later periungual desquamation
 - Cervical lymphadenopathy **≥ 1.5 cm**, usually unilateral
-Incomplete Kawasaki disease is common in infants: prolonged fever with fewer features but supportive labs or echo changes — treat on suspicion, do not wait for all criteria.
+Incomplete Kawasaki disease is common in infants: prolonged fever with fewer features but supportive laboratory or echo findings — treat on suspicion, do not wait for all criteria.
 Kawasaki shock syndrome: hypotension and poor perfusion at presentation, often with myocardial dysfunction and IVIG resistance.
 ABCDE and cardiology involvement early; coronary aneurysms develop in about **25%** untreated, under **5%** with timely IVIG.`,
     differentials: `• Scarlet fever and toxic shock syndrome — rash, mucosal changes and shock overlap closely
@@ -20,7 +20,7 @@ ABCDE and cardiology involvement early; coronary aneurysms develop in about **25
 • Bacterial lymphadenitis or sepsis in the shocked or very young infant`,
     investigations: `Labs support rather than confirm: CRP and ESR markedly raised, anemia, hypoalbuminemia **albumin ≤ 3.0 g/dL**, raised ALT, sterile pyuria, thrombocytosis (usually after day 7).
 AHA supplemental lab criteria for incomplete disease: anemia for age, platelets **≥ 450 × 10⁹/L** after day 7, albumin ≤ 3.0 g/dL, raised ALT, WBC **≥ 15 × 10⁹/L**, urine WBC **≥ 10/hpf**.
-Bloods: FBC, U&E, LFT, CRP, ESR, ferritin, troponin and BNP if shock or myocardial dysfunction; blood culture before IVIG.
+Laboratory: CBC, U&E, LFT, CRP, ESR, ferritin, troponin and BNP if shock or myocardial dysfunction; blood culture before IVIG.
 **Echocardiography at diagnosis** — coronary dimensions as Z-scores (adjusted for body surface area), ventricular function, effusion, valvular regurgitation.
 Coronary Z-score:
 >> Z-score | Meaning
@@ -33,7 +33,7 @@ Repeat echo at **1–2 weeks** and **4–6 weeks** if normal; more often and car
     treatment: `1. Admit, monitor, ABCDE; treat shock as septic / cardiogenic shock in parallel while the diagnosis is confirmed (see Shock pathways).
 2. **Immunoglobulin (IVIG) 2 g/kg** as one infusion over **10–12 hours**:
 - Best within **10 days** of the first fever.
-- Later too, if inflammation goes on or aneurysms are changing.
+- Also later, with persistent inflammation or progressing aneurysms.
 - High risk, meaning age 6 months or less, or a coronary z-score of 2.5 or more: IVIG **plus** a second anti-inflammatory drug, such as a corticosteroid or infliximab, per cardiology (AHA 2024).
 3. **Aspirin 30–50 mg/kg/day** (moderate) or 80–100 mg/kg/day (high) orally in 4 divided doses per center — AHA 2024 lists the moderate dose — until afebrile for **48–72 hours**.
 4. Then **aspirin 3–5 mg/kg/day** orally once daily (antiplatelet dose) for **6–8 weeks** if coronaries remain normal; continue indefinitely if coronary abnormalities persist, per cardiology.
@@ -58,9 +58,9 @@ Consider macrophage activation syndrome if ferritin climbs with falling counts a
 Causes in PICU: post-cardiac surgery (including late, after drain removal), trauma, malignancy, uremia, infection, post-pericardiocentesis or line perforation.
 Beck triad (hypotension, raised JVP, muffled heart sounds) is often incomplete or absent in children — do not rely on it.
 More useful signs: tachycardia, narrow pulse pressure, pulsus paradoxus **> 10 mmHg**, raised CVP, hepatomegaly, poor perfusion and rising lactate.
-In the ventilated child tamponade may present simply as escalating hypotension and falling saturations — think of it early.`,
+In the ventilated child tamponade may present simply as escalating hypotension and falling saturations — consider it early.`,
     differentials: `• Tension pneumothorax — absent breath sounds and hyperresonance on one side, tracheal deviation
-• Hemorrhage / hypovolemia — flat neck veins and low filling pressures, unlike tamponade
+• Hemorrhage / hypovolemia — flat jugular veins and low filling pressures, unlike tamponade
 • Cardiogenic shock / severe ventricular dysfunction — echo separates pump failure from compression
 • Pulmonary embolism with acute RV failure — RV strain pattern without a compressive effusion
 • Constrictive pericarditis — chronic course, similar filling physiology, different treatment
@@ -69,7 +69,7 @@ In the ventilated child tamponade may present simply as escalating hypotension a
 ECG: low voltage, electrical alternans; tachycardia is near-universal.
 CXR: enlarged globular cardiac silhouette if the effusion is large and chronic; may be normal in acute post-operative tamponade.
 Continuous arterial and CVP monitoring: equalization of filling pressures and a falling pulse pressure trend.
-Labs: gas and lactate, FBC, coagulation, cross-match — send pericardial fluid for culture, cytology and chemistry once drained.
+Laboratory: blood gas and lactate, CBC, coagulation, cross-match — send pericardial fluid for culture, cytology and chemistry once drained.
 Do not delay drainage in an unstable child to obtain formal imaging — a focused bedside echo is enough.`,
     treatment: `1. Call for help — PICU consultant, cardiology and cardiac surgery; bring the pericardiocentesis / resternotomy trolley to the bedside.
 2. High-flow oxygen and continuous monitoring; keep the child spontaneously breathing if possible while drainage is prepared (see Pitfalls).
@@ -77,7 +77,7 @@ Do not delay drainage in an unstable child to obtain formal imaging — a focuse
 4. **Urgent pericardiocentesis** under echo (or ultrasound) guidance, subxiphoid or apical approach, with sedation and local anesthesia if time and stability allow; leave a pigtail drain in situ.
 5. Post-cardiac-surgery tamponade with arrest or peri-arrest: **emergency resternotomy** at the bedside per unit protocol — do not persist with needle aspiration of clotted blood.
 6. Avoid diuretics, vasodilators and high mean airway pressures, all of which reduce the filling tamponade depends on.
-7. After drainage: repeat echo, monitor drain output, treat the underlying cause (infection, malignancy, uremia) and watch for re-accumulation.`,
+7. After drainage: repeat echo, monitor drain output, treat the underlying cause (infection, malignancy, uremia) and monitor for re-accumulation.`,
     escalation: `Any tamponade physiology with instability → immediate drainage, in PICU, OR or at the bedside — location follows speed, not convention.
 Clotted hemopericardium, loculated post-operative collections or failed needle drainage → surgical pericardial window / resternotomy.
 Recurrent effusion → cardiology-led plan: prolonged drainage, pericardial window, and cause-directed therapy.
@@ -97,7 +97,7 @@ Signs: acute dyspnea, pleuritic chest pain, tachycardia, hypoxemia out of propor
 High-risk (massive) PE, any one of:
 - Arrest.
 - Systolic BP below the 5th centile for 15 min or more, or a vasoactive drug needed.
-- Normal BP with signs of shock. Children hold their pressure until late.
+- Normal BP with signs of shock. Hypotension is a late sign in children.
 Intermediate-risk (submassive) PE: no shock, but RV strain on imaging or a raised troponin.
 Maintain a high index of suspicion — a deteriorating child with a CVC and unexplained hypoxemia has PE on the list.`,
     differentials: `• Pneumonia or pneumothorax — fever, focal signs, or absent breath sounds point away
@@ -109,7 +109,7 @@ Maintain a high index of suspicion — a deteriorating child with a CVC and unex
     investigations: `ABCDE and continuous monitoring first; gas with lactate, ECG (sinus tachycardia commonest; RV strain patterns in older children).
 **CT pulmonary angiography** is the diagnostic test of choice in the stable child — arrange urgently and do not let it delay anticoagulation if suspicion is high.
 **Echocardiography** in the unstable child: RV dilation and dysfunction, septal flattening, clot in transit occasionally seen; a normal echo does not exclude PE.
-Labs: FBC, coagulation, renal function (before anticoagulation), troponin and BNP for RV strain, baseline anti-Xa pathway per local protocol.
+Laboratory: CBC, coagulation, renal function (before anticoagulation), troponin and BNP for RV strain, baseline anti-Xa pathway per local protocol.
 D-dimer has limited value in hospitalized PICU children (frequently raised for other reasons) — do not use a raised value alone to diagnose, or a normal value to exclude, in a high-risk child.
 Image the legs / line site with Doppler ultrasound for the source thrombus, and review CVC position and necessity.`,
     treatment: `1. Oxygen to target saturations, monitoring, senior help; treat obstructive shock physiology — cautious small fluid aliquots only, as excess volume worsens RV dilation.
@@ -120,13 +120,13 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 > [0.1667-6] 2 months to under 6 years | **1.3 mg/kg**
 > [6-] 6 years and over | **1 mg/kg**
 - Anti-Xa goal about **0.5–1.0 units/mL** at 4 hours, per hematology.
-4. Unstable, changing fast, or likely to need a procedure or thrombolysis: use **unfractionated heparin** instead.
+4. Unstable, rapidly evolving, or likely to need a procedure or thrombolysis: use **unfractionated heparin** instead.
 >> Phase | Dose
 > Load, over 10 min | **75 units/kg IV (max 8000 units)** ;; Omit after stroke or with high bleeding risk
 > [0-1] Infusion, under 1 year | **28 units/kg/h**
 > [1-] Infusion, from 1 year | **20 units/kg/h**
 - Highest first rate 1650 units/h. Titrate to aPTT or anti-Xa per local protocol.
-5. High-risk PE: open the artery quickly, by **alteplase** or by surgical embolectomy. Decide together with hematology, cardiology and surgery.
+5. High-risk PE: urgent reperfusion, by **alteplase** or by surgical embolectomy. Decide together with hematology, cardiology and surgery.
 >> Alteplase IV | Dose
 > Arrest or near arrest | **0.5 mg/kg (max 50 mg)** over 2 min ;; May repeat once after 15 min. Consider VA-ECMO
 > High-risk PE | 0.5 mg/kg/h for 6 h ;; Total **3 mg/kg (max 100 mg)**
@@ -134,21 +134,21 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 - Doses come from one hospital's protocol, not from trials. Follow your local protocol if it differs.
 - Halve the heparin rate while alteplase runs. Keep platelets at 100 × 10⁹/L or more and fibrinogen at 1 g/L or more.
 - Newborn: plasma **10–20 mL/kg** before or with alteplase, because plasminogen is low.
-- Surgery is preferred with a clot inside the heart, an intracardiac shunt, a tumor clot, ECMO, or a reason not to give alteplase.
-- Intermediate risk: anticoagulation alone is often enough; watch closely for 48–72 h. If the clot must be opened, a catheter treatment is preferred.
+- Surgery is preferred with intracardiac thrombus, intracardiac shunt, tumor embolus, ECMO, or contraindication to alteplase.
+- Intermediate risk: anticoagulation alone is often enough; monitor closely for 48–72 h. If the clot must be opened, a catheter treatment is preferred.
 6. Remove or replace an infected or malpositioned culprit CVC once anticoagulated, with hematology and interventional advice; do not pull a line the child still depends on without a plan.
 7. After the acute phase, with hematology:
 >> Question | ASH/ISTH 2024
 > Which drug | A DOAC (rivaroxaban or dabigatran) is suggested over heparin or warfarin, once stable and feeding
 > Provoked PE | **3 months.** The shorter 6-week course for some clots does not cover PE
 > Unprovoked PE | 6–12 months
-> Central line | Keep it if it works and is needed; remove it if not`,
+> Central line | Retain it if functional and required; remove it if not`,
     escalation: `Massive PE or shock → PICU consultant, hematology, cardiology, interventional radiology and cardiothoracic surgery as a combined PE response.
 Failure of, or contraindication to, systemic thrombolysis → catheter-directed therapy or surgical embolectomy at a specialist center.
 Arrest or refractory obstructive shock from proven / strongly suspected PE → thrombolysis during CPR and early ECPR / VA-ECMO discussion.
 Any major bleeding on anticoagulation or thrombolysis → stop the infusion, urgent hematology advice, protamine for heparin effect where appropriate.`,
     pitfalls: `• Delaying anticoagulation for hours while awaiting CTPA in a high-suspicion child
-• Large fluid boluses in RV failure — the dilated RV gets worse, not better
+• Large fluid boluses in RV failure — RV distension further reduces output
 • Intubating without preparation: arrest is common. Have a vasoactive drug running, use ketamine or fentanyl, keep airway pressure low
 • Using adult D-dimer thresholds to rule out PE in a hospitalized child with a CVC
 • Forgetting the contraceptive pill, nephrotic syndrome or a family thrombophilia history in the adolescent history
@@ -162,20 +162,20 @@ Monagle P, Chan AKC, Goldenberg NA, et al. Antithrombotic therapy in neonates an
     presentation: `Severe hypertension with acute end-organ damage — this, not the number alone, defines the emergency.
 End-organ signs: encephalopathy (headache, visual disturbance, seizures, reduced consciousness, PRES on imaging), acute kidney injury, pulmonary edema / heart failure, retinopathy.
 Hypertensive urgency: severe hypertension without end-organ damage — treat orally and more slowly.
-Causes in children: renal parenchymal disease (commonest), coarctation, renal artery stenosis, endocrine (phaeochromocytoma, Cushing), raised intracranial pressure, drugs and fluid overload.
+Causes in children: renal parenchymal disease (commonest), coarctation, renal artery stenosis, endocrine (pheochromocytoma, Cushing), raised intracranial pressure, drugs and fluid overload.
 Confirm the reading: correct cuff size (bladder width about 40% of arm circumference), repeat manually, check four-limb BP if coarctation is possible.
 Stage the child against age-, sex- and height-based centiles — adult thresholds do not apply.`,
     differentials: `• Pain, agitation or a wrongly sized (too small) cuff causing a falsely high reading
 • Raised intracranial pressure — hypertension with bradycardia is a herniation sign, not a primary BP problem
 • Hypertensive urgency — severe BP without end-organ damage; different speed and route
 • Fluid overload in renal failure / dialysis patients — volume, not vasoconstriction, is the driver
-• Phaeochromocytoma — paroxysms, sweating, palpitations; alpha-blockade before beta-blockade
+• Phaeochromocytoma — paroxysms, diaphoresis, palpitations; alpha-blockade before beta-blockade
 • Drug causes: corticosteroids, calcineurin inhibitors, stimulants, sympathomimetics, abrupt clonidine withdrawal`,
-    investigations: `Continuous ECG and frequent or arterial-line BP; neuro observations and fundoscopy where feasible.
-Labs: U&E and creatinine, urinalysis and urine protein, FBC, gas, calcium, glucose; renin / aldosterone and endocrine tests as directed.
+    investigations: `Continuous ECG and frequent or arterial-line BP; neurological observations and fundoscopy where feasible.
+Laboratory: U&E and creatinine, urinalysis and urine protein, CBC, blood gas, calcium, glucose; renin / aldosterone and endocrine tests as directed.
 ECG and echo: left ventricular hypertrophy, function, and coarctation anatomy.
 Renal ultrasound with Dopplers — kidney size, scarring and renal artery flow.
-CT / MRI head if encephalopathy, seizures or focal signs (look for PRES); do not delay BP treatment for imaging in the deteriorating child.
+CT / MRI head if encephalopathy, seizures or focal signs (assess for PRES); do not delay BP treatment for imaging in the deteriorating child.
 Medication and fluid-balance review, and a dialysis / nephrology history where relevant.`,
     treatment: `1. Admit to PICU / HDU, arterial line, continuous monitoring; treat seizures and protect the airway if consciousness is reduced.
 2. Reduce BP in a controlled way:
@@ -196,12 +196,12 @@ Medication and fluid-balance review, and a dialysis / nephrology history where r
     escalation: `All hypertensive emergencies → PICU with nephrology involvement from the outset; cardiology if heart failure or coarctation, neurology / neurosurgery if encephalopathy or raised ICP.
 Encephalopathy, seizures or PRES → neuroimaging, EEG if seizures are suspected, and seizure management per status protocol.
 Acute kidney injury with refractory overload or acidosis → renal replacement therapy discussion early.
-Suspected phaeochromocytoma → endocrine and anesthetic involvement; alpha-blockade must precede any beta-blockade.
+Suspected pheochromocytoma → endocrine and anesthetic involvement; alpha-blockade must precede any beta-blockade.
 Failure of two IV agents to control BP → re-image for a secondary cause (renal artery stenosis, coarctation) and escalate to a tertiary center.`,
-    pitfalls: `• Dropping the BP fast to a normal number — chronic hypertension shifts autoregulation; rapid falls cause watershed stroke and blindness
+    pitfalls: `• Rapidly lowering BP to normal — chronic hypertension shifts autoregulation; rapid falls cause watershed stroke and blindness
 • Using an adult BP threshold, or a too-small cuff, and treating a number the child does not have
 • Sublingual / immediate-release nifedipine — unpredictable, precipitous falls; not recommended in children
-• Labetalol in asthma or acute heart failure, or beta-blockade before alpha-blockade in phaeochromocytoma
+• Labetalol in asthma or acute heart failure, or beta-blockade before alpha-blockade in pheochromocytoma
 • Missing raised intracranial pressure — lowering systemic BP there can worsen cerebral perfusion`,
     sources: `Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017.
 Bertazza Partigiani N, Spagnol R, Di Michele L, et al. Management of Hypertensive Crises in Children: A Review of the Recent Literature. Front Pediatr. 2022;10:880678. DOI: 10.3389/fped.2022.880678. PMID: 35498798.
@@ -209,12 +209,12 @@ Lurbe E, Agabiti-Rosei E, Cruickshank JK, et al. 2016 European Society of Hypert
   },
   "tension-pneumothorax": {
     presentation: `Air under pressure in the pleural space collapsing the lung and obstructing venous return — a clinical diagnosis; do not wait for imaging.
-Signs: severe respiratory distress, absent breath sounds and hyperresonance on the affected side, tracheal deviation away, distended neck veins, hypotension and tachycardia.
+Signs: severe respiratory distress, absent breath sounds and hyperresonance on the affected side, tracheal deviation away, distended jugular veins, hypotension and tachycardia.
 In the ventilated child: sudden desaturation, rising airway pressures, falling tidal volumes and hypotension — run DOPE and put tension pneumothorax at the top.
-Chest drain emergencies in the child who already has a drain: blocked or kinked drain, displaced drain, massive air leak, or a drain that has stopped swinging / bubbling in a deteriorating child.
+Chest drain emergencies in the child who already has a drain: obstructed or kinked drain, displaced drain, massive air leak, or a drain with loss of oscillation / bubbling in a deteriorating child.
 Act first, image after: decompression is the treatment and the test.`,
     differentials: `• Simple pneumothorax without tension physiology — stable, imaging can precede drainage
-• Displaced or blocked tracheal tube, or a large mucus plug — DOPE check separates airway from pleura
+• Displaced or obstructed tracheal tube, or a large mucus plug — DOPE check separates airway from pleura
 • Cardiac tamponade — also obstructive shock; muffled sounds and equal breath sounds point to tamponade
 • Massive pleural effusion / hemothorax — dull, not hyperresonant, to percussion
 • Diaphragmatic hernia or a hugely distended stomach splinting the chest
@@ -232,7 +232,7 @@ CT chest if a massive air leak persists, the lung will not re-expand, or broncho
 - Example: a 4.0 mm tube → about a **16 Fr** drain.
 - Hemothorax or a large leak: choose the largest practical size.
 6. Connect to an underwater seal, confirm swinging and bubbling, secure and dress the drain, give analgesia, and obtain a CXR.
-7. Blocked or kinked drain in a child who is getting worse:
+7. Obstructed or kinked drain in a deteriorating child:
 - Unkink, reposition, check connections and suction.
 - Milk or flush only per local policy.
 - Tension signs and a drain that is not working: decompress as a new emergency, then replace the drain.
@@ -247,7 +247,7 @@ Ventilated child with bilateral pneumothoraces or refractory hypoxemia → discu
 A deteriorating child with a drain in situ is re-assessed as a fresh emergency every time — senior review at the bedside, not by phone.`,
     pitfalls: `• Sending a child with tension physiology to CT or waiting for a CXR before decompressing
 • Needle decompression and then no drain — the cannula kinks or blocks and tension recurs
-• Assuming an in-situ drain excludes tension pneumothorax — blocked and displaced drains are a classic PICU trap
+• Assuming an in-situ drain excludes tension pneumothorax — obstructed and displaced drains are frequently missed
 • Clamping a bubbling drain — never clamp a drain with an air leak; it recreates tension
 • Inserting the drain too low or medially — use the triangle of safety and image guidance for non-emergency drains`,
     sources: `American College of Surgeons Committee on Trauma. Advanced Trauma Life Support: Student Course Manual. 11th edition. American College of Surgeons; 2025.
@@ -255,12 +255,12 @@ Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for
   },
   "bacterial-tracheitis": {
     presentation: `Bacterial superinfection of a virus-damaged trachea — classically follows croup and turns a barky child toxic.
-Picture: high fever, toxic appearance, brassy / barking cough, stridor and respiratory distress that responds **poorly to nebulized epinephrine and steroids**.
+Presentation: high fever, toxic appearance, brassy / barking cough, stridor and respiratory distress that responds **poorly to nebulized epinephrine and steroids**.
 Thick purulent tracheal secretions and pseudomembranes can obstruct the airway suddenly — deterioration may be abrupt and complete.
 Commonest organism: **Staphylococcus aureus** (including MRSA); also Streptococcus, Haemophilus and Moraxella.
 Age typically 3–8 years, often after a few days of a croup-like prodrome.
 This is an airway emergency first and an infection second — plan for a controlled airway in the OR.`,
-    differentials: `• Viral laryngotracheitis (croup) — well child, steeple sign, responds to dexamethasone and epinephrine
+    differentials: `• Viral laryngotracheitis (croup) — clinically stable child, steeple sign, responds to dexamethasone and epinephrine
 • Epiglottitis — drooling, tripod position, thumbprint epiglottis; usually less cough, more drooling
 • Inhaled foreign body — afebrile, monophonic wheeze or air trapping, no toxic prodrome
 • Retropharyngeal or peritonsillar abscess — neck stiffness, drooling, muffled voice
@@ -268,7 +268,7 @@ This is an airway emergency first and an infection second — plan for a control
 • Laryngeal diphtheria in the unimmunized — adherent gray membrane, low-grade fever`,
     investigations: `Do not instrument or distress the airway in an uncontrolled setting — investigations follow airway control.
 Definitive: direct laryngoscopy / rigid bronchoscopy in the OR — erythematous, edematous trachea with thick purulent secretions and pseudomembrane; send tracheal aspirate for Gram stain, culture and viral studies.
-Bloods after the airway is secured: FBC, CRP, gas, lactate, blood culture; consider toxic shock features and toxin-mediated disease.
+Laboratory tests after the airway is secured: CBC, CRP, blood gas, lactate, blood culture; consider toxic shock features and toxin-mediated disease.
 Neck / chest imaging only if the airway is safe and it will change management — subglottic narrowing and ragged tracheal margins are described but imaging must never delay the OR.
 Once intubated: expect heavy secretion burden — chart suction frequency, secretion character and tube patency.`,
     treatment: `1. Keep the child calm and upright with a parent; give oxygen as tolerated; call anesthetics, ENT and PICU consultant immediately.
@@ -280,17 +280,17 @@ Once intubated: expect heavy secretion burden — chart suction frequency, secre
 > Third-generation cephalosporin | **Ceftriaxone 50 mg/kg IV (max 2 g)** once daily
 - Step down when cultures allow.
 5. Nebulized epinephrine and corticosteroids may be tried while OR is prepared, but a poor response is expected — do not let repeated nebulizers delay the airway.
-6. In PICU: humidified ventilation, frequent suctioning and tube-patency vigilance; a blocked tube from pseudomembrane is the main ongoing risk.
+6. In PICU: humidified ventilation, frequent suctioning and tube-patency vigilance; tube obstruction by pseudomembrane is the main ongoing risk.
 7. Repeat bronchoscopy may be needed for persistent obstruction or failure to wean; extubate only when secretions thin, an air leak returns and the airway has been re-inspected if in doubt.`,
     escalation: `Every suspected case → OR with anesthetics and ENT, and a PICU bed booked before induction.
 Failed intubation or complete obstruction → emergency tracheostomy by ENT in the OR.
 Toxic shock features, necrotizing infection or septic shock → broaden cover with microbiology, add toxin-suppressing therapy per local advice, and manage shock per the septic shock pathway.
 Prolonged ventilation, subglottic stenosis or repeated obstruction → tertiary ENT / PICU center and planned airway reconstruction follow-up.`,
-    pitfalls: `• Treating it as stubborn croup on the ward with repeated epinephrine while the trachea fills with pus
+    pitfalls: `• Treating it as refractory croup on the ward with repeated epinephrine while purulent tracheal obstruction progresses
 • Direct pharyngeal inspection or IV attempts that distress the child and precipitate complete obstruction outside OR
 • Choosing the predicted tube size and forcing it through an edematous subglottis
 • Forgetting MRSA cover — S. aureus is the lead organism and beta-lactam-only regimens miss it
-• Underestimating tube blockage after intubation: thick secretions obstruct small tubes fast`,
+• Underestimating tube obstruction after intubation: thick secretions rapidly obstruct small tubes`,
     sources: `Casazza G, Graham ME, Nelson D, et al. Pediatric Bacterial Tracheitis-A Variable Entity: Case Series with Literature Review. Otolaryngol Head Neck Surg. 2019;160(3):546-549. DOI: 10.1177/0194599818808774. PMID: 30348058.
 Tebruegge M, Pantazidou A, Thorburn K, et al. Bacterial tracheitis: a multi-centre perspective. Scand J Infect Dis. 2009;41(8):548-557. DOI: 10.1080/00365540902913478. PMID: 19401934.
 Tebruegge M, Pantazidou A, Yau C, Chisti MJ, Curtis N. Bacterial tracheitis - tremendously rare, but truly important: a systematic review. J Pediatr Infect Dis. 2009;4(3):199-209. DOI: 10.3233/JPI-2009-0179.`
@@ -304,12 +304,12 @@ Severity ranges from transient desaturation to ARDS — grade by oxygen and vent
     differentials: `• Hospital- or ventilator-acquired pneumonia without aspiration
 • Pulmonary edema — cardiac or fluid overload; echo and fluid balance separate them
 • Atelectasis from a mucus plug after the event — sudden lobar collapse, responds to recruitment / bronchoscopy
-• Inhaled foreign body — focal air trapping or collapse in the well child
+• Inhaled foreign body — focal air trapping or collapse in the clinically stable child
 • ARDS from another cause (sepsis, trauma, transfusion) with aspiration as a bystander
 • Chemical injury from hydrocarbon or other ingested toxins — a different, specific syndrome`,
     investigations: `Continuous SpO₂ and respiratory monitoring; gas if hypoxemic or ventilated.
 CXR: pneumonitis gives bilateral, often dependent / perihilar infiltrates; pneumonia more often focal, classically in dependent segments (right lower lobe in the upright child, posterior upper / superior lower segments when recumbent).
-Labs: FBC, CRP trend, gas and lactate; blood and tracheal cultures if bacterial infection is suspected or the child is ventilated.
+Laboratory: CBC, CRP trend, blood gas and lactate; blood and tracheal cultures if bacterial infection is suspected or the child is ventilated.
 Review the event: witnessed vomit / regurgitation, feed type and volume, consciousness level, and whether contents were particulate.
 Swallow and neurology assessment after recovery — preventing recurrence (feeding plan, positioning, fundoplication discussions) is part of the work-up, not an afterthought.
 Do not bronchoscope routinely; bronchoscopy is for particulate matter, lobar collapse that will not recruit, or diagnostic doubt.`,
@@ -319,13 +319,13 @@ Do not bronchoscope routinely; bronchoscopy is for particulate matter, lobar col
 4. **No corticosteroids** — they do not improve outcome in aspiration pneumonitis and may increase infection risk.
 5. Start antibiotics only when bacterial pneumonia is likely:
 - New or growing infiltrate with fever, raised inflammatory markers or purulent secretions.
-- Worse after **48 hours**, when it should be improving.
+- Deterioration after **48 hours**, when improvement is expected.
 - High-risk contents: bowel obstruction, acid suppression, known colonization.
 - Agent and dose per local policy, covering oral anaerobes and Gram-negatives as microbiology advises.
 6. Cautious fluids and early physiotherapy / mobilization; avoid over-sedation so the child can protect their airway.
 7. Restart feeding only after a swallow / feeding plan is agreed — NG position confirmed, head-up feeding, and dietitian and speech-and-language review for recurrent aspirators.`,
     escalation: `Progressive hypoxemia or rising work of breathing → HDU / PICU, non-invasive support, then intubation with lung-protective settings per the ARDS pathway.
-Failure to improve by **48–72 hours**, or new fever and focal consolidation → treat as bacterial pneumonia, re-image, and consider bronchoscopy and CT to look for abscess, empyema or a retained foreign body.
+Failure to improve by **48–72 hours**, or new fever and focal consolidation → treat as bacterial pneumonia, re-image, and consider bronchoscopy and CT to assess for abscess, empyema or a retained foreign body.
 Recurrent aspiration → multidisciplinary referral: neurology, gastroenterology, respiratory, dietetics and speech-and-language therapy for a long-term feeding and airway-protection plan.
 Aspiration during anesthesia or a rapid-sequence event → inform the anesthetic team and follow local incident and monitoring protocols.`,
     pitfalls: `• Reflex antibiotics for every witnessed aspiration — most early pneumonitis is chemical and sterile

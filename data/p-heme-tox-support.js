@@ -13,9 +13,9 @@ Assess ABCDE immediately — ACS and stroke can progress within hours.`,
 • Ischemic stroke vs hemorrhagic stroke vs transient ischemic attack
 • Meningitis / sepsis in functionally asplenic child
 • Subarachnoid hemorrhage — thunderclap headache, vomiting, reduced GCS`,
-    investigations: `Bedside: continuous SpO₂, cardiorespiratory monitoring, neuro observations / GCS, pain score.
-Labs: FBC and reticulocytes, HbS percentage, group and crossmatch, U&E, LFT, CRP, blood culture, blood gas with lactate.
-Imaging: chest X-ray in all suspected ACS; urgent non-contrast CT head then MRI/MRA for focal neurology.
+    investigations: `Bedside: continuous SpO₂, cardiorespiratory monitoring, neurological observations / GCS, pain score.
+Laboratory: CBC and reticulocytes, HbS percentage, type and crossmatch, U&E, LFT, CRP, blood culture, blood gas with lactate.
+Imaging: chest radiograph in total suspected ACS; urgent non-contrast CT head then MRI/MRA for focal neurology.
 Microbiology: respiratory viral panel, sputum / blood cultures; consider atypical serology.
 Compare Hb and platelets with steady-state values — a falling Hb or platelets suggests severe ACS.
 Transcranial Doppler velocities guide chronic stroke-prevention program, not acute management.`,
@@ -28,7 +28,7 @@ Transcranial Doppler velocities guide chronic stroke-prevention program, not acu
 - **ceftriaxone 50 mg/kg (max 2 g) IV once daily**
 - **azithromycin 10 mg/kg (max 500 mg) PO/IV once daily**
 5. Maintenance fluids only if unable to drink — avoid overload; correct dehydration cautiously.
-6. Simple transfusion **10 mL/kg packed red cells** for any of:
+6. Simple transfusion **10 mL/kg packed red blood cells** for any of:
 - Hb down by >10–20 g/L
 - Hb <60 g/L
 - Worsening hypoxemia
@@ -39,7 +39,7 @@ Transcranial Doppler velocities guide chronic stroke-prevention program, not acu
 >> Severity | Care
 > Mild: SpO₂ ≥92% in air, single lobe | Ward or HDU, measures above
 > Moderate–severe: SpO₂ <92%, multilobar, rising O₂ need | PICU. High flow or CPAP early. Discuss exchange transfusion before exhaustion
-10. If ventilated: lung-protective settings, treat coexisting asthma physiology (bronchospasm prolongs ACS), and transfuse to keep Hb ~100 g/L while avoiding overload — involve hematology in all ventilated ACS.`,
+10. If ventilated: lung-protective settings, treat coexisting asthma physiology (bronchospasm prolongs ACS), and transfuse to keep Hb ~100 g/L while avoiding overload — involve hematology in total ventilated ACS.`,
     escalation: `Escalate to PICU / hematology center for SpO₂ <90% on O₂, rising respiratory rate or PaCO₂, multilobar ACS, or need for exchange transfusion.
 Non-invasive ventilation for hypoxemia despite O₂; intubation for exhaustion, apnea or falling GCS.
 Acute stroke: immediate exchange transfusion and transfer to a center with pediatric neurology / neurosurgery.
@@ -55,7 +55,7 @@ DeBaun MR, Jordan LC et al. American Society of Hematology 2020 guidelines for s
   },
   "tumor-lysis": {
     presentation: `Metabolic emergency from rapid tumor cell breakdown, usually 12–72 h after chemotherapy for high-burden leukemia / lymphoma (also spontaneous).
-Cairo–Bishop: ≥2 of raised uric acid, potassium, phosphate, or low calcium, plus renal injury, arrhythmia or seizure.
+Cairo–Bishop: ≥2 of raised uric acid, potassium, phosphate, or hypocalcemia, plus renal injury, arrhythmia or seizure.
 Signs are often silent — hyperkalemia arrhythmia, oliguria, tetany, seizures.
 Risk stratify before chemotherapy: tumor burden, LDH, baseline renal function and uric acid.`,
     differentials: `• Acute kidney injury from sepsis, nephrotoxins or dehydration
@@ -65,28 +65,28 @@ Risk stratify before chemotherapy: tumor burden, LDH, baseline renal function an
 • Hyperleukocytosis / leukostasis in presenting leukemia
 • Adrenal insufficiency / other cause of refractory hyperkalemia`,
     investigations: `Labs every 4–6 h in high-risk / established TLS: U&E, creatinine, calcium (ionized), phosphate, magnesium, uric acid, LDH.
-FBC, coagulation, blood gas; strict fluid balance, daily weights, urine output target.
+CBC, coagulation, blood gas; strict fluid balance, daily weights, urine output target.
 ECG / continuous cardiac monitoring for hyperkalemia — peaked T waves, wide QRS.
 Renal ultrasound if oliguria persists — exclude obstruction.
 G6PD screen before rasburicase if result can be obtained without delaying treatment.
 Define Cairo–Bishop grade to guide dialysis discussion with nephrology.`,
     treatment: `1. Stop nephrotoxins, continuous ECG monitoring, strict input/output; involve oncology and nephrology early.
-2. Hyperhydration: **0.9% saline / balanced crystalloid 2–3 L/m²/day** (no added potassium), aim urine output >2 mL/kg/h; no routine urinary alkalinization.
+2. Hyperhydration: **0.9% saline / balanced crystalloid 2–3 L/m²/day** (no added potassium), target urine output >2 mL/kg/h; no routine urinary alkalinization.
 3. Uric acid control — low / intermediate risk: **allopurinol 10 mg/kg/day (max 800 mg/day) PO divided q8h**.
 4. High risk or established TLS: **rasburicase 0.1–0.2 mg/kg IV once**, repeat per uric acid.
 - Round down to a whole 1.5 mg vial.
 - Avoid in G6PD deficiency: hemolysis / methemoglobinemia.
 - Afterwards, blood for uric acid must go on ice.
-5. High K⁺:
->> Aim | Give
-> Protect the heart, if ECG changes | **Calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)**
+5. Hyperkalemia:
+>> Goal | Give
+> Myocardial protection, with ECG changes | **Calcium gluconate 10% 60 mg/kg IV (0.6 mL/kg, max 3 g)**
 > Shift K⁺ | **Insulin 0.1 units/kg IV (max 5 units)** ;; with **dextrose 0.5 g/kg (max 25 g)** ;; Nebulized salbutamol
 > Remove K⁺ | Potassium binder per local protocol
 6. Hyperphosphatemia: phosphate restriction, oral phosphate binders; avoid IV calcium unless symptomatic hypocalcemia (calcium × phosphate precipitation).
 7. Furosemide only for fluid overload with adequate filling — not to force diuresis in hypovolemia.
 8. Dialysis for refractory hyperkalemia, hyperphosphatemia with symptomatic hypocalcemia, volume overload, uremia or oliguria despite above.`,
     escalation: `PICU for cardiac monitoring if K⁺ >6 mmol/L, arrhythmia, seizures, or oliguric renal failure.
-Early nephrology referral — do not wait for classic dialysis thresholds in rapidly rising TLS labs.
+Early nephrology referral — do not wait for classic dialysis thresholds in rapidly progressing TLS.
 Continuous renal replacement therapy preferred if hemodynamically unstable; intermittent hemodialysis clears phosphate / potassium faster if tolerated.
 Escalate chemotherapy / cytoreduction decisions only with oncology.`,
     pitfalls: `• Adding potassium to hydration fluids or giving routine bicarbonate urinary alkalinization
@@ -100,7 +100,7 @@ Cairo MS et al. Recommendations for the evaluation of risk and prophylaxis of tu
 Chan YLT, El-Sharkawi D, Shah P, et al. British Society for Haematology updated guidelines for the diagnosis and management of tumour lysis syndrome in adults and children with haematological malignancies. Br J Haematol. 2025;207(4):1248-1258. DOI: 10.1111/bjh.70092. PMID: 40903841. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "leukostasis": {
-    presentation: `Symptomatic hyperleukocytosis — usually WCC >100 × 10⁹/L in AML (lower in ALL) with end-organ dysfunction from leukocyte plugging.
+    presentation: `Symptomatic hyperleukocytosis — usually WCC >100 × 10⁹/L in AML (lower in total) with end-organ dysfunction from leukocyte plugging.
 Respiratory: hypoxemia, tachypnea, diffuse infiltrates. Neurological: headache, confusion, visual change, focal signs, reduced GCS.
 Also priapism, renal failure, myocardial ischemia and DIC / bleeding.
 Count alone does not define it — symptoms make it an emergency.`,
@@ -110,16 +110,16 @@ Count alone does not define it — symptoms make it an emergency.`,
 • Sepsis / septic shock at presentation
 • Leukemic CNS infiltration / chloroma
 • Pulmonary hemorrhage`,
-    investigations: `Labs: FBC with differential and blast count, blood film, U&E, calcium, phosphate, uric acid, LDH, coagulation / DIC screen.
+    investigations: `Laboratory: CBC with differential and blast count, peripheral blood smear, U&E, calcium, phosphate, uric acid, LDH, coagulation / DIC screen.
 Blood gas — note: very high WCC can cause spurious hypoxemia (leukocyte larceny) on delayed samples; analyze immediately and correlate with SpO₂.
-Chest X-ray, ECG; CT head if focal neurology or reduced GCS (exclude bleed before leukapheresis).
+Chest radiograph, ECG; CT head if focal neurology or reduced GCS (exclude bleed before leukapheresis).
 Group and save serum; HLA typing and baseline labs before cytoreduction if this does not delay treatment.
 Lumbar puncture deferred until count controlled and coagulopathy corrected.`,
     treatment: `1. ABCDE, high-flow O₂, PICU admission; involve hematology / oncology immediately.
 2. Hyperhydration: **crystalloid 2–3 L/m²/day** (no added potassium), monitor for fluid overload and TLS.
 3. Start TLS prophylaxis — **allopurinol 10 mg/kg/day (max 800 mg/day)** or rasburicase if high TLS risk (see TLS pathway).
 4. Cytoreduction: **hydroxyurea 50–60 mg/kg/day PO in 2–3 divided doses** as a bridge (from adult AML data; oncology sets the dose), and urgent disease-directed chemotherapy as directed by oncology — definitive count reduction.
-5. Avoid red cell transfusion if possible — it raises whole-blood viscosity; if essential for symptomatic anemia, transfuse slowly in small aliquots after discussion with hematology.
+5. Avoid red blood cell transfusion if possible — it raises whole-blood viscosity; if essential for symptomatic anemia, transfuse slowly in small aliquots after discussion with hematology.
 6. Correct coagulopathy / thrombocytopenia for bleeding or procedures: platelets and cryoprecipitate as guided by hematology.
 7. Leukapheresis only for symptomatic leukostasis (severe respiratory / neurological dysfunction) as a temporizing measure while chemotherapy is arranged — requires central access and specialist center.
 8. Treat DIC, TLS and infection concurrently; broad-spectrum antibiotics if febrile neutropenic / septic.`,
@@ -127,17 +127,17 @@ Lumbar puncture deferred until count controlled and coagulopathy corrected.`,
 Intubation for hypoxemic respiratory failure or airway protection — anticipate difficult post-intubation course and pulmonary hemorrhage.
 Renal replacement therapy for TLS / renal failure indications.
 Reassess neurology frequently — intracranial bleed may need neurosurgical input and platelet support.`,
-    pitfalls: `• Transfusing red cells to a normal Hb and precipitating worsening leukostasis
+    pitfalls: `• Transfusing red blood cells to a normal Hb and precipitating worsening leukostasis
 • Delaying chemotherapy while arranging leukapheresis — apheresis is temporary and does not treat the leukemia
 • Performing lumbar puncture or central line insertion with uncorrected DIC / severe thrombocytopenia
 • Trusting a low PaO₂ from a delayed gas sample without checking SpO₂ (leukocyte larceny)
-• Missing concurrent TLS and DIC while focusing only on the white cell count`,
+• Missing concurrent TLS and DIC while focusing only on the leukocytes`,
     sources: `American Society for Apheresis. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice — leukocytapheresis in hyperleukocytosis / leukostasis. J Clin Apher. (ASFA, updated editions).
 Emergencies in Hematology: Why, When and How I Treat? J Clin Med. 2024. PMCID: PMC11728391. (Hydroxyurea 50–60 mg/kg/day.)
 Mamez AC, Raffoux E, Chevret S, et al. Pre-treatment with oral hydroxyurea prior to intensive chemotherapy improves early survival of patients with high hyperleukocytosis in acute myeloid leukemia. Leuk Lymphoma. 2016;57:2281-2288. PMID: 26849624.`
   },
   "dic": {
-    presentation: `Disseminated intravascular coagulation in sepsis: simultaneous microvascular thrombosis and bleeding from consumption of platelets and clotting factors.
+    presentation: `Disseminated intravascular coagulation in sepsis: simultaneous microvascular thrombosis and bleeding from consumption of platelets and coagulation factors.
 Signs: oozing from lines / wounds, purpura fulminans, digital ischemia, organ dysfunction, or occult bleeding.
 ISTH overt DIC score ≥5 is compatible with overt DIC (platelets, fibrinogen, PT prolongation, D-dimer). The 2025 update counts D-dimer above 3 × the upper limit as 2 points and above 7 × as 3.
 Always driven by an underlying cause — sepsis, trauma, malignancy, liver failure.`,
@@ -147,7 +147,7 @@ Always driven by an underlying cause — sepsis, trauma, malignancy, liver failu
 • Massive transfusion dilutional coagulopathy
 • Heparin-induced thrombocytopenia (rare in children)
 • Primary fibrinolysis / congenital bleeding disorder unmasked by illness`,
-    investigations: `Labs: FBC and film (schistocytes), PT/APTT, fibrinogen, D-dimer / FDPs, repeat 6–12 hourly to trend.
+    investigations: `Laboratory: CBC and peripheral smear (schistocytes), PT/APTT, fibrinogen, D-dimer / FDPs, repeat 6–12 hourly to trend.
 Calculate ISTH DIC score: platelets, fibrin-related marker, PT prolongation, fibrinogen.
 Blood gas, lactate, LFT, renal function, ionized calcium (citrate / consumption).
 Blood cultures and septic screen; imaging for occult bleeding source if indicated.
@@ -155,11 +155,11 @@ Viscoelastic testing (TEG / ROTEM) where available to guide component therapy du
 Do not delay treating the underlying cause while confirming the score.`,
     treatment: `1. Treat the cause — source control, **early antibiotics per sepsis pathway**, and organ support; this is the definitive DIC therapy.
 2. Do NOT give blood components for abnormal numbers alone if not bleeding and no procedure planned.
-3. Active bleeding or high-risk procedure with low platelets: **platelets 10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)** — aim >50 × 10⁹/L, >100 × 10⁹/L for CNS bleeding / neurosurgery.
+3. Active bleeding or high-risk procedure with thrombocytopenia: **platelets 10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)** — target >50 × 10⁹/L, >100 × 10⁹/L for CNS bleeding / neurosurgery.
 4. Bleeding with prolonged PT/APTT: **FFP 15–20 mL/kg IV**.
 5. Bleeding with fibrinogen <1.5 g/L: **cryoprecipitate 5–10 mL/kg IV (max 2 pools)** (or fibrinogen concentrate per hematology).
 6. **Vitamin K 1 mg IV slowly** (age / weight per local policy) if deficiency possible; correct ionized hypocalcemia and acidosis.
-7. Red cells for Hb / hemodynamics per transfusion thresholds, given slowly with reassessment.
+7. Red blood cells for Hb / hemodynamics per transfusion thresholds, given slowly with reassessment.
 8. Avoid routine heparin — reserve therapeutic anticoagulation for thrombosis-predominant DIC (e.g. purpura fulminans, large-vessel thrombosis) only on hematology advice.`,
     escalation: `PICU for bleeding with hemodynamic compromise, purpura fulminans, or multiorgan failure.
 Hematology input for refractory bleeding, thrombosis-predominant disease, or suspected TTP/HUS (plasma exchange pathway).
@@ -169,7 +169,7 @@ Protein C concentrate may be considered in meningococcal purpura fulminans only 
 • Giving heparin routinely in bleeding DIC
 • Missing purpura fulminans / limb ischemia while focused on oozing
 • Forgetting ionized calcium, temperature and acidosis, which worsen coagulopathy
-• Assuming DIC when the picture is TTP/HUS or liver failure — management differs`,
+• Assuming DIC when the diagnosis is TTP/HUS or liver failure — management differs`,
     sources: `Iba T, Levy JH, Maier CL, et al. Updated definition and scoring of disseminated intravascular coagulation in 2025: communication from the ISTH SSC Subcommittee on Disseminated Intravascular Coagulation. J Thromb Haemost. 2025;23(7):2356-2362. DOI: 10.1016/j.jtha.2025.03.038. PMID: 40216223. (Abstract read.)
 Koç A, Aydoğdu N. Prognostic value of the 2025 ISTH disseminated intravascular coagulation score for mortality in medical intensive care unit patients. Diagnostics (Basel). 2026;16(23):4146. DOI: 10.3390/diagnostics16234146. PMID: 43174541. (The 2025 point table was read here.)
 Taylor FB Jr et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH). Thromb Haemost. 2001;86:1327-1330. PMID: 11816725.
@@ -187,7 +187,7 @@ Neonatal-style trigger adapted for children: oxygenation index persistently >40,
 • Sepsis with uncontrolled source requiring surgery first`,
     investigations: `Blood gas and oxygenation index: OI = (mean airway pressure × FiO₂ × 100) / PaO₂.
 Echo — ventricular function, structural disease, pericardial effusion; essential before VA cannulation planning.
-FBC, coagulation, crossmatch, U&E, lactate trend, blood cultures; cranial ultrasound / CT head if arrest or neurology.
+CBC, coagulation, crossmatch, U&E, lactate trend, blood cultures; cranial ultrasound / CT head if arrest or neurology.
 Document contraindication screen: irreversible organ failure, severe brain injury, uncontrolled bleeding, prolonged CPR without ROSC (relative).
 Confirm weight / vessel size for cannula selection with the ECMO center — call early, before the child is in extremis.`,
     treatment: `1. Call the regional ECMO center early — referral is a discussion, not a commitment; do not wait for arrest.
@@ -217,39 +217,39 @@ Restrictive strategy is standard in stable PICU patients (TRIPICU): threshold Hb
 Higher thresholds apply in cyanotic congenital heart disease, severe hypoxemia, hemodynamic instability and active bleeding.
 Know the product, dose, compatibility check and transfusion reaction response before starting.
 Severe anemia: Hb <40–50 g/L, or any anemia with high-output cardiac failure.
-- Failure looks like: tachycardia, gallop rhythm, hepatomegaly, respiratory distress, lactic acidosis or altered consciousness.
-- Chronic severe anemia (malaria, nutritional, hemolysis) tolerates low Hb surprisingly well until compensation fails.
+- Signs of decompensation: tachycardia, gallop rhythm, hepatomegaly, respiratory distress, lactic acidosis or altered consciousness.
+- Chronic severe anemia (malaria, nutritional, hemolysis) tolerates anemia surprisingly well until compensation fails.
 - Transfuse for the physiology, slowly.`,
     differentials: `• Acute hemorrhage vs chronic anemia vs hemolysis — cause changes urgency and product choice
 • Transfusion reaction: febrile, allergic, TRALI, TACO, acute hemolytic reaction
 • Fluid overload (TACO) vs new ARDS (TRALI) in post-transfusion respiratory deterioration
 • Dilutional coagulopathy in massive transfusion vs DIC
 • Iron deficiency / nutritional anemia not requiring transfusion`,
-    investigations: `FBC, group and screen / crossmatch, coagulation, fibrinogen, ionized calcium, blood gas with lactate and Hb trend.
+    investigations: `CBC, group and screen / crossmatch, coagulation, fibrinogen, ionized calcium, blood gas with lactate and Hb trend.
 Viscoelastic testing (TEG / ROTEM) during major hemorrhage where available.
 Two-sample group-and-save policy per local blood bank; confirm consent and special requirements (irradiated, CMV-negative) with hematology / blood bank.
 Monitor temperature, potassium and calcium during rapid / large-volume transfusion.
-Post-transfusion FBC / coagulation to reassess — do not stack products without rechecking.
-For the cause of severe anemia: reticulocyte count, LDH, bilirubin, direct antiglobulin test, blood film, ferritin / iron studies, B12 and folate, malaria film where relevant — transfusion treats the number, not the cause.`,
-    treatment: `1. Red cells in a stable PICU patient (TAXI):
+Post-transfusion CBC / coagulation to reassess — do not stack products without rechecking.
+For the cause of severe anemia: reticulocyte count, LDH, bilirubin, direct antiglobulin test, peripheral blood smear, ferritin / iron studies, B12 and folate, malaria radiograph where relevant — transfusion treats the number, not the cause.`,
+    treatment: `1. Red blood cells in a stable PICU patient (TAXI):
 >> Hb | Do
-> 70 g/L or more | No red cells
-> 50–70 g/L | Decide on the clinical picture
+> 70 g/L or more | No red blood cells
+> 50–70 g/L | Base the decision on clinical status
 > Below 50 g/L | Transfuse
-- Give **packed red cells 10–15 mL/kg at 5 mL/kg/h (max 1 adult unit)**.
-- Aim no more than 20 g/L above the trigger, then recheck. After transfusion 70–95 g/L is enough.
+- Give **packed red blood cells 10–15 mL/kg at 5 mL/kg/h (max 1 adult unit)**.
+- Target no more than 20 g/L above the threshold, then recheck. After transfusion 70–95 g/L is enough.
 - Hemolytic anemia follows other rules: ask hematology.
-2. Red cells in special groups (TAXI 2018):
+2. Red blood cells in special groups (TAXI 2018):
 >> Child, stable | Hemoglobin
-> Heart: two-ventricle repair | No red cells at 70 g/L or more
-> Heart: not yet repaired | Keep at least 70–90 g/L, by reserve
-> Heart: single ventricle, any stage | Do not transfuse on the number alone above 90 g/L
+> Cardiac: biventricular repair | No red blood cells at 70 g/L or more
+> Cardiac: unrepaired | Keep at least 70–90 g/L, by reserve
+> Cardiac: single ventricle, any stage | Do not transfuse on the number alone above 90 g/L
 > Weak ventricle or pulmonary hypertension | No target. No gain above 100 g/L
 > Acute brain injury | Consider between 70 and 100 g/L
 > Cancer or stem cell transplant | 70–80 g/L
 > Sickle cell, before general anesthesia | Raise to 100 g/L
-> Sickle cell, acute chest | Simple transfusion; exchange if getting worse
-> Kidney support (CKRT) | No routine red cells above 70 g/L
+> Sickle cell, acute chest | Simple transfusion; exchange if deteriorating
+> Kidney replacement therapy (CKRT) | No routine red blood cells above 70 g/L
 > ECMO | By oxygen delivery, not by a number alone
 - **No number is agreed** for severe hypoxemia, unstable shock or active bleeding. Decide on oxygen delivery; improve output, oxygen and sedation too.
 3. Platelets, **10–20 mL/kg (max 1 adult pack; 1 pack from 15 kg)**:
@@ -257,21 +257,21 @@ For the cause of severe anemia: reticulocyte count, LDH, bilirubin, direct antig
 > Below 10 | Always, to prevent bleeding
 > Below 20 | Fever or sepsis
 > Below 50 | Bleeding, or before most procedures
-> Below 100 | Brain or eye surgery, or brain bleeding
+> Below 100 | Neurosurgery, ocular surgery or intracranial hemorrhage
 4. **FFP 15–20 mL/kg** for bleeding with coagulopathy / DIC — not for volume or isolated number correction. With an INR of 1.5 or less it is unlikely to help (TAXI-CAB).
 5. **Cryoprecipitate 5–10 mL/kg (max 2 pools)** for fibrinogen <1.5 g/L with bleeding (target >1.5–2.0 g/L in major hemorrhage).
-6. Massive transfusion: activate the major hemorrhage protocol, **red cells : plasma : platelets between 2:1:1 and 1:1:1**.
+6. Massive transfusion: activate the major hemorrhage protocol, **red blood cells : plasma : platelets between 2:1:1 and 1:1:1**.
 >> Product | Each round | Max
-> Red cells | 20 mL/kg | 4 units
+> Red blood cells | 20 mL/kg | 4 units
 > Plasma | 20 mL/kg | 4 units
 > Platelets | 15–20 mL/kg | 1 pack
 > Cryoprecipitate | 10 mL/kg | 2 pools
 - Add **tranexamic acid 15 mg/kg (max 1 g) IV** within 3 h of the injury or bleeding.
 7. Special products: irradiated components for immunodeficiency / post-transplant / intrauterine transfusion history; CMV-negative for at-risk neonates / immunocompromised — confirm with blood bank.
 8. Stop transfusion and seek urgent help for suspected reaction; keep line open with saline, inform blood bank, return unit for investigation.
-9. Severe chronic anemia with a struggling heart: small aliquots, **packed red cells 5 mL/kg over 3–4 h**, reassess, repeat.
+9. Severe chronic anemia with cardiac decompensation: small aliquots, **packed red blood cells 5 mL/kg over 3–4 h**, reassess, repeat.
 - Consider a diuretic and continuous monitoring, per hematology.
-- Fast, large volumes cause pulmonary edema.`,
+- Rapid, large volumes cause pulmonary edema.`,
     escalation: `Major hemorrhage protocol and OR / interventional radiology for surgical bleeding — transfusion buys time, it does not stop bleeding.
 Hematology advice for refractory coagulopathy, suspected TTP/HUS, or complex antibody / rare blood group patients.
 Cell salvage and antifibrinolytics per surgical / trauma protocol where appropriate.
@@ -291,20 +291,20 @@ New HV, Berryman J, Bolton-Maggs PHB, et al. Guidelines on transfusion for fetus
   "transport": {
     presentation: `Transport is a high-risk intervention — the child must be stabilized before transfer; an unstable departure rarely improves in transit.
 Indications: need for PICU, specialist surgery, neurosurgery, ECMO or investigations unavailable locally.
-Use the STABLE framework: Sugar, Temperature, Airway, Blood pressure, Lab work, Emotional support.
+Use the STABLE framework: Glucose, Temperature, Airway, Blood pressure, Lab work, Emotional support.
 The retrieval team / receiving PICU should be contacted early — advice often changes pre-transfer management.`,
-    differentials: `• Deterioration en route from unrecognized pneumothorax, tube displacement or blocked ETT
+    differentials: `• Deterioration en route from unrecognized pneumothorax, tube displacement or obstructed ETT
 • Hypothermia and hypoglycemia in infants during long transfers
 • Raised intracranial pressure worsened by hypercapnia, hypotension or agitation in transit
 • Equipment / battery / oxygen supply failure rather than patient deterioration
 • Sepsis progression during transfer delay — antibiotics and fluids must not wait for departure`,
-    investigations: `Pre-departure checklist: airway secured and ETT position confirmed on chest X-ray and capnography, two patent IV / IO accesses.
+    investigations: `Pre-departure checklist: airway secured and ETT position confirmed on chest radiograph and capnography, two patent IV / IO accesses.
 Recent blood gas, glucose, electrolytes; imaging and notes copied; blood products traveling with the child if indicated.
 Calculate oxygen requirement for the journey plus reserve (at least double expected use); check battery charge on all devices.
 Document observations, infusions and drugs given; confirm receiving unit, bed and estimated arrival time.
 Reassess immediately before departure — if the child has deteriorated, re-stabilize and inform the retrieval team.`,
     treatment: `1. Stabilize before transfer: secure airway, treat pneumothorax, correct hypotension, hypoglycemia and seizures — do not depart with untreated ABCDE problems.
-2. Sugar: check glucose, treat hypoglycemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, start maintenance dextrose infusion for infants / at-risk children.
+2. Glucose: check glucose, treat hypoglycemia **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**, start maintenance dextrose infusion for infants / at-risk children.
 3. Temperature: active warming, hat and warmed fluids; target normothermia (unless post-arrest protocol states otherwise).
 4. Airway / breathing: continuous capnography for intubated children, spare ETT, suction, self-inflating bag and full oxygen reserve.
 5. Blood pressure: secure access ×2, fluid / vasoactive infusions on battery pumps with spare syringes prepared — **epinephrine infusion** running before departure if shock is likely en route.

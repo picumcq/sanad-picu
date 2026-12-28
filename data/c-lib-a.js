@@ -240,7 +240,7 @@
     compute: function (v) {
       if (v.rr == null || v.pip == null || v.peep == null || v.paco2 == null) return null;
       var vi = v.rr * (v.pip - v.peep) * v.paco2 / 1000;
-      return { headline: ["Ventilation index", vi.toFixed(1)], lines: ["VI > 40 was historically associated with poor outcome in pARDS — interpret with modern context (current ventilation strategy, ECMO availability and overall trajectory)."] };
+      return { headline: ["Ventilation index", vi.toFixed(1)], lines: ["VI > 40 indicates severe disease — interpret in context (current ventilation strategy, ECMO availability and overall trajectory)."] };
     } },
   { id: "rsbi-peds", group: "respiratory", name: "Rapid Shallow Breathing Index (RSBI)", blurb: "Weaning index — adult-derived, use with caution in children",
     formula: "RSBI = RR ÷ VT (L)",
@@ -258,7 +258,7 @@
       lines.push("Caution: RSBI is adult-derived and not validated as a stand-alone extubation criterion in children — use within a full readiness assessment.");
       return { headline: ["RSBI", rsbi.toFixed(0) + " /min/L"], lines: lines };
     } },
-  { id: "rox", group: "respiratory", name: "ROX Index (high flow)", blurb: "Will high flow be enough? With pediatric limits",
+  { id: "rox", group: "respiratory", name: "ROX Index (high flow)", blurb: "Prediction of high-flow failure, with pediatric thresholds",
     formula: "ROX = (SpO₂ ÷ FiO₂) ÷ respiratory rate\nROX-HR = ROX ÷ heart rate × 100",
     source: "Children:\nKannikeswaran N et al. Eur J Pediatr. 2022;181(11):3977-3983. PMID: 36102995.\nNascimento MS et al. Sci Rep. 2024;14:389. PMID: 38172405.\nYuniar I et al. BMC Pulm Med. 2024;24:216. PMID: 38698400.\nYuwattana et al. Pediatr Pulmonol. 2026;61(11). DOI: 10.1002/ppul.71937. PMID: 43076029 (abstract read).\nWebb et al. Respir Care. 2022;67(11):1377-1384. PMID: 35853705 (abstract read).\nStudies where it did not work: Milesi 2024, PMID 38197495; Vasquez-Hoyos 2024, PMID 38305069; Le Pallec 2025, PMID 40478439; Kannikeswaran 2026, PMID 41661547 (abstracts read).\nAdults: Roca O et al. Am J Respir Crit Care Med. 2019;199(11):1368-1376. PMID: 30576221.",
     fields: [
@@ -266,7 +266,7 @@
       { id: "fio2", label: "FiO₂ (0.21–1.00, or %)", step: "0.01" },
       { id: "rr", label: "Respiratory rate (/min)", step: "1" },
       { id: "hr", label: "Heart rate (/min), optional", step: "1", opt: true },
-      { id: "t", label: "Time on high flow", type: "select", options: [["0", "Just started"], ["1", "About 1 h"], ["1.5", "About 1.5 h"], ["6", "About 6 h"], ["12", "About 12 h"]], def: "1" },
+      { id: "t", label: "Duration of high flow", type: "select", options: [["0", "At initiation"], ["1", "About 1 h"], ["1.5", "About 1.5 h"], ["6", "About 6 h"], ["12", "About 12 h"]], def: "1" },
       { id: "age", label: "Age (years)", step: "0.1", prefill: "age", opt: true }
     ],
     compute: function (v) {
@@ -275,15 +275,15 @@
       if (f < 0.21 || f > 1 || v.spo2 > 100) return { headline: ["ROX index", "Check the values"], lines: ["FiO₂ is 0.21–1.00 (or 21–100%), and SpO₂ is at most 100%."] };
       var x = v.spo2 / f / v.rr, a = v.age, L = [], young = a == null || a < 2, child = a == null || a < 18, t = v.t || "1", at = function (lim, who) { L.push((x < lim ? "**Below " : "Not below ") + lim + (x < lim ? "**" : "") + ": " + who); };
       if (child) {
-        if (t === "0" && young) L.push(x < 5.39 ? "**Below 5.39**: lowest quarter in bronchiolitis under 2 years. Needing pressure support was about 3 times more likely than above 8.21." : x > 8.21 ? "Above 8.21: highest quarter in bronchiolitis under 2 years, the lowest risk." : "Between 5.39 and 8.21: middle group in bronchiolitis under 2 years.");
-        else if (t === "0") L.push("No useful limit at the start after 2 years of age. Repeat at 1 h.");
-        if (t === "1") at(5.52, "limit at 60 min, 1 month to 18 years.");
-        if (t === "1.5") at(5.68, "limit at 90 min, 1 month to 18 years.");
-        if (t === "12") { if (young) at(7.18, "limit at 12 h in infants with bronchiolitis. It caught 92% of failures, with 46% false alarms."); if (a == null || a >= 2) at(7.1, "limit at 12 h, under 18 years. It caught 71% of failures, with 35% false alarms."); }
-        if (t === "6") L.push("No agreed ROX limit at 6 h in children. Compare with the earlier value" + (young ? ", or add the heart rate." : "."));
-      } else L.push(x >= 4.88 ? "Adult limit: 4.88 or above is the lower-risk side." : "Adult limit: below 4.88, higher risk.");
-      if (v.hr) { var h = x / v.hr * 100; L.push("ROX-HR " + h.toFixed(1) + (young && (t === "1" || t === "6") ? (h < 3 ? ": **below 3**, more failures at 1 h and 6 h up to 2 years." : ": 3 or above, fewer failures at 1 h and 6 h up to 2 years.") : ". The limit of 3 is for 1 h and 6 h, up to 2 years.")); }
-      L.push("A weak test in children. Tiring, drowsy or working harder? Step up now, whatever the number.");
+        if (t === "0" && young) L.push(x < 5.39 ? "**Below 5.39**: lowest quartile in bronchiolitis under 2 years. Higher risk of requiring positive pressure support." : x > 8.21 ? "Above 8.21: highest quartile in bronchiolitis under 2 years, lowest risk." : "Between 5.39 and 8.21: intermediate range in bronchiolitis under 2 years.");
+        else if (t === "0") L.push("No validated threshold at initiation after 2 years of age. Repeat at 1 h.");
+        if (t === "1") at(5.52, "threshold at 60 min, 1 month to 18 years.");
+        if (t === "1.5") at(5.68, "threshold at 90 min, 1 month to 18 years.");
+        if (t === "12") { if (young) at(7.18, "threshold at 12 h in infants with bronchiolitis. High sensitivity, low specificity."); if (a == null || a >= 2) at(7.1, "threshold at 12 h, under 18 years. Moderate sensitivity and specificity."); }
+        if (t === "6") L.push("No established ROX threshold at 6 h in children. Compare with the previous value" + (young ? ", or add the heart rate." : "."));
+      } else L.push(x >= 4.88 ? "Adult threshold: 4.88 or above, lower risk." : "Adult threshold: below 4.88, higher risk.");
+      if (v.hr) { var h = x / v.hr * 100; L.push("ROX-HR " + h.toFixed(1) + (young && (t === "1" || t === "6") ? (h < 3 ? ": **below 3**, higher risk of failure at 1 h and 6 h up to 2 years." : ": 3 or above, lower risk of failure at 1 h and 6 h up to 2 years.") : ". The threshold of 3 applies to 1 h and 6 h, up to 2 years.")); }
+      L.push("Limited accuracy in children. Fatigue, somnolence or increasing work of breathing: escalate immediately regardless of the index.");
       return { headline: ["ROX index", x.toFixed(2)], lines: L };
     } },
   { id: "etco2-gap", group: "respiratory", name: "PaCO₂–EtCO₂ Gradient", blurb: "Arterial to end-tidal CO₂ difference",
@@ -354,7 +354,7 @@
       else if (v.age > 6 && v.age <= 12) cutoff = 1.0;
       else if (v.age > 12) cutoff = 0.9;
       if (cutoff == null) return { headline: ["Shock index", si.toFixed(2)], lines: ["No validated SIPA cutoff below 4 years of age — report the shock index alone and interpret clinically."] };
-      var verdict = si > cutoff ? "Above the SIPA cutoff (" + cutoff + ") — elevated, associated with worse outcome in pediatric trauma." : "At or below the SIPA cutoff (" + cutoff + ").";
+      var verdict = si > cutoff ? "Above the SIPA cutoff (" + cutoff + ") — elevated, higher risk in pediatric trauma." : "At or below the SIPA cutoff (" + cutoff + ").";
       return { headline: ["Shock index", si.toFixed(2)], lines: [verdict, "SIPA cutoffs (Acker 2015): 4–6 y 1.22 · 7–12 y 1.0 · >12 y 0.9."] };
     } },
   { id: "svri", group: "cardiovascular", name: "SVR Index (SVRI)", blurb: "Indexed systemic vascular resistance",
@@ -399,12 +399,12 @@
     formula: "VIS = dopamine + dobutamine + 100 × epinephrine + 100 × norepinephrine + 10 × milrinone + 10000 × vasopressin",
     source: "Gaies MG et al. Vasoactive-inotropic score as a predictor of morbidity and mortality in infants after cardiopulmonary bypass. Pediatr Crit Care Med. 2010;11(2):234-238.",
     fields: [
-      { id: "dopamine", label: "Dopamine (mcg/kg/min)", step: "0.1", hint: "Leave blank if not running (counts as 0)." },
-      { id: "dobutamine", label: "Dobutamine (mcg/kg/min)", step: "0.1", hint: "Leave blank if not running (counts as 0)." },
-      { id: "epinephrine", label: "Epinephrine (mcg/kg/min)", step: "0.01", hint: "Leave blank if not running (counts as 0)." },
-      { id: "norepinephrine", label: "Norepinephrine (mcg/kg/min)", step: "0.01", hint: "Leave blank if not running (counts as 0)." },
-      { id: "milrinone", label: "Milrinone (mcg/kg/min)", step: "0.01", hint: "Leave blank if not running (counts as 0)." },
-      { id: "vasopressin", label: "Vasopressin (units/kg/min)", step: "0.0001", hint: "Leave blank if not running (counts as 0)." }
+      { id: "dopamine", label: "Dopamine (mcg/kg/min)", step: "0.1", hint: "Leave blank if not infusing (counts as 0)." },
+      { id: "dobutamine", label: "Dobutamine (mcg/kg/min)", step: "0.1", hint: "Leave blank if not infusing (counts as 0)." },
+      { id: "epinephrine", label: "Epinephrine (mcg/kg/min)", step: "0.01", hint: "Leave blank if not infusing (counts as 0)." },
+      { id: "norepinephrine", label: "Norepinephrine (mcg/kg/min)", step: "0.01", hint: "Leave blank if not infusing (counts as 0)." },
+      { id: "milrinone", label: "Milrinone (mcg/kg/min)", step: "0.01", hint: "Leave blank if not infusing (counts as 0)." },
+      { id: "vasopressin", label: "Vasopressin (units/kg/min)", step: "0.0001", hint: "Leave blank if not infusing (counts as 0)." }
     ],
     compute: function (v) {
       var vis = (v.dopamine || 0) + (v.dobutamine || 0) + 100 * (v.epinephrine || 0) + 100 * (v.norepinephrine || 0) + 10 * (v.milrinone || 0) + 10000 * (v.vasopressin || 0);
@@ -476,7 +476,7 @@
       var rate = perHour * v.weight / v.conc;
       return { headline: ["Infusion rate", rate.toFixed(2) + " mL/h"], lines: ["Dose = " + perHour + " " + doseSub + "/kg/h × " + v.weight + " kg ÷ " + v.conc + " " + v.concUnit + "."] };
     } },
-  { id: "rate-to-dose", group: "infusions", name: "Infusion Rate → Dose", blurb: "Back-calculate the dose from a running rate",
+  { id: "rate-to-dose", group: "infusions", name: "Infusion Rate → Dose", blurb: "Calculate the dose from the infusion rate",
     formula: "Dose = rate × concentration ÷ weight (then converted to the selected per-kg unit)",
     source: "Method note: rate-to-dose is a unit conversion (rate x concentration / weight / 60); no primary citation - arithmetic identity.",
     fields: [
@@ -495,7 +495,7 @@
       var dose = v.doseUnit.indexOf("/min") >= 0 ? perKgHour / 60 : perKgHour;
       return { headline: ["Dose", dose.toFixed(3) + " " + v.doseUnit], lines: ["Total delivery = " + (v.rate * v.conc) + " " + concSub + "/h."] };
     } },
-  { id: "dose-volume", group: "infusions", name: "Dose Volume (Draw-Up)", blurb: "Total dose and volume to draw up for a bolus",
+  { id: "dose-volume", group: "infusions", name: "Dose Volume", blurb: "Total dose and volume for a bolus",
     formula: "Total dose = dose (mg/kg) × weight; volume = total dose ÷ concentration",
     source: "Method note: volume = dose x weight / concentration - arithmetic identity.",
     fields: [
@@ -506,7 +506,7 @@
     compute: function (v) {
       if (v.dose == null || v.weight == null || v.conc == null) return null;
       var total = v.dose * v.weight;
-      return { headline: ["Volume to draw up", (total / v.conc).toFixed(2) + " mL"], lines: ["Total dose = " + total.toFixed(2) + " mg."] };
+      return { headline: ["Dose volume", (total / v.conc).toFixed(2) + " mL"], lines: ["Total dose = " + total.toFixed(2) + " mg."] };
     } },
   { id: "dilution", group: "infusions", name: "Dilution (C1V1 = C2V2)", blurb: "Stock and diluent volumes for a target concentration",
     formula: "V1 = C2 × V2 ÷ C1; diluent = V2 − V1",
@@ -537,7 +537,7 @@
       var gPerDay = v.dextrose / 100 * v.rate * 24;
       return { headline: ["GIR", gir.toFixed(2) + " mg/kg/min"], lines: ["Glucose delivered = " + gPerDay.toFixed(1) + " g/day."] };
     } },
-  { id: "insulin-rate", group: "infusions", name: "Insulin Rate → Dose", blurb: "Units per hour and per kg from a running insulin infusion",
+  { id: "insulin-rate", group: "infusions", name: "Insulin Rate → Dose", blurb: "Units per hour and per kg from the insulin infusion rate",
     formula: "Units/h = concentration (units/mL) × rate (mL/h); per kg = units/h ÷ weight",
     source: "Method note: insulin rate conversion is a unit conversion (units/h from dose and concentration); arithmetic identity.",
     fields: [
@@ -575,7 +575,7 @@
       if (v.pct == null) return null;
       return { headline: [v.pct + "% solution", (v.pct * 10) + " mg/mL"], lines: ["Equivalent to " + (v.pct * 10) + " g/L."] };
     } },
-  { id: "rule-of-six", group: "infusions", name: "Rule of Six", blurb: "Classic pediatric infusion preparation shortcut",
+  { id: "rule-of-six", group: "infusions", name: "Rule of Six", blurb: "Traditional pediatric infusion preparation method",
     formula: "mcg/kg/min drugs: 6 × weight × dose = mg in 100 mL, then mL/h = dose numerically; mg/kg/h drugs: 0.6 × weight × dose = mg in 100 mL",
     source: "Method note: the 'rule of six' (6 x weight in kg = mg of drug in 50 mL, run at 1 mL/h = 1 unit dose) is a historical bedside preparation convention; no primary paper - verify concentration against local formulary.",
     fields: [
@@ -649,8 +649,8 @@
       var meq = mmol * t[1];
       return { headline: [t[2], mmol.toFixed(3) + " mmol"], lines: ["= " + mg.toFixed(2) + " mg", "= " + meq.toFixed(3) + " mEq (valence " + t[1] + ", atomic weight " + t[0] + ")."] };
     } },
-  { id: "steroid-equivalence", group: "infusions", name: "Steroid Equivalence", blurb: "Equivalent glucocorticoid doses",
-    formula: ">> Steroid | Equal dose\n> Hydrocortisone | 20 mg\n> Prednisolone | 5 mg\n> Methylprednisolone | 4 mg\n> Dexamethasone | 0.75 mg",
+  { id: "steroid-equivalence", group: "infusions", name: "Corticosteroid Equivalence", blurb: "Equivalent glucocorticoid doses",
+    formula: ">> Corticosteroid | Equivalent dose\n> Hydrocortisone | 20 mg\n> Prednisolone | 5 mg\n> Methylprednisolone | 4 mg\n> Dexamethasone | 0.75 mg",
     source: "Method note: conventional glucocorticoid equivalence table (hydrocortisone 20 mg = prednisolone 5 mg = methylprednisolone 4 mg = dexamethasone 0.75 mg, anti-inflammatory potency); verify against local formulary - no single originating paper.",
     fields: [
       { id: "drug", label: "Drug given", type: "select", options: [["hydrocortisone", "Hydrocortisone"], ["prednisolone", "Prednisolone"], ["methylprednisolone", "Methylprednisolone"], ["dexamethasone", "Dexamethasone"]], def: "hydrocortisone" },
@@ -669,7 +669,7 @@
       return { headline: [names[v.drug] + " " + v.amount + " mg", "HC-equivalent " + hcEq.toFixed(2) + " mg"], lines: lines };
     } },
   { id: "opioid-conversion", group: "infusions", name: "Opioid Conversion (Approximate)", blurb: "Equianalgesic equivalents relative to IV morphine",
-    formula: ">> Equal to IV morphine 10 mg | Dose\n> PO morphine | 30 mg\n> IV fentanyl | 0.1 mg\n> PO oxycodone | 20 mg\n> IV hydromorphone | 1.5 mg",
+    formula: ">> Equivalent to IV morphine 10 mg | Dose\n> PO morphine | 30 mg\n> IV fentanyl | 0.1 mg\n> PO oxycodone | 20 mg\n> IV hydromorphone | 1.5 mg",
     source: "Method note: approximate equianalgesic opioid conversion table; ratios vary between references and patients - verify against local formulary before prescribing.",
     fields: [
       { id: "drug", label: "Drug and route given", type: "select", options: [["iv_morphine", "IV morphine"], ["po_morphine", "PO morphine"], ["iv_fentanyl", "IV fentanyl"], ["po_oxycodone", "PO oxycodone"], ["iv_hydromorphone", "IV hydromorphone"]], def: "iv_morphine" },
@@ -716,7 +716,7 @@
       if (v.tdd == null) return null;
       return { headline: ["ISF", (100 / v.tdd).toFixed(1) + " mmol/L per unit"], lines: ["ISF = " + (1800 / v.tdd).toFixed(0) + " mg/dL per unit (1800 rule).", "Verify against the child's actual response and local diabetes-team guidance — pediatric ISF is individualized."] };
     } },
-  { id: "carb-ratio", group: "infusions", name: "Insulin-to-Carb Ratio (ICR)", blurb: "Grams of carbohydrate covered by 1 unit of insulin",
+  { id: "carb-ratio", group: "infusions", name: "Insulin-to-Carbohydrate Ratio (ICR)", blurb: "Grams of carbohydrate covered by 1 unit of insulin",
     formula: "ICR = 500 ÷ TDD (grams per unit)",
     source: "Method note: empirical carb-ratio rule - grams of carbohydrate covered by 1 unit approx. 500 / total daily dose (rapid-acting insulin); empirical rule, not trial-derived.",
     fields: [

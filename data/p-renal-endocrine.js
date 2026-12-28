@@ -10,10 +10,10 @@ ABCDE first — treat shock and hypoxemia; oliguria in a shocked child is usuall
 • Intrinsic: acute tubular necrosis, hemolytic uremic syndrome, glomerulonephritis, interstitial nephritis
 • Nephrotoxic drugs: aminoglycosides, vancomycin, NSAIDs, ACE inhibitors, contrast
 • Rhabdomyolysis and tumor lysis syndrome
-• Post-renal: obstruction, blocked or malpositioned urinary catheter — exclude first
+• Post-renal: obstruction, obstructed or malpositioned urinary catheter — exclude first
 • Cardiorenal syndrome and hepatorenal physiology in multi-organ failure`,
     investigations: `Bedside: strict fluid balance, hourly urine output, daily weights, cumulative fluid overload %.
-Urea, creatinine, electrolytes, bicarbonate, calcium, phosphate, magnesium, FBC, blood gas; urinalysis and urine microscopy.
+Urea, creatinine, electrolytes, bicarbonate, calcium, phosphate, magnesium, CBC, blood gas; urinalysis and urine microscopy.
 Creatine kinase, urate and LDH if pigment injury or tumor lysis is suspected.
 Renal tract ultrasound with Doppler — size, echogenicity, obstruction, perfusion.
 Drug levels (vancomycin, aminoglycoside) and a full nephrotoxin medication review.
@@ -25,7 +25,7 @@ Fluid responsiveness and cardiac function: clinical perfusion ± echocardiograph
 5. Treat complications: hyperkalemia, acidosis, hyperphosphatemia per their pathways; avoid bicarbonate purely for a number.
 6. Diuretics only for fluid overload with residual renal function: **furosemide 1 mg/kg IV (max 40 mg)**, then infusion if responsive — never to "convert" oliguria.
 7. Optimize nutrition early with dietetics; avoid protein restriction.
-8. Plan renal replacement early if indications are emerging — do not wait for a crisis.`,
+8. Plan renal replacement early if indications are emerging — do not delay until decompensation.`,
     escalation: `Escalate to PICU and nephrology for KDIGO stage 3, fluid overload **>10–20%**, or any refractory complication.
 CRRT indications — AEIOU: severe refractory Acidosis, Electrolyte disturbance (hyperkalemia), Ingestions dialyzable, fluid Overload unresponsive to diuretics, Uremic complications (encephalopathy, pericarditis).
 Also start for hyperammonemia, severe tumor lysis, and to permit nutrition/fluids in established oliguric failure.
@@ -34,16 +34,16 @@ Transfer to a center with pediatric nephrology/CRRT if not available on site.`,
     pitfalls: `• Repeated fluid boluses into established fluid overload — reassess responsiveness every time
 • Continuing nephrotoxins or unadjusted drug doses "until the level comes back"
 • Furosemide used to postpone inevitable CRRT while overload climbs
-• Missing a blocked catheter or urinary obstruction — the reversible cause
+• Missing an obstructed catheter or urinary obstruction — the reversible cause
 • Creatinine lagging behind real GFR loss; a "normal" creatinine in a low-muscle-mass child can still be AKI
-• Contrast or imaging delayed unnecessarily — treat the child, protect the kidney in parallel`,
+• Contrast or imaging delayed unnecessarily — treat the patient with concurrent renal protection`,
     sources: `Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012.
 Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "severe-dehydration": {
     presentation: `Severe dehydration, usually from gastroenteritis: ≥10% fluid loss with lethargy, sunken eyes and fontanelle, absent tears, dry mucous membranes, prolonged capillary refill, weak pulse, hypotension and oliguria.
 Hypovolemic shock: tachycardia, cold peripheries, mottling, altered consciousness — hypotension is a late, pre-arrest sign.
-Watch for hypernatremic dehydration, where signs understate the deficit and the child looks deceptively well perfused.
+Monitor for hypernatremic dehydration, where clinical signs underestimate the deficit and perfusion appears preserved.
 ABCDE and vascular access immediately; weigh the child — weight is the basis of every calculation.`,
     differentials: `• Gastroenteritis — viral, bacterial, toxin-mediated
 • Sepsis presenting with poor perfusion and GI losses
@@ -53,12 +53,12 @@ ABCDE and vascular access immediately; weigh the child — weight is the basis o
 • Dengue and other capillary-leak states are covered in their own pathway`,
     investigations: `Bedside: weight, capillary glucose, blood gas with lactate and electrolytes — do not delay resuscitation for results.
 Sodium, potassium, urea, creatinine, calcium; hypernatremia changes the correction speed.
-FBC, CRP, cultures and stool studies if febrile, bloody stool or sepsis is suspected.
-Urine output and urinalysis once catheterized or passing urine.
+CBC, CRP, cultures and stool studies if febrile, bloody stool or sepsis is suspected.
+Urine output and urinalysis once catheterized or voiding.
 Reassess deficit clinically after each bolus — capillary refill, heart rate, mental state, urine output.`,
     treatment: `1. Shock: **balanced crystalloid or 0.9% sodium chloride 20 mL/kg IV/IO** rapidly; reassess and repeat **20 mL/kg** if shock persists.
-- Balanced fluid is a good first choice.
-2. After **40–60 mL/kg** without response, treat as refractory shock — look for sepsis, blood loss or another cause, and involve PICU.
+- Balanced crystalloid is an appropriate first choice.
+2. After **40–60 mL/kg** without response, treat as refractory shock — assess for sepsis, blood loss or another cause, and involve PICU.
 3. Replace the remaining deficit over **24 h** (48 h if hypernatremic) plus maintenance and ongoing losses, usually with 0.9% sodium chloride with potassium once urine is passed.
 4. Start oral/NG rehydration as soon as tolerated: oral rehydration solution **75 mL/kg over 4 h** for moderate dehydration, small frequent volumes.
 5. Replace ongoing losses mL-for-mL with oral rehydration solution where possible.
@@ -68,7 +68,7 @@ Reassess deficit clinically after each bolus — capillary refill, heart rate, m
 Surgical review urgently for bilious vomiting, abdominal distension, blood per rectum or peritonism.
 Severe malnutrition: go slower and follow WHO principles, oral or NG first.`,
     pitfalls: `• Under-resuscitating shock while waiting for blood results
-• Rapid correction of hypernatremic dehydration — seizures and cerebral edema; aim sodium fall ≤0.5 mmol/L/h
+• Rapid correction of hypernatremic dehydration — seizures and cerebral edema; target sodium fall ≤0.5 mmol/L/h
 • Adding potassium before urine output is established
 • Using hypotonic fluids for deficit replacement
 • Missing DKA, sepsis or a surgical abdomen behind "gastroenteritis"
@@ -90,7 +90,7 @@ Confirm it is real (hemolyzed sample) but never delay treatment if the ECG is ab
 • Acidosis of any cause, including DKA
 • Drugs: ACE inhibitors, potassium-sparing diuretics, trimethoprim, potassium supplements, suxamethonium in at-risk children
 • Adrenal insufficiency`,
-    investigations: `Continuous ECG — the tracing grades urgency better than the number alone.
+    investigations: `Continuous ECG — the ECG determines urgency better than the potassium value alone.
 Repeat potassium on blood gas (non-hemolyzed) plus sodium, calcium, magnesium, phosphate, urea, creatinine.
 Glucose before and after insulin therapy; acid–base status.
 Creatine kinase, urate, LDH if tumor lysis or rhabdomyolysis is possible.
@@ -128,24 +128,24 @@ Assess volume status first; it determines whether the treatment is restriction o
 • Fluid overload states: cardiac, hepatic, nephrotic, AKI
 • Pseudohyponatremia: hyperglycemia (correct sodium for glucose), hyperlipidemia, hyperproteinemia
 • Central DI: pituitary surgery, trauma, tumors, hypoxic injury, meningitis
-• Nephrogenic DI: lithium, hypercalcemia, inherited forms; also psychogenic polydipsia (low sodium, dilute urine)`,
+• Nephrogenic DI: lithium, hypercalcemia, inherited forms; also psychogenic polydipsia (hyponatremia, dilute urine)`,
     investigations: `Paired serum and urine osmolality and urine sodium — the single most discriminating test set.
 Sodium, potassium, urea, creatinine, glucose, calcium; corrected sodium in hyperglycemia.
 TSH and morning cortisol if SIADH is unexplained — exclude hypothyroidism and adrenal insufficiency.
 Fluid balance, daily weights, and urine output rate (DI: >4 mL/kg/h of dilute urine).
 In DI: serum sodium and osmolality rising with urine osmolality <300 mOsm/kg supports the diagnosis; MRI pituitary for central DI.
 Recheck sodium every 2–4 h during active correction.
-Cerebral salt wasting (CSW) or SIADH? Both give low sodium, high urine sodium, concentrated urine and low serum urate.
->> Look at | CSW | SIADH
+Cerebral salt wasting (CSW) or SIADH? Both give hyponatremia, high urine sodium, concentrated urine and low serum urate.
+>> Parameter | CSW | SIADH
 > Volume | Low, with weight loss | Normal
 > Fluid balance | Negative, with polyuria | Not negative
 > Setting | CNS injury or surgery | Many triggers
 > Urate once sodium is corrected | Stays low, urate excretion stays high | Both return to normal
 - When in doubt, volume status and fluid balance decide.`,
-    treatment: `1. Symptomatic hyponatremia (seizures, coma): **3% sodium chloride 2–3 mL/kg IV over 10–20 min**; repeat once or twice until symptoms settle — aim for an acute rise of 4–6 mmol/L, no more.
+    treatment: `1. Symptomatic hyponatremia (seizures, coma): **3% sodium chloride 2–3 mL/kg IV over 10–20 min**; repeat once or twice until symptoms resolve —  target an acute rise of 4–6 mmol/L, no more.
 2. Limit total correction to **≤8–10 mmol/L in 24 h** to avoid osmotic demyelination.
 3. SIADH: fluid restrict to **50–70% of maintenance**, treat the cause, stop offending drugs; oral salt ± loop diuretic only with specialist advice.
-4. Hypovolemic hyponatremia: replace with **0.9% sodium chloride 10–20 mL/kg**, then isotonic maintenance — watch for over-rapid correction once ADH switches off.
+4. Hypovolemic hyponatremia: replace with **0.9% sodium chloride 10–20 mL/kg**, then isotonic maintenance — monitor for over-rapid correction once ADH switches off.
 5. Central DI: replace the free-water deficit — deficit (L) = 0.6 × weight (kg) × (Na/140 − 1) — given as enteral water or D5W over 24–48 h.
 6. Central DI, with endocrinology:
 >> Drug | Dose
@@ -180,11 +180,11 @@ ABCDE, large-bore access, and start fluids early — urine output is the treatme
 • Inherited metabolic disease: fatty-acid oxidation defects, glycogen storage disease, mitochondrial disease
 • Drugs and toxins: statins, antipsychotics, recreational drugs, envenomation
 • Severe electrolyte disturbance (hypokalemia, hypophosphatemia) causing muscle injury
-• Hemolysis or glomerulonephritis mimicking pigmenturia — dipstick blood positive with no red cells suggests myoglobin`,
+• Hemolysis or glomerulonephritis mimicking pigmenturia — dipstick blood positive with no red blood cells suggests myoglobin`,
     investigations: `Creatine kinase trend — peak and fall guide duration of therapy.
 Electrolytes including potassium, calcium, phosphate, magnesium; urea, creatinine, bicarbonate/blood gas.
-Urinalysis: dipstick blood positive with few red cells on microscopy; urine pH and output.
-FBC, coagulation, LFTs (AST from muscle), urate, LDH.
+Urinalysis: dipstick blood positive with few red blood cells on microscopy; urine pH and output.
+CBC, coagulation, LFTs (AST from muscle), urate, LDH.
 ECG if potassium is abnormal; compartment pressures if a limb is tense or painful.
 Consider metabolic work-up and toxicology in recurrent or unexplained cases.`,
     treatment: `1. Aggressive isotonic fluids immediately: **0.9% sodium chloride or balanced crystalloid 20 mL/kg** bolus, then a high-rate infusion titrated to urine output.
@@ -209,17 +209,17 @@ Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guide
   "dka": {
     presentation: `Diabetic ketoacidosis: hyperglycemia >11 mmol/L, pH <7.3 or bicarbonate <18 mmol/L, with ketonemia/ketonuria — in known or new type 1 diabetes.
 Severity (ISPAD 2026): mild pH <7.3 or bicarbonate <18, moderate <7.2 or <10, severe <7.1 or <5.
-Signs: dehydration, Kussmaul breathing, abdominal pain, vomiting, drowsiness; beware the child who looks like gastroenteritis or an acute abdomen.
+Signs: dehydration, Kussmaul breathing, abdominal pain, vomiting, drowsiness; it can mimic gastroenteritis or an acute abdomen.
 Cerebral edema is the killer: headache, falling GCS, bradycardia with hypertension, pupillary change — usually in the first 12 h of treatment. ABCDE, weigh, capillary ketones.`,
     differentials: `• Hyperosmolar hyperglycemic state — extreme hyperglycemia, minimal ketosis, more common in type 2 diabetes
 • Sepsis or pneumonia driving decompensation of known diabetes
 • Gastroenteritis or surgical abdomen mimicking DKA pain and vomiting
 • Salicylate poisoning, lactic acidosis, uremic acidosis — acidosis without ketones
-• Starvation or alcoholic ketosis (adolescents) with normal/low glucose
+• Starvation or alcoholic ketosis (adolescents) with normal/hypoglycemia
 • Euglycemic DKA — SGLT2 inhibitors, pregnancy, prolonged fasting`,
     investigations: `Bedside: capillary glucose and blood ketones (beta-hydroxybutyrate), blood gas, GCS and neurology chart.
 Sodium (corrected for glucose), potassium, urea, creatinine, osmolality, phosphate, calcium, magnesium.
-FBC, CRP, cultures, urinalysis — find the precipitant; infection screen in every new presentation.
+CBC, CRP, cultures, urinalysis — identify the precipitant; infection screen in every new presentation.
 ECG if potassium is abnormal; continuous monitoring in severe DKA.
 Hourly glucose, 2–4 hourly gases/electrolytes and ketones until resolution (any one: pH >7.3, bicarbonate >18, blood ketones <1 mmol/L, or a normal anion gap).
 HbA1c and diabetes autoantibodies in new diagnoses, before insulin if possible.`,
@@ -227,19 +227,19 @@ HbA1c and diabetes autoantibodies in new diagnoses, before insulin if possible.`
 2. Replace deficit plus maintenance evenly over **24–48 h** with 0.45–0.9% sodium chloride. If sodium needs to change, change the sodium in the fluid, not the rate.
 3. Start insulin only after fluids have begun (≥1 h): **insulin (soluble) infusion 0.05–0.1 unit/kg/h** — 0.1 is usual; 0.05 for mild to moderate DKA or under 5 years. **No insulin bolus.**
 4. Potassium, by serum K⁺:
->> K⁺, mmol/L | Do
-> Below 3.0 | **Hold insulin.** Replace K⁺ up to **0.5 mmol/kg/h (max 40 mmol/h)**, ECG on. Recheck every 30–60 min
+>> K⁺, mmol/L | Action
+> Below 3.0 | **Hold insulin.** Replace K⁺ up to **0.5 mmol/kg/h (max 40 mmol/h)**, with ECG monitoring. Recheck every 30–60 min
 > 3.0–3.4 at arrival | **Hold insulin until 3.5.** Replace K⁺ as above
-> 3.0–3.4 on treatment | Replace K⁺. Cut insulin if K⁺ has not risen in 1 h
+> 3.0–3.4 on treatment | Replace K⁺. Reduce insulin if K⁺ has not risen in 1 h
 > 3.5–5.4 | **Potassium 40 mmol/L** in the fluids. Insulin runs
-> 5.5 or more, or no urine | No potassium yet. Recheck every hour
-- More than 40 mmol/L goes through a central line only.
+> 5.5 or more, or anuria | No potassium yet. Recheck every hour
+- More than 40 mmol/L via central line only.
 - Part of the potassium can be potassium phosphate. Treat phosphate below **0.48 mmol/L (1.5 mg/dL)** even without symptoms.
 5. Add dextrose (5%, up to 10–12.5%) when glucose falls to **17 mmol/L (300 mg/dL)** or falls faster than 5 mmol/L/h — keep insulin running to clear ketones.
-6. Cerebral edema: raise the head, call PICU, and keep a normal blood pressure without extra fluid. Give one of these at once, over 10–15 min; repeat after 30 min if there is no effect:
+6. Cerebral edema: elevate the head of the bed, call PICU, and keep a normal blood pressure without extra fluid. Give one of these immediately, over 10–15 min; repeat after 30 min if there is no effect:
 - **mannitol 20% 0.5–1 g/kg IV (max 100 g)**
 - **3% sodium chloride 2.5–5 mL/kg (max 250 mL)**
-7. No bicarbonate, unless there is life-threatening hyperkalemia, pH below 6.9 with unstable circulation, or severe kidney injury with acidosis that does not respond.
+7. No bicarbonate, unless there is life-threatening hyperkalemia, pH below 6.9 with hemodynamic instability, or severe AKI with refractory acidosis.
 8. Moving to SC insulin, once acidosis has cleared and the child can drink:
 - Best: long-acting insulin **at least 4 h before** the infusion stops.
 - If both are given at the end: rapid-acting insulin with a meal, 15–30 min before stopping.
@@ -251,15 +251,15 @@ Endocrinology involved from diagnosis in every case; follow the local ISPAD-base
 • Pushing the corrected sodium up. Measured sodium should rise as glucose falls; corrected sodium should stay normal or fall slowly
 • Stopping insulin when glucose normalizes while ketones persist — add dextrose instead
 • Missing cerebral edema because headache and drowsiness are attributed to "just DKA"
-• Potassium omitted once urine flows — total body potassium is depleted however normal the level looks
+• Omitting potassium once urine output is established — total body potassium is depleted even with a normal serum level
 • Treating abdominal pain surgically before correcting DKA — and missing true appendicitis once DKA resolves`,
     sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 National Institute for Health and Care Excellence. Diabetes (type 1 and type 2) in children and young people. NICE Guideline NG18. 2015 (updated).`
   },
   "hypoglycemia": {
-    presentation: `Hypoglycemia: glucose <3.0 mmol/L, or any low value with symptoms — in PICU think sepsis, liver failure, adrenal crisis, hyperinsulinism and inborn errors, not just missed feeds.
-Signs: jitteriness, poor feeding and apnea in infants; sweating, pallor, irritability, then seizures and coma at any age.
-Neonates and infants have minimal glycogen stores and decompensate fast.
+    presentation: `Hypoglycemia: glucose <3.0 mmol/L, or any low value with symptoms — in PICU consider sepsis, liver failure, adrenal crisis, hyperinsulinism and inborn errors, not just missed feeds.
+Signs: jitteriness, poor feeding and apnea in infants; diaphoresis, pallor, irritability, then seizures and coma at any age.
+Neonates and infants have minimal glycogen stores and decompensate rapidly.
 Treat first if symptomatic — but take the critical sample in the same minute if it does not delay glucose. ABCDE, bedside glucose on any encephalopathic or seizing child.`,
     differentials: `• Hyperinsulinism: congenital, insulin overdose, sulfonylurea ingestion, post-fundoplication dumping
 • Adrenal crisis / hypopituitarism — cortisol and growth hormone deficiency
@@ -271,13 +271,13 @@ Treat first if symptomatic — but take the critical sample in the same minute i
 Urine ketones and toxicology; save serum and urine for metabolic studies.
 Detectable insulin with low ketones and low free fatty acids = hyperinsulinism until proven otherwise.
 Liver function, coagulation if liver failure is possible.
-Glucose requirement: a glucose infusion rate >8 mg/kg/min to hold normoglycemia strongly suggests hyperinsulinism.
+Glucose requirement: a glucose infusion rate >8 mg/kg/min to maintain normoglycemia strongly suggests hyperinsulinism.
 Rebound/recurrence pattern and timing relative to feeds, fasting and illness.`,
     treatment: `1. Conscious and safe to swallow: fast-acting oral carbohydrate; recheck in 15 min.
 2. IV treatment: **D10% 5 mL/kg IV (0.5 g/kg, max 250 mL)**; recheck glucose in 15 min and repeat once if still low.
 3. No IV access: **glucagon 0.03 mg/kg IM (max 1 mg)**.
 - Simple dose: about 0.5 mg under 20 kg, 1 mg from 20 kg.
-- It fails if glycogen stores are empty: starvation, liver failure, glycogen storage disease.
+- Ineffective with depleted glycogen stores: starvation, liver failure, glycogen storage disease.
 4. Follow with a maintenance glucose infusion, typically D10% at maintenance rate; calculate and chart the glucose infusion rate.
 5. Persistent or recurrent hypoglycemia: escalate the infusion rate/concentration (central access for >12.5% dextrose) and treat the cause — **hydrocortisone 2 mg/kg IV (max 100 mg)** if adrenal insufficiency is possible.
 6. Confirmed hyperinsulinism: diazoxide and octreotide only with endocrinology/metabolic guidance; frequent feeds and uncooked cornstarch are ward measures, not rescue therapy.
@@ -290,7 +290,7 @@ Any hypoglycemic seizure: neuroprotective care, EEG/neuroimaging per course, and
 • Relying on glucagon when glycogen stores are depleted
 • A single bolus with no follow-on infusion — recurrence within the hour
 • Missing adrenal crisis or sepsis behind recurrent hypoglycemia
-• Attributing every low glucose in a diabetic child to insulin and missing a second cause`,
+• Attributing every hypoglycemia in a diabetic child to insulin and missing a second cause`,
     sources: `Karges B et al. ISPAD Clinical Practice Consensus Guidelines 2026: Assessment and management of hypoglycemia in children and adolescents with diabetes. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag077. PMID: 43094204.`
   },
   "adrenal-crisis": {
@@ -305,7 +305,7 @@ Do not wait for a cortisol result — treat on suspicion. ABCDE, glucose check, 
 • Hypopituitarism from pituitary apoplexy, surgery or trauma
 • Salt-wasting congenital adrenal hyperplasia presenting in the first weeks of life`,
     investigations: `Take blood BEFORE steroids if it costs no time: cortisol, ACTH, glucose, electrolytes, renin and aldosterone, 17-hydroxyprogesterone in infants.
-Blood gas, lactate, FBC, CRP, cultures — screen hard for the precipitating infection.
+Blood gas, lactate, CBC, CRP, cultures — systematically investigate for a precipitating infection.
 ECG if hyperkalemia is present.
 A low or "normal" cortisol in a shocked child is inappropriate — interpret against the stress, not the reference range.
 Short Synacthen test is a later, planned investigation — never a reason to delay treatment doses.
@@ -314,7 +314,7 @@ Imaging only after stabilization, directed at the precipitant.`,
 2. Resuscitate: **0.9% sodium chloride 20 mL/kg** bolus, repeated as needed for shock.
 3. Correct hypoglycemia: **D10% 5 mL/kg IV (0.5 g/kg, max 250 mL)**, then a dextrose-containing maintenance infusion.
 4. Continue hydrocortisone at stress dosing: **50–100 mg/m²/day divided every 6 h** (or per endocrinology), tapering as the child recovers.
-5. Treat hyperkalemia and acidosis by their pathways; most electrolyte disturbance settles with steroid, salt and water.
+5. Treat hyperkalemia and acidosis by their pathways; most electrolyte disturbance resolves with corticosteroid, sodium and fluid replacement.
 6. Start broad-spectrum antibiotics and full septic shock therapy if infection is possible — assume both diagnoses.
 7. High-dose hydrocortisone provides mineralocorticoid activity; add fludrocortisone only on endocrine advice once doses fall.`,
     escalation: `Escalate to PICU for any adrenal crisis: refractory shock, hypoglycemia, or need for vasoactive support alongside steroids.
@@ -331,10 +331,10 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 McKenna M, McBay-Doherty R, Heffernan E, et al. Emergency and perioperative management of adrenal insufficiency in children and young people: BSPED consensus guidelines. Arch Dis Child Educ Pract Ed. 2024;109(3):127-130. DOI: 10.1136/archdischild-2023-325725. PMID: 38307712. (Newer edition. Only the abstract could be read, so no dose here was changed from it.)`
   },
   "hyperammonemia": {
-    presentation: `Hyperammonemia is a neurotoxic emergency: ammonia >100 micromol/L in a sick neonate or >150 micromol/L in an older child needs same-hour action; level plus encephalopathy grade the urgency.
+    presentation: `Hyperammonemia is a neurotoxic emergency: ammonia >100 micromol/L in an ill neonate or >150 micromol/L in an older child needs same-hour action; level plus encephalopathy grade the urgency.
 Signs: poor feeding, vomiting, lethargy, hyperventilation (respiratory alkalosis), irritability, then seizures, coma and cerebral edema.
 Triggers: urea cycle defects, organic acidemias, fatty-acid oxidation defects, liver failure, valproate, and catabolic stress (infection, surgery, GI bleed, steroids).
-Time is brain — outcomes track duration of coma and peak ammonia. ABCDE, stop feeds, call metabolic team immediately.`,
+Treatment is time-critical — neurological injury depends on duration of coma and peak ammonia. ABCDE, stop feeds, call metabolic team immediately.`,
     differentials: `• Urea cycle defects — ornithine transcarbamylase deficiency is the commonest; family history of neonatal deaths
 • Organic acidemias: propionic, methylmalonic, isovaleric — acidosis and ketosis alongside ammonia
 • Fatty-acid oxidation defects — hypoketotic hypoglycemia, liver dysfunction
@@ -343,7 +343,7 @@ Time is brain — outcomes track duration of coma and peak ammonia. ABCDE, stop 
 • Drugs: valproate (can occur with normal LFTs), asparaginase, chemotherapy
 • Sepsis or raised intracranial pressure mimicking the encephalopathy — ammonia separates them`,
     investigations: `Free-flowing venous ammonia, handled on ice and analyzed immediately — a tourniquet sample lies.
-Blood gas (respiratory alkalosis is classic), glucose, lactate, electrolytes, LFTs, coagulation, FBC.
+Blood gas (respiratory alkalosis is classic), glucose, lactate, electrolytes, LFTs, coagulation, CBC.
 Plasma amino acids, acylcarnitine profile, urine organic acids and orotic acid, ketones — take and store samples before treatment where possible.
 Blood ketones and glucose pattern help separate organic acidemia and fatty-acid oxidation defects.
 CT/MRI head if coma or focal signs, after stabilization; EEG for subclinical seizures.
@@ -367,7 +367,7 @@ Dialysis/CVVHD thresholds:
 - **Moderate or severe encephalopathy**, coma or cerebral edema with ammonia **>150 micromol/L**
 - Ammonia that stays **>400 micromol/L** in spite of medical therapy
 - A rapid rise to **>300 micromol/L** within a few hours that drugs do not control
-- Arrange transfer and vascular access early: do not wait for the number to force it.
+- Arrange transfer and vascular access early: do not wait for a threshold value.
 Continuous modalities (CVVHD/high-dose CVVHDF) are preferred to prevent rebound; intermittent hemodialysis clears fastest in larger children — center decision.
 Neuroprotective PICU care for coma: avoid hyperthermia, treat seizures, monitor for cerebral edema.`,
     pitfalls: `• Valproate given for seizures — it raises ammonia and can be lethal in urea cycle defects; use levetiracetam or benzodiazepines
