@@ -405,3 +405,6 @@ console.log("total:", n, "assertions");
   const ids = new Set([...o.PATHWAYS.map(p => "p:" + p.id), ...[...o.CORE_CALCS, ...o.LIB_CALCS].map(c => "c:" + c.id), ...o.SCORES.map(s => "s:" + s.id)]); for (const m of app.match(/var LINKS = \{[\s\S]*?\};/)[0].matchAll(/"([pcs]:[\w-]+)"/g)) assert(ids.has(m[1]), "broken link " + m[1]);
   console.log("version 1.37 checks: ok");
 }
+{ // 1.37.1: the Sources part holds references only; pitfalls, next steps and links are read while acting
+  const a = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"); assert(/if \(k === "sources"\) return "src"; if \(\["next", "pitfalls", "related"\]\.indexOf\(k\) > -1\) return "act"/.test(a)); assert.strictEqual((a.match(/return "src"/g) || []).length, 1); console.log("version 1.37.1 checks: ok");
+}

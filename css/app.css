@@ -416,3 +416,11 @@ figure:is([id^="fig-vv-"], [id^="fig-va-"], [id^="fig-ck-"], [id^="fig-px-"], [i
 .em { flex: none; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red); } .emk { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; }
 @media (max-width: 350px) { .tape em { font-size: .5938rem; letter-spacing: -.03em; } .meds summary { grid-template-columns: minmax(82px, 1fr) minmax(0, auto); column-gap: 8px; } .meds summary b { font-size: .875rem; } .tiles a { padding: 10px 8px; gap: 7px; font-size: .8438rem; } }
 @media (min-width: 960px) and (max-width: 1240px) { .path .tw { grid-template-columns: minmax(0, 1fr); } .path .tw .res { position: static; } }
+.sec.pitfalls { background: var(--amb-soft); border-radius: 14px; padding: 14px 16px 16px; margin-top: 20px; } .sec.pitfalls h2 { margin: 0 0 10px; font-size: 1.0625rem; } .sec.pitfalls .pts li::marker, .sec.pitfalls .pts li::before { color: var(--amb); }
+.rel { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.rel .r { display: inline-flex; align-items: center; gap: 8px; width: auto; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); } .rel .r b { font-size: .9375rem; font-weight: 500; line-height: 1.25; } .rel .r > svg:last-child:not(:first-child) { display: none; } .rel .r small, .rel .r em { display: none; } .rel li { border: 0; max-width: 100%; }
+@media print { .sec.pitfalls { background: none; border: 1px solid #999; } .sec.related { display: none !important; } }
+.fold.more { border: 0; border-radius: 0; background: none; margin-top: 6px; } .fold.more > summary { padding: 0; min-height: 44px; font-weight: 600; font-size: .9375rem; color: var(--amb); } .fold.more > :not(summary) { margin-inline: 0; } .fold.more[open] > :last-child { margin-bottom: 0; }
+.rel + .rel { margin-top: 8px; }
+@media (max-width: 599px) { .rel { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; overscroll-behavior-x: contain; } .rel::-webkit-scrollbar { display: none; } .rel li { flex: none; } .rel .r { white-space: nowrap; } }
+@media (max-width: 599px) { .rel li { max-width: none; } .rel .r > span { flex: none; } } .fold.more:not([open]) { margin-bottom: -8px; }
