@@ -110,7 +110,7 @@
     if (reg.max != null && v > reg.max) { v = reg.max; capped = true; }
     return { amount: v, capped: capped, floored: floored, volume: reg.conc ? v / reg.conc : null };
   }
-  var ZONES = [["Grey", 3, 5.5], ["Pink", 5.5, 7.5], ["Red", 7.5, 9.5], ["Purple", 9.5, 11.5], ["Yellow", 11.5, 14.5], ["White", 14.5, 18.5], ["Blue", 18.5, 23.5], ["Orange", 23.5, 29.5], ["Green", 29.5, 36.5]];
+  var ZONES = [["Gray", 3, 5.5], ["Pink", 5.5, 7.5], ["Red", 7.5, 9.5], ["Purple", 9.5, 11.5], ["Yellow", 11.5, 14.5], ["White", 14.5, 18.5], ["Blue", 18.5, 23.5], ["Orange", 23.5, 29.5], ["Green", 29.5, 36.5]];
   function zone(w) { for (var i = 0; i < ZONES.length; i++) if (w >= ZONES[i][1] && w < ZONES[i][2]) return ZONES[i][0]; return null; }
   function weightFromAge(y) {
     if (!(y >= 0) || y > 12) return null;
@@ -118,7 +118,7 @@
     return y <= 5 ? 2 * y + 8 : 3 * y + 7;
   }
   function sbpFloor(y) { if (y == null) return null; if (y < 1 / 12) return 60; if (y < 1) return 70; if (y < 10) return Math.round(70 + 2 * y); return 90; }
-  // Normal vital signs by age: Harriet Lane Handbook 2026, front pages. MAP 5th and 50th centile: Haque and Zaritsky 2007 (fitted from 1 to 17 years).
+  // Normal vital signs by age: Harriet Lane Handbook 2026, front pages. MAP 5th and 50th percentile: Haque and Zaritsky 2007 (fitted from 1 to 17 years).
   var VITALS = [["Preterm", null, "120–170", "40–70", "55–75", "35–45"], ["0–3 months", 0.25, "100–150", "35–55", "65–85", "45–55"], ["3–6 months", 0.5, "90–120", "30–45", "70–90", "50–65"], ["6–12 months", 1, "80–120", "25–40", "80–100", "55–65"], ["1–3 years", 3, "70–110", "20–30", "90–105", "55–70"], ["3–6 years", 6, "65–110", "20–25", "95–110", "60–75"], ["6–12 years", 12, "60–95", "14–22", "100–120", "60–75"], ["Over 12 years", 99, "55–85", "12–18", "110–135", "65–85"]];
   function vitals(y, pma) {
     if (y == null) return null;
@@ -133,6 +133,14 @@
     return { ml: [5, 8], peep: "5", rate: y < 1 ? [25, 35] : y <= 6 ? [20, 25] : [12, 20], ti: y < 1 / 12 ? "0.3–0.4" : y < 1 ? "0.4–0.7" : y < 12 ? "0.6–0.9" : "0.8–1.2", ps: y < 1 ? 10 : y < 6 ? 8 : 6 };
   }
   function vol(lo, hi, w) { var f = function (x) { return x < 10 ? Math.round(x * 10) / 10 : Math.round(x); }, a = f(lo * w), b = f(hi * w); return (a === b ? a : a + "–" + b) + " mL"; }
+  // Two drugs whose usual dose is wrong for the youngest: 10% dextrose in the first 28 days (2 mL/kg) and IV morphine under 6 months (Harriet Lane 2026).
+  var NEO = 28 / 365.25;
+  function forAge(s, age) {
+    if (age == null || age >= 0.5) return s;
+    if (age < NEO) s = s.replace(/((?:10% dextrose|D10%?)\s*(?:\|\s*)?\**\s*)5 mL\/kg( IV)?( \((?:0\.5 g\/kg, )?max 250 mL\)| \(0\.5 g\/kg\))?/g, "$12 mL/kg$2 (newborn dose)");
+    return s.replace(/\b([Mm])orphine 0\.(?:05–0\.1|05|1) mg\/kg(?! IV \(max 2 mg\))/g, "$1orphine, reduced under 6 months, 0.025–0.05 mg/kg");
+  }
+  function neoRow(r, age) { return r.neo && age != null && age < NEO ? Object.assign({}, r, { d: r.neo }) : r; }
   // One row of the doses-and-limits table: the dose text, its written maximum and who the row is for.
   function limit(row, weight, age) {
     var d = row[1], cap = /^\d[\d,.]* (mg|mcg|g|mL|units|mmol)$/.test(row[2]) ? row[2] : null, who = row[4] || {};
@@ -145,7 +153,7 @@
     var hits = scan(d, weight); if (!hits.length) return null;
     return { hits: hits.filter(function (h, i) { return i === 0 || h.twin.unit !== hits[0].twin.unit || /^\s*\(max/.test(d.slice(h.end)); }) };
   }
-  var api = { limit: limit, scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor, VITALS: VITALS, vitals: vitals, vent: vent, vol: vol };
+  var api = { forAge: forAge, neoRow: neoRow, NEO: NEO, limit: limit, scan: scan, num: num, pretty: pretty, range: range, convert: convert, rate: rate, bolus: bolus, zone: zone, ZONES: ZONES, weightFromAge: weightFromAge, sbpFloor: sbpFloor, VITALS: VITALS, vitals: vitals, vent: vent, vol: vol };
   g.Dose = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

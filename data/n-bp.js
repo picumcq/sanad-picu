@@ -1,6 +1,6 @@
 "use strict";
 /* Blood pressure by age, sex and height: AAP 2017, Tables 4 and 5 (reprinted in Harriet Lane 2026, Tables 19.5 and 19.6).
-   One line per year of age, 1 to 17: heights in cm at the 5, 10, 25, 50, 75, 90 and 95th centile, then the 50th, 90th and 95th BP centile,
+   One line per year of age, 1 to 17: heights in cm at the 5, 10, 25, 50, 75, 90 and 95th percentile, then the 50th, 90th and 95th BP percentile,
    each as seven systolic values followed by seven diastolic values. */
 var BP = (function () {
   var T = { m: [
@@ -40,7 +40,7 @@ var BP = (function () {
     [[152.1,154.5,158.4,162.8,167.1,171.1,173.4],[106,107,108,109,109,110,110,64,64,65,66,66,67,67],[119,120,122,123,124,124,124,76,76,76,77,78,78,78],[124,125,125,127,127,128,128,80,80,80,81,82,82,82]],
     [[152.4,154.7,158.7,163.0,167.4,171.3,173.7],[107,108,109,110,110,110,111,64,64,65,66,66,66,67],[120,121,123,124,124,125,125,76,76,77,77,78,78,78],[125,125,126,127,128,128,128,80,80,80,81,82,82,82]]
   ] };
-  // Dionne 2012, after 2 weeks of age, by postmenstrual week: systolic then diastolic at the 50, 95 and 99th centile.
+  // Dionne 2012, after 2 weeks of age, by postmenstrual week: systolic then diastolic at the 50, 95 and 99th percentile.
   var NEO = [[26, [55, 72, 77], [30, 50, 56]], [28, [60, 75, 80], [38, 50, 54]], [30, [65, 80, 85], [40, 55, 60]], [32, [68, 83, 88], [40, 55, 60]], [34, [70, 85, 90], [40, 55, 60]], [36, [72, 87, 92], [50, 65, 70]], [38, [77, 92, 97], [50, 65, 70]], [40, [80, 95, 100], [50, 65, 70]], [42, [85, 98, 102], [50, 65, 70]], [44, [88, 105, 110], [50, 68, 73]]];
   var PC = ["5th", "10th", "25th", "50th", "75th", "90th", "95th"], OLD = ["Normal range", "Elevated", "Stage 1", "Stage 2"];
   function near(l, x) { var k = 0; l.forEach(function (v, i) { if (Math.abs(v - x) < Math.abs(l[k] - x) - 1e-9) k = i; }); return k; }
@@ -79,7 +79,7 @@ var BP = (function () {
   }
   var AAP = "Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical practice guideline for screening and management of high blood pressure in children and adolescents. Pediatrics. 2017;140(3):e20171904. DOI: 10.1542/peds.2017-1904. PMID: 28827377. Tables 3, 4 and 5.";
   var SRC = AAP + "\nHarriet Lane Handbook, 2026: Tables 19.5, 19.6 and 19.8, and normal vital signs by age.\nDionne JM, Abitbol CL, Flynn JT. Hypertension in infancy: diagnosis, management and outcome. Pediatr Nephrol. 2012;27(1):17-32. Newborns after 2 weeks of age.";
-  addCalc({ id: "bp-percentile", group: "cardiovascular", name: "Blood Pressure by Age and Height (AAP)", blurb: "50th, 90th, 95th centile and stage",
+  addCalc({ id: "bp-percentile", group: "cardiovascular", name: "Blood Pressure by Age and Height (AAP)", blurb: "50th, 90th, 95th percentile and stage",
     fields: [{ id: "sex", label: "Sex", type: "select", options: [["", "Choose"], ["m", "Male"], ["f", "Female"]], show: function (v) { return !(v.age < 1); } }, field("age", "Age (years)", { prefill: "age" }), field("h", "Height (cm)", { hint: "Empty: average height is used", opt: true, show: function (v) { return !(v.age < 1); } }), field("ga", "Gestational age (weeks)", { prefill: "ga", hint: "Empty: 40 weeks is used", opt: true, show: function (v) { return v.age != null && v.age < 1; } }), field("sys", "Systolic BP (mmHg)", { opt: true, reading: "sys" }), field("dia", "Diastolic BP (mmHg)", { opt: true, reading: "dia" })],
     compute: function (v) {
       if (v.age == null || v.age < 0 || v.age > 21) return null;
@@ -87,16 +87,16 @@ var BP = (function () {
       if (r.sex) return null;
       if (r.kind === "none") { var n = Dose.vitals(v.age, null); return { headline: ["Normal range at this age", n.sbp + " / " + n.dbp], lines: [b.low ? "**Systolic " + v.sys + " is low** for this age: below " + n.low + "." : "", "No height table exists between 1 and 12 months. This range is by age only."].filter(Boolean) }; }
       if (b.bad) return { headline: ["Check the reading", "–"], lines: ["Systolic must be above diastolic."] };
-      if (b.low) l.push("**Low.** " + (r.kind === "neo" && r.pma < 37 ? "MAP is below the gestational age in weeks." : "Systolic is below " + Dose.sbpFloor(v.age) + ", about the 5th centile.") + " Assess for shock.");
-      if (b.severe) l.push("**" + (r.kind === "teen" ? "Above 180/120" : "More than 30 mmHg above the 95th centile") + ".** Repeat now and assess for cerebral, retinal, cardiac and renal injury.");
-      if (r.kind === "neo") l.push("Row used: " + r.week + " weeks postmenstrual" + (r.term ? ", assuming term birth at 40 weeks" : "") + ".", r.early ? "The table starts at 2 weeks of age, so this value is not classified." : "Persistently at or above the 99th centile: assess for a cause and consider treatment.");
+      if (b.low) l.push("**Low.** " + (r.kind === "neo" && r.pma < 37 ? "MAP is below the gestational age in weeks." : "Systolic is below " + Dose.sbpFloor(v.age) + ", about the 5th percentile.") + " Assess for shock.");
+      if (b.severe) l.push("**" + (r.kind === "teen" ? "Above 180/120" : "More than 30 mmHg above the 95th percentile") + ".** Repeat now and assess for cerebral, retinal, cardiac and renal injury.");
+      if (r.kind === "neo") l.push("Row used: " + r.week + " weeks postmenstrual" + (r.term ? ", assuming term birth at 40 weeks" : "") + ".", r.early ? "The table starts at 2 weeks of age, so this value is not classified." : "Persistently at or above the 99th percentile: assess for a cause and consider treatment.");
       else {
-        if (r.rows) l.push(r.guess ? "Height not entered: the average for age is used, " + r.h + " cm. Enter the height for the exact row." : "Height column used: " + r.col + " centile, " + r.h + " cm" + (r.out ? ". This child is " + (r.out < 0 ? "shorter than the 5th" : "taller than the 95th") + " centile." : "."));
+        if (r.rows) l.push(r.guess ? "Height not entered: the average for age is used, " + r.h + " cm. Enter the height for the exact row." : "Height column used: " + r.col + " percentile, " + r.h + " cm" + (r.out ? ". This child is " + (r.out < 0 ? "shorter than the 5th" : "taller than the 95th") + " percentile." : "."));
         if (r.odd) l.push("**Check the height and age.** The values are inconsistent.");
-        if (r.kind === "teen") l.push("From 13 years the stages use fixed limits, 120, 130/80 and 140/90, not centiles.");
+        if (r.kind === "teen") l.push("From 13 years the stages use fixed limits, 120, 130/80 and 140/90, not percentiles.");
       }
       if (b.level > 0) l.push("A single elevated reading is not diagnostic. Check cuff size, treat pain and agitation, and repeat by auscultation.");
-      return { tile: r.kind === "neo" ? "" : "High ≥" + r.s[2] + "/" + r.d[2], headline: v.sys == null ? [r.kind === "neo" ? "95th centile" : "High from", r.s[r.kind === "neo" ? 1 : 2] + "/" + r.d[r.kind === "neo" ? 1 : 2]] : [v.sys + (v.dia == null ? "" : "/" + v.dia) + " mmHg" + (b.map ? ", MAP about " + Math.round(b.map) : ""), b.name], bp: b, lines: l }; },
+      return { tile: r.kind === "neo" ? "" : "High ≥" + r.s[2] + "/" + r.d[2], headline: v.sys == null ? [r.kind === "neo" ? "95th percentile" : "High from", r.s[r.kind === "neo" ? 1 : 2] + "/" + r.d[r.kind === "neo" ? 1 : 2]] : [v.sys + (v.dia == null ? "" : "/" + v.dia) + " mmHg" + (b.map ? ", MAP about " + Math.round(b.map) : ""), b.name], bp: b, lines: l }; },
     formula: "Read from the AAP 2017 tables by sex, whole years of age and the nearest height column. Weight is not part of these tables.\n---\nUnder 13 years, whichever limit is lower:\n>> Stage | Centile | or BP\n> Elevated | From the 90th | 120/80\n> Stage 1 | From the 95th | 130/80\n> Stage 2 | From the 95th + 12 | 140/90\n- The higher of the systolic and diastolic stage counts.", source: SRC });
   // Lowering plan. Each value is the lowest BP allowed at that hour, rounded up so the fall never exceeds the share.
   var STEP = [[0, 0], [8, 0.25], [24, 0.5], [48, 1]];
@@ -107,22 +107,22 @@ var BP = (function () {
   }
   var under1 = function (v) { return v.age != null && v.age < 1; };
   addCalc({ id: "bp-lowering", group: "cardiovascular", duo: true, name: "Lowering BP in Hypertensive Emergency", blurb: "Lower BP limits at 8, 24 and 48 h",
-    fields: [field("sys", "Initial systolic BP (mmHg)", { reading: "sys" }), field("dia", "Initial diastolic BP (mmHg)", { opt: true, reading: "dia" }), field("gs", "Target systolic BP", { opt: true, hint: "Empty: 95th centile" }), field("gd", "Target diastolic BP", { opt: true, hint: "Empty: 95th centile" }), { id: "sex", label: "Sex", type: "select", options: [["", "Choose"], ["m", "Male"], ["f", "Female"]], show: function (v) { return !under1(v); } }, field("age", "Age (years)", { prefill: "age", opt: true }), field("h", "Height (cm)", { opt: true, show: function (v) { return !under1(v); } }), field("ga", "Gestational age (weeks)", { prefill: "ga", opt: true, show: under1 }), field("t", "Hours since treatment began", { opt: true, hint: "Optional: current limit" })],
+    fields: [field("sys", "Initial systolic BP (mmHg)", { reading: "sys" }), field("dia", "Initial diastolic BP (mmHg)", { opt: true, reading: "dia" }), field("gs", "Target systolic BP", { opt: true, hint: "Empty: 95th percentile" }), field("gd", "Target diastolic BP", { opt: true, hint: "Empty: 95th percentile" }), { id: "sex", label: "Sex", type: "select", options: [["", "Choose"], ["m", "Male"], ["f", "Female"]], show: function (v) { return !under1(v); } }, field("age", "Age (years)", { prefill: "age", opt: true }), field("h", "Height (cm)", { opt: true, show: function (v) { return !under1(v); } }), field("ga", "Gestational age (weeks)", { prefill: "ga", opt: true, show: under1 }), field("t", "Hours since treatment began", { opt: true, hint: "Optional: current limit" })],
     compute: function (v) {
       if (v.sys == null) return null; var bad = function (t) { return { headline: ["Check the values", "–"], lines: [t] }; };
       if (v.sys < 40 || v.sys > 300 || v.dia != null && (v.dia < 10 || v.dia >= v.sys)) return bad("Systolic must be above diastolic, and both in mmHg.");
       if (v.gs != null && v.gd != null && v.gd >= v.gs || v.t != null && v.t < 0) return bad("Target systolic must be above target diastolic, and hours cannot be negative.");
       var p = { sex: v.sex, age: v.age, ht: v.h, ga: v.ga }, b = v.age != null && v.age >= 0 && v.age <= 21 ? read(p, v.sys, v.dia) : null, r = b && b.ref, i = r && r.kind === "neo" ? 1 : 2, has = r && r.s && !r.early;
       var gs = v.gs != null ? v.gs : has ? r.s[i] : null, gd = v.gd != null ? v.gd : has ? r.d[i] : null, own = v.gs != null || v.gd != null;
-      if (gs == null || v.dia != null && gd == null) return { headline: ["Target required", "Enter a target BP"], lines: ["Enter the target" + (gs == null ? "" : " diastolic") + ", or add age and sex to use the 95th centile." + (r && r.kind === "none" && !r.sex ? " No centile table exists between 1 and 12 months." : "")] };
+      if (gs == null || v.dia != null && gd == null) return { headline: ["Target required", "Enter a target BP"], lines: ["Enter the target" + (gs == null ? "" : " diastolic") + ", or add age and sex to use the 95th percentile." + (r && r.kind === "none" && !r.sex ? " No percentile table exists between 1 and 12 months." : "")] };
       if (gs < 40 || gd != null && (gd < 10 || gd >= gs)) return bad("Check the goal BP.");
       if (v.sys <= gs && (v.dia == null || v.dia <= gd)) return { headline: ["Goal " + gs + (v.dia == null ? "" : "/" + gd), "Already at target"], lines: ["No planned reduction."] };
       var at = lower(v.sys, v.dia, gs, v.dia == null ? null : gd), a = at(8), bp = function (x) { return x.s + (x.d == null ? "" : "/" + x.d); }, l = [];
       var f = [v.sys - a.s, v.dia == null ? null : v.dia - a.d];
-      l.push("Goal " + gs + (v.dia == null ? "" : "/" + gd) + (own ? ", as entered." : r.kind === "teen" ? ": the stage 1 limit from 13 years." : ": the 95th centile limit for this patient" + (r.guess ? ", at average height." : ".")));
+      l.push("Goal " + gs + (v.dia == null ? "" : "/" + gd) + (own ? ", as entered." : r.kind === "teen" ? ": the stage 1 limit from 13 years." : ": the 95th percentile limit for this patient" + (r.guess ? ", at average height." : ".")));
       l.push("Maximum reduction in the first 8 h: **" + f[0] + " mmHg systolic" + (f[1] == null ? "" : ", " + f[1] + " diastolic") + "**.");
       if (v.t != null) { var n = at(v.t); l.unshift("**At " + (+v.t.toFixed(1)) + " h: not below " + bp(n) + "**" + (n.map ? ", MAP " + n.map : "") + "."); }
-      if (r && r.rows && (gs < r.rows[0][1] || gd != null && gd < r.rows[0][2])) l.push("**The target is below the 50th centile.** Verify.");
+      if (r && r.rows && (gs < r.rows[0][1] || gd != null && gd < r.rows[0][2])) l.push("**The target is below the 50th percentile.** Verify.");
       if (b && r.severe && !b.severe) l.push("This BP is below the severe range for age. This plan is for acute severe hypertension.");
       l.push("BP below the limit early: reduce or stop the infusion, and reassess neurological status, vision and urine output.", "Exclude raised ICP first: hypertension may be maintaining cerebral perfusion.");
       return { headline: ["At 8 h, not below", bp(a) + (a.map ? "" : " systolic")], plan: [a, at(24), at(48)], lines: l }; },

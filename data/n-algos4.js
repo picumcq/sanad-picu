@@ -257,7 +257,9 @@
 * Fever or neurologic change after CAR-T infusion
 > **Notify the cellular therapy team.** Cultures, empiric antibiotics
 > Grade CRS by hypotension and hypoxia. ICE or CAPD score for ICANS
-% CRS grade || 1 | Antipyretic, monitoring, early tocilizumab by protocol || 2 or more | **Tocilizumab IV over 1 h (max 800 mg)**, dose by weight under Immediate treatment || 3 or more | PICU, vasoactive or respiratory support
+% CRS grade || 1 | Antipyretic, monitoring, early tocilizumab by protocol || 2 or more | **Tocilizumab IV over 1 h**, dose by weight in the next step || 3 or more | PICU, vasoactive or respiratory support
+> [0-30kg] **Tocilizumab 12 mg/kg IV (max 800 mg)** for grade 2 or more
+> [30-kg] **Tocilizumab 8 mg/kg IV (max 800 mg)** for grade 2 or more
 ? CRS not improving after tocilizumab? || Yes || **Dexamethasone 0.5 mg/kg IV q6h (max 10 mg)** ;; Repeat tocilizumab, 4 doses at most || No
 ? ICANS? || Yes || Dexamethasone 0.5 mg/kg IV q6h (max 10 mg) ;; EEG, imaging. Grade 2 or more: PICU || No
 ? Seizure? || Yes || Benzodiazepine and levetiracetam, status epilepticus pathway || No
@@ -320,7 +322,7 @@
 
   addAlgo("transfusion-reactions", "Reaction during transfusion", `
 * New fever, hypotension, dyspnea, urticaria, pain or dark urine
-> **STOP. Keep access with 0.9% saline through a new giving set**
+> **STOP. Keep access with 0.9% saline through a new infusion set**
 > ABCDE. Clerical check at the bedside, inform the blood bank
 ? Wheeze, stridor, angioedema or shock? || Yes || **Epinephrine 0.01 mg/kg (max 0.5 mg) IM**, repeat every 5 min || No
 ? Dyspnea or hypoxemia? || No || Continue below || Yes

@@ -262,7 +262,7 @@
 
   addAlgo("hyponatremia-siadh", "Abnormal sodium: symptoms, volume, urine", `
 * Na⁺ below 135, or polyuria with rising Na⁺
-? Seizure or coma with low Na⁺? || Yes || **3% saline 2–3 mL/kg IV over 10–20 min**, repeat once or twice ;; Stop when symptoms resolve or Na⁺ rises 4–6 mmol/L || No
+? Seizure or coma with low Na⁺? || Yes || **3% saline 3–5 mL/kg IV over 10–15 min (max 150 mL)**, repeat once ;; Stop when symptoms resolve or Na⁺ rises 4–6 mmol/L || No
 > Serum and urine osmolality, urine Na⁺, volume status, glucose
 % Low Na⁺ || Hypovolemic, urine Na⁺ low | 0.9% saline 10–20 mL/kg (max 1,000 mL) || Hypovolemic, urine Na⁺ high | **Cerebral salt wasting:** replace salt and volume || Euvolemic, concentrated urine | **SIADH:** 50–70% of maintenance || Hypervolemic | Restrict, diuretic, treat the cause
 ! Limit the rise to 8–10 mmol/L in 24 h
@@ -467,9 +467,9 @@
 > Ammonia on ice, repeat. Blood gas, lactate, glucose, ketones, liver function, amino and organic acids
 > **Stop protein, 24–48 h at most. Call the metabolic center**
 > **D10% or higher at 1.5 × maintenance**, 8–10 mg/kg/min. Lipid. Insulin if hyperglycemia
-% Weight || Up to 20 kg | Sodium benzoate and sodium phenylacetate over 90–120 min, dose under Immediate treatment || Over 20 kg | 5.5 g/m² of each
+% Weight || [0-20kg] Up to 20 kg | Sodium benzoate 250 mg/kg IV and sodium phenylacetate 250 mg/kg IV over 90–120 min || [20-kg] Over 20 kg | 5.5 g/m² of each
 > Arginine by defect, not in arginase deficiency. NAGS deficiency possible: carglumic acid
-? Above 150 with encephalopathy, above 400 despite drugs, or above 300 and rising rapidly? || Yes || **Dialysis.** High-dose CKRT ;; Arrange access before the threshold || No
+? Above 150 µmol/L with encephalopathy, above 400 despite drugs, or above 300 and rising rapidly? || Yes || **Dialysis.** High-dose CKRT ;; Arrange access before the threshold || No
 ? Raised ICP? || Yes || Head elevation, 3% saline, avoid hypotonic fluid || No
 ? Seizure? || Yes || Levetiracetam. **No valproate** || No
 ? Liver failure? || Yes || Acute liver failure pathway || No
@@ -518,7 +518,7 @@
 * Temperature 38 °C or above, term infant
 ? Ill-appearing? || Yes || Resuscitate. **Full work-up, antibiotics now**, PICU || No
 > Urinalysis, blood culture, inflammatory markers
-% Age || 8–21 days | **Lumbar puncture, admit, antibiotics** ;; Ampicillin 50 mg/kg IV plus gentamicin 4 mg/kg IV or ceftazidime 50 mg/kg IV || 22–28 days | Markers abnormal: lumbar puncture, ceftriaxone 50 mg/kg IV ;; Normal: shared decision || 29–60 days | By markers and urinalysis
+% Age || [0-0.0603] 8–21 days | **Lumbar puncture, admit, antibiotics** ;; Ampicillin 50 mg/kg IV plus gentamicin 4 mg/kg IV or ceftazidime 50 mg/kg IV || [0.0603-0.0795] 22–28 days | Markers abnormal: lumbar puncture, ceftriaxone 50 mg/kg IV ;; Normal: shared decision || [0.0795-0.3] 29–60 days | By markers and urinalysis
 ? 29–60 days, inflammatory markers abnormal? || Yes || Consider lumbar puncture, antibiotics || No
 ? Urinalysis positive? || Yes || Ceftriaxone 50 mg/kg IV, or oral if well with normal markers || No
 > Well, all markers normal, 29–60 days: close follow-up without antibiotics
@@ -554,7 +554,9 @@
   addAlgo("dengue-malaria", "Fever after travel to an endemic area", `
 * Fever with shock, altered consciousness, jaundice, bleeding or severe vomiting
 > Glucose, malaria smear and rapid test, CBC, hematocrit, lactate, dengue NS1, blood culture
-% Diagnosis || Malaria with any severe feature | **Artesunate IV**, dose by weight under Immediate treatment ;; At 0, 12 and 24 h, then daily || Dengue with warning signs | Fluid by hematocrit and perfusion || Unclear | Treat bacterial sepsis as well
+% Diagnosis || Malaria with any severe feature | **Artesunate IV** at once, dose by weight in the next step ;; At 0, 12 and 24 h, then daily || Dengue with warning signs | Fluid by hematocrit and perfusion || Unclear | Treat bacterial sepsis as well
+> [0-20kg] Severe malaria: **artesunate 3 mg/kg IV**
+> [20-kg] Severe malaria: **artesunate 2.4 mg/kg IV**
 ? Strong suspicion of malaria, test delayed? || Yes || Give artesunate || No
 ? Malaria: hypoglycemia or seizure? || Yes || 10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL) || No
 > Malaria: **no large boluses.** Transfuse on clinical grounds
@@ -581,7 +583,7 @@
 * Persistent fever on antibiotics, or sepsis, in an immunocompromised child
 > Antibacterial cover continues. Repeat cultures, CT chest, galactomannan or beta-D-glucan
 % Finding || Yeast in blood | **Candidemia** || Nodules, halo or cavity | **Aspergillosis** || Sinus disease, necrosis | **Mucormycosis**
-% Treatment || Candida | Micafungin 2 mg/kg IV daily (max 100 mg) || Aspergillus, 2 to under 12 years | Voriconazole IV q12h, loading then maintenance dose under Immediate treatment || Mucor, or unknown mold | **Liposomal amphotericin B 3–5 mg/kg IV daily**
+% Treatment || Candida | Micafungin 2 mg/kg IV daily (max 100 mg) || Aspergillus, 2 to under 12 years | Voriconazole IV q12h, loading then maintenance dose under Detailed steps || Mucor, or unknown mold | **Liposomal amphotericin B 3–5 mg/kg IV daily**
 ? Candidemia with a central line? || Yes || **Remove the line** ;; Daily cultures, eyes, echo, abdominal ultrasound || No
 ? Localized lesion, hemoptysis or sinus necrosis? || Yes || Urgent surgical debridement || No
 > Voriconazole: trough level, liver function, interactions. Amphotericin: K⁺, Mg²⁺, creatinine

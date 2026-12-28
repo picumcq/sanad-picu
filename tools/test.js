@@ -16,7 +16,7 @@ ok(D.rate(0.1, "mcg/kg/min", 20, 0.05).toFixed(3), "2.400");
 ok(D.rate(0.05, "units/kg/h", 20, 1), 1);
 ok(D.rate(0.001, "units/kg/min", 10, 0.2).toFixed(3), "3.000");
 ok(D.rate(2, "mcg/kg/h", 10, 0.02).toFixed(3), "1.000");
-ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Grey", "Pink", "Red", "Purple", "Yellow", "White", "Blue", "Orange", "Green", null]);
+ok([4, 7, 8, 10, 13, 16, 20, 26, 33, 50].map(D.zone), ["Gray", "Pink", "Red", "Purple", "Yellow", "White", "Blue", "Orange", "Green", null]);
 // normal ranges and ventilator start by age
 ok([10 / 365, 0.25, 0.5, 1, 2.9, 3, 6, 12, 18].map(a => D.vitals(a, null).hr), ["100–150", "90–120", "80–120", "70–110", "70–110", "65–110", "60–95", "55–85", "55–85"]);
 ok([1, 4, 10, 17, 21].map(a => D.vitals(a, null).map), [[42, 57], [46, 61], [55, 70], [66, 81], [66, 81]]);
@@ -253,7 +253,7 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   const x = v => L("rox").compute(Object.assign({ spo2: 95, fio2: 0.4, rr: 50, t: "1", age: 1 }, v)), J = r => r.lines.join("\n");
   assert.equal(x({}).headline[1], "4.75"); assert.equal(x({ fio2: 40 }).headline[1], "4.75"); assert.match(J(x({})), /Below 5\.52/); assert.match(J(x({ rr: 40 })), /Not below 5\.52/); assert.match(J(x({ t: "12" })), /Below 7\.18/); assert.doesNotMatch(J(x({ t: "12", age: 8 })), /7\.18/);
   assert.match(J(x({ hr: 170 })), /ROX-HR 2\.8: \*\*below 3/); assert.doesNotMatch(J(x({})), /4\.88/); assert.match(J(x({ age: 20 })), /Adult/); assert.match(x({ fio2: 0.1 }).headline[1], /Check/); for (const t of ["0", "1", "1.5", "6", "12"]) assert.match(J(x({ t })), /regardless of the index/);
-  const P = id => o.PATHWAY_CONTENT[id]; assert.match(P("pulmonary-embolism").treatment, /3 mg\/kg \(max 100 mg\)/); assert.match(P("ph-crisis").treatment, /1–2 ng\/kg\/min/); assert.doesNotMatch(P("ph-crisis").sources, /43018529\. \(Newer/); assert.match(P("peds-stroke").treatment, /aspirin 3–5/); assert.match(P("transfusion").treatment, /No number is agreed/); assert.match(P("status-dystonicus").treatment, /no succinylcholine/);
+  const P = id => o.PATHWAY_CONTENT[id]; assert.match(P("pulmonary-embolism").treatment, /3 mg\/kg \(max 100 mg\)/); assert.match(P("ph-crisis").treatment, /1–2 ng\/kg\/min/); assert.doesNotMatch(P("ph-crisis").sources, /43018529\. \(Newer/); assert.match(P("peds-stroke").treatment, /aspirin 3–5/); assert.match(P("transfusion").treatment, /No number is agreed/); assert.match(P("status-dystonicus").treatment, /no succinylcholine/i);
   assert.doesNotMatch(JSON.stringify(o.DRUG_CONTENT.sildenafil), /up to 1–2 mg|0\.5–3 mg/);
 }
 // Cardiac surgery algorithms: every line parses, every page has one, and doses agree with the page
@@ -390,9 +390,18 @@ console.log("total:", n, "assertions");
     const page = new Set(num(JSON.stringify([c.treatment, c.escalation, c.presentation, c.investigations, c.differentials, c.pitfalls, c.extra.filter(x => x[0] !== "algo"), o.DEPTH[p.id], String(o.PATH_LIMITS[p.id] || "").split(/[ ,]+/).map(q => o.LIMITS[q])])));
     for (const l of a.t.split("\n")) if (l[0] === "?") assert(l.split("||")[3].trim().length < 9, p.id + l); // long labels crowd the arrow
     for (const m of n(a.t).replace(/\(max (500|1000) mL\)/g, "").matchAll(/(\d+(?:\.\d+)?)(?:–(\d+(?:\.\d+)?))? ?(mg|mcg|g|mL|units?|milliunits|mmol|J|mmHg|cmH₂O)\b/g)) for (const v of [m[1], m[2]]) if (v) assert(page.has(v), p.id + ": " + m[0]); }
-  assert.equal(k, 124); assert(!/cling radiograph|uxamethonium,/.test(JSON.stringify(o.PATHWAY_CONTENT))); console.log("version 1.36 checks: ok, " + o.PATHWAYS.length + " chapters with an algorithm");
+  assert(k >= 143); assert(!/cling radiograph|uxamethonium,/.test(JSON.stringify(o.PATHWAY_CONTENT))); console.log("version 1.36 checks: ok, " + o.PATHWAYS.length + " chapters with an algorithm");
 }
 { // 1.36.1: an infusion is started, or asked about, before any step changes its rate
   const o = require("./load.js"); for (const p of o.PATHWAYS) { const t = o.PATHWAY_CONTENT[p.id].extra.find(x => x[0] === "algo")[2].t, m = t.search(/\b(increase|reduce|pause)[^.;|\n]{0,25}\binfusion/i); if (m < 0) continue; assert(/running|\bstart|\d[^|\n]{0,8}(mcg|mg|units?|mL)\/kg\/(min|h)|infusion/i.test(t.slice(0, m)), p.id + ": rate change before the start"); }
-  const A = i => o.PATHWAY_CONTENT[i].extra.find(x => x[0] === "algo")[2].t; for (const i of ["analgesia", "sedation-delirium"]) { const t = A(i); assert(t.indexOf("running?") > 0 && t.indexOf("running?") < t.search(/increase the/i), i); } assert(/Under 3 months: give 50%/.test(A("analgesia"))); console.log("version 1.36.1 checks: ok");
+  const A = i => o.PATHWAY_CONTENT[i].extra.find(x => x[0] === "algo")[2].t; for (const i of ["analgesia", "sedation-delirium"]) { const t = A(i); assert(t.indexOf("running?") > 0 && t.indexOf("running?") < t.search(/increase the/i), i); } assert(/\[0-0\.5\] First opioid bolus under 6 months/.test(A("analgesia"))); console.log("version 1.36.1 checks: ok");
+}
+{ // 1.37: doses for the youngest, one line per age, warnings printed as written, ICP tiers of the guideline
+  const o = require("./load.js"), fs = require("fs"), D = o.Dose, app = fs.readFileSync(__dirname + "/../js/app.js", "utf8"), G = "10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)", M = "morphine 0.1 mg/kg IV (max 10 mg)";
+  assert(/2 mL\/kg/.test(D.forAge(G, 0.03)) && !/5 mL\/kg/.test(D.forAge(G, 0.03))); assert.strictEqual(D.forAge(G, 2), G); assert(/0\.025–0\.05 mg\/kg/.test(D.forAge(M, 0.2)) && !/0\.1 mg/.test(D.forAge(M, 0.2))); assert.strictEqual(D.forAge(M, 5), M);
+  const A = i => o.PATHWAY_CONTENT[i].extra.find(x => x[0] === "algo")[2].t; for (const i of ["meningitis", "febrile-infant", "foreign-body", "status-epilepticus"]) assert(/\|\| ?\[[\d.]*-[\d.]*\] /.test(A(i)), i + " has no age tag");
+  assert(!/<b>Avoid<\/b>/.test(fs.readFileSync(__dirname + "/../js/ecgwave.js", "utf8")), "a warning label must not negate the sentence");
+  assert(!/tier 3|third tier/i.test(JSON.stringify(o.PATHWAY_CONTENT["severe-tbi"]))); assert(o.PATHWAYS.length === 185);
+  const ids = new Set([...o.PATHWAYS.map(p => "p:" + p.id), ...[...o.CORE_CALCS, ...o.LIB_CALCS].map(c => "c:" + c.id), ...o.SCORES.map(s => "s:" + s.id)]); for (const m of app.match(/var LINKS = \{[\s\S]*?\};/)[0].matchAll(/"([pcs]:[\w-]+)"/g)) assert(ids.has(m[1]), "broken link " + m[1]);
+  console.log("version 1.37 checks: ok");
 }

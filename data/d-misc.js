@@ -139,7 +139,7 @@ Object.assign(DRUG_CONTENT, {
 • Hyperkalemia is a separate use: one dose of **0.1 units/kg IV (max 5 units)** with dextrose 0.5 g/kg (max 25 g).
 • Check glucose hourly and potassium at least q2–4h during infusion; add dextrose to fluids when glucose falls to 17 mmol/L (300 mg/dL) in DKA rather than stopping insulin.`,
     preparation: `• Standard concentration: 1 unit/mL soluble (regular) insulin in 0.9% saline (e.g. 50 units in 50 mL).
-• Prime the giving set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
+• Prime the infusion set with the insulin solution (insulin adsorbs to plastic) and use a dedicated line/lumen.
 • High-alert drug — independent double-check of dose, concentration and pump programming.`,
     renal: `• No dose adjustment for starting DKA therapy.
 • In renal failure insulin clearance falls — requirements may be lower and hypoglycemia risk higher; monitor glucose more frequently and involve endocrinology / nephrology.`,

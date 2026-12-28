@@ -15,7 +15,7 @@ function addAlgo(id, title, t) {
 ? Respiratory rate above 60, or feeding below 50–75% of usual? || Yes || Nasogastric feeds, or IV fluid at two-thirds maintenance ;; Monitor sodium || No
 ? Increasing work of breathing or oxygen requirement? || No || Continue supportive care ;; No routine bronchodilator, corticosteroid or antibiotic || Yes
 > **HFNC 2 L/kg/min.** Reassess within 60 min
-? Apnea, rising CO₂, or SpO₂ below 92% on HFNC? || Yes || **CPAP 5–7 cmH₂O** in PICU or HDU || No
+? Apnea, rising CO₂, or SpO₂ below 92% on HFNC? || Yes || **CPAP 5–7 cmH₂O** in PICU or intermediate care || No
 ? Recurrent apnea, exhaustion, or pH below 7.25 on CPAP? || Yes || Intubate ;; Long expiratory time, permissive hypercapnia || No
 = Wean support as oxygen and work of breathing improve. Deterioration after day 5: reassess for bacterial superinfection`);
 
@@ -61,14 +61,14 @@ function addAlgo(id, title, t) {
 
   addAlgo("foreign-body", "Suspected foreign body aspiration", `
 * Sudden choking, or unexplained unilateral wheeze or air trapping
-% Cough || Effective | Encourage coughing. **No physical intervention** || Ineffective, conscious infant | 5 back blows, 5 chest thrusts, repeat || Ineffective, conscious child | 5 back blows, 5 abdominal thrusts, repeat || Unconscious | **CPR** ;; Remove only a visible object
+% Cough || Effective | Encourage coughing. **No physical intervention** || [0-1] Ineffective, conscious infant | 5 back blows, 5 chest thrusts, repeat || [1-] Ineffective, conscious child | 5 back blows, 5 abdominal thrusts, repeat || Unconscious | **CPR** ;; Remove only a visible object
 ! No blind finger sweep
 ? Obstruction relieved, or partial from the start? || No || Direct laryngoscopy, Magill forceps ;; Front-of-neck access if oxygenation is impossible || Yes
 > NPO, calm, upright, parent present, continuous monitoring
 ? Hypoxemia, stridor at rest or altered consciousness? || Yes || **Operating room immediately** with ENT and anesthesia || No
 > Chest radiograph if stable. **A normal radiograph does not exclude a foreign body**
 > Rigid bronchoscopy under general anesthesia
-? Significant edema, or multiple passes? || Yes || Dexamethasone 0.6 mg/kg IV (max 16 mg) ;; PICU or HDU || No
+? Significant edema, or multiple passes? || Yes || Dexamethasone 0.6 mg/kg IV (max 16 mg) ;; PICU or intermediate care || No
 = Symptoms persist: repeat bronchoscopy for a retained fragment`);
 
   addAlgo("pneumonia-empyema", "Pneumonia with pleural effusion", `
@@ -100,7 +100,7 @@ function addAlgo(id, title, t) {
 * Paroxysmal cough, apnea, cyanosis or marked lymphocytosis
 > Droplet precautions, continuous monitoring, minimal handling. PCR and CBC
 > **Azithromycin 10 mg/kg (max 500 mg) once daily for 5 days** under 6 months
-? Apnea, oxygen requirement, or age under 3 months? || Yes || PICU or HDU. HFNC or CPAP || No
+? Apnea, oxygen requirement, or age under 3 months? || Yes || PICU or intermediate care. HFNC or CPAP || No
 ? Recurrent apnea, exhaustion or refractory hypoxemia? || Yes || Intubate. Avoid hypoxemia, acidosis and agitation || No
 % Leukocytes, × 10⁹/L || 30 or more, rising | Severe disease: PICU, repeat the count frequently || Above 50, rising | **Plan exchange transfusion** with hematology || Above 70–100 | **Exchange now**, early ECMO discussion
 > Echo: pulmonary hypertension
@@ -357,10 +357,10 @@ function addAlgo(id, title, t) {
 > CT. Evacuable hematoma: operating room. ICP monitor
 > **Baseline:** head 30° midline, analgesia and sedation, PaCO₂ 35–40 mmHg, normothermia, Na⁺ 135–145, seizure prophylaxis 7 days
 ? ICP above 20 mmHg for more than 5 min? || No || Continue. CPP for age || Yes
-> **Tier 1:** check position, sedation, CO₂, temperature. Drain CSF. 3% saline bolus
+> **First tier:** check position, sedation, CO₂, temperature. Drain CSF. 3% saline or mannitol bolus
 ? Still raised? || No || Continue, wean slowly || Yes
-> **Tier 2:** neuromuscular blockade, 3% saline infusion, repeat CT
-? Refractory? || Yes || **Tier 3:** decompressive craniectomy, or barbiturate if hemodynamically stable || No
+> **First tier, next:** additional analgesia and sedation, neuromuscular blockade with EEG, 3% saline infusion
+? Refractory? || Yes || **Second tier.** Repeat CT for a surgical lesion ;; Then by patient: decompressive craniectomy, barbiturate, hypothermia, or monitored hyperventilation || No
 = ICP controlled: withdraw one therapy at a time, most hazardous first`);
 
   addAlgo("status-epilepticus", "Status epilepticus by the clock", `
@@ -369,7 +369,7 @@ function addAlgo(id, title, t) {
 ? Glucose low? || Yes || 10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL) || No
 > **5 min: one benzodiazepine.** Lorazepam 0.1 mg/kg IV (max 4 mg), or midazolam 0.2 mg/kg IM or intranasal (max 10 mg). Repeat once after 5–10 min
 ? Still seizing at 20 min? || No || Find the cause, maintenance drug || Yes
-% One second-line drug || Any age | **Levetiracetam 60 mg/kg IV (max 4500 mg)** || No sodium-channel toxicity or PRES | **Fosphenytoin 20 mg PE/kg IV (max 1500 mg PE)** || Above 2 years, no liver or mitochondrial disease | **Valproate 20–40 mg/kg IV (max 3000 mg)**
+% One second-line drug || Any age | **Levetiracetam 60 mg/kg IV (max 4500 mg)** || No sodium-channel toxicity or PRES | **Fosphenytoin 20 mg PE/kg IV (max 1500 mg PE)** || [2-] Above 2 years, no liver or mitochondrial disease | **Valproate 20–40 mg/kg IV (max 3000 mg)**
 ! Hypoventilation or apnea at any stage: intubate
 ? Still seizing at 40 min? || No || EEG if not awake by 30–60 min || Yes
 > **Refractory:** intubate, midazolam infusion, continuous EEG
@@ -393,7 +393,7 @@ function addAlgo(id, title, t) {
 * Fever with altered consciousness, neck stiffness, bulging fontanelle, seizure or petechiae
 > ABCDE, glucose, blood culture. Shock: 0.9% saline 10 mL/kg (max 500 mL), reassess
 > **Antibiotics within 1 h.** Never delayed for CT or lumbar puncture
-% Age || Under 3 months | Cefotaxime 50 mg/kg IV (max 2 g) plus ampicillin 75–100 mg/kg IV (max 3 g) || Over 3 months | Ceftriaxone 50 mg/kg IV (max 2 g) q12h plus vancomycin
+% Age || [0-0.25] Under 3 months | Cefotaxime 50 mg/kg IV (max 2 g) plus ampicillin 75–100 mg/kg IV (max 3 g) || [0.25-] Over 3 months | Ceftriaxone 50 mg/kg IV (max 2 g) q12h plus vancomycin
 ? Pneumococcus or Hib likely, before or with the first dose? || Yes || Dexamethasone 0.15 mg/kg IV q6h (max 10 mg) || No
 ? Encephalopathy, focal seizure, vesicles, or HSV possible? || Yes || **Acyclovir IV q8h**, dose by age. Hydration || No
 ? Shock, GCS falling, focal signs, coagulopathy or respiratory failure? || Yes || **Defer lumbar puncture.** Stabilize, imaging || No

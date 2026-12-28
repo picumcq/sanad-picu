@@ -64,7 +64,9 @@
 1. **Score** with the tool for age and communication.
 2. **Correct the cause:** tube position, bladder, position, dressing, compartment syndrome, chest drain.
 3. **Regular non-opioid** for every patient without a contraindication: **acetaminophen 15 mg/kg PO/IV every 6 h (max 1 g)**.
-4. **Add an NSAID** if renal function, platelets and perfusion allow: **ibuprofen 10 mg/kg PO every 6–8 h (max 400 mg)** or **ketorolac 0.5 mg/kg IV every 6–8 h (max 30 mg)**, from 6 months.
+4. **Add an NSAID** from 6 months, if renal function, platelets and perfusion allow:
+- **Ibuprofen 10 mg/kg PO every 6–8 h (max 400 mg)**
+- Or **ketorolac 0.5 mg/kg IV every 6–8 h (max 30 mg)**
 5. **Moderate to severe pain: IV opioid**, bolus to effect, then infusion:
 >> Situation | First choice
 > **Stable hemodynamics** | **Morphine 0.05–0.1 mg/kg IV (max 10 mg)** ;; Then 10–30 mcg/kg/h
@@ -72,7 +74,7 @@
 > **Morphine intolerance, or renal impairment with caution** | **Hydromorphone 0.015 mg/kg IV (max 0.6 mg)** every 3–6 h
 6. **Breakthrough pain, no infusion running:** repeat the bolus to effect. Continuous pain: start an infusion at the rate above.
 - **Infusion running:** bolus equal to 1 h of infusion. Increase the rate by 10–20% only after 3 or more boluses in 4 h.
-- **Under 3 months:** start at 50% of the opioid dose, with continuous monitoring.
+- **Under 6 months:** morphine 0.025–0.05 mg/kg, fentanyl 0.5 mcg/kg, with continuous cardiorespiratory monitoring.
 7. **Before a painful procedure:** bolus at the time to peak effect, plus local anesthesia.
 8. **Still in pain: add a second mechanism**, not only more opioid: regional block, ketamine, gabapentin for neuropathic pain, dexmedetomidine.
 9. **Prevent adverse effects:** laxative from day 1 of opioid, antiemetic, bladder check.
@@ -110,7 +112,7 @@
 > **Remifentanil** | 0.05–0.3 mcg/kg/min ;; Offset 5–10 min ;; Frequent neurologic examination ;; **Start another analgesic before stopping**
 > **Methadone** | Enteral 0.1 mg/kg ;; Lasts 4–24 h ;; Weaning ;; QTc, accumulation over 3–5 days
 ---
-• **Under 3 months: start at 50% of the dose**, with continuous monitoring.
+• **Under 6 months: start at 25–50% of the dose**, with continuous cardiorespiratory monitoring.
 • Above 50 kg: calculate the first dose on 50 kg.`],
       ["pca", "Patient-controlled analgesia", `**For a child who understands the button, usually from 6 years.** Nurse-controlled below that age, or with disability.
 >> Setting | Morphine | Fentanyl
@@ -648,7 +650,8 @@ QTc at baseline, day 3–5 and after each increase.`,
     w: `Continuous exposure desensitizes and internalizes mu receptors and uncouples GABA-A receptors. Removal causes noradrenergic and glutamatergic hyperactivity.
 Methadone has high oral bioavailability, a long variable half-life and NMDA antagonism, so tolerance is partly reversed and its relative potency increases with exposure.
 Clonidine and dexmedetomidine suppress locus coeruleus output.`,
-    a: `Published methadone conversions differ several-fold. This chapter uses the pediatric fentanyl ratio of 2.5 with a cap at 0.1 mg/kg per starting dose, then corrects with rescue doses.
+    a: `Published methadone conversions differ several-fold
+This chapter uses the pediatric fentanyl ratio of 2.5, capped at 0.1 mg/kg per starting dose, then corrects with rescue doses
 Methadone unavailable: enteral morphine every 4 h with the same taper.
 Diazepam is an alternative to lorazepam, but has a long-acting active metabolite.
 Prevention: fewest classes, light target, early alpha2-agonist and regional analgesia.`
@@ -679,7 +682,7 @@ Prevention: fewest classes, light target, early alpha2-agonist and regional anal
 > **A** Acute vascular | Hypertensive encephalopathy, thrombosis
 > **T** Toxins, drugs | **Benzodiazepine, anticholinergic, corticosteroid**
 > **H** Heavy metals | Exposure history`,
-    investigations: `• **Drug chart first:** benzodiazepine, anticholinergic (diphenhydramine, glycopyrrolate, atropine), corticosteroid, opioid.
+    investigations: `• **medication chart first:** benzodiazepine, anticholinergic (diphenhydramine, glycopyrrolate, atropine), corticosteroid, opioid.
 • Glucose, blood gas, electrolytes, calcium, magnesium, urea, liver function, ammonia if indicated.
 • Infection screen by clinical findings.
 • **WAT-1 and pain score at the same time.**
@@ -705,7 +708,9 @@ Prevention: fewest classes, light target, early alpha2-agonist and regional anal
 10. **Stop the antipsychotic before PICU transfer,** or write a stop date.`,
     escalation: `• Danger to the airway or lines: one-to-one observation, dexmedetomidine, senior review.
 • Persistent beyond 48–72 h despite the bundle: child psychiatry, neurology, repeat the search for a cause.
-• **New focal signs, fluctuating coma or rigidity with fever:** urgent imaging, EEG; consider encephalitis, neuroleptic malignant syndrome or serotonin syndrome.
+• **New focal signs, fluctuating coma or rigidity with fever:**
+- Urgent imaging, EEG
+- Consider encephalitis, neuroleptic malignant syndrome or serotonin syndrome
 • QTc 500 ms or more, or a rise of 60 ms: stop the antipsychotic.
 • Dystonia after haloperidol: stop, and give diphenhydramine or benztropine.`,
     pitfalls: `• **A quiet child recorded as “settled”:** hypoactive delirium not screened.

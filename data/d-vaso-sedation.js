@@ -4,7 +4,7 @@ Object.assign(DRUG_CONTENT, {
   "epinephrine-inf": { dosePerKg: 0.1,
     infusion: `Start **0.1 mcg/kg/min**; usual range **0.05–1 mcg/kg/min**, titrated to perfusion, blood pressure and lactate clearance.
 Low doses give mainly beta (inotropy/chronotropy) effects; higher doses add alpha vasoconstriction.
-Higher rates in arrest-refractory or catecholamine-resistant shock only per consultant.
+Higher rates in arrest-refractory or catecholamine-resistant shock only per attending.
 Central access preferred; a dilute peripheral infusion via a large vein is acceptable short-term while central access is secured — monitor the site closely for extravasation.`,
     preparation: `Standardized concentration commonly **0.05–0.1 mg/mL** (e.g. 5–10 mg in 100 mL, or per local standardized chart) in 0.9% sodium chloride or 5% dextrose.
 Peripheral infusions should use the more dilute end (0.05 mg/mL) through a large vein; central infusions may use higher concentrations per local policy.
@@ -22,7 +22,7 @@ Extravasation causes tissue necrosis; splanchnic and digital ischemia at high/pr
 >> Phase | Rate
 > Start | **0.1 mcg/kg/min**
 > Usual | **0.05–1 mcg/kg/min**
-> Highest, with the consultant | **2 mcg/kg/min**
+> Highest, with the attending | **2 mcg/kg/min**
 Predominantly alpha-1 vasoconstriction with modest beta-1 inotropy — first-line vasopressor for fluid-refractory warm/distributive (e.g. septic) shock.
 Central access preferred; dilute peripheral infusion via a large proximal vein is acceptable short-term with close site monitoring.`,
     preparation: `Standardized concentration commonly **0.05–0.1 mg/mL** (e.g. 5–10 mg in 100 mL, or per local standardized chart) in 5% dextrose or 0.9% sodium chloride.
@@ -47,7 +47,7 @@ High-alert infusion; incompatible with alkaline solutions in the same line.`,
 There is no renal-protective ("renal dose") dopamine — low-dose dopamine does not prevent or treat acute kidney injury and should not be used for that purpose.`,
     contraindications: `Avoid in pheochromocytoma and in uncorrected ventricular fibrillation / tachyarrhythmias.
 Cautions: hypovolemia (correct in parallel), and extravasation risk.
-Use with care in cardiogenic shock with tachycardia — epinephrine or dobutamine/milrinone may be preferred per consultant.`,
+Use with care in cardiogenic shock with tachycardia — epinephrine or dobutamine/milrinone may be preferred per attending.`,
     sideEffects: `Tachycardia and tachyarrhythmias (more arrhythmogenic than epinephrine/norepinephrine), hypertension.
 Extravasation necrosis, digital/gangrenous ischemia at high doses.
 Suppresses pituitary hormones with prolonged use; hyperglycemia.`,
@@ -55,12 +55,12 @@ Suppresses pituitary hormones with prolonged use; hyperglycemia.`,
   "dobutamine": { dosePerKg: 10,
     infusion: `Usual range **2.5–20 mcg/kg/min**; **10 mcg/kg/min** is a typical working rate, titrated to cardiac output, perfusion and filling pressures.
 Predominantly beta-1 inotrope with beta-2 vasodilation — suited to cardiogenic / low cardiac output shock with adequate or hypertension.
-May drop blood pressure if the child is hypovolemic or vasodilated; combine with a vasopressor per consultant in that case.`,
+May drop blood pressure if the child is hypovolemic or vasodilated; combine with a vasopressor per attending in that case.`,
     preparation: `Standardized concentration commonly **1–2 mg/mL** (e.g. 250 mg in 250 mL, or per local standardized chart) in 0.9% sodium chloride or 5% dextrose.
 Can be given peripherally short-term via a large vein; central access preferred for prolonged/high-dose use.
 High-alert infusion; pink discoloration of solution does not indicate loss of potency.`,
     renal: `No renal dose adjustment — hepatically conjugated to inactive metabolites; titrate to effect.`,
-    contraindications: `Avoid in obstructive physiology where inotropy/vasodilation worsens the gradient (e.g. severe dynamic LVOT obstruction / hypertrophic obstructive cardiomyopathy) unless directed by a consultant/cardiologist.
+    contraindications: `Avoid in obstructive physiology where inotropy/vasodilation worsens the gradient (e.g. severe dynamic LVOT obstruction / hypertrophic obstructive cardiomyopathy) unless directed by a attending/cardiologist.
 Cautions: hypovolemia, tachyarrhythmias, hypotension.`,
     sideEffects: `Tachycardia and ectopy/arrhythmias, hypotension from vasodilation.
 Increased myocardial oxygen demand — ischemia risk in compromised myocardium.
@@ -69,14 +69,14 @@ Hypokalemia, hyperglycemia; tolerance (tachyphylaxis) with prolonged use.`,
   "milrinone": { dosePerKg: 0.5,
     infusion: `Usual infusion range **0.33–0.75 mcg/kg/min**; **0.5 mcg/kg/min** is a typical starting rate, titrated to cardiac output and blood pressure.
 Phosphodiesterase-3 inhibitor: inotropy, lusitropy and systemic/pulmonary vasodilation ("inodilator") — used in low cardiac output syndrome, post-cardiac surgery, and pulmonary hypertension with RV dysfunction.
-**Do NOT give a loading bolus in shock.** If a loading dose is used at all in a euvolemic, normotensive child: **25–50 mcg/kg slowly over 30–60 min** with caution and consultant direction, because of vasodilatory hypotension.
+**Do NOT give a loading bolus in shock.** If a loading dose is used at all in a euvolemic, normotensive child: **25–50 mcg/kg slowly over 30–60 min** with caution and attending direction, because of vasodilatory hypotension.
 Onset and offset are slow (half-life hours, longer in renal failure) — changes take time to wash out.`,
     preparation: `Standardized concentration commonly **0.2 mg/mL** (e.g. 20 mg in 100 mL, or per local standardized chart) in 0.9% sodium chloride or 5% dextrose.
 Central access preferred; peripheral use short-term via a large vein per local policy.
 Do not mix with furosemide in the same line (precipitates).`,
     renal: `**Renally cleared — reduce the dose in renal impairment** and expect a prolonged effect after stopping.
-In significant renal impairment use the low end of the range (e.g. start 0.25–0.33 mcg/kg/min) and titrate slowly per consultant; accumulation causes prolonged vasodilation and hypotension.`,
-    contraindications: `Avoid in hypotensive or hypovolemic shock without vasopressor support and consultant direction.
+In significant renal impairment use the low end of the range (e.g. start 0.25–0.33 mcg/kg/min) and titrate slowly per attending; accumulation causes prolonged vasodilation and hypotension.`,
+    contraindications: `Avoid in hypotensive or hypovolemic shock without vasopressor support and attending direction.
 Cautions: severe obstructive valvular disease, arrhythmias, thrombocytopenia, renal impairment.`,
     sideEffects: `Hypotension (vasodilation) — the most common adverse effect, especially with a loading dose or renal impairment.
 Tachyarrhythmias including ventricular ectopy, headache.
@@ -85,7 +85,7 @@ Thrombocytopenia with prolonged use; hypokalemia.`,
   "vasopressin": { dosePerKg: 0.001,
     infusion: `Usual range **0.0005–0.002 units/kg/min**; **0.001 units/kg/min** is a typical starting rate.
 V1-receptor vasoconstrictor used as an adjunct in catecholamine-resistant vasodilatory (septic) shock, post-cardiotomy vasoplegia, and in pulmonary hypertension where systemic pressure must be raised without raising PVR as much.
-Dose is usually NOT titrated minute-to-minute like catecholamines; adjust in small steps per consultant and wean catecholamines first where appropriate.`,
+Dose is usually NOT titrated minute-to-minute like catecholamines; adjust in small steps per attending and wean catecholamines first where appropriate.`,
     preparation: `Standardized dilute concentration per local chart (commonly prepared as units/mL, e.g. 20 units in 100 mL = 0.2 units/mL, in 0.9% sodium chloride or 5% dextrose).
 Central access preferred; high-alert infusion on a dedicated line/lumen where possible.
 Check the units on the prescription carefully — confusion between units and milliunits is a recognized error.`,
@@ -93,7 +93,7 @@ Check the units on the prescription carefully — confusion between units and mi
 Note its separate antidiuretic (V2) effect: urine output may fall and sodium must be monitored.`,
     contraindications: `No absolute contraindication as an adjunct in refractory vasodilatory shock.
 Cautions: hyponatremia / water retention, ischemic heart or bowel, digital ischemia, and extravasation.
-Use with care where cardiac output is dependent on afterload being low (severe myocardial dysfunction) — per consultant.`,
+Use with care where cardiac output is dependent on afterload being low (severe myocardial dysfunction) — per attending.`,
     sideEffects: `Hyponatremia and water retention (V2 effect), decreased urine output.
 Splanchnic, digital and myocardial ischemia at higher doses; skin necrosis with extravasation.
 Bradycardia, hypertension; rebound hypotension if stopped abruptly after prolonged use.`,
@@ -127,10 +127,10 @@ Record a continuous ECG/rhythm strip during administration; have resuscitation e
 Not an infusion drug; slow injection is ineffective because of rapid metabolism.`,
     preparation: `Supplied as **3 mg/mL** solution; prepare the calculated dose plus a separate saline flush syringe (two-syringe or stopcock technique) before giving.
 Use a large proximal vein (antecubital preferred); a central line shortens transit time but the dose is unchanged.
-Dose may need to be higher in children taking theophylline/caffeine, and lower in those on dipyridamole or with a transplanted (denervated) heart — per consultant/cardiology.`,
+Dose may need to be higher in children taking theophylline/caffeine, and lower in those on dipyridamole or with a transplanted (denervated) heart — per attending/cardiology.`,
     renal: `No renal dose adjustment — rapidly taken up by red blood cells and endothelium and deaminated; effect is independent of renal or hepatic function.`,
     contraindications: `Avoid in second/third-degree AV block or sick sinus syndrome without a pacemaker, and in known adenosine hypersensitivity.
-Cautions: asthma (can provoke bronchospasm — cardiology/consultant decision in SVT), wide-complex or irregular tachycardias where the diagnosis is uncertain (seek cardiology advice; adenosine can precipitate VF in pre-excited AF).`,
+Cautions: asthma (can provoke bronchospasm — cardiology/attending decision in SVT), wide-complex or irregular tachycardias where the diagnosis is uncertain (seek cardiology advice; adenosine can precipitate VF in pre-excited AF).`,
     sideEffects: `Transient flushing, chest tightness, dyspnea, sense of impending doom — inform the conscious child and family in advance.
 Brief asystole/high-grade AV block, hypotension.
 Bronchospasm; may unmask pre-excitation. Effects usually resolve within seconds.`,
@@ -138,13 +138,13 @@ Bronchospasm; may unmask pre-excitation. Effects usually resolve within seconds.
   "amiodarone": { dosePerKg: 5,
     infusion: `**5 mg/kg per dose, max 300 mg/dose; max 15 mg/kg/day.**
 In VF / pulseless VT: give as an IV/IO bolus during CPR (after the third shock per PALS); may repeat up to 3 doses in total, later doses max 150 mg.
-For perfusing tachyarrhythmias (e.g. SVT/VT with pulses): give the same dose slowly **over 20–60 min** to avoid hypotension, with cardiology/consultant input.
+For perfusing tachyarrhythmias (e.g. SVT/VT with pulses): give the same dose slowly **over 20–60 min** to avoid hypotension, with cardiology/attending input.
 A maintenance infusion of 5–15 mcg/kg/min may follow with cardiology; monitor ECG, BP and QTc throughout.`,
     preparation: `Standard ampoules **150 mg/3 mL (50 mg/mL)**; dilute in 5% dextrose (not 0.9% sodium chloride for infusion, per product literature) to a concentration per local chart.
 Central access preferred for infusions (phlebitis peripherally); use an in-line filter where local policy requires.
 Incompatible with many drugs in the same line — check before co-infusion.`,
     renal: `No renal dose adjustment — hepatically metabolized (CYP3A4) with a very long half-life; not dialyzable.
-In hepatic impairment, reduce maintenance dosing and monitor closely per consultant (loading dose in arrest is unchanged).`,
+In hepatic impairment, reduce maintenance dosing and monitor closely per attending (loading dose in arrest is unchanged).`,
     contraindications: `**No absolute contraindication in VF/pulseless VT arrest.**
 Cautions in perfusing rhythms: cardiogenic shock/hypotension, marked bradycardia or AV block, prolonged QT, severe hepatic impairment.
 Many interactions (raises digoxin, warfarin and phenytoin levels; additive QT prolongation and bradycardia with other agents).`,
@@ -165,7 +165,7 @@ Have naloxone and airway support available whenever boluses are given to a non-v
 With prolonged infusions in renal failure, still titrate to effect and monitor for accumulation of parent drug with hepatic dysfunction.`,
     contraindications: `No absolute contraindication in the monitored PICU setting.
 Cautions: non-ventilated child without immediate airway support, raised ICP without ventilation, severe hepatic impairment, and concurrent sedatives (synergistic respiratory depression).`,
-    sideEffects: `Respiratory depression and apnea (dose/rate related); **chest wall rigidity** with rapid large boluses — treat by stopping, ventilating, and giving naloxone and/or a neuromuscular blocker per consultant.
+    sideEffects: `Respiratory depression and apnea (dose/rate related); **chest wall rigidity** with rapid large boluses — treat by stopping, ventilating, and giving naloxone and/or a neuromuscular blocker per attending.
 Bradycardia and mild hypotension, nausea/vomiting, ileus, urinary retention.
 Tolerance, dependence and withdrawal with prolonged infusion.`,
     source: `DailyMed: FENTANYL CITRATE injection — US FDA product label, Hospira, Inc.` },
@@ -181,7 +181,7 @@ Also used IV/buccal/intranasal for seizures per local status epilepticus protoco
 > 10 mg in 2 mL | 5 mg/mL
 - Infusion: dilute to the unit standard concentration in 0.9% sodium chloride or 5% dextrose.
 High-alert controlled drug — independent double-check.
-Flumazenil is rarely appropriate in PICU (seizure/withdrawal risk) — reversal is by stopping the drug and supporting the airway, per consultant.`,
+Flumazenil is rarely appropriate in PICU (seizure/withdrawal risk) — reversal is by stopping the drug and supporting the airway, per attending.`,
     renal: `**Caution: the active metabolite (1-hydroxymidazolam glucuronide) accumulates in renal failure**, causing prolonged sedation — reduce infusion rate, review daily, and expect delayed awakening.
 Also accumulates in hepatic failure and with CYP3A4 inhibitors (e.g. macrolides, azole antifungals); reduce dose in hepatic impairment.`,
     contraindications: `No absolute contraindication in the monitored, ventilated PICU patient.
@@ -201,7 +201,7 @@ Plan tapering after prolonged use to avoid withdrawal (monitor with a validated 
 High-alert controlled drug — independent double-check of dose and pump settings.
 Have naloxone available for a non-ventilated child receiving boluses.`,
     renal: `**Reduce the dose in renal impairment** — the active metabolite morphine-6-glucuronide (M6G) accumulates and causes prolonged sedation and respiratory depression.
-Use smaller boluses / lower infusion rates with longer intervals, or switch to fentanyl, per consultant. No adjustment needed for a single small bolus.`,
+Use smaller boluses / lower infusion rates with longer intervals, or switch to fentanyl, per attending. No adjustment needed for a single small bolus.`,
     contraindications: `No absolute contraindication in the monitored PICU setting.
 Cautions: respiratory depression without airway support, ileus/GI obstruction, raised ICP in the non-ventilated child, severe hepatic impairment, and hemodynamic instability (histamine release) — fentanyl may be preferred there.`,
     sideEffects: `Respiratory depression, sedation, nausea/vomiting, constipation/ileus, urinary retention, pruritus.
@@ -221,7 +221,7 @@ For infusion dilute to a standardized concentration per local chart in 0.9% sodi
 Draw up an antisialagogue (e.g. glycopyrrolate) and a benzodiazepine where local procedural protocol requires them.`,
     renal: `No renal dose adjustment for single boluses; the active metabolite norketamine is renally excreted, so with prolonged infusions in renal failure titrate to effect and monitor for prolonged sedation.
 Reduce dose in significant hepatic impairment (hepatic metabolism).`,
-    contraindications: `Cautions rather than absolutes in modern PICU practice: raised ICP is no longer an absolute contraindication, but use per consultant with controlled ventilation and normocapnia.
+    contraindications: `Cautions rather than absolutes in modern PICU practice: raised ICP is no longer an absolute contraindication, but use per attending with controlled ventilation and normocapnia.
 Avoid where increased secretions/sympathetic surge would be harmful without cover: severe hypertension, aortic dissection/aneurysm, acute globe injury (raised intraocular pressure), and active psychosis.
 Laryngospasm risk is higher in infants and with airway procedures/secretions.`,
     sideEffects: `Emergence phenomena (hallucinations, agitation) — less in children, reduced by benzodiazepines; hypersalivation.
@@ -238,7 +238,7 @@ Hypertension and tachycardia; may cause hypotension in the catecholamine-deplete
 - Provide sedation and analgesia first: neuromuscular blockade masks pain and seizures. Use the lowest effective rate and review daily.`,
     preparation: `Standard ampoules **50 mg/5 mL (10 mg/mL)**; for infusion dilute to a standardized concentration per local chart (e.g. 200 mg in 100 mL) in 0.9% sodium chloride or 5% dextrose.
 Store refrigerated per product literature; label clearly as a neuromuscular blocker (a never-event risk if given to a non-ventilated patient).
-**Reversal with sugammadex**, per product literature or consultant:
+**Reversal with sugammadex**, per product literature or attending:
 >> Block | Dose
 > Moderate | 2 mg/kg
 > Deep | 4 mg/kg

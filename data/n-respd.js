@@ -130,7 +130,8 @@ Normal volume is a few mL: 0.26 mL for each kg, with 75% macrophages and 23% lym
 > LDH, fluid ÷ serum | Above **0.6**
 > Fluid LDH | Above **2/3** of the laboratory's upper limit for serum
 • Derived in adults and not validated in children.
-• After diuretics or in heart failure a transudate can be misclassified as an exudate. Serum albumin minus fluid albumin above **1.2 g/dL (12 g/L)** favors a transudate.`],
+• After diuretics or in heart failure a transudate can be misclassified as an exudate.
+• Serum albumin minus fluid albumin above **1.2 g/dL (12 g/L)** favors a transudate`],
     ["read", "Interpretation", `>> Finding | Consider
 > Frank pus, or organisms on Gram stain | **Empyema.** Drain it
 > pH below 7.2, glucose below 2.2 mmol/L (40 mg/dL) or LDH above 1,000 IU/L | **Complicated** parapneumonic effusion

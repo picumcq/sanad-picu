@@ -32,7 +32,7 @@
     return X.board([["Sinus rhythm, lead II", "one P before each QRS", { ms: 2800, f: X.sum(sinus) }, "Rate 130."], ["Atrial wire", "1 to 1", { ms: 2800, f: wire(pS, sinus) }, "Tall spike: atrium. It comes before every QRS."], ["JET, lead II", "fast narrow QRS", { ms: 2800, f: X.add(X.ps(460, 70, 0.13), X.sum(junc)) }, "Rate 200. P waves are lost in the QRS and T."], ["Atrial wire", "slower than the QRS, dissociated", { ms: 2800, f: wire(pJ, junc) }, "Tall spikes at 130 march through small ventricular ones at 200: AV dissociation."]]);
   }
 
-  FIGURES.push.apply(FIGURES, VENTWAVE.figures.concat(ECGWAVE.figures, ARTWAVE.figures, HFWAVE.figures, CKRTWAVE.figures, CIRCWAVE.figures, PLEXWAVE.figures, PDWAVE.figures, ACSWAVE.figures, CAREWAVE.figures, SEDWAVE.figures, PNDWAVE.figures));
+  FIGURES.push.apply(FIGURES, VENTWAVE.figures.concat(ECGWAVE.figures, ARTWAVE.figures, HFWAVE.figures, CKRTWAVE.figures, CIRCWAVE.figures, PLEXWAVE.figures, PDWAVE.figures, ACSWAVE.figures, CAREWAVE.figures, SEDWAVE.figures, PNDWAVE.figures, NEWWAVE.figures));
   FIGURES.push(
     K.fig("bd-order", ["The protocol in order", order, ["brain-death-pathway"], "Saudi Center for Organ Transplantation protocol. Intervals: 24 h for 37 weeks to 30 days, 12 h for 31 days to 18 years."]),
     K.fig("bd-apnoea", ["Apnea test", apnoea, ["brain-death-pathway"], "The rise in PaCO₂ is drawn at about 3 mmHg a minute. Use the measured blood gas, not elapsed time."]),

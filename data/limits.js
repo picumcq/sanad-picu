@@ -21,7 +21,7 @@ var LIMITS = {
   amio: ["Amiodarone", "5 mg/kg IV/IO; bolus in cardiac arrest, over 20–60 min with a pulse", "300 mg", PALS],
   amioInf: ["Amiodarone infusion", "5–15 mcg/kg/min", "15 mg/kg/day or 2.2 g/day in total", PALS],
   lido: ["Lidocaine", "1 mg/kg IV/IO, may repeat every 5 min", "100 mg", "Harriet Lane 2026, resuscitation table (3 mg/kg in total)"],
-  atro: ["Atropine, bradycardia", "0.02 mg/kg IV/IO, may repeat once", "0.5 mg", "Harriet Lane 2026, resuscitation table (1 mg in total)"],
+  atro: ["Atropine", "0.02 mg/kg IV/IO. Bradycardia: minimum 0.1 mg, may repeat once. Before intubation: no minimum", "0.5 mg", "Harriet Lane 2026, resuscitation table (1 mg in total)"],
   procain: ["Procainamide", "15 mg/kg IV over 30–60 min", "Stop for QRS widening by half or hypotension", "Manual of Pediatric Cardiac Care"],
   esmo: ["Esmolol", "500 mcg/kg IV over 1 min, then 50–250 mcg/kg/min", "1000 mcg/kg/min (reported)", HL],
   shock: ["Cardioversion / defibrillation", "Cardioversion 0.5–1 then 2 J/kg; defibrillation 2 then 4 J/kg", "10 J/kg or the adult energy", "AHA/AAP PALS 2025"],

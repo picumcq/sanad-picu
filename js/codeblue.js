@@ -55,7 +55,7 @@ var CodeBlue = (function () {
 
   /* ---------- Doses: from the emergency sheet table ---------- */
   function energy(n) { var w = h.weight(); if (!w) return n === 0 ? "2 J/kg" : n === 1 ? "4 J/kg" : "4–10 J/kg"; var e = PICUCalc.shockEnergy(w); return n === 0 ? e.defibFirst + " J" : n === 1 || e.defibMax === e.defibSecond ? e.defibSecond + " J" : e.defibSecond + "–" + e.defibMax + " J"; }
-  function row(name) { return RESUS[0].rows.concat(RESUS[1].rows).find(function (r) { return r.name === name; }); }
+  function row(name) { var r = RESUS[0].rows.concat(RESUS[1].rows).find(function (r) { return r.name === name; }); r = Dose.neoRow(r, h.age && h.age()); return r; }
   function dose(name, max) {
     var r = row(name), w = h.weight(); if (!w) return r.d + " " + r.unit + "/kg";
     var b = Dose.bolus(max ? Object.assign({}, r, { max: max }) : r, r.d, w), v = r.unit !== "mL" && b.volume != null && !/dilute/.test(r.concName || "") ? " = " + Dose.num(b.volume) + " mL" : "";

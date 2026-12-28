@@ -13,19 +13,23 @@ A normal PaCO₂ in a tachypneic child is a warning sign of ventilatory failure.
 Hypoxemia refractory to oxygen indicates shunt: it requires PEEP, not higher FiO₂.`,
 a: `Define failure criteria when starting support: whom to call, at what FiO₂, and by what time.
 Wean FiO₂ to 0.4 or less first, then flow or pressure. Restart feeds once work of breathing is stable.` },
-"bronchiolitis": { n: `Peak severity is day 3–5. Highest risk: under 6 weeks, born before 32 weeks, chronic lung disease, hemodynamically significant heart disease, neuromuscular disease, immunodeficiency.
+"bronchiolitis": { n: `Peak severity is day 3–5.
+Highest risk: under 6 weeks, born before 32 weeks, chronic lung disease, hemodynamically significant heart disease, neuromuscular disease, immunodeficiency
 Apnea can be the only sign in young or preterm infants.
 HFNC 2 L/kg/min; most responders show lower heart and respiratory rates within 60–90 min.`,
 m: `Continuous SpO₂ and heart rate on respiratory support; feeds and urine output charted.
 Target SpO₂ 90–92% or above. Higher targets are unnecessary in an improving infant.
 Check sodium in any infant on IV fluids: ADH secretion is increased, so use isotonic fluid at about two-thirds of maintenance.
 On CPAP start at 5–7 cmH₂O and reassess within the hour.`,
-w: `Bronchiolar edema, mucus and sloughed epithelium cause air trapping and atelectasis. Smooth muscle spasm is minimal, so bronchodilators, corticosteroids and epinephrine have no sustained benefit.
+w: `Bronchiolar edema, mucus and sloughed epithelium cause air trapping and atelectasis.
+Smooth muscle spasm is minimal, so bronchodilators, corticosteroids and epinephrine have no sustained benefit
 Nasal obstruction markedly increases work of breathing in obligate nasal breathers, so gentle suction before feeds is important.
-Antibiotics are indicated only for proven or strongly suspected bacterial infection. Bacterial co-infection is common in ventilated infants: obtain an airway culture.`,
+Antibiotics are indicated only for proven or strongly suspected bacterial infection.
+Bacterial co-infection is common in ventilated infants: obtain an airway culture`,
 a: `Feed by NG tube on HFNC if stable; stop for marked distress or anticipated intubation.
 Wean once FiO₂ is 0.4 or less and work of breathing has improved: stop HFNC in one step or halve it, per unit policy.
-Discharge when feeding above about three-quarters of normal, SpO₂ stable in room air during sleep, and the family knows the warning signs. Cough can persist 3–4 weeks.
+Discharge when feeding above about three-quarters of normal, SpO₂ stable in room air during sleep, and the family knows the warning signs.
+Cough can persist 3–4 weeks
 Review RSV prophylaxis (nirsevimab, maternal vaccine) for the next season.` },
 "status-asthmaticus": { n: `Life-threatening: silent chest, SpO₂ below 92% in room air, exhaustion, confusion, or a normal or rising PaCO₂.
 Salbutamol toxicity: lactate above 4 mmol/L, tachycardia, hypokalemia, tremor.
@@ -34,12 +38,15 @@ m: `Work of breathing, air entry and mental status every 15–20 min in the firs
 ECG, potassium every 4–6 h, lactate and glucose during IV or continuous beta-agonists.
 During mechanical ventilation monitor the flow waveform: expiratory flow must return to zero before the next breath. Measure auto-PEEP with an expiratory hold.
 BP during magnesium.`,
-w: `Bronchospasm, edema and mucus plugging cause dynamic hyperinflation. Tidal breathing near total lung capacity increases work of breathing and flattens the diaphragm.
+w: `Bronchospasm, edema and mucus plugging cause dynamic hyperinflation.
+Tidal breathing near total lung capacity increases work of breathing and flattens the diaphragm
 Hyperinflation impairs venous return. Positive pressure after intubation further reduces preload, causing sudden hypotension.
 Rising lactate on high-dose salbutamol is usually a drug effect. Further salbutamol then worsens dyspnea.`,
 a: `Step down in reverse order of what was added: stop IV agents first, then space nebulizers from hourly to 2-, 3- and 4-hourly.
 Corticosteroid for 3–5 days in total; no taper is needed for a short course.
-Before discharge: inhaler technique with spacer, a daily controller, a written action plan and review within 48 h. Any PICU admission identifies high-risk asthma.` },
+Before discharge:
+- Inhaler technique with spacer, a daily controller, a written action plan and review within 48 h
+- Any PICU admission identifies high-risk asthma` },
 "pards": { n: `Severity (PALICC-2):
 >> Invasive | Mild | Severe
 > OI | 4 to below 16 | 16 or more
@@ -51,7 +58,8 @@ m: `Severity (OI or OSI) at 4 h, then at least daily.
 SpO₂ 92–97% in mild to moderate disease; 88–92% is accepted in severe disease with optimized PEEP.
 pH above 7.20 with permissive hypercapnia, unless there is raised ICP, severe pulmonary hypertension or ventricular failure.
 Daily fluid balance; aim to avoid a cumulative overload above 10%.`,
-w: `Increased capillary permeability causes protein-rich edema that inactivates surfactant. The aerated lung volume is reduced ("baby lung") and prone to overdistension.
+w: `Increased capillary permeability causes protein-rich edema that inactivates surfactant.
+The aerated lung volume is reduced ("baby lung") and prone to overdistension
 PEEP maintains recruitment; insufficient PEEP causes cyclic atelectasis, excessive PEEP compresses capillaries and increases right ventricular afterload.
 Prone positioning redistributes ventilation to the dorsal lung, where most perfusion remains.`,
 a: `If still severe after 24–48 h, re-evaluate for a treatable cause: infection, effusion, cardiac failure, fluid overload.
@@ -88,7 +96,9 @@ m: `Temperature curve, FiO₂, drain output and swing; CRP every 48 h.
 Ultrasound is preferred to CT to follow fluid and loculations. CT is for abscess, necrosis or surgical planning.
 Fever can persist up to a week despite adequate drainage; the clinical trend is more informative.`,
 w: `The effusion progresses from exudative to fibrinopurulent to organizing stage over 1–2 weeks. Fibrinolytics are effective in the fibrinopurulent stage.
-Necrotizing pneumonia follows pulmonary vascular thrombosis. PVL-producing S. aureus and pneumococcus are typical; minimize pleural instrumentation because of the risk of bronchopleural fistula.
+Necrotizing pneumonia follows pulmonary vascular thrombosis.
+PVL-producing S. aureus and pneumococcus are typical
+Minimize pleural instrumentation because of the risk of bronchopleural fistula
 Hemolysis, thrombocytopenia and AKI with pneumococcus indicate hemolytic uremic syndrome.`,
 a: `Remove the drain when output is below 1–2 mL/kg/day and the child is improving.
 Total antibiotics are usually 2–4 weeks, guided by response.
@@ -159,9 +169,10 @@ Never induce vomiting after hydrocarbon ingestion.` },
 Shock index (HR ÷ systolic) that remains elevated after fluid is a warning sign.
 Blood volume is about 80 mL/kg; hypotension occurs after loss of approximately 30%.`,
 m: `Every 5–10 min initially: heart rate, pulses, capillary refill, mental status, liver edge, lung bases.
-Targets: capillary refill 2 s or less, urine output above 1 mL/kg/h (0.5 in older children), falling lactate, MAP above the 5th centile or higher.
+Targets: capillary refill 2 s or less, urine output above 1 mL/kg/h (0.5 in older children), falling lactate, MAP above the 5th percentile or higher.
 Early point-of-care echo: contractility, filling, effusion, right heart.`,
-w: `Oxygen delivery = cardiac output × oxygen content. Stroke volume reserve is limited in children, so output depends on heart rate, until tachycardia limits diastolic filling.
+w: `Oxygen delivery = cardiac output × oxygen content.
+Stroke volume reserve is limited in children, so output depends on heart rate, until tachycardia limits diastolic filling
 Intense vasoconstriction masks low output. Normal BP with cool extremities is compensated shock.
 Four mechanisms: hypovolemic, cardiogenic, distributive, obstructive. Mechanisms often coexist.`,
 a: `Reassess the mechanism at 1 h. Deterioration with fluid suggests cardiogenic shock, tamponade or pneumothorax.
@@ -171,9 +182,10 @@ Document the first lactate, time of antibiotics and time of vasoactive start.` }
 Antibiotics: within 1 h in shock, within 3 h when sepsis is possible but there is no shock.
 Vasoactive-Inotropic Score above 15–20 indicates severe shock.`,
 m: `Capillary refill, pulse volume and extremity temperature to guide therapy; lactate every 1–2 h until it is falling.
-MAP between the 5th and 50th centile for age, or higher, is a reasonable goal.
+MAP between the 5th and 50th percentile for age, or higher, is a reasonable goal.
 Glucose, ionized calcium and potassium every 2–4 h. Serial echo is more informative than a single central venous pressure.`,
-w: `Children, especially infants, often have myocardial depression with high systemic vascular resistance, so epinephrine is preferred in cold shock. Norepinephrine is preferred in vasodilatory shock.
+w: `Children, especially infants, often have myocardial depression with high systemic vascular resistance, so epinephrine is preferred in cold shock.
+Norepinephrine is preferred in vasodilatory shock
 Capillary leak persists for 24–48 h; fluid given later mainly contributes to edema.
 Fluid beyond volume responsiveness increases the risk of respiratory failure and AKI.`,
 a: `Source control as soon as safe, ideally within 6–12 h: drainage, debridement, removal of infected catheters.
@@ -225,16 +237,21 @@ On octreotide monitor glucose, bowel perfusion, heart rate and liver enzymes.`,
 w: `The thoracic duct carries chylomicrons, protein and T lymphocytes. Leakage results from ductal injury or elevated central venous pressure.
 Losses cause malnutrition, immunodeficiency and thrombosis in addition to fluid depletion.
 Medium-chain triglycerides are absorbed directly into the portal vein, reducing lymph flow while maintaining nutrition.`,
-a: `Typical stepwise treatment: low-fat MCT feed for 5–7 days, then NPO with parenteral nutrition and octreotide, then lymphatic imaging with embolization or duct ligation at about 2–4 weeks.
+a: `Typical stepwise treatment:
+- Low-fat MCT feed for 5–7 days
+- Then NPO with parenteral nutrition and octreotide
+- Then lymphatic imaging with embolization or duct ligation at about 2–4 weeks
 Treat venous obstruction or elevated right heart pressure first.
-Low-fat diet: 2 to 6 weeks by center and anatomy. Evidence for the short course does not include Fontan patients.` },
+Low-fat diet: 2 to 6 weeks by center and anatomy. The short course does not apply to Fontan patients.` },
 "svt": { n: `Infant above 220/min, child above 180/min, fixed rate, absent or abnormal P waves, abrupt onset and termination.
 Adenosine requires rapid injection into a large proximal vein.
 Synchronized shock: 0.5–1 J/kg, then 2 J/kg.`,
 m: `Run a 12-lead before, and a continuous strip during, every maneuver: the strip is diagnostic.
 In prolonged SVT assess liver function, blood gas, lactate and echo for tachycardia-induced cardiomyopathy.
 Repeat the 12-lead in sinus rhythm to assess for a delta wave.`,
-w: `Most childhood SVT is a re-entrant circuit involving the AV node. Transient AV block terminates it; if flutter waves appear, the AV node is not part of the circuit.
+w: `Most childhood SVT is a re-entrant circuit involving the AV node.
+Transient AV block terminates it
+If flutter waves appear, the AV node is not part of the circuit
 Infants can have SVT for a day or more with only poor feeding and pallor.
 Verapamil can cause cardiovascular collapse in infants; avoid it. In pre-excited atrial fibrillation adenosine, digoxin and verapamil are dangerous.`,
 a: `Vagal options: ice to the face for 10–20 s (never cover the mouth, no eye pressure), modified Valsalva in older children.
@@ -273,7 +290,8 @@ Avoid rapid changes in PaCO₂ and sodium.`,
 w: `Four overlapping components: brain injury, myocardial dysfunction, systemic ischemia–reperfusion response and the precipitating cause.
 Cerebral autoregulation is impaired, so perfusion is pressure-dependent; even brief hypotension causes secondary injury.
 Hyperoxia after reperfusion increases oxidative injury. Hypocapnia causes cerebral vasoconstriction.`,
-a: `Do not predict outcome before 72 h after rewarming and clearing sedation, and never from a single test. Combine examination, EEG, MRI (day 3–7), evoked potentials and biomarkers.
+a: `Do not predict outcome before 72 h after rewarming and clearing sedation, and never from a single test.
+Combine examination, EEG, MRI (day 3–7), evoked potentials and biomarkers
 Search for the cause: arrhythmic, structural, metabolic, genetic, toxic; in sudden unexplained arrest screen the family.
 Plan rehabilitation from day 1.` },
 "ph-crisis": { n: `Crisis: pulmonary pressure close to or above systemic, falling output, falling SpO₂ if there is a shunt.
@@ -282,7 +300,8 @@ Methemoglobin below 3–5% on nitric oxide.`,
 m: `Target pH 7.35–7.45 or slightly above, PaCO₂ 35–40 mmHg, high SpO₂, normothermia and adequate sedation.
 Monitor central venous pressure and diastolic BP: right coronary perfusion depends on systemic pressure.
 Pre-oxygenate and pre-sedate before suction and any procedure.`,
-w: `Hypoxia, acidosis, pain and hypothermia cause pulmonary vasoconstriction. Right ventricular dilation shifts the septum to the left, reducing output of both ventricles.
+w: `Hypoxia, acidosis, pain and hypothermia cause pulmonary vasoconstriction.
+Right ventricular dilation shifts the septum to the left, reducing output of both ventricles
 This can progress to cardiac arrest within minutes, so prevention is the priority.
 Overdistension and atelectasis both increase pulmonary vascular resistance; target normal functional residual capacity.`,
 a: `Never discontinue nitric oxide or a prostacyclin abruptly. Reduce in steps to 1 ppm. Sildenafil, orally or IV, helps to prevent rebound.
@@ -295,7 +314,8 @@ m: `Balanced single-ventricle circulation: SpO₂ 75–85%, PaCO₂ 40–45 mmHg
 Monitor femoral pulses, urine output, abdominal signs and BP after starting; adverse effects are fever, flushing and hypotension.
 Two secure IV lines for prostaglandin. Never interrupt the infusion.`,
 w: `Three patterns: duct-dependent pulmonary flow (cyanosis), duct-dependent systemic flow (shock), or duct-dependent mixing (transposition).
-In duct-dependent systemic flow excess oxygen lowers pulmonary vascular resistance and diverts flow from the systemic circulation. High SpO₂ with rising lactate indicates pulmonary overcirculation.
+In duct-dependent systemic flow excess oxygen lowers pulmonary vascular resistance and diverts flow from the systemic circulation.
+High SpO₂ with rising lactate indicates pulmonary overcirculation
 Transposition with an intact septum needs an urgent balloon septostomy, even with a patent duct.`,
 a: `Treat for sepsis at the same time until proven otherwise.
 Intubate for transport with apnea, high-dose prostaglandin or prolonged transfer.
@@ -338,7 +358,7 @@ a: `Hemodynamic collapse: thrombolysis, catheter or surgical removal, or ECMO, d
 Anticoagulate for about 3 months if the risk factor has resolved, longer if persistent or unprovoked.
 Thrombophilia testing after the acute phase, guided by hematology.` },
 "hypertensive-emergency": { n: `Emergency = severe BP (usually well above stage 2) with organ injury: brain, retina, heart, kidney. Urgency = same BP without organ injury.
-First 8 h: reduce by no more than 25% of the planned reduction. Reach the target, about the 95th centile, over 24–48 h.
+First 8 h: reduce by no more than 25% of the planned reduction. Reach the target, about the 95th percentile, over 24–48 h.
 Cuff bladder: width at least 40% of arm circumference.`,
 m: `Arterial line for infusions. Repeat manual BP in the arm and a leg to exclude coarctation.
 Pupils, vision, headache and level of consciousness hourly.
@@ -368,10 +388,13 @@ Second-line drugs are equally effective.`,
 m: `Glucose immediately; sodium, calcium, magnesium, drug levels.
 Continuous EEG if consciousness does not recover 30–60 min after convulsions stop, or during neuromuscular blockade.
 Monitor ventilation after the second benzodiazepine, and BP during phenytoin, barbiturate and propofol.`,
-w: `With ongoing seizure, GABA-A receptors are internalized and NMDA receptors are upregulated. Benzodiazepine efficacy declines progressively, so late or inadequate doses fail.
+w: `With ongoing seizure, GABA-A receptors are internalized and NMDA receptors are upregulated.
+Benzodiazepine efficacy declines progressively, so late or inadequate doses fail
 After 30 min BP and glucose fall while metabolic demand remains high, causing neuronal injury.
 Underdosing is the most common treatment error.`,
-a: `Anesthetic phase: midazolam infusion titrated to EEG for 24–48 h, then slow wean over 12–24 h; add ketamine, barbiturate or ketogenic diet for breakthrough seizures.
+a: `Anesthetic phase:
+- Midazolam infusion titrated to EEG for 24–48 h, then slow wean over 12–24 h
+- Add ketamine, barbiturate or ketogenic diet for breakthrough seizures
 Assess for the cause: missed doses, fever, CNS infection, autoimmune, metabolic, toxic, structural.
 Under 2 years or drug-resistant: pyridoxine trial. Provide a home rescue plan.` },
 "encephalopathy-coma": { n: `GCS 8 or less, falling by 2 or more, or no gag: protect the airway.
@@ -392,7 +415,8 @@ HSV encephalitis: acyclovir 14–21 days.`,
 m: `GCS and pupils hourly for 24 h; head circumference in infants.
 Sodium every 6–12 h: SIADH, salt wasting and DI can all occur. Restrict fluid only for proven SIADH, never in shock.
 Creatinine and hydration on acyclovir with vancomycin.`,
-w: `Bacterial lysis releases cell-wall components that cause inflammation, edema and vasculitis. Dexamethasone attenuates this response, so it is effective only before or with the first antibiotic dose.
+w: `Bacterial lysis releases cell-wall components that cause inflammation, edema and vasculitis.
+Dexamethasone attenuates this response, so it is effective only before or with the first antibiotic dose
 Infarction from vasculitis explains seizures and focal signs after day 2–3.
 HSV causes necrotizing temporal lobe encephalitis. Delay in acyclovir worsens neurological outcome.`,
 a: `Image and repeat LP if there is no response at 48 h, a resistant pneumococcus or a neonatal Gram-negative infection.
@@ -400,7 +424,7 @@ Hearing test before discharge or within 4 weeks: cochlear ossification can devel
 Contact prophylaxis and notification for meningococcus and Hib.` },
 "peds-stroke": { n: `Pediatric NIHSS on arrival and hourly. Imaging target within 1 h.
 Thrombectomy may be possible up to 6–24 h in large-vessel occlusion, in a specialized center.
-Treat BP in ischemic stroke only if well above the 95th centile or for thrombolysis.`,
+Treat BP in ischemic stroke only if well above the 95th percentile or for thrombolysis.`,
 m: `Neurological checks every 15 min for 2 h, then hourly for 24 h.
 SpO₂ above 94%, temperature below 37.5 °C, glucose 4–10 mmol/L, supine unless ICP is raised.
 Infarct over half of the middle cerebral artery territory: edema peaks at day 2–4. Discuss craniectomy in the first 24 h, or repeat imaging over 72 h.`,
@@ -463,7 +487,7 @@ Antiseizure treatment is usually short-term; stop when the trigger and imaging c
 > 1 | Sits comfortably, sleeps ;; No change
 > 2 | Irritable, unable to sit, settles only supine ;; Review within days
 > 3 | Unable to tolerate lying, disturbed sleep ;; Urgent review, check CK
-> 4 | As grade 3, with fever, dehydration or CK above 1000 IU/L ;; HDU or PICU
+> 4 | As grade 3, with fever, dehydration or CK above 1000 IU/L ;; PICU or intermediate care
 > 5 | Organ failure: respiratory, renal or circulatory ;; PICU
 Grades 4 and 5 are status dystonicus. Dark urine suggests rhabdomyolysis.
 Common triggers: infection, pain, drug change, device failure.`,

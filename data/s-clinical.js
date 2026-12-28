@@ -35,8 +35,8 @@ Escalate per local PEWS policy; this is the original Brighton score.`,
     bands: [
       [0, 2, "Routine — continue routine observations and monitoring."],
       [3, 4, "Increased observation — increase frequency of observations, inform nurse in charge / treating team."],
-      [5, 6, "Urgent review — urgent review by treating team / critical care outreach; consider HDU."],
-      [7, 13, "Emergency — emergency response: immediate senior / PICU review, continuous monitoring, prepare for HDU/PICU transfer."]
+      [5, 6, "Urgent review — urgent review by treating team / critical care outreach; consider intermediate care."],
+      [7, 13, "Emergency — emergency response: immediate senior / PICU review, continuous monitoring, prepare for PICU or intermediate care transfer."]
     ]
   },
 

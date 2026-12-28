@@ -13,10 +13,10 @@ Object.assign(PATHWAY_CONTENT, {
 • Associated injuries: cervical spine, thoracic, abdominal, long bone with blood loss
 • Intoxication contributing to low GCS`,
     investigations: `Bedside: continuous ECG, SpO₂, ETCO₂, arterial line; hourly pupils and GCS; bedside glucose.
-• Laboratory: CBC, coagulation, type and crossmatch, U&E, calcium, magnesium, osmolality, blood gas, lactate.
+• Laboratory: CBC, coagulation, type and crossmatch, electrolytes, creatinine, calcium, magnesium, osmolality, blood gas, lactate.
 • CT head (and C-spine as indicated) once stabilized — do not delay resuscitation for imaging.
 • ICP monitoring is recommended in severe TBI with abnormal CT (Brain Trauma Foundation 2019).
-• Treat ICP above **20 mmHg**; maintain CPP at least **40 mmHg**, target **40–50 mmHg** by age.
+• Treat ICP above **20 mmHg**; maintain CPP at least **40 mmHg**, and higher with age (table under Act).
 • Neurosurgical review of all imaging; consider repeat CT with deterioration or unexplained ICP rise.`,
     treatment: `1. Neuroprotective RSI and ventilation: avoid hypoxia and hypotension at induction; ventilate to PaCO₂ **35–40 mmHg** — no prophylactic hyperventilation.
 2. Head up 30 degrees, head midline, loose ETT ties, adequate sedation and analgesia; treat pain and agitation.
@@ -37,11 +37,13 @@ Object.assign(PATHWAY_CONTENT, {
 • Mannitol in a hypotensive, hypovolemic child can precipitate cardiovascular collapse.
 • Prophylactic hypothermia is not recommended to improve outcome.
 • Missing non-accidental injury, cervical spine injury or extracranial bleeding as the cause of hypotension.`,
-    sources: `Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition. Pediatr Crit Care Med. 2019 (Brain Trauma Foundation).`
+    sources: `Kochanek PM, Tasker RC, Carney N, et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition: Update of the Brain Trauma Foundation Guidelines. Pediatr Crit Care Med. 2019;20(3S Suppl 1):S1-S82. DOI: 10.1097/PCC.0000000000001735. PMID: 30829890.
+Kochanek PM, Tasker RC, Bell MJ, et al. Management of Pediatric Severe Traumatic Brain Injury: 2019 Consensus and Guidelines-Based Algorithm for First and Second Tier Therapies. Pediatr Crit Care Med. 2019;20(3):269-279. DOI: 10.1097/PCC.0000000000001737. PMID: 30830015.
+Comprehensive Critical Care: Pediatric, 3rd ed. SCCM; 2025, chapter 43.`
   },
   "status-epilepticus": {
     presentation: `Convulsive seizure lasting ≥ 5 minutes, or repeated seizures without regaining consciousness — a time-critical emergency.
-• Most prolonged seizures are febrile, infective, metabolic or due to missed antiepileptic doses; new-onset refractory status needs a cause hunt.
+• Most prolonged seizures are febrile, infective, metabolic or due to missed antiepileptic doses; new-onset refractory status needs a search for the cause.
 • Monitor for non-convulsive status after convulsions stop: ongoing coma or subtle movements need EEG.
 • ABCDE: airway, high-flow oxygen, glucose check immediately; do not delay first-line treatment for imaging.`,
     differentials: `• Hypoglycemia, hyponatremia, hypocalcemia, hypomagnesemia
@@ -51,7 +53,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Genetic / metabolic epilepsy syndromes (e.g. Dravet), inborn errors of metabolism
 • Psychogenic non-epileptic events — but treat as status until proven otherwise`,
     investigations: `Bedside: glucose immediately, temperature, SpO₂, ECG, blood pressure; blood gas with electrolytes and lactate.
-• Laboratory: CBC, U&E, calcium, magnesium, phosphate, LFTs, antiepileptic levels if on therapy, toxicology as indicated.
+• Laboratory: CBC, electrolytes, creatinine, calcium, magnesium, phosphate, liver function tests, antiepileptic levels if on therapy, toxicology as indicated.
 • Cultures and empiric antimicrobials if infection suspected; LP only when safe and stabilized.
 • Continuous EEG monitoring once convulsions stop if not waking, paralyzed, or on infusion therapy.
 • MRI brain when stabilized in new-onset or refractory status; CT urgently if trauma, focal signs or raised ICP concern.`,
@@ -76,7 +78,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Suspected encephalitis or autoimmune cause: escalate investigations and discuss immunotherapy with neurology.`,
     pitfalls: `• Under-dosing benzodiazepines and repeating them beyond two doses instead of moving to second-line therapy.
 • Stopping at clinical convulsions: non-convulsive seizures continue in a substantial minority — use EEG.
-• Valproate in undiagnosed metabolic / mitochondrial disease or liver failure can be harmful — check history and LFTs.
+• Valproate in undiagnosed metabolic / mitochondrial disease or liver failure can be harmful — check history and liver function tests.
 • Phenytoin is ineffective in toxin-induced seizures and must not be given IV rapidly in instability; fosphenytoin is preferred.
 • Delaying treatment to obtain imaging or LP.`,
     sources: `Brophy GM et al. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society). Neurocrit Care. 2012;17:3-23. DOI: 10.1007/s12028-012-9695-z. PMID: 22528274.
@@ -86,7 +88,7 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
   "encephalopathy-coma": {
     presentation: `Acute encephalopathy: altered consciousness, behavior or cognition developing over hours to days; coma is unrousable unresponsiveness.
 • Severity markers: GCS ≤ 8, abnormal pupils or posturing, seizures, abnormal respiratory pattern, signs of raised ICP.
-• Causes are often reversible — hypoglycemia, sepsis, toxins, metabolic derangement — so a structured ABCDE plus cause hunt is urgent.
+• Causes are often reversible — hypoglycemia, sepsis, toxins, metabolic derangement — so a structured ABCDE plus a search for the cause is urgent.
 • Protect the airway early if GCS ≤ 8, bulbar signs or hypoventilation.`,
     differentials: `• Hypoglycemia and other metabolic: uremia, liver failure / hyperammonemia, electrolyte disturbance, inborn errors
 • Sepsis and CNS infection: meningitis, encephalitis, cerebral malaria where relevant
@@ -95,7 +97,10 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 • Seizures: non-convulsive status epilepticus, post-ictal state
 • Autoimmune encephalitis, hypertensive encephalopathy / PRES`,
     investigations: `Bedside: glucose immediately, pupils, GCS, temperature, blood gas with lactate and electrolytes.
-• Laboratory: CBC, U&E, LFTs, ammonia, calcium, magnesium, coagulation, cultures, toxicology, antiepileptic levels; save serum and urine for metabolic testing.
+• Laboratory:
+- CBC, electrolytes, creatinine, calcium, magnesium, liver function tests, ammonia
+- Coagulation, cultures, toxicology, antiseizure drug levels
+- Save serum and urine for metabolic testing
 • Give empiric antimicrobials (and acyclovir if encephalitis possible) without waiting for LP or imaging if infection is suspected.
 • CT head if focal signs, trauma, raised ICP concern or unexplained coma; MRI when stable for finer diagnosis.
 • EEG to exclude non-convulsive status; LP when safe (no focal signs, no coagulopathy, hemodynamically stable) — never delay antimicrobials for LP.
@@ -107,7 +112,9 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 - Full reversal: **naloxone 100 mcg/kg IV (max 2 mg)**
 4. If CNS infection is possible, give age-appropriate empiric antibiotics plus **acyclovir** for encephalitis cover without delay.
 5. Raised ICP signs: head up 30 degrees, hyperosmolar therapy with **3% saline 2–5 mL/kg IV (max 250 mL)**, urgent imaging and neurosurgical discussion.
-6. Hyperammonemia: stop protein feeds, give IV glucose to suppress catabolism, seek metabolic advice urgently — ammonia scavengers and dialysis are specialist decisions.
+6. Hyperammonemia:
+- Stop protein feeds, give IV glucose to suppress catabolism, seek metabolic advice urgently
+- Ammonia scavengers and dialysis are specialist decisions
 7. Avoid sedatives that obscure examination unless needed for safety, ventilation or ICP control; document neurology before sedation where possible.`,
     escalation: `• GCS ≤ 8, falling GCS, abnormal pupils or posturing: PICU, neuroprotective ventilation, urgent imaging.
 • Refractory hyperammonemia, liver failure or suspected metabolic crisis: discuss early with metabolic / liver center — transfer may be time-critical.
@@ -122,7 +129,9 @@ National Institute for Health and Care Excellence. Epilepsies in children, young
 Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
   },
   "meningitis": {
-    presentation: `Bacterial meningitis: fever, headache, neck stiffness, photophobia, altered consciousness; infants show irritability, poor feeding, bulging fontanelle and seizures.
+    presentation: `Bacterial meningitis:
+- Fever, headache, neck stiffness, photophobia, altered consciousness
+- Infants show irritability, poor feeding, bulging fontanelle and seizures
 • Meningococcal disease may present with purpuric rash, shock and DIC — treat as sepsis simultaneously.
 • Encephalitis adds prominent behavior change, focal neurology and seizures, often with less neck stiffness.
 • Severity markers: coma, status epilepticus, shock, raised ICP, hyponatremia (SIADH).`,
@@ -133,7 +142,7 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • Tuberculous or fungal meningitis in immunocompromised or exposed children
 • Non-accidental injury or metabolic encephalopathy mimicking meningism`,
     investigations: `Bedside: ABCDE, glucose, GCS and pupils; do not delay antibiotics for investigations.
-• Laboratory: CBC, U&E, CRP, coagulation, blood gas, lactate, blood culture, meningococcal / pneumococcal PCR.
+• Laboratory: CBC, electrolytes, creatinine, CRP, coagulation, blood gas, lactate, blood culture, meningococcal / pneumococcal PCR.
 • LP when safe: opening pressure, MCS, Gram stain, culture, viral PCR, protein, glucose with paired blood glucose, lactate.
 • Defer LP if: GCS reduced or fluctuating, focal neurology, seizures not yet controlled, coagulopathy, hemodynamic instability, or signs of raised ICP.
 • CT before LP only for focal signs, papilledema or coma — imaging must not delay antibiotics.
@@ -152,7 +161,8 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 > [0.25-12] 3 months to 12 years | **10–15 mg/kg**
 > [12-] Over 12 years | **10 mg/kg**
 - Keep well hydrated. Adjust for kidney function.
-4. Give **dexamethasone 0.15 mg/kg IV q6h (max 10 mg)** with or just before the first antibiotic dose where pneumococcal or Hib meningitis is suspected, per local policy; continue only if confirmed as indicated.
+4. Give **dexamethasone 0.15 mg/kg IV q6h (max 10 mg)** with or just before the first antibiotic dose where pneumococcal or Hib meningitis is suspected, per local policy
+- Continue only if confirmed as indicated
 5. Treat seizures, correct hypoglycemia and electrolytes; manage raised ICP per the TBI / raised ICP principles.
 6. Droplet precautions until 24 h of effective therapy; notify public health and arrange contact prophylaxis for meningococcal / Hib disease.
 7. Narrow therapy on culture / PCR results with microbiology advice; typical bacterial courses are 7–14 days by organism.`,
@@ -168,8 +178,13 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
     sources: `National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. NICE Guideline NG240. 2024.`
   },
   "peds-stroke": {
-    presentation: `Pediatric stroke is uncommon but time-critical: acute focal deficit — hemiparesis, facial droop, speech disturbance, ataxia, visual loss — or seizures and encephalopathy in infants.
-• Arterial ischemic stroke predominates; risk factors include congenital heart disease, sickle cell disease, arteriopathy (including post-varicella), prothrombotic states and infection.
+    presentation: `Time-critical: acute focal deficit, or seizures and encephalopathy in an infant:
+- Hemiparesis, facial droop, speech disturbance
+- Ataxia, visual loss
+• Risk factors for arterial ischemic stroke:
+- Congenital heart disease, sickle cell disease
+- Arteriopathy, including post-varicella
+- Prothrombotic states, infection
 • Hemorrhagic stroke presents with headache, vomiting, reduced consciousness and seizures, often from AVM or coagulopathy.
 • Score severity with the Pediatric NIH Stroke Scale (PedNIHSS) in children able to cooperate.`,
     differentials: `• Hemiplegic migraine
@@ -180,7 +195,7 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 • Intracranial tumor or hemorrhage`,
     investigations: `Bedside: ABCDE, glucose (exclude hypoglycemia mimic), PedNIHSS, GCS, blood pressure in both arms where feasible.
 • Urgent neuroimaging: MRI brain with MRA is preferred; CT / CTA if MRI unavailable or the child is unstable, to exclude hemorrhage and large-vessel occlusion.
-• Laboratory: CBC, coagulation, U&E, glucose; sickle cell status; consider thrombophilia and inflammatory markers as directed.
+• Laboratory: CBC, coagulation, electrolytes, creatinine, glucose; sickle cell status; consider thrombophilia and inflammatory markers as directed.
 • ECG and echocardiogram for cardioembolic source; carotid / neck vessel imaging for arteriopathy or dissection.
 • EEG if seizures or diagnostic doubt; LP only after imaging and if infection remains a concern.`,
     treatment: `1. ABCDE:
@@ -191,7 +206,8 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 2. Urgent stroke / neurology and hematology consultation — treatment decisions in pediatric stroke are specialist-led.
 3. Thrombolysis is generally NOT recommended in children outside specialist consultation and protocol settings; do not give adult-protocol alteplase routinely.
 4. Mechanical thrombectomy may be considered in selected children with large-vessel occlusion at an experienced center — early referral is essential.
-5. Once hemorrhage is excluded, start **aspirin 3–5 mg/kg PO (max 300 mg)** daily for arterial ischemic stroke unless a cardioembolic or dissection indication for anticoagulation is decided by specialists.
+5. Arterial ischemic stroke, hemorrhage excluded: **aspirin 3–5 mg/kg PO (max 300 mg)** daily
+- Unless specialists choose anticoagulation for a cardioembolic source or dissection
 6. Sickle cell stroke: transfuse within hours, even before the MRI, with hematology.
 >> Hemoglobin | Do
 > Below 100 g/L | Simple red blood cell transfusion now, not above 110 g/L ;; Recheck within 2 h, then exchange
@@ -207,7 +223,8 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 - Anticoagulate in most cases, with heparin first if bleeding is a worry. Ear or mastoid cause, bleeding, trauma or recent surgery: decide as a team.
 - Not anticoagulated: repeat imaging in 3–7 days.
 - Fluids, head up 30°, treat infection and seizures. Monitor vision and ICP.`,
-    escalation: `• Large-vessel occlusion: immediate discussion with a thrombectomy-capable center; time windows are extrapolated from adult practice and decisions are individualized.
+    escalation: `• Large-vessel occlusion: immediate discussion with a thrombectomy-capable center
+- Time windows are individualized in children
 • Reduced consciousness, malignant MCA edema or hemorrhage: PICU, raised-ICP management, neurosurgery.
 • Recurrent events or progressive arteriopathy: tertiary neurology / hematology work-up.
 • Arrange early rehabilitation, and screen swallowing before oral intake in children with bulbar or severe deficits.`,
@@ -231,14 +248,22 @@ Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Ma
 • Myasthenia gravis (fatigable, ocular signs, reflexes preserved)
 • Critical illness polyneuropathy / myopathy, hypokalemia, periodic paralysis
 • Spinal cord compression — image urgently if a sensory level or sphincter signs are present`,
-    investigations: `Bedside: serial forced vital capacity (FVC) and negative inspiratory force where age allows, cough and gag assessment, continuous cardiac monitoring for autonomic dysfunction.
-• Laboratory: CBC, U&E (monitor potassium), LFTs, CK; infectious screen as indicated (Campylobacter, EBV, CMV, influenza, Mycoplasma).
+    investigations: `Bedside:
+- Serial forced vital capacity (FVC), negative inspiratory force where age allows
+- Cough and gag assessment
+- Continuous cardiac monitoring for autonomic dysfunction
+• Laboratory:
+- CBC, electrolytes (monitor potassium), creatinine, liver function tests, CK
+- Infectious screen as indicated (Campylobacter, EBV, CMV, influenza, Mycoplasma)
 • LP: raised protein with normal leukocytes (albuminocytological dissociation) — may be normal in the first week.
 • MRI spine with contrast if diagnosis uncertain or cord pathology possible: cauda equina root enhancement supports GBS.
 • Nerve conduction studies / EMG support the diagnosis but are not needed before treatment in a classic presentation.
 • Baseline ECG, and immunoglobulin A level before IVIG (IgA deficiency risk).`,
-    treatment: `1. Admit for monitoring: continuous ECG and BP, serial FVC; intubate electively for falling FVC (roughly **< 20 mL/kg**), weak cough, bulbar failure or hypoxia — do not wait for exhaustion.
-2. Give **IVIG total 2 g/kg IV** divided over 2–5 days as first-line disease-modifying therapy — start within 2 weeks of onset where possible (EAN/PNS 2023).
+    treatment: `1. Admit for monitoring:
+- Continuous ECG and BP, serial FVC
+- Intubate electively for falling FVC (roughly **< 20 mL/kg**), weak cough, bulbar failure or hypoxia
+- Do not wait for exhaustion
+2. Give **IVIG total 2 g/kg IV** divided over 2–5 days as first-line disease-modifying therapy — start within 2 weeks of onset where possible.
 3. Plasma exchange is an equally effective alternative in larger children — choose with neurology; do NOT combine or routinely repeat IVIG after exchange.
 4. Corticosteroids are NOT effective in GBS and are not recommended.
 5. Supportive care: VTE prophylaxis by age, physiotherapy, splinting, eye care, bowel and bladder care, early enteral nutrition.
@@ -247,10 +272,11 @@ Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Ma
     escalation: `• Respiratory decline, bulbar failure or significant autonomic instability: PICU.
 • Rapid progression, atypical features or no improvement: neurology review, reconsider myelitis / AFM, repeat imaging.
 • Prolonged ventilation: tracheostomy discussion, rehabilitation referral, psychological support for child and family.
-• Treatment-related fluctuation (deterioration after initial improvement within 8 weeks): discuss repeat immunotherapy with neurology — evidence is limited.`,
+• Treatment-related fluctuation (deterioration after initial improvement within 8 weeks): discuss repeat immunotherapy with neurology.`,
     pitfalls: `• Waiting for respiratory failure instead of elective intubation on falling FVC and bulbar signs.
 • Giving corticosteroids as disease-modifying therapy — they do not help.
-• Repeating IVIG routinely or combining IVIG with plasma exchange (exchange removes the IVIG). A second IVIG course is specifically not recommended (EAN/PNS 2023).
+• Repeating IVIG routinely: a second course is not recommended
+• Combining IVIG with plasma exchange: the exchange removes the IVIG
 • Missing spinal cord compression or transverse myelitis because GBS was assumed.
 • Under-treating pain and autonomic instability; sudden bradycardia can occur with suctioning — pre-oxygenate and monitor.`,
     sources: `Leonhard SE et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. Nat Rev Neurol. 2019;15:671-683. DOI: 10.1038/s41582-019-0250-9. PMID: 31541214.

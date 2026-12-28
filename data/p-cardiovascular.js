@@ -3,7 +3,11 @@
 Object.assign(PATHWAY_CONTENT, {
   "undifferentiated-shock": {
     presentation: `Shock is inadequate tissue perfusion and oxygen delivery — the cause may not be obvious at presentation.
-Signs: tachycardia, prolonged capillary refill **> 2 s**, mottled or cool peripheries, weak pulses, altered mental state, oliguria, metabolic acidosis with raised lactate.
+Signs:
+- Tachycardia, weak pulses
+- Capillary refill **> 2 s**, mottled or cool extremities
+- Altered mental state, oliguria
+- Metabolic acidosis with raised lactate
 Hypotension is a LATE sign in children — a normal blood pressure does not exclude shock.
 Classify by examination: cold shock (narrow pulse pressure, cool) vs warm shock (bounding pulses, wide pulse pressure, flash capillary refill).
 ABCDE first: do not delay resuscitation to complete the diagnostic work-up.`,
@@ -15,17 +19,19 @@ ABCDE first: do not delay resuscitation to complete the diagnostic work-up.`,
 • Duct-dependent systemic circulation in the neonate (coarctation, hypoplastic left heart)`,
     investigations: `Bedside: continuous ECG, SpO₂, BP (correct cuff size), capillary refill, core–peripheral temperature gap, glucose.
 Point-of-care gas with lactate — **lactate ≥ 2 mmol/L** abnormal, **≥ 4 mmol/L** severe; trend matters more than one value.
-Laboratory: CBC, U&E, LFT, coagulation, CRP, blood culture, cross-match, troponin/BNP if cardiac cause suspected.
+Laboratory: CBC, electrolytes, creatinine, liver function tests, coagulation, CRP, blood culture, cross-match, troponin/BNP if cardiac cause suspected.
 Bedside echocardiography / IVC and cardiac ultrasound — single most useful test to phenotype shock.
-ECG and CXR; consider CT or surgical review if an occult source (abdomen, bleeding) is suspected.`,
+ECG and chest radiograph; consider CT or surgical review if an occult source (abdomen, bleeding) is suspected.`,
     treatment: `1. High-flow oxygen, two large-bore IV or IO access, continuous monitoring; treat hypoglycemia.
-2. Fluid bolus **10–20 mL/kg** balanced crystalloid (max per bolus per local policy), reassess after each bolus — stop if hepatomegaly, crackles or worsening oxygen requirement.
+2. Fluid bolus **10–20 mL/kg** balanced crystalloid (max per bolus per local policy), reassess after each bolus
+- Stop if hepatomegaly, crackles or worsening oxygen requirement
 3. If fluid-refractory, start vasoactive support — do not delay for central access; peripheral or IO infusion is acceptable initially.
-4. **Epinephrine 0.05–0.3 mcg/kg/min** infusion for cold shock; **norepinephrine 0.05–0.3 mcg/kg/min** for warm shock, titrated to perfusion and age-appropriate MAP.
+4. **Epinephrine 0.05–0.3 mcg/kg/min** infusion for cold shock
+- **Norepinephrine 0.05–0.3 mcg/kg/min** for warm shock, titrated to perfusion and age-appropriate MAP
 5. Give broad-spectrum antibiotics within 1 hour if sepsis is possible, after blood cultures if this does not delay them.
 6. Correct hypocalcemia, hypokalemia and hypoglycemia — all worsen myocardial performance.
 7. Reassess phenotype with echo and escalate early (see Escalation) if perfusion does not improve.`,
-    escalation: `Escalate to PICU consultant and senior help at recognition — shock in children progresses rapidly.
+    escalation: `Escalate to PICU attending and senior help at recognition — shock in children progresses rapidly.
 Fluid-refractory or catecholamine-dependent shock → PICU admission, arterial and central access, consider intubation with a hemodynamically careful induction.
 Obstructive cause → immediate definitive procedure (pericardiocentesis, chest drain) and OR / surgical involvement.
 Refractory cardiogenic or septic shock → discuss early with an ECMO center before multi-organ failure is established.`,
@@ -38,7 +44,8 @@ Refractory cardiogenic or septic shock → discuss early with an ECMO center bef
 Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.`
   },
   "septic-shock": {
-    presentation: `Septic shock is the cardiovascular-dysfunction subset of sepsis — infection with life-threatening organ dysfunction (the Phoenix framework, adopted by the Surviving Sepsis Campaign Children 2026 update): perfusion failure despite fluid, or a vasoactive requirement.
+    presentation: `Septic shock: infection with life-threatening organ dysfunction and cardiovascular dysfunction (Phoenix)
+Perfusion failure despite fluid, or a vasoactive requirement
 Cold shock (more common in younger children): cool mottled peripheries, capillary refill **> 2 s**, weak pulses, narrow pulse pressure.
 Warm shock: bounding pulses, flash capillary refill, wide pulse pressure, warm peripheries — easily mistaken for normal perfusion.
 Red flags: altered consciousness, lactate **≥ 4 mmol/L**, refractory hypotension, purpuric rash (meningococcal disease).
@@ -50,30 +57,38 @@ ABCDE, sepsis-6 style bundle and senior help from the first minute.`,
 • Duct-dependent lesion or obstructive shock in the neonate
 • Toxic shock syndrome — rash, mucosal changes, profound vasodilation`,
     investigations: `Blood culture before antibiotics (do not delay antibiotics **> 45 min** for investigations), lactate, gas, glucose.
-CBC, U&E, LFT, coagulation, CRP/procalcitonin per local policy, type and crossmatch.
-Source hunt: urinalysis and culture, CXR, LP when stable, wound / line review, imaging as indicated.
+CBC, electrolytes, creatinine, liver function tests, coagulation, CRP/procalcitonin per local policy, type and crossmatch.
+Identify the source: urinalysis and culture, chest radiograph, LP when stable, wound / line review, imaging as indicated.
 Bedside echo to phenotype (vasodilated vs myocardial dysfunction) and guide vasoactive choice.
-Serial lactate and, if a central line is in the superior vena cava, ScvO₂ — follow the trend alongside lactate and perfusion (**≥ 70%** is the traditional goal; do not chase it alone).
+Serial lactate and, if a central line is in the superior vena cava, ScvO₂
+Follow the trend alongside lactate and perfusion (**≥ 70%** is the traditional goal; do not chase it alone)
 Reassess fluid responsiveness and overload signs after every bolus.`,
-    treatment: `1. Oxygen, IV/IO access × 2, monitoring; measure lactate early (a strong recommendation in SSC 2026) and take blood cultures before antibiotics if this causes no delay; antibiotics within **1 hour** of recognition.
-2. Fluid boluses **10–20 mL/kg** balanced crystalloid, reassessing after each; up to **40–60 mL/kg in the first hour** where intensive care is available and there are no signs of overload.
+    treatment: `1. Oxygen, IV/IO access × 2, monitoring
+- Measure lactate early and take blood cultures before antibiotics if this causes no delay
+- Antibiotics within **1 hour** of recognition
+2. Fluid boluses **10–20 mL/kg** balanced crystalloid, reassessing after each
+- Up to **40–60 mL/kg in the first hour** where intensive care is available and there are no signs of overload
 3. Fluid-refractory shock → start vasoactive infusion peripherally or via IO while central access is secured.
 4. Cold shock: **epinephrine 0.05–0.3 mcg/kg/min**. Warm shock: **norepinephrine 0.05–0.3 mcg/kg/min**. Titrate to perfusion, capillary refill and MAP.
-5. Catecholamine-resistant shock: SSC 2026 found insufficient evidence for or against hydrocortisone. Give it where adrenal insufficiency is suspected or proven: **hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h.
+5. Catecholamine-resistant shock with suspected or proven adrenal insufficiency:
+- **Hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h
 6. Correct glucose, ionized calcium and potassium; transfuse if hemoglobin is low with ongoing poor oxygen delivery per local threshold.
 7. Source control early — drain collections, remove infected lines, surgical review where indicated.`,
-    escalation: `Any child needing vasoactives → PICU; inform the consultant at recognition, not after deterioration.
-Fluid- and catecholamine-refractory shock → add a second agent (e.g. vasopressin or milrinone per phenotype and local policy), arterial line, echo / POCUS-guided management (SSC 2026 conditionally supports POCUS-guided resuscitation).
-Consider intubation and ventilation to reduce work of breathing and oxygen consumption — use a cautious induction with vasoactives running and avoid etomidate (SSC 2026 suggests against it).
-Once resuscitated and intubated, SSC 2026 suggests a conservative **SpO₂ 88–92%** target — not for cyanotic heart disease, severe anemia, hemoglobinopathy, low output or acute brain injury.
+    escalation: `Any child needing vasoactives → PICU; inform the attending at recognition, not after deterioration.
+Fluid- and catecholamine-refractory shock:
+- Add a second agent, e.g. vasopressin or milrinone, by phenotype and local policy
+- Arterial line, ultrasound-guided management
+Consider intubation and ventilation to reduce work of breathing and oxygen consumption — use a cautious induction with vasoactives running and avoid etomidate.
+Once resuscitated and intubated, an **SpO₂ target of 88–92%** is acceptable
+- Not in cyanotic heart disease, severe anemia, hemoglobinopathy, low output or acute brain injury
 Refractory shock with worsening lactate / multi-organ failure → early ECMO center discussion (septic shock is an accepted ECLS indication in children).
-Begin individualized rehabilitation during the acute illness, and arrange post-discharge assessment for post-sepsis sequelae (new SSC 2026 recommendations).`,
+Begin individualized rehabilitation during the acute illness, and arrange post-discharge assessment for post-sepsis sequelae.`,
     pitfalls: `• Antibiotics delayed by imaging, LP or line insertion
 • Fluid overload from un-reassessed boluses — hepatomegaly and crackles are stop signs
 • Missing warm shock because the peripheries are warm
 • Missing meningococcal disease or a surgical source (necrotizing soft tissue infection, perforated viscus)
 • No stress-dose steroid considered in catecholamine-resistant shock or known adrenal suppression
-• Routine procalcitonin-guided antibiotic de-escalation — SSC 2026 advises against it where antimicrobial stewardship programs are in place`,
+• Routine procalcitonin-guided antibiotic de-escalation where an antimicrobial stewardship program is in place`,
     sources: `Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.
 National Institute for Health and Care Excellence. Suspected sepsis in under 16s: recognition, diagnosis and early management. NICE guideline NG254. 2025.`
   },
@@ -90,8 +105,8 @@ ABCDE; sit up if in pulmonary edema and not hypotensive; involve cardiology earl
 • Pericardial tamponade — muffled sounds, pulsus paradoxus, enlarged cardiac silhouette
 • Sepsis with myocardial depression; severe anemia; thyrotoxicosis`,
     investigations: `ECG — low voltage, ST changes, ischemic pattern (ALCAPA), arrhythmia.
-CXR — cardiomegaly, pulmonary edema, pleural effusions.
-Laboratory: troponin, BNP / NT-proBNP, lactate, blood gas, CBC, U&E, LFT, viral studies per cardiology.
+Chest radiograph — cardiomegaly, pulmonary edema, pleural effusions.
+Laboratory: troponin, BNP / NT-proBNP, lactate, blood gas, CBC, electrolytes, creatinine, liver function tests, viral studies per cardiology.
 **Urgent echocardiography** — function, effusion, coronary origins, structural lesions; this defines management.
 Continuous ECG monitoring — myocarditis carries a high arrhythmia and arrest risk.
 Cardiac MRI and biopsy only after stabilization, directed by cardiology.`,
@@ -100,7 +115,8 @@ Cardiac MRI and biopsy only after stabilization, directed by cardiology.`,
 3. Hypotension: add **epinephrine 0.02–0.1 mcg/kg/min** (low-dose inotropy) or norepinephrine per echo phenotype and cardiology advice.
 4. Diurese pulmonary edema: **furosemide 0.5–1 mg/kg IV** (max **40 mg** per dose) once perfusion allows.
 5. Treat arrhythmias promptly (see SVT / bradycardia pathways) — rhythm may be the primary problem.
-6. Non-invasive ventilation for pulmonary edema if tolerated; intubate cautiously — positive pressure and induction agents can precipitate collapse, have vasoactives running first.`,
+6. Non-invasive ventilation for pulmonary edema if tolerated
+- Intubate cautiously — positive pressure and induction agents can precipitate collapse, have vasoactives running first`,
     escalation: `All cardiogenic shock → PICU with cardiology co-management.
 Worsening lactate, refractory arrhythmia or escalating inotropes → discuss mechanical support early: VA-ECMO is the standard bridge to recovery in fulminant myocarditis.
 Tamponade → immediate pericardiocentesis / surgical drainage.
@@ -129,8 +145,8 @@ Continuous arterial, central venous and (where placed) left atrial monitoring is
     investigations: `Continuous trends: arterial BP, CVP, heart rate/rhythm, urine output, core–peripheral temperature gap.
 Serial gases with lactate and ScvO₂ / SvO₂ — target venous saturation **≥ 70%** (single-ventricle targets differ, see below).
 **Echocardiography** for any unexplained LCOS — function, effusion, residual shunt or obstruction, coronary flow.
-ECG / rhythm review and pacing-wire check; CXR for effusion, collapse and line position.
-CBC, coagulation, U&E, ionized calcium, magnesium, glucose; drain volumes charted hourly.`,
+ECG / rhythm review and pacing-wire check; chest radiograph for effusion, collapse and line position.
+CBC, coagulation, electrolytes, creatinine, ionized calcium, magnesium, glucose; drain volumes charted hourly.`,
     treatment: `1. Optimize preload cautiously: small **5–10 mL/kg** aliquots guided by filling pressures and echo — overfilling a post-bypass ventricle worsens output.
 2. Inodilator:
 >> Drug | Rate
@@ -142,7 +158,7 @@ CBC, coagulation, U&E, ionized calcium, magnesium, glucose; drain volumes charte
 5. Reduce oxygen consumption: adequate sedation, treat fever, consider neuromuscular blockade in severe LCOS.
 6. Restore AV synchrony with pacing wires if rhythm is the problem (see JET pathway).
 7. Single-ventricle (post-Norwood) physiology: target saturations **75–85%**, avoid hyperoxia and hyperventilation, which steal systemic output.`,
-    escalation: `Rising lactate or escalating support despite the above → consultant cardiac intensivist and surgeon review; re-image for a residual lesion.
+    escalation: `Rising lactate or escalating support despite the above → review by the attending cardiac intensivist and surgeon; re-image for a residual lesion.
 Consider delayed sternal closure / reopening the chest for tamponade physiology or to improve compliance.
 Failure to separate from support or refractory LCOS → ECMO discussion early — post-cardiotomy ECLS outcomes are best before end-organ injury.
 Any sudden deterioration: call for help, open the chest if tamponade is suspected and the team is trained — do not wait for imaging.`,
@@ -156,7 +172,9 @@ Hoffman TM et al. Efficacy and safety of milrinone in preventing low cardiac out
 Extracorporeal Life Support Organization. ELSO Red Book. 6th ed. — post-cardiotomy ECLS.`
   },
   "postop-jet": {
-    presentation: `Junctional ectopic tachycardia: narrow-complex tachycardia, typically **170–260 bpm**, with AV dissociation or retrograde P waves, usually within the first **24–72 h** after congenital cardiac surgery.
+    presentation: `Junctional ectopic tachycardia, usually within the first **24–72 h** after congenital cardiac surgery:
+- Narrow-complex tachycardia, typically **170–260 bpm**
+- AV dissociation or retrograde P waves
 Commonest after Tetralogy of Fallot, AVSD, VSD and arterial switch repairs.
 Loss of AV synchrony plus rapid rate can drop cardiac output sharply, especially in an already low-output ventricle.
 Other post-operative arrhythmias: complete AV block, SVT, atrial flutter, sinus node dysfunction.
@@ -173,7 +191,9 @@ Review the inotrope chart: catecholamine dose is a common driver; wean if hemody
 Echo if output is compromised — exclude tamponade / residual lesion as the trigger.
 Continuous ST and rhythm monitoring; document rate, AV relationship and response to each intervention.`,
     treatment: `1. Reduce drivers: treat fever, pain and agitation; minimize catecholamine infusions as far as output allows.
-2. Correct electrolytes: keep **potassium ≥ 4 mmol/L** and **magnesium** in the high-normal range — **magnesium sulfate 25–50 mg/kg IV** (max **2 g**) over 30–60 min.
+2. Correct electrolytes:
+- Keep **potassium ≥ 4 mmol/L** and **magnesium** in the high-normal range
+- **Magnesium sulfate 25–50 mg/kg IV** (max **2 g**) over 30–60 min
 3. Active cooling to normothermia, or mild hypothermia to about **35–36 °C** per unit protocol, slows JET and buys control.
 4. **Amiodarone**, first-line for JET:
 >> Phase | Dose
@@ -196,7 +216,10 @@ New arrhythmia with sudden deterioration → exclude tamponade and residual lesi
   "chylothorax": {
     presentation: `Milky pleural effluent after cardiac surgery or central line insertion, typically appearing once enteral feeds (containing fat) are established.
 Drain losses can be large: hypovolemia, lymphopenia, hypogammaglobulinemia, malnutrition and electrolyte disturbance follow.
-Diagnosis is biochemical: one is enough: pleural **triglycerides above 1.2 mmol/L (110 mg/dL)**, lymphocytes above 80%, chylomicrons, or triglycerides higher than in serum.
+Biochemical diagnosis, any one in pleural fluid:
+- **Triglycerides above 1.2 mmol/L (110 mg/dL)**, or higher than in serum
+- Lymphocytes above 80%
+- Chylomicrons
 Highest risk after arch surgery, Glenn / Fontan pathways, and with central venous thrombosis or raised venous pressures (Fontan physiology tolerates it badly).
 Presents as rising drain output, persistent effusion, or respiratory compromise from re-accumulation.`,
     differentials: `• Simple post-operative pleural effusion / hemothorax — triglycerides low, not lymphocyte-rich
@@ -205,9 +228,9 @@ Presents as rising drain output, persistent effusion, or respiratory compromise 
 • Central venous thrombosis causing secondary chyle leak — image the veins
 • Congenital chylothorax (neonatal, non-surgical) — e.g. lymphatic dysplasia, trisomy 21`,
     investigations: `Pleural fluid: triglycerides, cholesterol, cell count and differential, chylomicrons, culture, protein.
-Laboratory: CBC with lymphocyte count, immunoglobulins, albumin, U&E, fat-soluble vitamin status if prolonged.
+Laboratory: CBC with lymphocyte count, immunoglobulins, albumin, electrolytes, creatinine, fat-soluble vitamin status if prolonged.
 Quantify drain losses in **mL/kg/day** — output **> 10 mL/kg/day** persisting beyond about a week predicts failure of conservative management.
-CXR / ultrasound for effusion size and drain position; echo for venous pressures and Fontan pathway.
+Chest radiograph / ultrasound for effusion size and drain position; echo for venous pressures and Fontan pathway.
 Ultrasound of the head and jugular veins in every case. High volume: consider a venogram even if the ultrasound is clear.
 Dietitian review from day one — losses are a nutritional emergency, not just a surgical one.`,
     treatment: `1. Drain the effusion if respiratory compromise; replace large losses and monitor electrolytes and albumin.
@@ -216,13 +239,14 @@ Dietitian review from day one — losses are a nutritional emergency, not just a
 - Above 20 mL/kg/day after the trial or on any day.
 - Above 10 mL/kg/day after 4–5 days on the diet.
 4. **Octreotide** infusion: start 1 mcg/kg/h, step up daily, up to 10 mcg/kg/h. Review at 48–72 h.
-- Two North American pathways start at 3 mcg/kg/h. The 2024 Work Group doubles it daily to 10.
-- Consensus steps are based on daily drain volume: fat-modified feed first, earlier pharmacotherapy if output is high (2022).
+- Usual start 3 mcg/kg/h. One option is to double it daily to 10.
+- Steps follow the daily drain volume: fat-modified feed first, earlier pharmacotherapy if output is high.
 5. Replace immunoglobulin and fat-soluble vitamins if losses are prolonged; monitor lymphopenia and infection risk.
 6. Treat any central venous thrombosis (anticoagulation) and optimize venous pressures — a leak will not seal against high downstream pressure.
 7. Drain out below 5 mL/kg/day. Once below 10 mL/kg/day, keep the MCT diet and count from that day. How long: see Feeds and nutrition.`,
     escalation: `Above 10 mL/kg/day after **7 days NPO**: refractory. Echo and catheter for a pressure problem, then a lymphatic center for imaging and embolization.
-High output persisting beyond **1–2 weeks** of maximal conservative therapy, or nutritional / immunological depletion → surgical referral for thoracic duct ligation or pleurodesis.
+High output beyond **1–2 weeks** of maximal conservative therapy, or nutritional or immunologic depletion:
+- Surgical referral for thoracic duct ligation or pleurodesis
 Fontan patients with chylothorax → urgent cardiology review; consider catheter study to find and treat a pressure problem or a ligatable lymphatic channel.
 Recurrent effusion with respiratory failure → re-drain, ventilatory support, and lymphatic imaging (MR lymphangiography) at a specialist center.
 Any signs of sepsis in an immunoglobulin- and lymphocyte-depleted child → treat early and aggressively.`,
@@ -243,7 +267,10 @@ Mery CM et al. Incidence and treatment of chylothorax after cardiac surgery in c
 Note: no randomised guideline exists for post-operative chylothorax management; dietary, octreotide and surgical steps reflect the practice patterns documented in the above cohort and standard pediatric cardiac surgical practice — verify against local protocol.`
   },
   "svt": {
-    presentation: `Supraventricular tachycardia: abrupt-onset regular narrow-complex tachycardia, usually **> 220 bpm** in infants and **> 180 bpm** in older children, with absent / abnormal P waves.
+    presentation: `Supraventricular tachycardia:
+- Abrupt-onset, regular, narrow-complex tachycardia
+- Usually **> 220 bpm** in infants, **> 180 bpm** in older children
+- Absent or abnormal P waves
 Infants present non-specifically: poor feeding, irritability, pallor, diaphoresis — prolonged SVT causes heart failure.
 Older children report palpitations, chest discomfort, dizziness; syncope is uncommon but serious.
 Key distinction at the bedside: stable vs unstable (hypotension, altered consciousness, heart failure, chest pain).
@@ -266,7 +293,7 @@ Adenosine response is itself diagnostic: termination suggests AV-node-dependent 
 - **adenosine 0.2 mg/kg IV** (max **12 mg**)
 - Still in SVT: a third dose, **adenosine 0.3 mg/kg IV (max 12 mg)**, and expert help
 5. Unstable: **synchronized cardioversion 0.5–1 J/kg** under sedation if it does not delay the shock; if unsuccessful, **2 J/kg**.
-6. Recurrent or refractory (2025 AHA/AAP options). Do not stack drugs without electrophysiology advice:
+6. Recurrent or refractory. Do not stack drugs without electrophysiology advice:
 >> Drug | Dose
 > Amiodarone | **5 mg/kg IV (max 300 mg)** over 20–60 min ;; Then **5–15 mcg/kg/min**
 > Procainamide | **15 mg/kg IV** over 30–60 min
@@ -299,13 +326,17 @@ Always ask first: is the airway open and is the child being ventilated effective
 12-lead ECG; in post-op patients, atrial electrogram via pacing wires clarifies AV relationship.
 Gas and electrolytes — potassium, calcium, magnesium; glucose; consider toxicology / drug levels (digoxin).
 Echo — function, effusion, structural disease; in congenital block, assess for hydrops history / dysfunction.
-Review every drug chart line for rate-slowing agents before attributing bradycardia to primary cardiac disease.`,
+Review the medication chart for rate-slowing agents before attributing bradycardia to primary cardiac disease.`,
     treatment: `1. Open the airway, give high-flow oxygen, ventilate effectively — most pediatric bradycardia resolves with oxygenation.
 2. Heart rate **< 60 bpm** with poor perfusion despite ventilation → start chest compressions.
 3. **Epinephrine 0.01 mg/kg IV/IO** (0.1 mL/kg of 0.1 mg/mL solution; max **1 mg**) every 3–5 min while the cause is treated.
 4. **Atropine 0.02 mg/kg IV** (min **0.1 mg**, max **0.5 mg** per dose) if vagal cause or primary AV block is likely — do not delay epinephrine for it.
-5. No response → epinephrine infusion titrated to rate and perfusion, or transcutaneous / transvenous pacing; post-op patients: pace via temporary epicardial wires.
-6. Treat the cause in parallel: hyperkalemia protocol, rewarming, antidotes (e.g. digoxin antibodies, glucagon for beta-blocker toxicity — specialist advice), neurosurgical help for raised ICP.`,
+5. No response → epinephrine infusion titrated to rate and perfusion, or transcutaneous / transvenous pacing
+- Post-op patients: pace via temporary epicardial wires
+6. Treat the cause in parallel:
+- Hyperkalemia protocol, rewarming
+- Antidotes with specialist advice: digoxin antibodies, glucagon for beta-blocker toxicity
+- Neurosurgery for raised ICP`,
     escalation: `Symptomatic bradycardia → resuscitation team, PICU and cardiology immediately.
 Postoperative AV block → cardiac surgical and cardiology review; daily pacing-wire threshold checks while wires remain.
 Block persisting **7–10 days** post-operatively, or congenital block with symptoms / ventricular dysfunction → permanent pacemaker pathway.
@@ -331,32 +362,36 @@ Attach defibrillator / monitor as soon as available without interrupting compres
 • Primary arrhythmia — long QT, WPW, myocarditis, cardiomyopathy, channelopathy`,
     investigations: `During CPR: continuous ECG rhythm checks every 2 min, waveform capnography (confirms tube position and CPR quality), pulse checks only at rhythm changes.
 Point-of-care gas, glucose, electrolytes and hemoglobin as soon as access allows — without stopping compressions.
-After ROSC (see Post-ROSC pathway): 12-lead ECG, CXR, echo, full labs, blood cultures if sepsis suspected.
+After ROSC (see Post-ROSC pathway): 12-lead ECG, chest radiograph, echo, full labs, blood cultures if sepsis suspected.
 In the post-cardiac-surgical child, be ready to open the chest — echo should not delay resternotomy if tamponade is likely.
 Document times, rhythms, drugs and shocks contemporaneously — a scribe is part of the team.`,
     treatment: `1. High-quality CPR: **100–120/min**, full recoil, few interruptions, 100% oxygen.
 >> Age | Depth, one-third of the chest | Diastolic BP, if arterial line
 > [0-1] Infant | About **4 cm** | **25 mmHg or more**
 > [1-] From 1 year | About **5 cm** | **30 mmHg or more**
-2. Non-shockable (asystole / PEA): **epinephrine 0.01 mg/kg IV/IO** (max **1 mg**) as soon as access is obtained, then every 3–5 min; hunt and treat the 4 Hs and 4 Ts.
+2. Non-shockable (asystole / PEA): **epinephrine 0.01 mg/kg IV/IO** (max **1 mg**) as soon as access is obtained, then every 3–5 min
+- Identify and treat the 4 Hs and 4 Ts
 3. Shockable (VF or pulseless VT). CPR for 2 min after each shock:
 >> Shock | Energy
 > First | **2 J/kg**
 > Second | **4 J/kg**
 > Later | **4 J/kg or more**, up to **10 J/kg**, not above the adult dose
-4. Give **epinephrine 0.01 mg/kg IV/IO** (max **1 mg**) during CPR after the 2nd shock, then every 3–5 min (AHA/AAP 2025). ERC teaches after the 3rd shock — follow your local course.
+4. Give **epinephrine 0.01 mg/kg IV/IO** (max **1 mg**) during CPR after the 2nd shock, then every 3–5 min.
 5. Refractory VF / pVT, after the 3rd shock, one of:
 >> Drug | Dose
 > Amiodarone | **amiodarone 5 mg/kg IV/IO** (max **300 mg**) ;; Up to 3 doses in total, later doses max **150 mg**
 > Lidocaine | **lidocaine 1 mg/kg IV/IO** (max **100 mg**)
-6. Secure the airway with a cuffed tracheal tube when skilled help allows; confirm with waveform capnography; once intubated, compressions are continuous with ventilation at **20–30 breaths/min**.
+6. Secure the airway with a cuffed tracheal tube when skilled help allows
+- Confirm with waveform capnography
+- Once intubated, compressions are continuous with ventilation at **20–30 breaths/min**
 7. Consider reversible causes at every cycle — in post-cardiac-surgery arrest, emergency resternotomy within 5 min if no ROSC.`,
-    escalation: `Call the full resuscitation team and PICU consultant at the start; assign a team leader, scribe and family liaison.
-No ROSC with a potentially reversible cause → early discussion of extracorporeal CPR (ECPR) where available — in-house cardiac arrests, especially post-surgical, are the strongest indication.
-Post-cardiac-surgery arrest → resternotomy trolley to the bedside immediately; open-chest CPR per unit protocol.
+    escalation: `Call the full resuscitation team and PICU attending at the start; assign a team leader, scribe and family liaison.
+No ROSC with a potentially reversible cause → early discussion of extracorporeal CPR (ECPR) where available
+In-house cardiac arrests, especially post-surgical, are the strongest indication
+Post-cardiac-surgery arrest → resternotomy cart to the bedside immediately; open-chest CPR per unit protocol.
 Decisions to stop: team-led, usually after at least 20–30 min of high-quality CPR without ROSC and no reversible cause.
 - Longer in hypothermia, toxins and ECPR candidates.
-- A single low end-tidal CO₂ value must not by itself determine termination (2025 AHA/AAP).`,
+- A single low end-tidal CO₂ value must not by itself determine termination.`,
     pitfalls: `• Pausing compressions for intubation, access or rhythm debates — quality CPR is the treatment
 • Hyperventilating after intubation — it raises intrathoracic pressure and reduces coronary perfusion
 • Wrong energy or unsynchronized / synchronized confusion: arrest rhythms get unsynchronized shocks
@@ -366,7 +401,8 @@ Decisions to stop: team-led, usually after at least 20–30 min of high-quality 
 European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation. 2025. PMID: 41117571.`
   },
   "post-rosc": {
-    presentation: `Return of spontaneous circulation starts a second, vulnerable phase — post-cardiac arrest syndrome: brain injury, myocardial dysfunction, systemic ischemia–reperfusion and the original precipitating cause.
+    presentation: `Return of spontaneous circulation starts a second, vulnerable phase
+Post-cardiac arrest syndrome: brain injury, myocardial dysfunction, systemic ischemia–reperfusion and the original precipitating cause
 Expect labile blood pressure, arrhythmias, seizures (often subclinical) and temperature instability in the first 6–24 h.
 Priorities: avoid secondary brain injury — no hypoxia, no hyperoxia, no hypotension, no hypo- or hypercapnia, no fever, no hypoglycemia.
 Myocardial stunning typically peaks early and recovers over 24–72 h if perfusion is protected.
@@ -379,22 +415,27 @@ Continuous monitoring, arterial line and neuroprotective ventilation from the mo
     investigations: `Continuous ECG, arterial BP, capnography, temperature; hourly urine output and neurology observations.
 First tests:
 - Gas with lactate trend, glucose, electrolytes
-- 12-lead ECG and CXR
+- 12-lead ECG and chest radiograph
 - Echo for function and cause
 EEG monitoring (continuous where available) — treat electrographic seizures, not just clinical ones.
 Neuroimaging once stable (CT acutely if a cause is sought; MRI for prognostication later, not in the first hours).
 Troponin, coagulation, CBC, cultures and cause-directed tests; document arrest duration and CPR quality for prognostication.`,
     treatment: `1. Titrate oxygen to SpO₂ **94–98%** — avoid both hypoxia and prolonged 100% oxygen after ROSC.
 2. Ventilate to normocapnia (PaCO₂ **4.7–6.0 kPa / 35–45 mmHg**); avoid hyperventilation unless there are signs of herniation.
-3. Maintain MAP above the 10th percentile for age (2025 AHA/AAP post-arrest target) — treat hypotension early with fluid aliquots **10 mL/kg** and vasoactive infusions (epinephrine or norepinephrine per echo phenotype).
-4. Active temperature control: prevent fever; target normothermia or controlled temperature per unit protocol for at least the first 24–72 h, with continuous core temperature monitoring and slow rewarming if cooled.
+3. Maintain MAP above the 10th percentile for age
+- Treat hypotension early with fluid aliquots **10 mL/kg** and vasoactive infusions (epinephrine or norepinephrine per echo phenotype)
+4. Active temperature control:
+- Prevent fever
+- Target normothermia or controlled temperature per unit protocol for at least the first 24–72 h, with continuous core temperature monitoring and slow rewarming if cooled
 5. Keep glucose in the normal range (avoid hypoglycemia absolutely); correct potassium, magnesium and calcium.
 6. Treat clinical and electrographic seizures: **levetiracetam** or phenytoin per local status protocol, with EEG confirmation where possible.
 7. Sedate, provide analgesia, and avoid unnecessary stimulation; involve the family early with honest, staged communication.`,
-    escalation: `All post-ROSC children → PICU consultant-led care; cardiology if a cardiac cause or dysfunction is present.
+    escalation: `All post-ROSC children → care led by the PICU attending; cardiology if a cardiac cause or dysfunction is present.
 Recurrent instability or refractory shock → ECMO discussion if a reversible cause remains.
 Failure to wake, status epilepticus or signs of raised ICP → neurology / neurosurgery input and EEG-guided management.
-Prognostication is deferred: no neuroprognostic conclusions before **72 h** and after confounders (sedation, temperature, metabolic) are cleared — involve the family and, where relevant, the organ-donation conversation only through the specialist team.`,
+Prognostication is deferred:
+- No neuroprognostic conclusions before **72 h** and after confounders (sedation, temperature, metabolic) are cleared
+- Involve the family and, where relevant, the organ-donation conversation only through the specialist team`,
     pitfalls: `• Leaving the child on 100% oxygen for hours after ROSC
 • Accepting "permissive" hypotension — post-arrest hypotension worsens brain injury
 • Missing non-convulsive seizures in a paralyzed or sedated child
@@ -405,12 +446,17 @@ Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 20
 Moler FW et al. Therapeutic Hypothermia after Out-of-Hospital Cardiac Arrest in Children (THAPCA). N Engl J Med. 2015.`
   },
   "ph-crisis": {
-    presentation: `Pulmonary hypertensive crisis: acute rise in pulmonary vascular resistance → right ventricular failure, falling cardiac output and profound hypoxemia, often within minutes.
+    presentation: `Pulmonary hypertensive crisis, often within minutes:
+- Acute rise in pulmonary vascular resistance
+- Right ventricular failure, falling cardiac output, profound hypoxemia
 Triggers: hypoxia, acidosis, pain / agitation, suctioning, intubation attempts, sepsis, and withdrawal of pulmonary vasodilator therapy.
-Typical settings: post-operative congenital heart disease (AVSD, TAPVC, truncus), persistent pulmonary hypertension of the newborn, chronic lung disease with pulmonary hypertension.
+Typical settings:
+- Postoperative congenital heart disease: AVSD, TAPVR, truncus
+- Persistent pulmonary hypertension of the newborn
+- Chronic lung disease with pulmonary hypertension
 Signs: sudden desaturation, systemic hypotension, raised CVP, bradycardia — bradycardia in a crisis is pre-terminal.
 This is a "call for help and treat in parallel" emergency — minutes matter.
-Underlying pulmonary hypertension is now defined hemodynamically as mean pulmonary artery pressure > 20 mmHg, with risk-stratified therapy per the WSPH 2024 pediatric framework; the crisis steps below are unchanged.`,
+Pulmonary hypertension: mean pulmonary artery pressure > 20 mmHg`,
     differentials: `• Airway / ventilator problem — displaced or obstructed tube, pneumothorax: always exclude first (DOPE)
 • Tamponade or residual lesion in the post-operative child
 • Pulmonary embolism or acute pulmonary hemorrhage
@@ -419,14 +465,20 @@ Underlying pulmonary hypertension is now defined hemodynamically as mean pulmona
 • Interruption of inhaled nitric oxide or prostacyclin delivery (pump / circuit failure)`,
     investigations: `Continuous SpO₂, arterial BP and CVP trends; gas — acidosis and hypercapnia both drive PVR up.
 Bedside echo: RV dilation and dysfunction, septal flattening / D-shaped LV, tricuspid regurgitation jet, effusion.
-CXR and ventilator check: tube position, pneumothorax, lung volumes (over-distension also raises PVR).
+Chest radiograph and ventilator check: tube position, pneumothorax, lung volumes (over-distension also raises PVR).
 Check the iNO / prostacyclin delivery system end-to-end before assuming drug failure.
 CBC, electrolytes, lactate; review sedation adequacy and recent trigger events (suction, handling, line change).`,
     treatment: `1. Call for help; give **100% oxygen** and hand-ventilate if needed — oxygen is a pulmonary vasodilator; exclude a tube / ventilator problem simultaneously.
-2. Deepen sedation and analgesia immediately (e.g. opioid bolus per chart) and give neuromuscular blockade — stop all stimulation, cluster care, no suction unless essential.
-3. Correct acidosis: optimize ventilation to a mild respiratory alkalosis short-term and correct metabolic acidosis; treat hypoxia, hypercapnia, hypothermia and hypocalcemia.
+2. Deepen sedation and analgesia immediately (e.g. opioid bolus per chart) and give neuromuscular blockade
+- Stop all stimulation, cluster care, no suction unless essential
+3. Correct acidosis:
+- Optimize ventilation to a mild respiratory alkalosis short-term and correct metabolic acidosis
+- Treat hypoxia, hypercapnia, hypothermia and hypocalcemia
 4. Start or maximize **inhaled nitric oxide** — typical starting dose **20 ppm** — and confirm delivery at the patient end.
-5. Support the systemic circulation to protect RV coronary perfusion: **norepinephrine** or vasopressin infusion per local protocol; avoid systemic vasodilators and avoid large fluid boluses — small **5–10 mL/kg** aliquots only if clearly underfilled.
+5. Support the systemic circulation to protect RV coronary perfusion:
+- **Norepinephrine** or vasopressin infusion per local protocol
+- Avoid systemic vasodilators and avoid large fluid boluses
+- Small **5–10 mL/kg** aliquots only if clearly underfilled
 6. Add a second pulmonary vasodilator with the PH team. Milrinone supports the RV if systemic pressure allows.
 >> Drug | Start
 > Epoprostenol IV | 1–2 ng/kg/min, then raise ;; Lasts 2–5 min: never let it run out
@@ -435,10 +487,14 @@ CBC, electrolytes, lactate; review sedation adequacy and recent trigger events (
 > Sildenafil IV | 2–4 mg/kg/day as an infusion, usually no bolus
 > Sildenafil, enteral | 0.3–0.5 mg/kg (max 20 mg) a dose ;; 4 times daily under 1 year, 3 times above
 - Low systemic pressure or poor V/Q match: choose an inhaled drug before an IV prostacyclin.
-- Do not go above 1 mg/kg a dose of enteral sildenafil in infants: more deaths were seen.
-7. Once stabilized: minimize triggers — pre-medicate before suction, maintain sedation, and wean iNO very slowly with a written plan. Sildenafil, enteral or IV, helps to prevent rebound.`,
-    escalation: `Any PH crisis → consultant intensivist and cardiology / pulmonary hypertension service immediately.
-Recurrent or refractory crisis → discuss inhaled prostacyclin escalation and transfer to a specialist PH / ECMO center; VA-ECMO is the rescue for refractory RV failure.
+- Do not go above 1 mg/kg a dose of enteral sildenafil in infants: higher doses are harmful.
+7. Once stabilized:
+- Minimize triggers
+- Pre-medicate before suction, maintain sedation, and wean iNO very slowly with a written plan
+- Sildenafil, enteral or IV, helps to prevent rebound`,
+    escalation: `Any PH crisis → attending intensivist and cardiology / pulmonary hypertension service immediately.
+Recurrent or refractory crisis → discuss inhaled prostacyclin escalation and transfer to a specialist PH / ECMO center
+VA-ECMO is the rescue for refractory RV failure
 Post-operative crisis with tamponade physiology → bedside echo and surgical review for resternotomy.
 Repeated crises → catheter laboratory review for residual lesions or a treatable anatomical problem.`,
     pitfalls: `• Suctioning or agitating the child during the crisis — stimulation perpetuates it
@@ -452,7 +508,8 @@ Ivy D, Rosenzweig EB, Abman SH, et al. Embracing the challenges of neonatal and 
 Hansmann G, Idorn L, Melicoff E, et al. Treatment of pulmonary hypertension in infants, children and young adults. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529. (Full text read: drug table and newborn table.)`
   },
   "duct-dependent": {
-    presentation: `The neonate whose systemic or pulmonary circulation depends on a patent ductus arteriosus — well at birth, collapsing as the duct closes, usually in the first days of life.
+    presentation: `The neonate whose systemic or pulmonary circulation depends on a patent ductus arteriosus
+Well at birth, collapsing as the duct closes, usually in the first days of life
 Duct-dependent systemic (coarctation, critical aortic stenosis, HLHS): shock, acidosis, weak / absent femoral pulses, differential saturations.
 Duct-dependent pulmonary (pulmonary atresia, critical pulmonary stenosis, severe Tetralogy): profound cyanosis unresponsive to oxygen, with a quiet chest.
 Mixed lesions (e.g. transposition) may show cyanosis with pulmonary overcirculation.
@@ -466,7 +523,7 @@ Any shocked or deeply cyanotic neonate: suspect a duct-dependent lesion, start p
     investigations: `Pre- and post-ductal saturations simultaneously (right hand and a foot) and four-limb blood pressures.
 Gas with lactate, glucose, ionized calcium; blood culture and septic screen — antibiotics run alongside prostaglandin.
 **Urgent echocardiography** — defines the lesion, ductal size and direction of flow; involve neonatal / cardiology teams immediately.
-CXR — heart size and lung fields (e.g. "egg on side" in transposition, pulmonary edema in obstructed TAPVC).
+Chest radiograph — heart size and lung fields (e.g. "egg on side" in transposition, pulmonary edema in obstructed TAPVC).
 Continuous temperature, ECG and saturation monitoring; prostaglandin causes apnea — airway equipment at the bedside.`,
     treatment: `1. ABCDE, oxygen titrated to the lesion once known — before diagnosis, avoid both profound hypoxia and indiscriminate 100% oxygen in a shocked neonate.
 2. Start **prostaglandin E1 (alprostadil)** as an IV infusion:
@@ -476,8 +533,13 @@ Continuous temperature, ECG and saturation monitoring; prostaglandin causes apne
 - Once the duct is open, wean to the lowest effective dose.
 3. Anticipate apnea: have intubation equipment ready; electively intubate for transport, apnea, or higher-dose infusions per local policy.
 4. Expect prostaglandin side effects: apnea, fever, flushing, hypotension — treat fever by dose review before assuming sepsis alone.
-5. Correct acidosis, hypoglycemia and hypocalcemia; cautious **10 mL/kg** fluid aliquots for poor perfusion, reassessing — duct-dependent systemic lesions are prone to pulmonary overcirculation once the duct opens.
-6. For single-ventricle / systemic duct physiology: target saturations **75–85%**, avoid hyperoxia and hyperventilation (they increase pulmonary steal), and keep hemoglobin adequate.
+5. Correct acidosis, hypoglycemia and hypocalcemia
+- Cautious **10 mL/kg** fluid aliquots for poor perfusion, reassessing
+- Duct-dependent systemic lesions are prone to pulmonary overcirculation once the duct opens
+6. Single-ventricle or duct-dependent systemic physiology:
+- Target saturations **75–85%**
+- Avoid hyperoxia and hyperventilation: they increase pulmonary overcirculation
+- Keep hemoglobin adequate
 7. Arrange urgent transfer to a cardiac center — prostaglandin buys time; it is not the treatment.`,
     escalation: `Immediate neonatal and pediatric cardiology involvement; transfer to a cardiac surgical center as soon as prostaglandin is running.
 Deterioration despite prostaglandin:

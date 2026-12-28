@@ -4,13 +4,13 @@
   var SY = "surgery";
   SYSTEMS.splice(SYSTEMS.findIndex(function (s) { return s.id === "cardiovascular"; }) + 1, 0, { id: SY, name: "Post Cardiac Surgery", icon: "" });
   var REF = {
-    pals: "Marino BS, Tabbutt S, MacLaren G, et al. Cardiopulmonary resuscitation in infants and children with cardiac disease. Circulation. 2018;137(22):e691-782.",
+    pals: "Marino BS, Tabbutt S, MacLaren G, et al. Cardiopulmonary Resuscitation in Infants and Children With Cardiac Disease: A Scientific Statement From the American Heart Association. Circulation. 2018;137(22):e691-e782. DOI: 10.1161/CIR.0000000000000524. PMID: 29685887.",
     prima: "Hoffman TM, Wernovsky G, Atz AM, et al. Milrinone in preventing low cardiac output syndrome. Circulation. 2003;107(7):996-1002. DOI: 10.1161/01.CIR.0000051365.81920.28",
     wern: "Wernovsky G, Wypij D, Jonas RA, et al. Postoperative course after the arterial switch operation. Circulation. 1995;92(8):2226-35.",
     ph: "Hansmann G, Idorn L, Melicoff E, et al. EPPVDN consensus on pediatric pulmonary hypertension. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529\nHansmann G, Koestenberger M, Alastalo TP, et al. 2019 consensus on paediatric pulmonary hypertension (EPPVDN). J Heart Lung Transplant. 2019;38(9):879-901. DOI: 10.1016/j.healun.2019.06.022",
     block: "Romer AJ, Tabbutt S, Etheridge SP, et al. Atrioventricular block after congenital heart surgery. J Thorac Cardiovasc Surg. 2019;157(3):1168-77. DOI: 10.1016/j.jtcvs.2018.09.142\nKruse K, Matsubara M, Schaeffer T, et al. Postoperative atrioventricular block. Eur J Cardiothorac Surg. 2025;67(3):ezaf059. DOI: 10.1093/ejcts/ezaf059",
     jet: "Sasikumar N, Kumar RK, Balaji S. Junctional ectopic tachycardia in children. Ann Pediatr Cardiol. 2021;14(3):372-81. DOI: 10.4103/apc.apc_35_21",
-    ohye: "Ohye RG, Sleeper LA, Mahony L, et al. Comparison of shunt types in the Norwood procedure. N Engl J Med. 2010;362:1980-92.",
+    ohye: "Ohye RG, Sleeper LA, Mahony L, et al. Comparison of shunt types in the Norwood procedure for single-ventricle lesions. N Engl J Med. 2010;362(21):1980-1992. DOI: 10.1056/NEJMoa0912461. PMID: 20505177.",
     clar: "Wessel DL, Berger F, Li JS, et al. Clopidogrel in infants with systemic-to-pulmonary-artery shunts. N Engl J Med. 2013;368(25):2377-84. DOI: 10.1056/NEJMoa1114588",
     vc: "Henry BM, Hsieh WC, Sanna B, et al. Vocal cord paralysis after surgical closure of a patent ductus arteriosus. Pediatr Cardiol. 2019;40(1):116-25. DOI: 10.1007/s00246-018-1967-8",
     jag: "Jaggers J, Winlaw D, Fuller S, et al. 2025 American Association for Thoracic Surgery Congenital Cardiac Surgery Working Group- Expert consensus document on the management of patients with pulmonary atresia with intact ventricular septum. J Thorac Cardiovasc Surg. 2025;170(2):336-352. DOI: 10.1016/j.jtcvs.2025.03.034. PMID: 40320005.",
@@ -33,9 +33,9 @@
   var LOW = "• Residual lesion: shunt, gradient, valve regurgitation, coronary lesion\n• Rhythm: JET, heart block, loss of AV synchrony\n• Tamponade or bleeding\n• Pulmonary hypertensive crisis\n• Myocardial stunning after bypass, nadir at 6–18 h";
 
   addPath("postop-approach", SY, "General Approach & Preparation", "milr miloLoad epiInf norInf vaso vol5 inoS cagl", {
-    presentation: "Postoperative physiology reflects four factors: **the preoperative lesion**, **the surgical changes**, **bypass-related injury** and **residual lesions**. Define all four before changing therapy.\nLow cardiac output is most likely 6–18 h after bypass.",
+    presentation: "Postoperative physiology reflects four factors:\n- **The preoperative lesion**, **the surgical changes**, **bypass-related injury** and **residual lesions**\n- Define all four before changing therapy\nLow cardiac output is most likely 6–18 h after bypass.",
     differentials: "Low output, in this order:\n| Question | Assess for | Action |\n| 1. Residual lesion? | Shunt, gradient, valve, coronary | Early echo; catheter lab or OR |\n| 2. Rhythm? | JET, block, slow junctional | 12-lead and atrial ECG; pacing, cooling, antiarrhythmic |\n| 3. Hypovolemia? | Low filling pressure, bleeding | 5–10 mL/kg, replace losses |\n| 4. Tamponade? | Rising CVP, narrow pulse pressure, drainage ceases | Echo, clear drains, re-exploration |\n| 5. Systolic dysfunction? | Reduced function, ischemia | Milrinone, low-dose epinephrine, calcium |\n| 6. High afterload? | Cool, mottled extremities, or right ventricular failure | Vasodilator, or the PH bundle |\n| 7. High demand? | Fever, pain, respiratory distress | Normothermia, sedation, ventilation |\n| 8. Refractory? | Rising lactate | ECMO, decided before arrest |",
-    investigations: "On arrival: blood gas with lactate, ionized calcium, potassium, magnesium, glucose, full blood count, platelets, fibrinogen, coagulation, chest radiograph, 12-lead ECG and an atrial ECG from the wires.\nThen blood gas and lactate every 1–2 h for 12 h, every 4 h after.\nEarly echocardiography for any unexpected course, before adding a second agent.",
+    investigations: "On arrival:\n- Blood gas with lactate, ionized calcium, potassium, magnesium, glucose\n- CBC, platelets, fibrinogen, coagulation\n- Chest radiograph, 12-lead ECG, atrial ECG from the wires\nThen blood gas and lactate every 1–2 h for 12 h, every 4 h after.\nEarly echocardiography for any unexpected course, before adding a second agent.",
     treatment: "1. Before arrival, complete the **Prepare** list below: bed, ventilator, pacemaker, drugs, blood products, staff.\n2. On arrival, connect ventilation and the arterial line first. Structured handover with one speaker and no concurrent tasks.\n3. Within 5 min: chest rise, end-tidal CO₂, BP waveform, rhythm, SpO₂, drains patent and on suction, pacing function.\n4. Document patient-specific targets at the bedside: SpO₂, BP, CVP or LAP, Hb, temperature, and escalation contacts.\n5. Keep vasoactive drugs unchanged for the first hour unless hemodynamics require a change.\n6. Restrict fluid to about half of maintenance on day 0 and include all flushes in the balance.\n7. Volume only in **5–10 mL/kg** aliquots, monitoring CVP or LAP during infusion.\n8. Early correction of ionized calcium, potassium (4 or more) and magnesium to prevent arrhythmia.\n9. Low output: apply the eight questions under **Differentials**, in order, before raising epinephrine.\n10. Plan extubation from the first hour: within 6 h for simple repairs, Glenn, Fontan and TOF if stable.",
     escalation: "Notify the surgeon for:\n- Drainage above 5 mL/kg/h for 2 h, or abrupt cessation with rising CVP\n- New ST change or ventricular ectopy\n- Loss of a shunt murmur\n- Lactate up by 1 mmol/L/h or more\n- Loss of pacing capture\nConsult the ECMO team when lactate rises on two vasoactive agents, not at arrest.\nIn cardiac arrest: early resternotomy and ECPR; see **Cardiac Arrest after cardiac surgery**.",
     pitfalls: "• Interpreting a high CVP as hypervolemia. It may reflect diastolic dysfunction, tamponade, PH or loss of AV synchrony.\n• Weaning support at 4 h on favorable hemodynamics, before the 6–18 h nadir.\n• Routine escalation of epinephrine. It promotes JET and increases oxygen demand.\n• Relying on SpO₂ alone in shunted or single-ventricle physiology.\n• Handover during line transfer.",
@@ -48,14 +48,14 @@
       ["evidence", "Routine prophylactic measures", "• **To prevent low output** after two-ventricle repair: milrinone 75 mcg/kg, then 0.75 mcg/kg/min. Levosimendan is an alternative.\n• **Not routine:** methylprednisolone in the bypass circuit, nitric oxide in the oxygenator.\n• **No tight glucose control.** Avoid hypoglycemia.\n• Red blood cells: stable two-ventricle repair, hold above Hb 70 g/L; single ventricle, hold above 90 g/L."]
     ]
   }, {
-    n: "Low output peaks at 6–18 h. Urine below 1 mL/kg/h, capillary refill above 3 s, narrow pulse pressure.\nVIS = dopamine + dobutamine + 100 × epinephrine + 10 × milrinone + 10,000 × vasopressin (units/kg/min) + 100 × norepinephrine. Above 20 in 24 h indicates high risk.",
+    n: "Low output peaks at 6–18 h. Urine below 1 mL/kg/h, capillary refill above 3 s, narrow pulse pressure.\nVIS = dopamine + dobutamine + 100 × epinephrine + 10 × milrinone + 10,000 × vasopressin (units/kg/min) + 100 × norepinephrine.\nAbove 20 in 24 h indicates high risk",
     m: "Continuous: ECG, arterial line, CVP, SpO₂, NIRS, core-to-toe temperature.\nHourly: drain output in mL/kg, urine output, lactate trend, pacing capture.\nDaily: pacing thresholds, weight, chest radiograph, line review, feeding plan.",
     w: "Bypass triggers systemic inflammation with capillary leak, vasodilation and platelet dysfunction.\nAortic cross-clamping causes systolic and diastolic myocardial stunning.\nReduced endothelial nitric oxide production predisposes to pulmonary vasoconstriction.",
     a: "Day 1: negative fluid balance if stable, sedation weaning, chest drain review, enteral feeding once lactate is normal.\nTwo failed interventions: repeat echocardiography or catheterization before adding a third agent.\nCounsel the family on the expected postoperative course."
   });
 
   addPath("postop-bleeding", SY, "Bleeding & Tamponade after Surgery", "prot plt ffp cryo rbc txa cagl vol5", {
-    presentation: "**Bleeding:** drains above 5 mL/kg/h, falling BP and Hb.\n**Tamponade:** drainage decreases or stops with rising CVP or LAP, narrow pulse pressure, tachycardia and rising lactate. Classic signs are often absent: localized clot may compress a single chamber.",
+    presentation: "**Bleeding:** drains above 5 mL/kg/h, falling BP and Hb.\n**Tamponade:**\n- Drainage decreases or stops with rising CVP or LAP, narrow pulse pressure, tachycardia and rising lactate\n- Classic signs are often absent: localized clot may compress a single chamber",
     differentials: "| | Surgical bleeding | Coagulopathy |\n| Coagulation profile | Normal | Abnormal |\n| Site | Drain, single site | Diffuse: lines, wound, airway |\n| Pattern | Sudden or persistent | Improves with products and rewarming |\n• Low output without tamponade: myocardial stunning, PH, JET, residual lesion.",
     investigations: "Hourly drain volume in mL/kg. Hb, platelets, fibrinogen, aPTT, ACT, ionized calcium, temperature.\nTEG or ROTEM to guide product selection.\nEchocardiography for pericardial collection; retroatrial clot is easily missed. A normal view does not exclude it.",
     treatment: "1. Notify the surgeon immediately and check the drains for kinking, clotting or loss of suction. Restore patency.\n2. Warm to 36.5 °C or above, correct acidosis, give **calcium gluconate 60 mg/kg IV (max 3 g)** if ionized calcium is low.\n3. Persistently prolonged ACT or aPTT: **protamine 1 mg/kg IV (max 50 mg)** slowly, or by heparin level.\n4. Platelets below 100 with bleeding: **platelets 10 mL/kg**. Platelet dysfunction may persist despite a normal count.\n5. Fibrinogen below 1.5–2 g/L: **cryoprecipitate 5–10 mL/kg** or fibrinogen concentrate.\n6. Prolonged aPTT after heparin reversal: **plasma 10–15 mL/kg**.\n7. Replace red blood cells mL for mL during active hemorrhage.\n8. **Tamponade:** 5–10 mL/kg volume and an inotrope are temporizing only. Reduce airway pressure. Chest re-exploration.\n9. Cardiac arrest or impending arrest: bedside resternotomy without transfer to the OR.",
@@ -136,7 +136,7 @@
     pit: "• Attributing failure to wean to lung disease when a residual shunt is present.\n• Permanent pacemaker in week one.",
     n: "Monitor for high-grade block.\nJET comes within 72 h.\nMean PA pressure should be below half of systemic.",
     m: "Rhythm, lactate, PA or right ventricular pressure by echo.\nDaily auscultation for a new murmur.",
-    w: "Before repair the left ventricle is volume loaded and ejects partly into the low-resistance pulmonary circulation. After closure it faces full systemic afterload.\nChronic pulmonary overcirculation increases pulmonary vascular reactivity.",
+    w: "Before repair the left ventricle is volume loaded and ejects partly into the low-resistance pulmonary circulation.\nAfter closure it faces full systemic afterload\nChronic pulmonary overcirculation increases pulmonary vascular reactivity.",
     a: "Diuretic for 2–4 weeks with preoperative cardiomegaly.\nECG at follow-up; late block can happen." });
   L("op-avsd", "AVSD Repair", { src: ["ph", "block"], lim: "milr epiInf inoS ketA dex fentInf",
     op: "• One or two patches; the common valve is split and the cleft closed.\n• Best at 3–6 months. Often trisomy 21.",
@@ -172,31 +172,31 @@
     pit: "• Nonirradiated blood in an infant with 22q11: graft-versus-host disease.\n• Vasodilators with truncal valve regurgitation and diastolic of 25.",
     n: "Test for 22q11 deletion in truncus arteriosus.\nQp:Qs above 1.5 after AP window closure needs review.\nConduit replacement is required with growth.",
     m: "Ionized calcium, diastolic pressure, ST segments.\nAbsolute lymphocyte count and thymus on the chest radiograph.",
-    w: "A single outlet supplies three circulations at systemic pressure, causing early pulmonary vascular disease. The right ventricle undergoes ventriculotomy and then faces elevated pulmonary vascular resistance.",
+    w: "A single outlet supplies three circulations at systemic pressure, causing early pulmonary vascular disease.\nThe right ventricle undergoes ventriculotomy and then faces elevated pulmonary vascular resistance",
     a: "Immunology and genetics referral, no live vaccines until immunodeficiency is excluded.\nPlan conduit follow-up." });
   L("op-coarctation", "Coarctation & Interrupted Arch", { src: ["pals"], lim: "esmo labeI nica nitro cagl pge",
     op: "• **Coarctation:** resection and end-to-end anastomosis through a left thoracotomy, or arch repair on bypass.\n• **Interrupted arch:** arch reconstruction on bypass with VSD closure. Type B is associated with 22q11 deletion.",
     see: "**Hypertension** after repair: first 24 h from catecholamines, days 2–4 from renin.\nAbdominal pain, vomiting or bloody stool on days 2–8: post-coarctectomy syndrome.",
     alt: "• Pain or agitation as the cause of hypertension\n• Residual coarctation: arm–leg gradient of 20 mmHg\n• Left lung hyperinflation or atelectasis: bronchial compression by the reconstructed arch\n• Leg weakness: spinal cord ischemia",
     test: "Right arm and leg BP on arrival. Lower-limb motor assessment as soon as awake.\nEcho or CT for a gradient. Creatinine, lactate, abdominal radiograph if pain.",
-    do: "1. Adequate analgesia first.\n2. **Esmolol infusion** in the first 24 h, or labetalol. Target systolic below the 95th centile for age, set with the surgeon.\n3. Add nicardipine or sodium nitroprusside if needed, after the beta-blocker.\n4. Day 2: change to an oral ACE inhibitor or beta-blocker, with creatinine monitoring.\n5. Hold feeds until BP is controlled; advance gradually.\n6. Interrupted arch: ionized calcium and irradiated blood.",
+    do: "1. Adequate analgesia first.\n2. **Esmolol infusion** in the first 24 h, or labetalol. Target systolic below the 95th percentile for age, set with the surgeon.\n3. Add nicardipine or sodium nitroprusside if needed, after the beta-blocker.\n4. Day 2: change to an oral ACE inhibitor or beta-blocker, with creatinine monitoring.\n5. Hold feeds until BP is controlled; advance gradually.\n6. Interrupted arch: ionized calcium and irradiated blood.",
     call: "Lower-limb weakness: increase MAP, CSF drainage if advised, urgent MRI.\nGradient above 20 mmHg: imaging and a repair plan.\nPersistent left lung abnormality after arch repair: bronchoscopy.",
     pit: "• Measuring BP in the left arm: the subclavian may be part of the repair.\n• Vasodilator alone: reflex tachycardia stresses the suture line.\n• Full feeds on day 1 with hypertension.",
     n: "Residual gradient above 20 mmHg is significant.\nNerves at risk: left recurrent laryngeal and phrenic. Chylothorax possible.",
     m: "BP every 5 min while changing infusions.\nAbdominal girth, stool, urine output.\nLower-limb motor power and sensation each shift for 24 h.",
-    w: "Chronic renal hypoperfusion activates the renin–angiotensin system and resets baroreceptors. Restored flow exposes the mesenteric arteries to higher pressure, causing reactive vasospasm and arteritis.",
+    w: "Chronic renal hypoperfusion activates the renin–angiotensin system and resets baroreceptors.\nRestored flow exposes the mesenteric arteries to higher pressure, causing reactive vasospasm and arteritis",
     a: "Ambulatory BP and an MRI of the arch later in life.\nKaryotype for Turner syndrome in girls; assess for a bicuspid valve." });
   L("op-lvoto", "Aortic Stenosis: Valvar, Subvalvar & Supravalvar", { src: ["pals", "block"], lim: "esmo norInf cagl vol5 milr",
     op: "| Level | Operation | Specific risk |\n| Valvar | Balloon, repair, Ross | Regurgitation, coronary complication after Ross |\n| Subvalvar | Membrane resection, myectomy, Konno | Iatrogenic VSD, mitral injury, heart block |\n| Supravalvar (Williams) | Patch augmentation | Coronary ischemia, sudden cardiac arrest |",
     see: "Hypertrophied left ventricle with diastolic dysfunction: requires adequate preload, a controlled regular rhythm and adequate diastolic pressure.\nWilliams syndrome: risk of cardiac arrest with sedation.",
     alt: "• Residual gradient • Aortic regurgitation (low diastolic, bounding pulse) • Coronary ischemia • Iatrogenic VSD after myectomy: harsh murmur and rising LAP • Bleeding from the aortic suture line",
     test: "12-lead ECG on arrival, at 6 h and daily; troponin trend after Ross or supravalvar repair.\nEcho: gradient, regurgitation, septum, mitral valve.",
-    do: "1. Avoid tachycardia. Treat pain; consider esmolol for a hyperdynamic ventricle.\n2. Maintain preload: small volume increments before inotropes. High-dose epinephrine worsens dynamic obstruction.\n3. Hypotension with preserved function: **norepinephrine** to protect coronary flow.\n4. Control systolic BP for the suture line.\n5. AV block after myectomy: pace, observe to day 10–12.\n6. **Williams syndrome:** maintain diastolic pressure; treat sedation, suctioning and extubation as high-risk coronary events, with prior ECMO team notification.",
+    do: "1. Avoid tachycardia. Treat pain; consider esmolol for a hyperdynamic ventricle.\n2. Maintain preload: small volume increments before inotropes. High-dose epinephrine worsens dynamic obstruction.\n3. Hypotension with preserved function: **norepinephrine** to protect coronary flow.\n4. Control systolic BP for the suture line.\n5. AV block after myectomy: pace, observe to day 10–12.\n6. **Williams syndrome:**\n- Maintain diastolic pressure\n- Treat sedation, suctioning and extubation as high-risk coronary events, with prior ECMO team notification",
     call: "ST change, ventricular ectopy or rising troponin: coronary imaging.\nNew harsh murmur: echo today.\nMechanical valve: anticoagulation plan on the day of surgery.",
     pit: "• Inotropes for a small hyperdynamic ventricle.\n• Ketamine or propofol bolus alone in Williams.\n• Missing hypercalcemia in Williams.",
     n: "Heart block is common after Konno.\nDiastolic below 30–35 mmHg with left ventricular hypertrophy risks coronary ischemia.\nSubaortic membrane often recurs.",
     m: "Continuous ST monitoring.\nDaily auscultation for a new murmur.\nBP target documented by the surgeon.",
-    w: "Hypertrophied myocardium has increased oxygen demand and reduced subendocardial perfusion. Tachycardia shortens diastole, reducing supply while increasing demand.",
+    w: "Hypertrophied myocardium has increased oxygen demand and reduced subendocardial perfusion.\nTachycardia shortens diastole, reducing supply while increasing demand",
     a: "INR education for mechanical valves.\nEndocarditis prophylaxis advice.\nWilliams: anesthetic alert in the record." });
   L("op-tof", "Tetralogy of Fallot Repair", { src: ["jet"], lim: "milr amio mag cagl vol5",
     op: "• VSD patch, infundibular muscle resection, and often a transannular patch.\n• A small atrial communication may be left for decompression.",
@@ -208,7 +208,7 @@
     pit: "• Diuresing a CVP of 13 at 6 h.\n• PEEP of 10 for a SpO₂ of 88.\n• Beta-agonist nebulizers during JET.",
     n: "Restrictive physiology usually lasts 2–4 days.\nFree pulmonary regurgitation is expected after a transannular patch.",
     m: "CVP waveform, liver size, drain and ascites volume.\nMg²⁺ high-normal, K⁺ 4–5, ionized Ca²⁺ above 1.1.\nLactate every 2 h.",
-    w: "The hypertrophied right ventricle is further impaired by ventriculotomy and stunning, and requires high filling pressure. Atrial contraction produces antegrade diastolic pulmonary flow, which is augmented by spontaneous breathing and reduced by positive pressure.",
+    w: "The hypertrophied right ventricle is further impaired by ventriculotomy and stunning, and requires high filling pressure.\nAtrial contraction produces antegrade diastolic pulmonary flow, which is augmented by spontaneous breathing and reduced by positive pressure",
     a: "Diuretics from day 2–3 once cardiac output is stable.\n22q11 testing if not done.\nLong term: pulmonary valve replacement for regurgitation." });
   L("op-paivs", "Pulmonary Atresia, Intact Septum", { src: ["jag", "ohye"], lim: "pge milr norInf hepSh cagl",
     op: "• Valve opened by wire or surgery, with or without a shunt or duct stent.\n• Definitive pathway is biventricular, one-and-a-half ventricle or univentricular, according to right heart size.",
@@ -220,14 +220,14 @@
     pit: "• Accepting an SpO₂ of 95% as favorable.\n• RV decompression without defining coronary anatomy.",
     n: "Target SpO₂ 75–85%, Qp:Qs near 1.\nAssess for right-ventricle-dependent coronaries.",
     m: "Continuous diastolic pressure and ST-segment monitoring.\nLactate and NIRS every 1–2 h.",
-    w: "A right ventricle without an outlet generates suprasystemic pressure with retrograde coronary perfusion through fistulas. Decompression abolishes this supply and causes myocardial ischemia.",
+    w: "A right ventricle without an outlet generates suprasystemic pressure with retrograde coronary perfusion through fistulas.\nDecompression abolishes this supply and causes myocardial ischemia",
     a: "Trial off prostaglandin with a contingency plan and 24–48 h of monitoring.\nInterstage home monitoring if a shunt or stent remains." });
   L("op-btt", "BTT Shunt", { src: ["kisk", "clar", "ohye"], lim: "hepSh hep norInf epiInf milr rbc asp",
     op: "• A PTFE (Gore-Tex) graft of 3.5–5 mm from the subclavian or innominate artery to a branch PA.\n• Flow occurs in systole **and** diastole, so diastolic pressure is low.",
     see: "| | Pulmonary overcirculation | Pulmonary undercirculation |\n| SpO₂ | High, above 85–90% | Low, below 70% |\n| Diastolic BP | Low, below 30 | Normal or high |\n| Lactate | Rises | Late rise |\n| Radiograph | Pulmonary congestion, cardiomegaly | Oligemia |\n| Murmur | Loud | **Soft or absent** |",
     alt: "• Acute desaturation: shunt thrombosis or kinking, airway obstruction, pneumothorax\n• Gradual desaturation: hypotension, anemia, lung disease, PA stenosis\n• Shock with high SpO₂: pulmonary overcirculation",
     test: "Auscultate the shunt on arrival and hourly. Color Doppler echo for shunt and PA flow.\nBlood gas, lactate, Hb, coagulation, ECG for ischemia.\nQp:Qs = (SaO₂ − SvO₂) ÷ (pulmonary vein SaO₂ − PA SaO₂). Use 95–99% for the pulmonary vein and the arterial value for the PA.",
-    do: "1. First 5–10 min: airway, chest rise, **diastolic pressure**, murmur, drains.\n2. No arterial line or BP cuff on the shunt side: underestimates BP.\n3. Heparin once bleeding is controlled, usually **10 units/kg/h** by protocol, then aspirin 3–5 mg/kg/day.\n4. **Overcirculation:** FiO₂ to 0.21, PaCO₂ 45–50, Hb above 130 g/L, milrinone to reduce systemic vascular resistance, and surgical review for shunt clipping.\n5. **Undercirculation:** check the airway and lungs, increase BP with volume and norepinephrine, increase FiO₂, consider nitric oxide.\n6. **Acute loss of murmur with desaturation:** manual ventilation, **heparin 100 units/kg IV (max 5,000 units)**, 10 mL/kg volume, increase BP, activate catheterization, OR or ECMO. See the steps below.\n7. Enteral feeding only with acceptable lactate, diastolic pressure and NIRS.",
+    do: "1. First 5–10 min: airway, chest rise, **diastolic pressure**, murmur, drains.\n2. No arterial line or BP cuff on the shunt side: underestimates BP.\n3. Heparin once bleeding is controlled, usually **10 units/kg/h** by protocol, then aspirin 3–5 mg/kg/day.\n4. **Overcirculation:** FiO₂ to 0.21, PaCO₂ 45–50, Hb above 130 g/L, milrinone to reduce systemic vascular resistance, and surgical review for shunt clipping.\n5. **Undercirculation:** check the airway and lungs, increase BP with volume and norepinephrine, increase FiO₂, consider nitric oxide.\n6. **Acute loss of murmur with desaturation:**\n- Manual ventilation, **heparin 100 units/kg IV (max 5,000 units)**\n- 10 mL/kg volume, raise BP\n- Activate the catheterization laboratory, OR or ECMO. See the steps below\n7. Enteral feeding only with acceptable lactate, diastolic pressure and NIRS.",
     call: "Absent murmur: immediate emergency.\nDiastolic below 25–30 mmHg with ST change or rising lactate: urgent surgical review.",
     pit: "• Targeting an SpO₂ of 95%.\n• Dehydration, diuretics and high hematocrit: risk of shunt thrombosis.\n• Misdiagnosing shunt thrombosis as bronchospasm.\n• Routine addition of clopidogrel: no benefit.",
     n: "Target SpO₂ 75–85%, diastolic above 30 mmHg.\nHb usually 130–150 g/L with shunt-dependent pulmonary flow.",
@@ -245,7 +245,7 @@
     pit: "• Interpreting an SpO₂ of 92% as favorable.\n• Unrestricted FiO₂ during transport.\n• Rapid feed advancement: necrotizing enterocolitis.\n• Norepinephrine as first-line therapy: raised systemic resistance increases Qp:Qs.",
     n: "Qp:Qs near 1 optimizes systemic oxygen delivery; delivery falls before SpO₂ changes.\nBTT has lower diastolic pressure than Sano.",
     m: "SaO₂ minus SvO₂ every 2–4 h.\nCerebral and renal NIRS trend; urine output; abdominal examination.\nArm–leg gradient daily.",
-    w: "Total cardiac output is limited and distributed according to relative resistances. Hyperoxia and hypocapnia cause pulmonary vasodilation and reduce cerebral, mesenteric and coronary perfusion.",
+    w: "Total cardiac output is limited and distributed according to relative resistances.\nHyperoxia and hypocapnia cause pulmonary vasodilation and reduce cerebral, mesenteric and coronary perfusion",
     a: "Interstage program: home SpO₂, daily weight, direct contact line.\nStage 2 at 3–6 months." });
   L("op-glenn", "Bidirectional Glenn", { src: ["pals"], lim: "inoS milr nitro vol5",
     op: "• The SVC is anastomosed to the right PA and the shunt is taken down. Upper-body venous return flows passively to both lungs.",
@@ -269,7 +269,7 @@
     pit: "• Diuresis on day 0 for a CVP of 14.\n• High PEEP for basal atelectasis.\n• Ignoring a junctional rhythm at a normal rate.",
     n: "SpO₂ 85–95%, lower with a fenestration.\nGradient above 8–10 mmHg is high.\nDrain losses above 5 mL/kg/h require volume replacement.",
     m: "CVP and atrial pressure hourly.\nDrain volume, albumin, liver edge.\nAtrial ECG for loss of AV synchrony.",
-    w: "Pulmonary blood flow is passive. Cardiac output is determined by the transpulmonary gradient, so airway pressure, atelectasis and rhythm are more important than inotropes.",
+    w: "Pulmonary blood flow is passive.\nCardiac output is determined by the transpulmonary gradient, so airway pressure, atelectasis and rhythm are more important than inotropes",
     a: "Low-fat diet, diuretic and sildenafil in many centers for prolonged effusions.\nLong term: liver disease, protein-losing enteropathy, plastic bronchitis, thrombosis." });
   L("op-switch", "Arterial Switch (d-TGA)", { src: ["wang", "wern"], lim: "milr epiInf cagl vol5",
     op: "• The great arteries are transected and switched, with coronary button transfer, the main determinant of outcome.",
@@ -317,7 +317,7 @@
     pit: "• Prolonged high-dose epinephrine.\n• Premature mitral repair: regurgitation often improves spontaneously.\n• Large volumes.",
     n: "Serial echo of LV function and mitral regurgitation. Function usually improves over 3–12 months.",
     m: "Continuous ST and rhythm, LAP, lactate, troponin.\nDaily echo in the first week.",
-    w: "As pulmonary vascular resistance falls after birth, left coronary perfusion pressure decreases and flow reverses into the PA. The myocardium is largely hibernating rather than infarcted.",
+    w: "As pulmonary vascular resistance falls after birth, left coronary perfusion pressure decreases and flow reverses into the PA.\nThe myocardium is largely hibernating rather than infarcted",
     a: "ACE inhibitor and beta-blocker as function recovers.\nExtubate only when the ventricle tolerates increased afterload." });
   L("op-ebstein", "Ebstein Anomaly", { src: ["pals"], lim: "inoS milr pge adeno1 amio vol5",
     op: "• Newborn: right ventricle excluded (Starnes) with a shunt, or valve repair. Older child: cone reconstruction.",
@@ -329,7 +329,7 @@
     pit: "• Repeated boluses for hypotension.\n• Prolonged prostaglandin: maintains the circular shunt.\n• Digoxin or verapamil with a delta wave.",
     n: "Accessory pathways are common: assess for pre-excitation.\nNewborns are the highest-risk group.",
     m: "Left ventricular size on daily echo, pre- and postductal SpO₂ difference, rhythm.",
-    w: "Right heart dilatation shifts the septum leftward and impairs left ventricular filling. Additional volume worsens dilatation and reduces left ventricular output.",
+    w: "Right heart dilatation shifts the septum leftward and impairs left ventricular filling.\nAdditional volume worsens dilatation and reduces left ventricular output",
     a: "Electrophysiology study before or during later surgery.\nMonitor for block and SVT after cone repair." });
   L("op-rings", "Vascular Rings & PA Sling", { src: ["vc"], lim: "dexE epiN gluc",
     op: "• **Ring:** the smaller arch or ligament is divided through a left thoracotomy.\n• **Sling:** the left PA is reimplanted into the main PA on bypass; complete tracheal rings require slide tracheoplasty.",

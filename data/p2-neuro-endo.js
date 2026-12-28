@@ -14,7 +14,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Constipation, abdominal pseudocyst or peritonitis causing distal malfunction
 • Migraine or raised ICP from the underlying condition`,
     investigations: `Bedside: ABCDE, GCS and pupils hourly, glucose, temperature; compare head circumference in infants and examine the shunt tract and abdomen.
-• Laboratory: CBC, U&E, CRP, coagulation, blood culture, blood gas and lactate.
+• Laboratory: CBC, electrolytes, creatinine, CRP, coagulation, blood culture, blood gas and lactate.
 • CT head urgently: compare ventricular size with the child's own baseline imaging — small ventricles do not exclude malfunction.
 • Shunt series radiographs (skull, neck, chest, abdomen) for disconnection, fracture or migration.
 • Neurosurgery reviews imaging and the shunt; CSF sampling and any shunt tap are by neurosurgery only — do not tap or compress the reservoir yourself.
@@ -23,17 +23,20 @@ Object.assign(PATHWAY_CONTENT, {
 2. Raised ICP crisis:
 - **3% hypertonic saline 2–5 mL/kg IV (max 250 mL)** over 10–20 min, or
 - **mannitol 0.25–1 g/kg IV (max 100 g)** if normotensive and euvolemic
-3. Urgent neurosurgical referral in every suspected malfunction or infection — definitive treatment is surgical (revision, externalization or removal), not medical.
-4. Suspected shunt infection: after cultures, cover skin and hospital organisms (IDSA ventriculitis guidance and local policy).
+3. Urgent neurosurgical referral in every suspected malfunction or infection
+- Definitive treatment is surgical (revision, externalization or removal), not medical
+4. Suspected shunt infection: after cultures, cover skin and hospital organisms.
 >> Cover | Give
 > Always | **Vancomycin 20 mg/kg IV q6h (max 2.5 g per dose, then by level)**
 > Plus one of | **Cefepime 50 mg/kg IV q8h (max 2 g)** ;; or **meropenem 40 mg/kg IV q8h (max 2 g)**
 - Choose with microbiology and neurosurgery.
 5. Do not delay antibiotics for imaging or CSF in a septic child; give analgesia, antipyretics and sepsis resuscitation in parallel.
-6. Keep NPO once surgery is likely; correct coagulation and group and save blood.
+6. Keep NPO once surgery is likely; correct coagulation and type and screen blood.
 7. Reassess neurology frequently and repeat CT if GCS falls or pupils change while awaiting OR.`,
     escalation: `• Herniation signs, GCS ≤ 8 or rapidly falling GCS: PICU, hyperosmolar therapy, emergency neurosurgery — possible external ventricular drain.
-• Shunt infection with sepsis or ventriculitis: PICU / HDU, neurosurgery and microbiology jointly; infected hardware usually needs removal and external drainage.
+• Shunt infection with sepsis or ventriculitis:
+- PICU or intermediate care, neurosurgery and microbiology jointly
+- Infected hardware usually needs removal and external drainage
 • No neurosurgery on site: stabilize, image, discuss and transfer early to a pediatric neurosurgical center.
 • Recurrent malfunction in a short period: neurosurgery to consider alternative CSF diversion, including endoscopic third ventriculostomy where suitable.`,
     pitfalls: `• Tapping, pumping or compressing the shunt reservoir outside neurosurgery — risks infection and gives unreliable information.
@@ -47,7 +50,7 @@ Tunkel AR, Hasbun R, Bhimraj A, et al. 2017 Infectious Diseases Society of Ameri
   "pres": {
     presentation: `Posterior Reversible Encephalopathy Syndrome: acute encephalopathy with seizures, headache, visual disturbance and hypertension, with vasogenic edema on imaging.
 • Typical settings: acute hypertension, renal disease, chemotherapy, calcineurin inhibitors (ciclosporin, tacrolimus), autoimmune disease, sepsis.
-• Seizures are the commonest presentation in children; status epilepticus and focal deficits occur.
+• Seizures are the most common presentation in children; status epilepticus and focal deficits occur.
 • Despite the name, it is not always posterior and not always reversible — infarction and hemorrhage occur if treatment is delayed.
 • ABCDE and blood pressure measurement with a correctly sized cuff are the first steps.`,
     differentials: `• Hypertensive emergency from another cause with encephalopathy
@@ -57,13 +60,15 @@ Tunkel AR, Hasbun R, Bhimraj A, et al. 2017 Infectious Diseases Society of Ameri
 • Metabolic encephalopathy: uremia, liver failure, electrolyte disturbance
 • CNS vasculitis or demyelination`,
     investigations: `Bedside: ABCDE, accurate BP (repeat, correct cuff, consider arterial line), GCS and pupils, glucose, visual assessment.
-• Laboratory: CBC, U&E and renal function, calcium, magnesium, phosphate, LFTs, urinalysis; calcineurin inhibitor levels if on therapy.
+• Laboratory: CBC, electrolytes, creatinine, calcium, magnesium, phosphate, liver function tests, urinalysis; calcineurin inhibitor levels if on therapy.
 • MRI brain is the investigation of choice: bilateral, often parieto-occipital, T2 / FLAIR vasogenic edema; CT may show hypoattenuation but can be normal early.
 • EEG if seizures continue, consciousness does not recover, or non-convulsive status is suspected.
 • Renal imaging and hypertension work-up as directed once the acute episode is controlled.
 • LP only after imaging and if infection remains a concern.`,
     treatment: `1. ABCDE: protect airway if needed, treat seizures promptly (see status epilepticus pathway) and check glucose.
-2. Control blood pressure in PICU / HDU with continuous monitoring: reduce mean arterial pressure by about **20–25% in the first few hours**, then normalize gradually over 24–48 h — avoid abrupt falls.
+2. Control blood pressure in PICU or intermediate care with continuous monitoring:
+- Reduce mean arterial pressure by about **20–25% in the first few hours**, then normalize gradually over 24–48 h
+- Avoid abrupt falls
 3. Use an infusion you can titrate, per local protocol:
 >> Drug | Dose
 > Nicardipine | **0.5–5 mcg/kg/min IV**
@@ -89,8 +94,10 @@ Fugate JE, Rabinstein AA. Posterior reversible encephalopathy syndrome: clinical
 Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017.`
   },
   "status-dystonicus": {
-    presentation: `Status dystonicus (dystonia storm): severe, generalized, frequent or continuous dystonic spasms causing distress, bulbar and respiratory compromise and metabolic injury — a PICU emergency.
-• Usually in a child with known dystonia (cerebral palsy, genetic or metabolic dystonia); triggers include infection, pain, constipation, reflux, medication change or withdrawal, and surgery.
+    presentation: `Status dystonicus (dystonia storm): severe, generalized, frequent or continuous dystonic spasms causing distress, bulbar and respiratory compromise and metabolic injury
+A PICU emergency
+• Usually in a child with known dystonia (cerebral palsy, genetic or metabolic dystonia)
+• Triggers include infection, pain, constipation, reflux, medication change or withdrawal, and surgery
 • Severity markers: airway obstruction, exhaustion, hyperthermia, dehydration, dark urine, rising CK.
 • Complications drive harm: rhabdomyolysis, acute kidney injury, aspiration, fractures and respiratory failure.
 • ABCDE first: many children need early PICU admission even if initially stable.`,
@@ -101,7 +108,9 @@ Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Scr
 • Acute dystonic drug reaction (e.g. metoclopramide, antipsychotics)
 • Pain, hip dislocation or fracture causing distress misread as dystonia`,
     investigations: `Bedside: ABCDE, temperature, continuous ECG and SpO₂; assess airway, swallow and ability to clear secretions.
-• Laboratory: CK (serial), U&E and renal function, calcium, phosphate, magnesium, LFTs, blood gas, lactate, CBC, CRP; urinalysis for myoglobin.
+• Laboratory:
+- CK (serial), electrolytes, creatinine, calcium, phosphate, magnesium, liver function tests, blood gas, lactate, CBC, CRP
+- Urinalysis for myoglobin
 • Cultures and infection screen for triggers; review all recent drug changes, including baclofen pump or intrathecal therapy interruption.
 • EEG to exclude seizures; video the movements for neurology review.
 • Monitor urine output hourly; escalate frequency of CK and potassium if rhabdomyolysis is evolving.
@@ -109,7 +118,9 @@ Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Scr
     treatment: `1. ABCDE and PICU admission: give oxygen, secure IV access, treat pain and distress early; intubate for airway compromise, exhaustion or refractory spasms.
 2. Find and treat the trigger: antibiotics for infection, analgesia, treat constipation and reflux, correct electrolytes and dehydration.
 3. Restore any abruptly stopped dystonia therapy (especially baclofen) urgently with neurology advice — withdrawal can itself drive the storm.
-4. Start the enteral dystonia ladder with neurology: **clonidine** (enteral or transdermal) as a sedating antidystonic backbone, plus **trihexyphenidyl** and **baclofen** titrated by specialists. Tetrabenazine and gabapentin are the next choices.
+4. Start the enteral dystonia ladder with neurology:
+- **Clonidine** (enteral or transdermal) as a sedating antidystonic backbone, plus **trihexyphenidyl** and **baclofen** titrated by specialists
+- Tetrabenazine and gabapentin are the next choices
 5. Give IV fluids generously for rhabdomyolysis (target adequate urine output per local rhabdomyolysis protocol) and treat hyperkalemia and AKI per standard pathways.
 6. Help the child to sleep: sleep stops dystonia. Escalate in PICU, few drugs at adequate doses:
 >> Drug | Dose
@@ -119,10 +130,15 @@ Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Scr
 > Midazolam IV | 0.03–0.1 mg/kg/h ;; Rapid tolerance
 > Propofol IV, ventilated | 0.3–3 mg/kg/h ;; Shortest time: propofol infusion syndrome
 - Dexmedetomidine infusion is another choice, per local protocol.
-7. Deep sedation with neuromuscular blockade and ventilation is for life-threatening spasms, hyperthermia or rhabdomyolysis. Use a non-depolarizing agent; **no succinylcholine**.
+7. Deep sedation with neuromuscular blockade and ventilation is for life-threatening spasms, hyperthermia or rhabdomyolysis.
+- Use a non-depolarizing agent
+- **No succinylcholine**
 8. Early dietitian, physiotherapy and pressure-area care; protect joints and skin during prolonged spasms.`,
     escalation: `• Airway or bulbar failure, rising CK, AKI or hyperthermia: PICU, consider intubation and deep sedation.
-• Refractory despite the enteral ladder and ICU sedation: call tertiary neurology **early** (2024 recommendations). Options are deep brain stimulation and intrathecal baclofen. Send genetic tests early.
+• Refractory despite the enteral ladder and ICU sedation:
+- Call tertiary neurology **early**
+- Options are deep brain stimulation and intrathecal baclofen
+- Send genetic tests early
 • Established rhabdomyolysis with oliguric AKI or refractory hyperkalemia: nephrology for renal replacement therapy discussion.
 • Baclofen pump malfunction or intrathecal withdrawal: urgent neurosurgical / pump service review — this is time-critical.`,
     pitfalls: `• Treating distress as purely behavioral or as pain alone and missing escalating dystonia.
@@ -137,9 +153,12 @@ Fasano A, Ricciardi L, Bentivoglio AR, et al. Status dystonicus: predictors of o
 Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr. 2017. DOI: 10.1097/MOP.0000000000000556.`
   },
   "botulism": {
-    presentation: `Botulism: descending, symmetric flaccid paralysis from botulinum neurotoxin blocking acetylcholine release — infant botulism is the commonest pediatric form.
+    presentation: `Botulism: descending, symmetric flaccid paralysis from botulinum neurotoxin blocking acetylcholine release — infant botulism is the most common pediatric form.
 • Infant botulism (usually under 12 months): constipation first, then poor feeding, weak cry, ptosis, loss of head control, hypotonia and respiratory failure.
-• Older children: foodborne or wound botulism — diplopia, ptosis, dysarthria, dysphagia, dry mouth, then descending limb weakness; sensation and consciousness are preserved.
+• Older children:
+- Foodborne or wound botulism
+- Diplopia, ptosis, dysarthria, dysphagia, dry mouth, then descending limb weakness
+- Sensation and consciousness are preserved
 • Honey exposure is a classic infant risk factor, but most cases come from environmental dust and soil spores — absence of honey does not exclude it.
 • ABCDE: respiratory failure from bulbar and diaphragmatic weakness is the main threat.`,
     differentials: `• Guillain–Barré syndrome (usually ascending, areflexia with raised CSF protein; Miller Fisher variant overlaps)
@@ -152,16 +171,18 @@ Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr
 • This is a clinical diagnosis — do not delay antitoxin or public health notification for confirmatory testing.
 • Notify public health and the national botulism reference service immediately; they coordinate antitoxin supply and testing.
 • Samples as directed by the reference laboratory: stool (infants), serum, suspect food or wound material for toxin detection and culture.
-• Laboratory: CBC, U&E, blood gas, CK; normal CSF helps distinguish from GBS.
+• Laboratory: CBC, electrolytes, creatinine, blood gas, CK; normal CSF helps distinguish from GBS.
 • EMG / repetitive stimulation can support the diagnosis (incremental response) but must not delay treatment.`,
     treatment: `1. ABCDE and PICU admission: intubate electively for bulbar failure, weak cough or falling respiratory function — expect prolonged ventilation and wean slowly.
 2. Contact public health / reference center immediately to release antitoxin.
 - Infant botulism: **human botulism immune globulin (BabyBIG) 50 mg/kg IV** as a single dose, as early as possible.
 - Infuse slowly per product instructions.
-3. Older children with foodborne or wound botulism receive equine botulinum antitoxin via the reference service — dosing and allergy precautions are product-specific and directed by that service.
+3. Older children with foodborne or wound botulism receive equine botulinum antitoxin via the reference service
+- Dosing and allergy precautions are product-specific and directed by that service
 4. Supportive care is the mainstay: ventilation, enteral nutrition (NG feeding once safe), eye care for ptosis, VTE and pressure-area care, physiotherapy.
 5. AVOID aminoglycoside antibiotics and other neuromuscular blockers where possible — they potentiate the toxin's blockade and worsen paralysis.
-6. Antibiotics have no role in infant or foodborne botulism (toxin is preformed / produced in the bowel lumen); wound botulism needs wound debridement plus antibiotic cover directed by specialists after antitoxin.
+6. Antibiotics have no role in infant or foodborne botulism (toxin is preformed / produced in the bowel lumen)
+- Wound botulism needs wound debridement plus antibiotic cover directed by specialists after antitoxin
 7. Do not give magnesium-containing laxatives or other agents that may worsen neuromuscular blockade; treat constipation supportively as advised.`,
     escalation: `• Any bulbar signs or respiratory decline: PICU and elective intubation — do not wait for hypercapnia.
 • Antitoxin reactions (mainly equine product): resuscitation facilities and allergy precautions during infusion, with reference-center guidance.
@@ -172,13 +193,20 @@ Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr
 • Attributing the presentation to sepsis or constipation alone and missing progressive bulbar weakness.
 • Extubating on limb strength rather than bulbar and airway recovery.
 • Assuming honey must be in the history — most infant cases have no identified honey exposure.`,
-    sources: `Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Management of Botulism, 2021. MMWR Recomm Rep. 2021.
-Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immune globulin for the treatment of infant botulism. N Engl J Med. 2006.`
+    sources: `Rao AK, Sobel J, Chatham-Stephens K, et al. Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021. MMWR Recomm Rep. 2021;70(2):1-30. DOI: 10.15585/mmwr.rr7002a1. PMID: 33956777.
+Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immune globulin for the treatment of infant botulism. N Engl J Med. 2006;354(5):462-471. DOI: 10.1056/NEJMoa051926. PMID: 16452558.`
   },
   "dka-cerebral-edema": {
     presentation: `Cerebral edema is the most feared complication of pediatric diabetic ketoacidosis, usually in the first 12 h of treatment, sometimes before it, rarely at 24–48 h.
-• Risk factors: younger age, new-onset diabetes, severe acidosis, low initial PaCO₂, high urea, long symptoms, bicarbonate therapy. ISPAD 2026: the evidence does not support rapid fluid administration as the cause.
-• Warning signs (Muir): headache, recurrence of vomiting, change in neurology or arousal, inappropriate slowing of heart rate, rising blood pressure, falling oxygen saturation.
+• Risk factors:
+- Younger age, new-onset diabetes, long symptoms
+- Severe acidosis, low initial PaCO₂, high urea, bicarbonate therapy
+- Fluid rate is not the cause: do not withhold resuscitation fluid
+• Warning signs:
+- Headache, recurrence of vomiting
+- Change in neurology or arousal
+- Inappropriate slowing of heart rate, rising blood pressure
+- Falling oxygen saturation
 • Diagnostic features include abnormal motor or verbal response to pain, posturing, cranial nerve palsy and abnormal respiratory pattern.
 • Any neurological deterioration in DKA is cerebral edema until proven otherwise — treat first, image later.`,
     differentials: `• Cerebral edema / raised ICP from DKA itself
@@ -187,13 +215,15 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Intracerebral hemorrhage
 • Meningitis or sepsis as the DKA precipitant
 • Hyponatremia or other electrolyte disturbance, uremia`,
-    investigations: `Bedside: hourly neurology observations in total moderate / severe DKA — GCS, pupils, heart rate and BP trends; continuous ECG and SpO₂.
-• Apply Muir criteria clinically: 1 diagnostic criterion, or 2 major criteria, or 1 major plus 2 minor criteria suggests cerebral edema with good sensitivity — treat on clinical suspicion without waiting to fulfill criteria.
-• Laboratory: serial blood gas, glucose, U&E (monitor corrected sodium trend), osmolality, calcium, phosphate.
+    investigations: `Bedside: hourly neurology observations in all moderate / severe DKA — GCS, pupils, heart rate and BP trends; continuous ECG and SpO₂.
+• Apply Muir criteria clinically:
+- 1 diagnostic criterion, or 2 major criteria, or 1 major plus 2 minor criteria suggests cerebral edema with good sensitivity
+- Treat on clinical suspicion without waiting to fulfill criteria
+• Laboratory: serial blood gas, glucose, electrolytes (monitor corrected sodium trend), creatinine, osmolality, calcium, phosphate.
 • Do NOT delay treatment for CT: imaging is often normal early and is done after stabilization to exclude thrombosis, hemorrhage or infarction.
 • Reassess fluid balance, insulin timing and sodium trajectory with the diabetes / PICU team when deterioration occurs.`,
     treatment: `1. Stop and treat immediately on suspicion: call PICU and the diabetes team; elevate the head of the bed to 30 degrees and keep the head midline.
-2. Adjust IV fluids to keep a normal blood pressure: avoid excess fluid, and avoid hypotension (ISPAD 2026).
+2. Adjust IV fluids to keep a normal blood pressure: avoid excess fluid, and avoid hypotension.
 3. Hyperosmolar therapy immediately, over 10–15 min. Choose by local protocol and what is at hand:
 >> Drug | Dose
 > Mannitol | **0.5–1 g/kg IV (max 100 g)**
@@ -202,13 +232,14 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 4. Intubate if airway, breathing or neurology demands it, with senior anesthetic help.
 - Avoid hyperventilation. Target the PaCO₂ expected for this level of acidosis, close to the value before intubation.
 - Avoid abrupt rises or falls: both hypercapnia and hypocapnia are harmful.
-5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral edema.
+5. Continue the insulin infusion, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral edema.
 6. Treat fever, seizures and pain; avoid bicarbonate, which is associated with cerebral edema risk and is not part of routine DKA care.
 7. After stabilization, CT head to exclude other pathology, and continue hourly neurology in PICU.`,
-    escalation: `• Any child with DKA and reduced consciousness, posturing or pupillary signs: PICU immediately, neurosurgical awareness (surgery is rarely helpful — management is medical).
+    escalation: `• DKA with reduced consciousness, posturing or pupillary signs: PICU immediately
+- Inform neurosurgery. Management is medical; surgery is rarely of benefit
 • Recurrent or refractory deterioration: repeat hyperosmolar therapy, neuroprotective ventilation, discuss transfer to a center with PICU and pediatric diabetes.
 • Signs suggesting stroke or venous thrombosis on imaging: neurology and hematology input; anticoagulation decisions are specialist-led.
-• All severe DKA (pH under 7.1), young children and those with warning signs should already be in HDU / PICU before edema develops.`,
+• All severe DKA (pH under 7.1), young children and those with warning signs should already be in PICU or intermediate care before edema develops.`,
     pitfalls: `• Waiting for CT confirmation before giving mannitol or hypertonic saline — treat on clinical grounds.
 • Attributing headache and vomiting to the DKA itself as it evolves during treatment.
 • Aggressive hyperventilation after intubation worsening cerebral ischemia.
@@ -219,7 +250,9 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
   },
   "euglycemic-dka-hhs": {
     presentation: `Two hyperglycemic emergencies that are missed because the glucose misleads.
-• Euglycemic DKA: ketoacidosis with glucose under 11 mmol/L — seen with SGLT2 inhibitor use, starvation, pregnancy, vomiting with reduced intake, or partially treated DKA. Ketones and the anion gap tell the truth.
+• Euglycemic DKA: ketoacidosis with glucose under 11 mmol/L
+- SGLT2 inhibitor, starvation, pregnancy, vomiting with reduced intake, or partially treated DKA
+- Ketones and the anion gap establish the diagnosis
 • Hyperosmolar hyperglycemic state (HHS), often with altered consciousness:
 - Glucose over **33.3 mmol/L (600 mg/dL)** and severe dehydration
 - Effective osmolality over **320 mOsm/kg**
@@ -234,26 +267,44 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
 • Hypernatremic dehydration from other causes in HHS presentations
 • Pancreatitis as precipitant or complication (SGLT2 inhibitors, hypertriglyceridemia)`,
     investigations: `Bedside: ABCDE, GCS, capillary ketones (beta-hydroxybutyrate), glucose, hydration and perfusion assessment, weight.
-• Laboratory: venous gas (pH, bicarbonate), U&E, calculated effective osmolality (2 × Na + glucose), corrected sodium, renal function, CBC, LFTs, CK in HHS (rhabdomyolysis), calcium and phosphate.
+• Laboratory:
+- Venous gas, calculated effective osmolality (2 × Na + glucose), corrected sodium
+- Electrolytes, BUN, creatinine, calcium, phosphate
+- CBC, liver function tests, CK in HHS (rhabdomyolysis)
 • Diagnose euglycemic DKA on ketones plus acidosis, NOT glucose: capillary ketones over **3 mmol/L** with pH under 7.3 or bicarbonate under 18 mmol/L.
 • ECG for potassium; cultures and precipitant screen (infection, missed insulin, new drugs including SGLT2 inhibitors).
-• In HHS: frequent osmolality, sodium and neurology monitoring; screen for thrombosis and infection; consider imaging if neurology does not improve as osmolality falls.`,
-    treatment: `1. ABCDE and PICU / HDU referral for both conditions; treat shock with **0.9% saline 10–20 mL/kg IV (max 1,000 mL)** at a time and reassess. HHS without shock: **20 mL/kg (max 1,000 mL) over 20–30 min**, repeated until perfusion is adequate. It often takes 40 mL/kg or more.
-2. Euglycemic DKA: follow the standard DKA pathway (ISPAD) but add dextrose early — start **dextrose-containing fluids** right after the first bolus so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal.
-3. Euglycemic DKA insulin: **insulin infusion 0.05–0.1 units/kg/h IV** per DKA protocol, continued until ketonemia and acidosis resolve, with glucose maintained using dextrose.
+• In HHS:
+- Frequent osmolality, sodium and neurology monitoring
+- Screen for thrombosis and infection
+- Consider imaging if neurology does not improve as osmolality falls`,
+    treatment: `1. ABCDE and PICU or intermediate care referral for both conditions
+- Treat shock with **0.9% saline 10–20 mL/kg IV (max 1,000 mL)** at a time and reassess
+- HHS without shock: **20 mL/kg (max 1,000 mL) over 20–30 min**, repeated until perfusion is adequate. It often takes 40 mL/kg or more.
+2. Euglycemic DKA:
+- Follow the standard DKA pathway but add dextrose early
+- Start **dextrose-containing fluids** right after the first bolus so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal
+3. Euglycemic DKA: **insulin infusion 0.05–0.1 units/kg/h IV** per DKA protocol
+- Continue until ketonemia and acidosis resolve
+- Maintain glucose with dextrose
 4. HHS is fluid-first: restore perfusion and dilute glucose with fluids over 24–48 h.
 - Deficit 12–15% of body weight plus maintenance, as 0.45–0.9% sodium chloride.
 - Also replace urine: 0.5 mL for each 1 mL passed.
 - Target: osmolality falls 3–8 mOsm/kg/h, sodium under 0.5 mmol/L/h, glucose up to 5 mmol/L/h.
 - Glucose still falling faster than 5 after the first hours: add 2.5–5% dextrose.
-5. HHS insulin comes LATER and LOWER: start when glucose falls by less than 3 mmol/L/h (50 mg/dL/h) on fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV**. No bolus. Target a fall of 3–4 mmol/L/h.
+5. HHS insulin comes LATER and LOWER:
+- Start when glucose falls by less than 3 mmol/L/h (50 mg/dL/h) on fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV**. No bolus.
+- Target a fall of 3–4 mmol/L/h
 6. HHS potassium: 40 mmol/L in the fluid once K⁺ is below 5.5 and urine flows; more may be needed after insulin starts.
 - K⁺, sodium, phosphate, calcium, magnesium and CK every 2–3 h.
 - **No bicarbonate in HHS.**
-7. Withhold SGLT2 inhibitors and other causative drugs; give thromboprophylaxis by age and risk in HDU / PICU, especially in HHS over 12 years, with a central line or immobile for more than 24–48 h.
+7. Withhold SGLT2 inhibitors and other causative drugs
+- Give thromboprophylaxis by age and risk in PICU or intermediate care, especially in HHS over 12 years, with a central line or immobile for more than 24–48 h
 8. Treat the precipitant: infection, missed doses, new diabetes presentation; involve the diabetes team in every case.`,
     escalation: `• Altered consciousness, osmolality over 340 mOsm/kg, AKI, rhabdomyolysis or refractory electrolyte disturbance: PICU.
-• Falling GCS during treatment of either condition: in DKA treat as cerebral edema; in HHS edema is rare, so also assess immediately for thrombosis, hemorrhage or seizure. Image after stabilization.
+• Falling GCS during treatment of either condition:
+- In DKA treat as cerebral edema
+- In HHS edema is rare, so also assess immediately for thrombosis, hemorrhage or seizure
+- Image after stabilization
 • Suspected thrombosis (limb, line, cerebral): urgent imaging and hematology discussion.
 • Pregnancy in an adolescent with euglycemic DKA: joint obstetric, diabetes and PICU care.`,
     pitfalls: `• Excluding DKA because the glucose is normal — check ketones in every unwell child on an SGLT2 inhibitor, and in starvation or pregnancy.
@@ -278,7 +329,7 @@ U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that
 • Thyrotoxicosis without storm — the distinction is organ dysfunction, scored by Burch–Wartofsky
 • CNS infection or status epilepticus causing fever and agitation`,
     investigations: `Bedside: ABCDE, continuous ECG, core temperature, BP and GCS; assess for goiter, eye signs and heart failure.
-• Laboratory: TFTs (TSH, free T4, free T3), CBC, U&E, LFTs, calcium, glucose, blood gas, cultures, CRP; TSH receptor antibodies later.
+• Laboratory: TFTs (TSH, free T4, free T3), CBC, electrolytes, creatinine, liver function tests, calcium, glucose, blood gas, cultures, CRP; TSH receptor antibodies later.
 • ECG: sinus tachycardia or atrial fibrillation with rapid response; echocardiogram for ventricular function before and during beta-blockade.
 • Calculate the Burch–Wartofsky score and document it; involve endocrinology immediately.
 • Search for and treat the precipitant: cultures, chest imaging, urinalysis as indicated.`,
@@ -312,7 +363,8 @@ Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guideline
 Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrinol Metab Clin North Am. 1993.`
   },
   "refeeding-syndrome": {
-    presentation: `Refeeding syndrome: potentially fatal electrolyte and fluid shifts when feeding is restarted after a period of starvation, as insulin drives phosphate, potassium and magnesium intracellularly.
+    presentation: `Potentially fatal electrolyte and fluid shifts when feeding restarts after starvation
+Insulin drives phosphate, potassium and magnesium into cells
 • At-risk children:
 - Severe malnutrition or faltering growth, or anorexia nervosa
 - Prolonged fasting or minimal intake for over 5–10 days
@@ -326,12 +378,22 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
 • Electrolyte disturbance from vomiting, diarrhea, diuretics or renal losses rather than refeeding
 • Thiamine deficiency (Wernicke encephalopathy, wet beriberi) overlapping with refeeding
 • Fluid overload from resuscitation rather than refeeding shifts`,
-    investigations: `Before feeding: baseline phosphate, potassium, magnesium, corrected calcium, U&E, LFTs, CBC, glucose; ECG if electrolytes are abnormal or risk is high.
-• Classify risk (ASPEN 2020 criteria: degree of weight loss, duration and degree of energy deficit, baseline electrolyte lows, loss of muscle / fat mass, high-risk comorbidities).
-• Monitoring schedule for high-risk children: phosphate, potassium and magnesium at least daily, and every **12 hours for the first 3 days** if levels are low or falling, per ASPEN 2020.
+    investigations: `Before feeding:
+- Phosphate, potassium, magnesium, corrected calcium, glucose
+- Electrolytes, creatinine, liver function tests, CBC
+- ECG if electrolytes are abnormal or risk is high
+• Classify risk (ASPEN 2020):
+- Degree of weight loss, loss of muscle or fat mass
+- Duration and degree of energy deficit
+- Low baseline electrolytes
+- High-risk comorbidity
+• High-risk child: phosphate, potassium and magnesium at least daily
+- Every **12 hours for the first 3 days** if levels are low or falling
 • Daily weights, strict fluid balance, and clinical review for edema, tachycardia and respiratory signs.
 • Continue monitoring for at least 5–7 days, and through calorie advancement until electrolytes are stable on full feeds.`,
-    treatment: `1. Identify risk and involve dietetics BEFORE feeding starts; correct existing electrolyte deficits first or in parallel — do not start feeds into uncorrected hypophosphatemia, potassium or magnesium.
+    treatment: `1. Identify risk and involve nutrition before feeding starts
+- Correct electrolyte deficits first or in parallel
+- Do not start feeds while phosphate, potassium or magnesium is uncorrected
 2. Give thiamine BEFORE the first feed: **thiamine 2 mg/kg IV / PO (max 100 mg)** daily.
 - High-risk children: for at least 5–7 days.
 - Add a balanced multivitamin and trace elements, per ASPEN 2020 and local policy.
@@ -339,15 +401,21 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
 - High risk: begin at about **10–20 kcal/kg/day**, or roughly 40–50% of goal.
 - Advance by about a third of goal every 1–2 days.
 - Reach full feeds over 4–7 days.
-4. Replace electrolytes proactively and generously by enteral or IV routes per local ranges and levels: expect ongoing phosphate, potassium and magnesium requirements throughout the first week, not a single correction dose.
+4. Replace electrolytes proactively, enteral or IV, per local ranges
+- Expect phosphate, potassium and magnesium requirements throughout the first week, not one correction dose
 5. If phosphate falls by over **30% from baseline**, or potassium / magnesium fall below range:
 - Reduce calories by about half.
 - Replace electrolytes aggressively.
-- Recheck in 12 hours before advancing again (ASPEN 2020).
-6. Restrict sodium and fluid modestly in the first days in severely malnourished children to avoid precipitating cardiac failure; monitor for edema and tachycardia.
+- Recheck in 12 hours before advancing again.
+6. Restrict sodium and fluid modestly in the first days in severely malnourished children to avoid precipitating cardiac failure
+- Monitor for edema and tachycardia
 7. Feed enterally where possible with a standard feed as directed by dietetics; check glucose regularly as insulin responses normalize.`,
-    escalation: `• Symptomatic hypophosphatemia, arrhythmia, cardiac or respiratory failure: stop or halve feeds, PICU / HDU, IV electrolyte replacement and continuous ECG monitoring.
-• Severe anorexia nervosa with bradycardia, hypothermia or very low weight: joint pediatric, dietetic and eating-disorder team care, with nasogastric feeding decisions per that team.
+    escalation: `• Symptomatic hypophosphatemia, arrhythmia, cardiac or respiratory failure:
+- Stop or halve feeds, PICU or intermediate care
+- IV electrolyte replacement, continuous ECG monitoring
+• Severe anorexia nervosa with bradycardia, hypothermia or very low weight:
+- Joint care by pediatrics, nutrition and the eating-disorder team
+- That team decides on nasogastric feeding
 • Refeeding shifts that cannot be controlled enterally: PICU for IV replacement and slower, parenteral-aware calorie control.
 • Wernicke signs (ataxia, ophthalmoplegia, confusion): immediate IV thiamine at treatment dosing with neurology / metabolic advice.`,
     pitfalls: `• Starting full feeds on day 1 in a malnourished child because of apparent hunger and stability.

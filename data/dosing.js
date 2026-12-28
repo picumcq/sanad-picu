@@ -23,7 +23,7 @@ var DOSING = {
     inf: { unit: "mcg/kg/h", lo: 1, hi: 5, start: 1, concs: [0.02, 0.05], concUnit: "mcg" } },
   "midazolam": { bolus: [{ name: "Sedation bolus", unit: "mg", d: 0.1, lo: 0.05, hi: 0.1, max: 5, conc: 1, concName: "1 mg/mL" }],
     inf: { unit: "mg/kg/h", lo: 0.05, hi: 0.2, start: 0.05, concs: [1] } },
-  "morphine": { bolus: [{ name: "Bolus", unit: "mg", d: 0.1, lo: 0.05, hi: 0.1, max: 10, conc: 1, concName: "1 mg/mL (dilute first)" }],
+  "morphine": { bolus: [{ name: "Bolus, from 6 months", unit: "mg", d: 0.1, lo: 0.05, hi: 0.1, max: 10, band: [0.5, 99], conc: 1, concName: "1 mg/mL (dilute first)" }, { name: "Bolus, under 6 months", unit: "mg", d: 0.025, lo: 0.025, hi: 0.05, max: 2, band: [0, 0.5], conc: 1, concName: "1 mg/mL (dilute first)", note: "Continuous cardiorespiratory monitoring." }],
     inf: { unit: "mcg/kg/h", lo: 10, hi: 30, start: 10, concs: [1] } },
   "ketamine": { bolus: [{ name: "Induction / procedure, IV", unit: "mg", d: 1.5, lo: 1, hi: 2, conc: 10, concName: "10 mg/mL", max: 150 }],
     inf: { unit: "mg/kg/h", lo: 0.1, hi: 2, start: 0.1, concs: [1, 10] } },
@@ -37,7 +37,7 @@ var DOSING = {
   "hypertonic-saline": { bolus: [{ name: "Raised ICP, 3% saline", unit: "mL", d: 3, lo: 2, hi: 5, max: 250, note: "Over 10–20 min." }] },
   "calcium-gluconate": { bolus: [{ name: "Emergency dose", unit: "mg", d: 60, lo: 50, hi: 100, max: 3000, conc: 100, concName: "10% (100 mg/mL)", note: "Over 10–20 min with ECG; 30–60 min if stable." }] },
   "sodium-bicarbonate": { bolus: [{ name: "Single dose", unit: "mEq", d: 1, lo: 0.5, hi: 1, max: 50, conc: 1, concName: "8.4% (1 mEq/mL)", note: "Dilute 1:1 for neonates. Flush after calcium." }] },
-  "dextrose": { bolus: [{ name: "Hypoglycemia, 10% dextrose", unit: "mL", d: 5, lo: 2, hi: 5, max: 250, note: "Recheck glucose in 15 min." }] },
+  "dextrose": { bolus: [{ name: "Hypoglycemia, 10% dextrose", unit: "mL", d: 5, max: 250, band: [0.0767, 99], note: "Recheck glucose in 15 min." }, { name: "Newborn, first 28 days", unit: "mL", d: 2, max: 20, band: [0, 0.0767], note: "Over 1–2 min, then an infusion. Recheck glucose in 15–30 min." }] },
   "insulin": { bolus: [{ name: "Hyperkalemia, once", unit: "units", d: 0.1, max: 5, note: "With dextrose 0.5 g/kg (max 25 g). Glucose every 30–60 min for 6 h. Not for DKA." }], inf: { unit: "units/kg/h", lo: 0.05, hi: 0.1, start: 0.1, infant: 0.05, concs: [1], note: "DKA: start at least 1 h after fluids. No bolus. 0.05 for mild to moderate DKA or under 5 years. HHS: 0.025–0.05." } },
   "hydrocortisone": { bolus: [
     { name: "Stress dose", unit: "mg", d: 2, max: 100, conc: 50, concName: "50 mg/mL (check vial)" },
@@ -69,7 +69,7 @@ var RESUS = [
     { name: "Adenosine, 2nd", unit: "mg", d: 0.2, max: 12, conc: 3, concName: "3 mg/mL", note: "rapid push; 3rd dose 0.3 mg/kg, max 12", drug: "adenosine" },
     { name: "Epinephrine IM", unit: "mg", d: 0.01, max: 0.5, conc: 1, concName: "1 mg/mL", note: "anaphylaxis", drug: "epinephrine-bolus" },
     { name: "Fluid bolus", unit: "mL", d: 10, hi: 20, max: 1000, note: "balanced crystalloid; 10–20 mL/kg, reassess" },
-    { name: "10% dextrose", unit: "mL", d: 5, max: 250, note: "low glucose", drug: "dextrose" }] },
+    { name: "10% dextrose", unit: "mL", d: 5, neo: 2, max: 250, note: "low glucose; newborn 2 mL/kg", drug: "dextrose" }] },
   { group: "Intubation", rows: [
     { name: "Ketamine", unit: "mg", d: 1.5, max: 150, conc: 10, concName: "10 mg/mL", note: "1–2 mg/kg; less in shock", drug: "ketamine" },
     { name: "Fentanyl", unit: "mcg", d: 1, max: 100, conc: 50, concName: "50 mcg/mL", note: "slow push", drug: "fentanyl" },

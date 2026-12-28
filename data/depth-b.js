@@ -10,7 +10,10 @@ On CRRT expect hypophosphatemia, hypokalemia, hypomagnesemia and hypothermia. Ad
 w: `Prerenal, intrinsic and obstructive causes require different treatment, so obtain early bladder scan and renal ultrasound.
 In sepsis the injury is mainly microcirculatory and tubular, and renal blood flow can be normal or high. Additional fluid is not beneficial.
 Renal edema within the capsule and venous congestion reduce GFR. Decongestion can improve urine output.`,
-a: `Individualize modality: CRRT for hemodynamic instability or brain injury, hemodialysis for rapid toxin or potassium removal, peritoneal dialysis for infants and after cardiac surgery.
+a: `Individualize modality:
+- CKRT for hemodynamic instability or brain injury
+- Hemodialysis for rapid toxin or potassium removal
+- Peritoneal dialysis for infants and after cardiac surgery
 Circuit volume is a large proportion of infant blood volume: blood prime if above 10–15%.
 Avoid nephrotoxin combinations. Follow up BP, urine protein and creatinine at 3 months.` },
 "severe-dehydration": { n: `Deficit (mL) = % dehydration × weight (kg) × 10. Mild 3–5%, moderate 6–9%, severe 10% or more.
@@ -19,7 +22,9 @@ Maintenance: 4 mL/kg/h for the first 10 kg, 2 for the next 10, 1 for each kg abo
 m: `Weigh on admission and every 12–24 h. Heart rate, capillary refill and level of consciousness every 15 min until shock resolves.
 Sodium every 4–6 h if below 130 or above 150 mmol/L.
 Bedside glucose: fasting toddlers are prone to hypoglycemia. Urine output above 1 mL/kg/h indicates adequate rehydration.`,
-w: `Serum sodium determines the compartment affected. In hyponatremic dehydration shock occurs early; in hypernatremic dehydration severity is underestimated and the skin feels doughy.
+w: `Serum sodium determines the compartment affected.
+In hyponatremic dehydration shock occurs early
+In hypernatremic dehydration severity is underestimated and the skin feels doughy
 Diarrhea causes bicarbonate and potassium loss. Potassium can be normal during acidosis and fall during treatment.
 Brain cells adapt to hypernatremia by accumulating osmolytes, so rapid correction causes cerebral edema and seizures.`,
 a: `Hypernatremia: correct over 48 h or more, falling by no more than 0.5 mmol/L/h.
@@ -32,7 +37,9 @@ m: `Continuous ECG; repeat potassium at 1, 2, 4 and 6 h because of rebound after
 Glucose every 30–60 min for 6 h after insulin.
 A normal ECG does not exclude life-threatening hyperkalemia. Repeat hemolyzed samples, but do not delay treatment if the ECG is abnormal.`,
 w: `Extracellular hyperkalemia reduces the resting membrane potential, inactivates sodium channels and slows conduction.
-Calcium stabilizes the myocardial membrane without lowering potassium. Insulin and salbutamol shift potassium intracellularly. Only diuresis, resin or dialysis removes it.
+Calcium stabilizes the myocardial membrane without lowering potassium.
+Insulin and salbutamol shift potassium intracellularly
+Only diuresis, resin or dialysis removes it
 Hypomagnesemia causes refractory hypokalemia and hypocalcemia: correct it first.`,
 a: `Identify the source: renal failure, cell lysis, adrenal insufficiency, drugs, transfusion, succinylcholine.
 Dialysis for anuria, ongoing cell lysis or refractory hyperkalemia.
@@ -61,7 +68,7 @@ Urine output target 2–3 mL/kg/h while CK is elevated; monitor for fluid overlo
 Limb pain, swelling, pain on passive stretch: measure compartment pressure.`,
 w: `Myocyte lysis releases potassium, phosphate and myoglobin. Myoglobin causes tubular obstruction and direct toxicity, especially in acidic, concentrated urine.
 Calcium deposits in injured muscle early and is released during recovery, causing late hypercalcemia. Asymptomatic hypocalcemia is therefore not treated.
-Early volume resuscitation is the key treatment. Evidence for bicarbonate and mannitol is weak.`,
+Early volume resuscitation is the key treatment. Bicarbonate and mannitol are not routine.`,
 a: `If CK does not fall, consider ongoing injury: compartment syndrome, drug, seizure, dystonia.
 Recurrent, exercise-induced or infection-triggered episodes, or persistently elevated CK: evaluation for metabolic or muscle disease (acylcarnitines, genetics).
 Avoid succinylcholine and volatile agents until a myopathy has been excluded.` },
@@ -76,8 +83,10 @@ Add dextrose at glucose 17 mmol/L and continue insulin until ketosis resolves.
 ECG while potassium is abnormal.`,
 w: `Insulin deficiency causes lipolysis and ketogenesis. Acidosis results from ketones, not glucose, so insulin continues after glucose normalizes.
 Total body potassium is always depleted even with initial hyperkalemia. Insulin and correction of acidosis shift it into cells.
-A normal anion gap with persistent acidosis is usually hyperchloremic from saline. Cl⁻ ÷ Na⁺ above 0.79 supports it. It is benign, requires no additional insulin, and should not delay SC insulin.
-Cerebral injury reflects cerebral hypoperfusion and inflammation as well as fluid shifts. Young age, new-onset diabetes and severe acidosis carry the highest risk.`,
+A normal anion gap with persistent acidosis is usually hyperchloremic from saline.
+Cl⁻ ÷ Na⁺ above 0.79 supports it. It is benign, requires no additional insulin, and should not delay SC insulin.
+Cerebral injury reflects cerebral hypoperfusion and inflammation as well as fluid shifts.
+Young age, new-onset diabetes and severe acidosis carry the highest risk`,
 a: `Not improving in 4–6 h: check IV access, insulin preparation, dose, sepsis and the fluid calculation.
 Change to subcutaneous insulin at a mealtime. Give basal insulin at least 4 h before stopping the infusion, or rapid-acting insulin 15–30 min before.
 Bicarbonate only for life-threatening hyperkalemia, or pH below 6.9 with hemodynamic instability or severe AKI.
@@ -91,7 +100,7 @@ Use a laboratory sample to confirm; meters are inaccurate at low values.
 Peripheral dextrose up to 12.5%; higher concentrations require a central line.`,
 w: `The brain uses most of hepatic glucose output in children. Limited glycogen stores are depleted after 4–6 h of fasting in infants, 12–18 h in toddlers.
 Large repeated boluses stimulate insulin secretion and cause rebound hypoglycemia. Follow each bolus with a continuous infusion.
-The critical sample, taken before treatment, is often the only diagnostic opportunity: glucose, insulin, C-peptide, ketones, fatty acids, cortisol, growth hormone, lactate, ammonia, acylcarnitines, and first urine.`,
+The critical sample, taken before treatment, is often the only diagnostic opportunity. Add acylcarnitines and the first urine`,
 a: `Glucagon requires hepatic glycogen: effective in hyperinsulinism, not in starvation or hepatic failure.
 Sulfonylurea poisoning: octreotide as well as dextrose, and 24 h of observation.
 Hepatomegaly suggests glycogen storage disease; micropenis or midline defect suggests hypopituitarism; hyperpigmentation suggests primary adrenal insufficiency.
@@ -109,7 +118,9 @@ a: `Draw cortisol, ACTH, renin and 17-OHP before the first dose if this causes n
 Male infant with salt wasting at 1–3 weeks: congenital adrenal hyperplasia. Atypical genitalia in a female infant suggests the same diagnosis.
 Add fludrocortisone in primary disease when hydrocortisone is below about 50 mg/m²/day.
 Family: sick-day rules, emergency IM kit and a medical alert card.` },
-"hyperammonemia": { n: `Neonate above 150–200 µmol/L or child above 100 µmol/L: treat. Above 500 µmol/L, or rising: immediate dialysis.
+"hyperammonemia": { n: `Neonate above 150 µmol/L or older child above 100 µmol/L:
+- Treat the same hour
+- Dialysis: above 150 with encephalopathy, above 400 despite drugs, or a rapid rise above 300
 Coma longer than 2–3 days or a peak above 1000 µmol/L is prognostically unfavorable.
 Respiratory alkalosis + hyperammonemia suggests a urea cycle defect; ketoacidosis + hyperammonemia suggests an organic acidemia.`,
 m: `Ammonia every 1–3 h until below 200, free-flowing sample on ice.
@@ -193,7 +204,7 @@ w: `Superantigens cross-link T cells and antigen-presenting cells directly, acti
 Massive cytokine release causes capillary leak and vasodilation. Large volumes and norepinephrine are often required.
 Clindamycin or linezolid inhibits ribosomal toxin synthesis and is effective in stationary-phase bacteria.`,
 a: `Remove the source within hours. Surgery for necrotizing infection should not wait for imaging.
-Evidence for IVIG is strongest in streptococcal disease.
+IVIG is used mainly in streptococcal disease.
 Continue clindamycin until stable and cultures known. Recurrence is possible in menstrual cases: advise on tampon use.` },
 "misc-pathway": { n: `2–6 weeks after SARS-CoV-2. Fever, CRP usually 30 mg/L or more, and two of: cardiac, shock, mucocutaneous, gastrointestinal, hematologic.
 Typical laboratory findings: lymphopenia, early thrombocytopenia, elevated ferritin, D-dimer, BNP and troponin.
@@ -230,7 +241,11 @@ Adrenal hemorrhage causes refractory shock: give hydrocortisone.`,
 a: `Delay lumbar puncture in shock, spreading purpura or thrombocytopenia; send blood PCR.
 Involve plastic and vascular teams early; amputation is deferred until tissue demarcation.
 Prophylaxis for close contacts within 24 h. Test complement if recurrent or unusual, and arrange hearing assessment.` },
-"invasive-fungal": { n: `Risk: neutrophils below 500/µL for over 10 days, high-dose corticosteroids, transplant, central venous catheter, broad-spectrum antibiotics, parenteral nutrition, abdominal surgery.
+"invasive-fungal": { n: `Risk:
+- Neutrophils below 500/µL for over 10 days
+- High-dose corticosteroids, transplant
+- Central venous catheter, parenteral nutrition, broad-spectrum antibiotics
+- Abdominal surgery
 Candidemia: start treatment the same day.
 Beta-D-glucan and galactomannan support the diagnosis but do not exclude it.`,
 m: `Blood cultures daily until negative. Eye examination and echo in candidemia.
@@ -366,13 +381,18 @@ Late: cataract, neuropathy, mood and memory problems.` },
 "acute-liver-failure": { n: `INR 1.5 or more with encephalopathy, or 2.0 or more without, not corrected by vitamin K, in a child with no known chronic liver disease.
 Raised ICP risk: grade 3–4 encephalopathy, ammonia above 150–200 µmol/L.
 Transplant discussion: INR above 4, factor V below 20–25%, bilirubin rising while ALT falls, small liver.`,
-m: `Glucose every 1–2 h: keep above 4 mmol/L. INR every 6–12 h; do not correct unless bleeding or for a procedure, because it is the best marker of synthetic function.
+m: `Glucose every 1–2 h: keep above 4 mmol/L
+INR every 6–12 h. Do not correct unless bleeding or for a procedure: it is the best marker of synthetic function
 Sodium 145–150 mmol/L in advanced encephalopathy. Ammonia, lactate, phosphate, creatinine.
 Encephalopathy grade and pupils every 1–2 h.`,
 w: `Hepatic failure impairs gluconeogenesis, coagulation factor synthesis, ammonia and lactate clearance, and immune function.
 Both procoagulant and anticoagulant factors fall, so spontaneous bleeding is less common than INR suggests.
 A falling ALT with rising INR indicates massive hepatocyte loss, not recovery.`,
-a: `Identify treatable causes: paracetamol (acetylcysteine), HSV under 3 months (acyclovir), autoimmune (steroid), Wilson, tyrosinemia, galactosemia, HLH, gestational alloimmune (IVIG).
+a: `Identify treatable causes:
+- Paracetamol: acetylcysteine
+- HSV under 3 months: acyclovir
+- Autoimmune: corticosteroid. Gestational alloimmune: IVIG
+- Wilson disease, tyrosinemia, galactosemia, HLH
 Acetylcysteine is not helpful in non-paracetamol failure in young children.
 Contact the transplant center at the first INR above 2. Transfer is safer before coma.` },
 "upper-gi-bleed": { n: `Significant: heart rate rise above 20/min, hemoglobin fall above 20 g/L, melena with large hematemesis, or need for transfusion.
@@ -516,7 +536,10 @@ a: `Do not wait for all criteria or genetic results in a deteriorating child. Ob
 Stepwise treatment: corticosteroid with or without IVIG, anakinra (preferred in MAS and sepsis overlap), etoposide or emapalumab with hematology.
 Leishmaniasis is a treatable mimic in our region: liposomal amphotericin.
 Familial or relapsed disease requires hematopoietic stem cell transplantation.` },
-"cart-crs-icans": { n: `CRS grade by fever plus: 2 = fluid-responsive hypotension or low-flow oxygen; 3 = one vasopressor or high-flow oxygen; 4 = several vasopressors or positive pressure.
+"cart-crs-icans": { n: `CRS grade by fever plus:
+- 2 = fluid-responsive hypotension or low-flow oxygen
+- 3 = one vasopressor or high-flow oxygen
+- 4 = several vasopressors or positive pressure
 ICANS by ICE or CAPD score (under 12 years: CAPD 9 or more = grade 3).
 Typical onset: CRS day 1–7, ICANS day 4–10.`,
 m: `ICE or CAPD every 8–12 h, handwriting sample daily.
@@ -539,7 +562,8 @@ After transfusion, sequestered cells return to the circulation, so hemoglobin ri
 a: `Small aliquots, target hemoglobin about 70–80 g/L, not the usual baseline.
 Treat fever with ceftriaxone after cultures.
 Teach parents splenic palpation. Discuss splenectomy after a severe or second episode, with vaccines and penicillin.` },
-"organophosphate-poisoning": { n: `Muscarinic: diarrhea, urination, miosis, bradycardia, bronchorrhea, vomiting, lacrimation, salivation. Nicotinic: fasciculation, weakness, tachycardia, hypertension.
+"organophosphate-poisoning": { n: `Muscarinic: diarrhea, urination, miosis, bradycardia, bronchorrhea, vomiting, lacrimation, salivation
+Nicotinic: fasciculation, weakness, tachycardia, hypertension
 Children can present mainly with coma, seizures and flaccidity, with fewer muscarinic signs.
 Atropinization: clear chest, heart rate above 80/min (higher in infants), dry axillae. Pupil size is not an end point.`,
 m: `Auscultate the chest every 5 min during atropine loading, then hourly.
@@ -561,8 +585,13 @@ MetHb: level 1 h after methylene blue, and again at 4–6 h for rebound (dapsone
 w: `CO binds hemoglobin with over 200 times the affinity of oxygen, shifts the dissociation curve left and inhibits mitochondrial respiration.
 Methemoglobin contains ferric iron, which cannot bind oxygen. Blood is chocolate brown and does not redden on exposure to air.
 Infants under 6 months have low methemoglobin reductase activity: diarrhea, nitrates in well water, benzocaine or dapsone can cause it.`,
-a: `CO: 100% oxygen until COHb is below 3% and symptoms resolve, at least 6 h. Discuss hyperbaric oxygen for coma, seizure, ischemia, level above 25%, or pregnancy above 15–20%.
-MetHb: treat above 20% with symptoms or above 30%. In G6PD deficiency methylene blue can hemolyze: use exchange transfusion or ascorbic acid. Check for serotonergic drugs.
+a: `CO:
+- 100% oxygen until COHb is below 3% and symptoms resolve, at least 6 h
+- Discuss hyperbaric oxygen for coma, seizure, ischemia, level above 25%, or pregnancy above 15–20%
+MetHb:
+- Treat above 20% with symptoms or above 30%
+- In G6PD deficiency methylene blue can hemolyze: use exchange transfusion or ascorbic acid
+- Check for serotonergic drugs
 Evaluate all household members. Delayed neurological sequelae of CO occur at 2–40 days: arrange follow-up.` },
 "cyanide-poisoning": { n: `Suspect: enclosed-space smoke exposure with soot, coma or hypotension and lactate 8–10 mmol/L or above.
 Other sources: nitroprusside, bitter kernels, industrial salts, acetonitrile nail remover.
@@ -600,7 +629,8 @@ Early dantrolene is the key treatment.`,
 m: `EtCO₂, core temperature, blood gas and potassium every 15–30 min in the acute phase.
 CK every 6–8 h (peak 12–24 h), urine color, coagulation profile, compartment assessment.
 Recrudescence occurs mostly within 24 h: PICU for at least 24–48 h.`,
-w: `A defective ryanodine receptor causes uncontrolled calcium release in skeletal muscle. Sustained contraction causes hypermetabolism, ATP depletion, hyperthermia and rhabdomyolysis.
+w: `A defective ryanodine receptor causes uncontrolled calcium release in skeletal muscle.
+Sustained contraction causes hypermetabolism, ATP depletion, hyperthermia and rhabdomyolysis
 Dantrolene inhibits this channel, so give it before cooling and laboratory results.
 Calcium-channel blockers with dantrolene can cause severe hyperkalemia: avoid them.`,
 a: `Stop the triggering agent, 100% oxygen at 2–3 × minute ventilation, new circuit or charcoal filters.
@@ -613,14 +643,18 @@ Flow: neonate 100–150 mL/kg/min, child 80–120, adolescent 60–80. ECMO-CPR:
 m: `Lactate, venous saturation above 65–70%, urine output, pupils and NIRS trend.
 Anti-Xa 0.3–0.7 units/mL, with platelets above 50–100, fibrinogen above 1.5–2 g/L, plasma hemoglobin below 0.5 g/L.
 Lung rest: rate 10, PEEP 10 or above, low driving pressure, FiO₂ 0.4 or less. Head ultrasound daily in neonates.`,
-w: `VV supports gas exchange only and depends on native cardiac output. VA supports both but increases left ventricular afterload: monitor for absent aortic valve opening, distension and pulmonary hemorrhage.
+w: `VV supports gas exchange only and depends on native cardiac output.
+VA supports both but increases left ventricular afterload: monitor for absent aortic valve opening, distension and pulmonary hemorrhage
 In femoral VA with a recovering heart, deoxygenated blood perfuses the coronary and cerebral circulation (differential hypoxemia): measure SpO₂ on the right hand.
 ECMO is a bridge. It requires a reversible disease or a defined next step.`,
 a: `Refer early: transfer before cardiovascular collapse is safer. Send weight, OI, lactate, vasoactives, ventilator days, head CT and family wishes.
 Relative contraindications: lethal condition, large intracranial hemorrhage, prolonged unsupported arrest, prolonged injurious ventilation.
 Flow reduction with chatter: hypovolemia, tension pneumothorax, tamponade, cannula position.
 After ECMO: neurodevelopmental follow-up.` },
-"transfusion": { n: `Stable, not bleeding: transfuse below 70 g/L. The 70 g/L threshold also applies in non-severe lung disease or shock. Biventricular repaired heart 70, single ventricle stage 1–2 90, uncorrected cyanotic 70–90 g/L.
+"transfusion": { n: `Stable, not bleeding:
+- Transfuse below 70 g/L
+- The 70 g/L threshold also applies in non-severe lung disease or shock
+- Biventricular repaired heart 70, single ventricle stage 1–2 90, uncorrected cyanotic 70–90 g/L
 10 mL/kg of red blood cells raises hemoglobin by about 20–25 g/L.
 Volume (mL) ≈ weight × desired rise (g/L) × 0.4. Target no more than 20 g/L above the threshold.
 Platelets: below 10 prophylactic, below 20 if febrile, below 50 for bleeding or procedure, below 100 for intracranial bleeding.`,
@@ -647,7 +681,8 @@ a: `Threshold to intubate is lower before departure because intubation during tr
 Stabilize before transfer in most cases. Immediate transfer for surgical emergencies such as epidural hematoma or volvulus.
 Structured handover: identification, history, treatment, current status, requirements. Take imaging, blood products and family contact details.
 Specialist teams reduce adverse events.` },
-"transfusion-reactions": { n: `TACO: within 12 h, hypertension, cardiomegaly, elevated BNP, improves with furosemide. TRALI: within 6 h, low or normal BP, fever, normal BNP, no improvement with furosemide.
+"transfusion-reactions": { n: `TACO: within 12 h, hypertension, cardiomegaly, elevated BNP, improves with furosemide
+TRALI: within 6 h, low or normal BP, fever, normal BNP, no improvement with furosemide
 Acute hemolysis: onset in the first 15 min, after as little as 10–50 mL.
 Bacterial contamination: mostly platelets; temperature rise of 2 °C or more, rigors, shock.`,
 m: `Stop, maintain IV access with saline, check the patient's identity and the unit.

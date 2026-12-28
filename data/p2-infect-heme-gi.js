@@ -2,7 +2,8 @@
 "use strict";
 Object.assign(PATHWAY_CONTENT, {
   "meningococcal": {
-    presentation: `Invasive meningococcal disease (Neisseria meningitidis): fever, rapidly spreading non-blanching purpuric / petechial rash, shock and meningism — progression can be fulminant over hours.
+    presentation: `Invasive meningococcal disease (Neisseria meningitidis): fever, rapidly spreading non-blanching purpuric / petechial rash, shock and meningism
+Progression can be fulminant over hours
 • Purpura fulminans: widespread purpura with DIC, skin necrosis and limb ischemia from microvascular thrombosis.
 • Meningitis, septicemia, or both; many children have a non-specific viral-like prodrome first.
 • Severity markers: spreading purpura, cold peripheries with tachycardia, reduced consciousness, seizures, metabolic acidosis.
@@ -14,7 +15,8 @@ Object.assign(PATHWAY_CONTENT, {
 • Non-accidental injury or trauma mimicking ecchymosis / purpura
 • Rocky Mountain spotted fever and other rickettsial disease where endemic`,
     investigations: `• Blood culture and meningococcal PCR (blood, and CSF / skin lesion if sampled) — take before antibiotics only if it causes no delay.
-• CBC, coagulation and fibrinogen, U&E, LFTs, bone profile, blood gas, lactate, glucose, CRP; group and save / crossmatch.
+• CBC, coagulation, fibrinogen, type and crossmatch
+• Blood gas, lactate, glucose, electrolytes, creatinine, calcium, phosphate, liver function tests, CRP
 • Lumbar puncture only if stable and no contraindication — never delay antibiotics, fluids or PICU transfer for it.
 • Serial lactate, perfusion and limb perfusion checks; photograph / chart purpura progression and limb viability.
 • Echo if shock persists — myocardial dysfunction is common in meningococcal septicemia.`,
@@ -22,22 +24,27 @@ Object.assign(PATHWAY_CONTENT, {
 2. **Ceftriaxone 50 mg/kg IV (max 2 g)** immediately, in the community or on first suspicion.
 - Then every 12 h (100 mg/kg/day, max 4 g/day) while meningitis is possible.
 - Do not wait for investigations or transfer.
-3. Fluids with caution: **balanced crystalloid 10 mL/kg IV** boluses with reassessment after each — myocardial dysfunction is common, so start vasoactive support early rather than giving repeated large boluses.
+3. Fluids with caution:
+- **Balanced crystalloid 10 mL/kg IV** boluses with reassessment after each
+- Myocardial dysfunction is common, so start vasoactive support early rather than giving repeated large boluses
 4. Adrenal insufficiency / refractory shock: **hydrocortisone 1–2 mg/kg IV q6h (max 50 mg/dose)** as stress cover per sepsis guidance.
-5. Correct hypoglycemia, hypocalcemia, hypokalemia and acidosis driven by poor perfusion; transfuse blood products for DIC with bleeding or before procedures, guided by hematology.
-6. Limb ischemia / purpura fulminans: keep limbs warm and elevated, avoid constriction and unnecessary lines in affected limbs, involve plastics / vascular surgery early; fasciotomy or debridement is a specialist decision.
+5. Correct hypoglycemia, hypocalcemia, hypokalemia and acidosis driven by poor perfusion
+- Transfuse blood products for DIC with bleeding or before procedures, guided by hematology
+6. Limb ischemia / purpura fulminans:
+- Keep limbs warm and elevated, avoid constriction and unnecessary lines in affected limbs, involve plastic and vascular surgery early
+- Fasciotomy or debridement is a specialist decision
 7. Close contacts, as public health directs. One of:
 >> Drug | Dose
 > Rifampin | **10 mg/kg PO q12h for 2 days (max 600 mg/dose)**
 > Ciprofloxacin, by age | **20 mg/kg PO (max 500 mg)** once
 - The patient also needs one of these if the treatment drug does not clear carriage.`,
     escalation: `• PICU for all cases with shock, purpura fulminans, reduced consciousness, or meningitis with instability.
-• Early plastics, vascular and hematology input for DIC, skin necrosis and threatened limbs.
+• Early plastic surgery, vascular and hematology input for DIC, skin necrosis and threatened limbs.
 • Notify public health / infection control immediately — chemoprophylaxis and contact tracing are time-critical.
 • ECMO center discussion for refractory shock or severe ARDS.`,
     pitfalls: `• Waiting for rash, LP or imaging before giving ceftriaxone — minutes matter.
 • Repeated large fluid boluses into a failing myocardium — reassess and start vasoactives early.
-• Missing early disease because the first rash is blanching or sparse — re-examine the whole skin, including nappy area and conjunctivae.
+• Missing early disease because the first rash is blanching or sparse — re-examine the whole skin, including diaper area and conjunctivae.
 • Forgetting contact chemoprophylaxis and public health notification.
 • Tight dressings, cold exposure or arterial lines worsening an ischemic limb.`,
     sources: `National Institute for Health and Care Excellence. Suspected sepsis in under 16s: recognition, diagnosis and early management. NICE guideline NG254. 2025.
@@ -45,7 +52,10 @@ National Institute for Health and Care Excellence. Meningitis (bacterial) and me
 Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "invasive-fungal": {
-    presentation: `Invasive fungal infection in the immunocompromised child: prolonged neutropenia, hematopoietic stem cell transplant, high-dose steroids, central venous catheter, TPN, broad-spectrum antibiotics, mucositis or prior ICU stay.
+    presentation: `Risk factors in the immunocompromised child:
+- Prolonged neutropenia, hematopoietic stem cell transplant, high-dose steroids
+- Central venous catheter, parenteral nutrition, broad-spectrum antibiotics
+- Mucositis, prior ICU stay
 • Invasive candidiasis: persistent fever / sepsis despite antibiotics, candidemia, possible dissemination to eye, liver, spleen, kidney and CNS.
 • Invasive aspergillosis: predominantly pulmonary — fever, cough, pleuritic pain, hemoptysis, nodular infiltrates; sinus and CNS disease also occur.
 • Cultures are often negative in mold disease: a high index of suspicion in the at-risk host is itself an indication to investigate and treat.
@@ -57,13 +67,17 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 • Non-infective pulmonary infiltrates — fluid overload, ARDS, alveolar hemorrhage, drug toxicity
 • Other molds — Mucorales (voriconazole-resistant), Fusarium, Scedosporium`,
     investigations: `• Blood cultures including fungal cultures from every lumen and peripherally; culture and tip the catheter if removed.
-• Biomarkers: serum galactomannan and (1→3)-beta-D-glucan support the diagnosis but neither confirms nor excludes it — interpret with the host risk and imaging, with hematology / microbiology.
+• Biomarkers:
+- Serum galactomannan and (1→3)-beta-D-glucan support the diagnosis but neither confirms nor excludes it
+- Interpret with the host risk and imaging, with hematology / microbiology
 • CT chest (and sinuses / brain as indicated) for nodular infiltrates, halo or cavitation in suspected aspergillosis.
 • Bronchoscopy with BAL for galactomannan, fungal culture and PCR where the child tolerates it.
 • Dilated retinal examination and echocardiogram in candidemia; abdominal imaging for hepatosplenic disease as fever recovers with neutrophils.
 • Therapeutic drug monitoring for voriconazole (trough levels) and review of interactions — it is a strong CYP inhibitor.`,
     treatment: `1. ABCDE, sepsis resuscitation and empiric antibacterial cover per febrile neutropenia / sepsis pathway — fungal therapy is added, not substituted.
-2. Remove or replace the central venous catheter as early as possible in candidemia — line removal is source control; discuss tunneled lines / ports with the primary team the same day.
+2. Remove or replace the central venous catheter as early as possible in candidemia
+- Line removal is source control
+- Discuss tunneled lines / ports with the primary team the same day
 3. Invasive candidiasis or candidemia:
 >> Phase | Give
 > First line, an echinocandin | **Micafungin 2 mg/kg IV daily (max 100 mg)** ;; Infants need more, 4–10 mg/kg: ask pharmacy
@@ -75,9 +89,13 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 > Then | **8 mg/kg**
 - Teenage dosing differs: see the voriconazole page.
 - Monitor trough levels and liver function tests. Protect skin from the sun.
-5. Critically ill, azole-exposed, or mold cover needed before speciation: **liposomal amphotericin B 3–5 mg/kg IV daily** — also the agent of choice if Mucorales is suspected, as voriconazole has no mucor activity.
+5. Critically ill, azole-exposed, or mold cover needed before speciation: **liposomal amphotericin B 3–5 mg/kg IV daily**
+- Also first choice if Mucorales is suspected: voriconazole has no activity
 6. Combination or salvage therapy, and surgery for localized / cavitating lesions or sinus disease, only on specialist (hematology, microbiology, surgical) advice.
-7. Support the host: minimize steroids where the underlying disease allows, correct neutropenia drivers with the primary team, and review TPN, glycemic control and antibacterial pressure.`,
+7. Support the host:
+- Minimize steroids where the underlying disease allows
+- Correct the causes of neutropenia with the primary team
+- Review parenteral nutrition, glycemic control and antibacterial use`,
     escalation: `• PICU for septic physiology, respiratory failure from pulmonary disease, or CNS involvement.
 • Same-day hematology / oncology and microbiology / infectious diseases involvement — species identification changes therapy.
 • Urgent surgical review for sinus disease, localized pulmonary lesions with hemoptysis, or skin lesions suggesting dissemination.
@@ -85,7 +103,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
     pitfalls: `• Leaving the central line in during candidemia — removal is required.
 • Treating a negative galactomannan or beta-D-glucan as exclusion in a high-risk neutropenic child.
 • Using voriconazole when Mucorales is possible — it has no activity against it.
-• Missing voriconazole interactions and hepatotoxicity — levels and LFTs are mandatory, not optional.
+• Missing voriconazole interactions and hepatotoxicity — levels and liver function tests are mandatory, not optional.
 • Stopping the bacterial work-up once a fungus is found — mixed infection is common in this host.`,
     sources: `Cornely OA, Sprute R, Bassetti M, et al. Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM. Lancet Infect Dis. 2025;25(5):e280-e293. DOI: 10.1016/S1473-3099(24)00749-7. PMID: 39956121.
 Groll AH, Pana D, Lanternier F, et al. 8th European Conference on Infections in Leukaemia: 2020 guidelines for the diagnosis, prevention, and treatment of invasive fungal diseases in paediatric patients with cancer or post-haematopoietic cell transplantation. Lancet Oncol. 2021;22(6):e254-e269. DOI: 10.1016/S1470-2045(20)30723-3. PMID: 33811813.
@@ -94,9 +112,14 @@ Patterson TF, Thompson GR 3rd, Denning DW, et al. Practice Guidelines for the Di
 Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infections in Leukaemia (ECIL-4): guidelines for diagnosis, prevention, and treatment of invasive fungal diseases in paediatric patients with cancer or allogeneic haemopoietic stem-cell transplantation. Lancet Oncol. 2014.`
   },
   "tetanus": {
-    presentation: `Generalized tetanus (Clostridium tetani toxin): trismus (lockjaw), risus sardonicus, neck and back rigidity, painful generalized spasms triggered by light, noise or touch, progressing over days from a wound that may be trivial or unnoticed.
+    presentation: `Generalized tetanus (Clostridium tetani toxin), progressing over days:
+- Trismus, risus sardonicus, neck and back rigidity
+- Painful generalized spasms triggered by light, noise or touch
+- The wound may be trivial or unnoticed
 • Neonatal tetanus: failure to suck, rigidity and spasms in the first 2 weeks of life.
-• Autonomic instability follows: labile hypertension / hypotension, tachy- and bradyarrhythmias, diaphoresis, salivation, ileus and urinary retention — a major cause of death.
+• Autonomic instability follows:
+- Labile hypertension and hypotension, tachy- and bradyarrhythmias
+- Diaphoresis, salivation, ileus, urinary retention
 • Consciousness is preserved and spasms are exquisitely stimulus-sensitive: the environment is part of the treatment.
 • Incubation is typically 3–21 days; short incubation and neonatal disease predict severity.`,
     differentials: `• Strychnine poisoning — similar stimulus-sensitive spasms without trismus predominance
@@ -106,12 +129,14 @@ Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infection
 • Seizures and non-convulsive status
 • Dental / TMJ pathology and peritonsillar abscess causing trismus`,
     investigations: `• Diagnosis is clinical — do not delay treatment for tests; wound culture rarely grows the organism and a negative culture excludes nothing.
-• Blood gas, U&E, calcium, magnesium, glucose, CK (rhabdomyolysis from spasms); ECG and continuous monitoring for autonomic instability.
+• Blood gas, electrolytes, creatinine, calcium, magnesium, glucose, CK (rhabdomyolysis from spasms); ECG and continuous monitoring for autonomic instability.
 • Assess and document the wound, immunization history, and portal of entry (including umbilical stump in neonates, otitis media, burns, injection sites).
 • Imaging only for alternative diagnoses or wound assessment (retained foreign body).
 • Plan early for prolonged course: nutrition, VTE and pressure-area care, and tracheostomy timing are discussed from admission.`,
     treatment: `1. Nurse in a dark, quiet, single room; cluster all care, pre-warn before any stimulus, and keep airway / resuscitation equipment at the bedside.
-2. Airway and breathing: early elective intubation for frequent spasms, laryngospasm or exhaustion; plan for prolonged ventilation and early tracheostomy — sudden laryngospasm is the classic arrest mechanism.
+2. Airway and breathing:
+- Early elective intubation for frequent spasms, laryngospasm or exhaustion
+- Plan for prolonged ventilation and early tracheostomy — sudden laryngospasm is the classic arrest mechanism
 3. Neutralize unbound toxin: **human tetanus immunoglobulin 500 IU IM as a single dose**, as early as possible.
 - Infiltrate part around the wound per local protocol.
 - None available: equine antitoxin, only on specialist advice.
@@ -139,7 +164,9 @@ World Health Organization. Tetanus vaccines: WHO position paper - February 2017.
 Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book). CDC.`
   },
   "febrile-neutropenia": {
-    presentation: `Fever in a neutropenic child: single temperature ≥ 38.3°C, or ≥ 38.0°C sustained over 1 hour, with ANC < 0.5 × 10⁹/L (or < 1.0 and falling) — usually chemotherapy-induced.
+    presentation: `Fever in a neutropenic child:
+- Single temperature ≥ 38.3°C, or ≥ 38.0°C sustained over 1 hour, with ANC < 0.5 × 10⁹/L (or < 1.0 and falling)
+- Usually chemotherapy-induced
 • The neutropenic child cannot mount localizing signs: absent purulence, blunted inflammation, and deterioration can be abrupt.
 • High-risk features: prolonged / profound neutropenia expected, AML or relapsed disease, hypotension, mucositis, organ dysfunction, uncontrolled primary disease.
 • Gram-negative (including Pseudomonas) and Gram-positive bacteremia, catheter infection and invasive fungal disease are the main threats.
@@ -151,7 +178,8 @@ Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Preven
 • Viral infection — respiratory viruses, HSV, CMV reactivation
 • Non-infective fever — transfusion reaction, drug fever, the malignancy itself`,
     investigations: `• Blood cultures from every catheter lumen AND a peripheral vein before antibiotics — volume matters; do not skip the peripheral set.
-• CBC with ANC, U&E, LFTs, CRP, lactate and blood gas if unwell; urinalysis and culture, chest imaging only if respiratory signs.
+• CBC with ANC, electrolytes, creatinine, liver function tests, CRP, lactate and blood gas if unwell
+• Urinalysis and culture, chest imaging only if respiratory signs
 • Examine and document: mouth / mucositis, perianal area (no rectal examination or suppositories), catheter site, skin, sinuses, lungs.
 • Cultures / PCR of any focal site; stool studies if diarrhea; consider Clostridioides difficile testing per local policy.
 • Risk-stratify with the local validated tool and clinical status —  stratification guides setting and oral step-down, never whether the first dose is given.`,
@@ -167,11 +195,14 @@ Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Preven
 - Hemodynamic instability
 - Known MRSA colonization
 - Severe mucositis with viridans risk, per local policy
-4. Add an aminoglycoside or escalate the beta-lactam for shock or suspected resistant Gram-negatives, on microbiology advice; review and de-escalate at 24–48 h with culture results.
+4. Add an aminoglycoside or escalate the beta-lactam for shock or suspected resistant Gram-negatives, on microbiology advice
+- Review and de-escalate at 24–48 h with culture results
 5. Persistent or recurrent fever at day 4 or beyond of broad-spectrum antibiotics:
 - Assess for invasive fungal infection: CT chest, biomarkers, cultures.
 - Start empiric antifungal therapy per the invasive fungal pathway, with hematology / microbiology.
-6. Typhlitis: bowel rest, NG drainage if obstructed, broad Gram-negative and anaerobic cover, surgical review — operate only for perforation, uncontrolled bleeding or deterioration.
+6. Typhlitis:
+- Bowel rest, NG drainage if obstructed, broad Gram-negative and anaerobic cover, surgical review
+- Operate only for perforation, uncontrolled bleeding or deterioration
 7. Supportive care: cautious fluids for sepsis physiology, transfusion per thresholds, G-CSF only on oncology direction, strict mouth and line care.`,
     escalation: `• PICU for shock, respiratory compromise, typhlitis with deterioration, or any organ dysfunction.
 • Microbiology / infectious diseases input at the first dose decision and again at 48 h and day 4 reviews.
@@ -186,11 +217,13 @@ Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Preven
 Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update. J Clin Oncol. 2023;41(9):1774-1785. DOI: 10.1200/JCO.22.02224.`
   },
   "hlh-mas": {
-    presentation: `Hemophagocytic lymphohistiocytosis: unremitting fever, splenomegaly, cytopenias and hyperinflammation from uncontrolled T-cell / macrophage activation — primary (genetic, often infants) or secondary to infection (classically EBV), malignancy or rheumatic disease.
+    presentation: `Hemophagocytic lymphohistiocytosis:
+- Unremitting fever, splenomegaly, cytopenias and hyperinflammation from uncontrolled T-cell / macrophage activation
+- Primary (genetic, often infants) or secondary to infection (classically EBV), malignancy or rheumatic disease
 • Macrophage activation syndrome is the same physiology complicating systemic JIA and other rheumatic disease, often triggered by infection or a treatment change.
 • Ferritin is typically very high and rising; falling platelets and fibrinogen in a febrile, inflamed child are the warning pattern.
 • Multi-organ failure, coagulopathy, hepatitis and CNS involvement (irritability, seizures, reduced consciousness) are common at presentation.
-• This is a PICU–hematology emergency: treat the hyperinflammation and hunt the trigger in parallel.`,
+• This is a PICU–hematology emergency: treat the hyperinflammation and identify the trigger in parallel.`,
     differentials: `• Sepsis and septic shock — treat in parallel; HLH and sepsis coexist and mimic each other
 • Malignancy — leukemia / lymphoma can both mimic and trigger HLH
 • Macrophage activation in systemic JIA, lupus and other rheumatic disease
@@ -205,13 +238,19 @@ Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fe
 - Hemophagocytosis on marrow / tissue
 - Ferritin ≥ 500 mcg/L, often far higher
 - Raised soluble IL-2 receptor (sCD25)
-• Core labs: CBC, ferritin (serial), fibrinogen, triglycerides, LFTs, LDH, coagulation, U&E, blood gas, lactate; soluble IL-2 receptor, and perforin / CD107a by flow cytometry where available.
-• Trigger hunt: EBV and CMV PCR, full infection screen and cultures, malignancy screen; bone marrow aspirate to assess for hemophagocytosis AND leukemia — absence of hemophagocytosis does not exclude HLH.
+• Core labs:
+- CBC, ferritin (serial), fibrinogen, triglycerides, liver function tests, LDH, coagulation, electrolytes, creatinine, blood gas, lactate
+- Soluble IL-2 receptor, and perforin / CD107a by flow cytometry where available
+• Identify the trigger:
+- EBV and CMV PCR, full infection screen and cultures, malignancy screen
+- Bone marrow aspirate for hemophagocytosis and leukemia
+- Absence of hemophagocytosis does not exclude HLH
 • CNS assessment: lumbar puncture and MRI brain if CNS features and the child is stable enough.
-• Genetics / immunology referral in infants, familial cases and recurrent disease; HScore may support assessment in older children but does not replace the HLH criteria and specialist judgment.`,
+• Genetics / immunology referral in infants, familial cases and recurrent disease
+• HScore may support assessment in older children but does not replace the HLH criteria and specialist judgment`,
     treatment: `1. ABCDE and full sepsis management including empiric antibiotics — never withhold sepsis cover while HLH is assessed.
 2. Hematology or immunology, and rheumatology, now. Send ferritin in every suspected case.
-- Rapid deterioration: do **not** wait for full criteria. Start high-dose steroid, anakinra and/or IVIG while tests run (EULAR/ACR 2022).
+- Rapid deterioration: do **not** wait for full criteria. Start high-dose steroid, anakinra and/or IVIG while tests run.
 - Search for the trigger at the same time: infection, cancer, rheumatic or genetic disease.
 3. HLH-directed therapy, prescribed by the specialist team:
 >> Drug | When
@@ -222,7 +261,10 @@ Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fe
 >> Drug | Dose
 > Methylprednisolone pulse | **30 mg/kg IV daily for 3 days (max 1 g/dose)**, then taper
 > Plus early anakinra | **2–10 mg/kg/day SC or IV**, divided, by rheumatology
-6. Supportive care: correct coagulopathy for bleeding / procedures, transfuse on clinical grounds, treat hepatitis and renal failure, give antimicrobial prophylaxis per protocol once immunosuppression starts.
+6. Supportive care:
+- Correct coagulopathy for bleeding or procedures, transfuse on clinical grounds
+- Treat hepatitis and renal failure
+- Antimicrobial prophylaxis per protocol once immunosuppression starts
 7. Refractory or relapsing disease, and all primary HLH: discuss salvage agents and hematopoietic stem cell transplant referral with the specialist center early.`,
     escalation: `• PICU for organ dysfunction, coagulopathy with bleeding, CNS involvement, or instability.
 • Same-day hematology / immunology (and rheumatology for MAS) — this diagnosis is never managed single-handedly.
@@ -241,8 +283,13 @@ Henter JI, Horne A, Arico M, et al. HLH-2004: Diagnostic and therapeutic guideli
 Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage Activation Syndrome Complicating Systemic Juvenile Idiopathic Arthritis: A European League Against Rheumatism/American College of Rheumatology/Paediatric Rheumatology International Trials Organisation Collaborative Initiative. Arthritis Rheumatol. 2016.`
   },
   "cart-crs-icans": {
-    presentation: `Cytokine release syndrome after CAR-T cell therapy: fever is the first sign, typically within the first 1–2 weeks, progressing to hypotension and hypoxia from capillary leak and vasodilation; graded by ASTCT criteria.
-• ICANS: immune effector cell-associated neurotoxicity — word-finding difficulty and deteriorating handwriting first, then confusion, aphasia, seizures and, rarely, cerebral edema; ICE score (age ≥ 12) or CAPD (younger children) tracks it.
+    presentation: `Cytokine release syndrome after CAR-T cell therapy:
+- Fever is the first sign, typically within the first 1–2 weeks, progressing to hypotension and hypoxia from capillary leak and vasodilation
+- Graded by ASTCT criteria
+• ICANS:
+- Immune effector cell-associated neurotoxicity
+- Word-finding difficulty and deteriorating handwriting first, then confusion, aphasia, seizures and, rarely, cerebral edema
+- ICE score (age ≥ 12) or CAPD (younger children) tracks it
 • CRS and ICANS overlap but are treated differently: tocilizumab is effective for CRS and does not treat isolated ICANS.
 • Concurrent threats: sepsis in a lymphodepleted, cytopenic child, tumor lysis, and HLH-like hyperinflammation (IEC-HS).
 • The CAR-T center's product-specific protocol governs — this pathway supports, and never replaces, it.`,
@@ -253,11 +300,14 @@ Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage 
 • Progression of the underlying malignancy, CNS leukemia
 • Non-convulsive seizures and posterior reversible encephalopathy (PRES)`,
     investigations: `• Grade CRS and ICANS formally at least daily (ASTCT): temperature, blood pressure / vasoactive need, oxygen requirement; ICE or CAPD score serially.
-• CBC, U&E, LFTs, coagulation and fibrinogen, ferritin, CRP, LDH, triglycerides; cultures and empiric antibiotics per febrile neutropenia whenever fever occurs.
+• CBC, electrolytes, creatinine, liver function tests, coagulation and fibrinogen, ferritin, CRP, LDH, triglycerides
+• Cultures and empiric antibiotics per febrile neutropenia whenever fever occurs
 • Continuous monitoring; echocardiogram if hypotension persists — myocardial dysfunction occurs.
 • EEG for suspected non-convulsive seizures; MRI brain for focal signs, severe ICANS or failure to improve.
 • Tumor lysis labs (potassium, phosphate, calcium, uric acid) in high-burden disease.`,
-    treatment: `1. ABCDE, sepsis work-up and empiric antibiotics in parallel; notify the CAR-T / cellular therapy team at the first fever — grading and product protocol drive every next step.
+    treatment: `1. ABCDE, sepsis work-up and empiric antibiotics in parallel
+- Notify the CAR-T / cellular therapy team at the first fever
+- Grading and product protocol drive every next step
 2. Supportive CRS care: antipyretics, cautious fluids (capillary leak — small boluses with reassessment), oxygen, and early vasoactive support for hypotension.
 3. Tocilizumab for CRS grade 2 or more, or earlier per product protocol, IV over 1 hour:
 >> Weight | Dose
@@ -268,11 +318,17 @@ Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage 
 - ICANS of any grade with CRS treated concurrently, and isolated ICANS per protocol
 - CRS refractory to tocilizumab
 - Severe or worsening ICANS: escalate to high-dose methylprednisolone per cellular-therapy protocol.
-5. Seizure prophylaxis in high-risk products / prior ICANS per protocol: **levetiracetam 10 mg/kg IV/PO q12h (max 500 mg/dose)**; treat clinical or electrographic seizures with levetiracetam escalation and benzodiazepines per status epilepticus pathway.
-6. Refractory CRS / IEC-HS: discuss **anakinra per cellular-therapy protocol** and other salvage immunomodulation with the CAR-T center; treat tumor lysis and HLH features on their own pathways.
-7. Avoid G-CSF in the early post-infusion period unless the CAR-T protocol directs it, and avoid additional immunosuppressants outside protocol — document every agent given to the cellular therapy team.`,
+5. Seizure prophylaxis in high-risk products / prior ICANS per protocol:
+- **Levetiracetam 10 mg/kg IV/PO q12h (max 500 mg/dose)**
+- Treat clinical or electrographic seizures with levetiracetam escalation and benzodiazepines per status epilepticus pathway
+6. Refractory CRS / IEC-HS:
+- Discuss **anakinra per cellular-therapy protocol** and other salvage immunomodulation with the CAR-T center
+- Treat tumor lysis and HLH features on their own pathways
+7. Avoid G-CSF in the early post-infusion period unless the CAR-T protocol directs it, and avoid additional immunosuppressants outside protocol
+- Document every agent given to the cellular therapy team`,
     escalation: `• PICU for CRS grade ≥ 3, any vasoactive or high-flow / ventilatory requirement, ICANS grade ≥ 2, seizures, or reduced consciousness.
-• Immediate CAR-T center discussion for cerebral edema signs (severe headache, vomiting, papilledema, Cushing response) — this is a neurosurgical / neurocritical emergency.
+• Cerebral edema signs (severe headache, vomiting, papilledema, Cushing response): neurosurgical emergency
+- Call the CAR-T center immediately
 • Transfer to the CAR-T center if managed elsewhere and grade is rising.
 • Daily joint review: PICU, cellular therapy, neurology (ICANS), microbiology.`,
     pitfalls: `• Giving tocilizumab for isolated ICANS and expecting neurological improvement — ICANS needs corticosteroids.
@@ -280,7 +336,8 @@ Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage 
 • Large fluid boluses into capillary leak — reassess and start vasoactives early.
 • Missing non-convulsive seizures in the quiet, aphasic child — EEG early.
 • Improvising immunosuppression outside the product protocol without the CAR-T team.`,
-    sources: `Lee DW, Santomasso BD, Locke FL, et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant. 2019.
+    sources: `Lee DW, Santomasso BD, Locke FL, et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant. 2019;25(4):625-638. DOI: 10.1016/j.bbmt.2018.12.758. PMID: 30592986.
+Deimundo Roura C, Amrolia P, Ansari M, et al. Opportunities and Challenges With CAR T-cell Treatment of Children and Young Adults With B-Cell Acute Lymphoblastic Leukemia: Review and Recommendations From the Westhafen Intercontinental Group. Transplant Cell Ther. 2026;32(3):261-276. DOI: 10.1016/j.jtct.2025.10.023. PMID: 41176033.
 Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children undergoing chimeric antigen receptor T-cell therapy: best practice recommendations of the European Society for Blood and Marrow Transplantation (EBMT) and the Joint Accreditation Committee of ISCT and EBMT (JACIE). Haematologica. 2020.`
   },
   "splenic-sequestration": {
@@ -299,23 +356,27 @@ Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children un
 • Other causes of acute anemia and splenomegaly — sepsis, malaria in endemic settings, visceral leishmaniasis
 • Intra-abdominal surgical pathology in a distended, painful abdomen`,
     investigations: `• Urgent CBC with reticulocyte count, comparison with the child's known baseline hemoglobin, type and crossmatch.
-• U&E, LFTs, LDH, blood gas and lactate; blood culture and empiric cover if febrile.
+• Electrolytes, creatinine, liver function tests, LDH, blood gas and lactate; blood culture and empiric cover if febrile.
 • Serial spleen size measurements (cm below the costal margin, charted) and serial hemoglobin — the trend confirms the diagnosis and the response.
 • Abdominal ultrasound if the diagnosis is uncertain or a surgical cause is possible.
 • Parvovirus B19 testing if the reticulocyte count is low (aplastic crisis instead).`,
-    treatment: `1. ABCDE, large-bore access, continuous monitoring; treat hypovolemia first with **balanced crystalloid 10 mL/kg IV** while blood is prepared, reassessing perfusion.
+    treatment: `1. ABCDE, large-bore access, continuous monitoring
+- Treat hypovolemia first with **balanced crystalloid 10 mL/kg IV** while blood is prepared, reassessing perfusion
 2. Transfuse cautiously in small aliquots: **packed red blood cells 3–5 mL/kg IV per aliquot**.
 - Reassess hemoglobin, perfusion and spleen size. Repeat only as needed.
 - The spleen releases its blood later, so full correction overshoots.
-3. Target a return towards the child's baseline hemoglobin, NOT a normal hemoglobin — over-transfusion risks hyperviscosity and stroke once sequestered cells are released.
+3. Target a return towards the child's baseline hemoglobin, NOT a normal hemoglobin
+- Over-transfusion risks hyperviscosity and stroke once sequestered cells are released
 4. Treat triggers and companions: empiric antibiotics if febrile, analgesia for pain, oxygen only if hypoxemic, careful fluids avoiding overload.
 5. Monitor closely for recurrence during the same admission — serial hemoglobin and spleen size at least daily, more often if unstable.
 6. After recovery, hematology plans recurrence prevention:
 - Chronic transfusion program, or
 - Splenectomy, usually after age 2 years and after recurrent / severe episodes
 - Teach the family spleen palpation and early presentation.
-7. Ensure post-splenectomy / functional asplenia protection is complete: pneumococcal, meningococcal and Hib vaccination up to date and penicillin prophylaxis per hematology.`,
-    escalation: `• PICU / HDU for shock, a falling hemoglobin despite transfusion, or a very young infant.
+7. Complete asplenia protection:
+- Pneumococcal, meningococcal and Hib vaccination up to date
+- Penicillin prophylaxis per hematology`,
+    escalation: `• PICU or intermediate care for shock, a falling hemoglobin despite transfusion, or a very young infant.
 • Hematology involvement from diagnosis; urgent transfusion laboratory liaison for matched (extended phenotype) blood.
 • Surgical review if splenic rupture or a surgical abdomen is suspected.
 • Any recurrence in the same admission is escalated and re-imaged / re-crossmatched immediately.`,
@@ -329,9 +390,15 @@ Davis BA, Allard S, Qureshi A, et al. Guidelines on red cell transfusion in sick
 Sickle Cell Disease. Transfus Med Hemother. 2024. PMID: 39371249. (Sequestration: small aliquots of 3–5 mL/kg.)`
   },
   "surgical-abdomen": {
-    presentation: `Bowel obstruction / surgical abdomen in the PICU child: vomiting (bilious vomiting is always pathological), abdominal distension, absent or reduced stool, pain, and a tender, silent or high-pitched abdomen.
+    presentation: `Bowel obstruction or surgical abdomen:
+- Vomiting: bilious vomiting is always pathological
+- Abdominal distension, absent or reduced stool, pain
+- Tender, silent or high-pitched abdomen
 • Malrotation with midgut volvulus is the time-critical diagnosis in the bilious-vomiting infant — the entire midgut is at risk within hours.
-• PICU-specific contexts: post-operative ileus versus obstruction, the sedated / ventilated child who cannot report pain, NEC survivors, oncology and post-transplant abdomens.
+• PICU contexts:
+- Postoperative ileus or obstruction
+- Sedated or ventilated child who cannot report pain
+- NEC survivors, oncology and post-transplant patients
 • Severity markers: peritonism, free air, portal venous gas, metabolic acidosis, rising lactate, hemodynamic instability.
 • NPO, NG decompression and early surgical referral are the reflexes — imaging must not delay them.`,
     differentials: `• Malrotation with midgut volvulus — the emergency not to miss
@@ -341,21 +408,34 @@ Sickle Cell Disease. Transfus Med Hemother. 2024. PMID: 39371249. (Sequestration
 • Diabetic ketoacidosis, sepsis and raised intracranial pressure causing vomiting / ileus
 • Post-operative ileus and opioid / electrolyte ileus in the established PICU patient`,
     investigations: `• ABCDE with serial abdominal examination charted (girth, tenderness, bowel sounds, NG output volume and color).
-• CBC, U&E, LFTs, amylase / lipase, CRP, blood gas and lactate, coagulation, group and save / crossmatch; correct potassium and chloride losses from vomiting.
-• Plain imaging: erect chest / abdominal radiographs for free air and obstruction pattern; abdominal ultrasound for intussusception, free fluid and volvulus whirlpool sign where expertise exists.
-• Upper GI contrast study is the definitive test for malrotation in the STABLE child; CT with contrast for the older / post-operative child with an unclear diagnosis — on surgical advice.
+• CBC, electrolytes, creatinine, liver function tests, amylase or lipase, CRP
+• Blood gas, lactate, coagulation, type and crossmatch
+• Correct potassium and chloride losses from vomiting
+• Plain imaging:
+- Erect chest / abdominal radiographs for free air and obstruction pattern
+- Abdominal ultrasound for intussusception, free fluid and volvulus whirlpool sign where expertise exists
+• Upper GI contrast study is the definitive test for malrotation in the STABLE child
+• CT with contrast for the older / post-operative child with an unclear diagnosis — on surgical advice
 • In the unstable child with peritonitis or free air, resuscitation and OR take priority over completing imaging.`,
     treatment: `1. NPO, insert a large-bore nasogastric tube on free drainage with regular aspiration — decompression relieves vomiting, aspiration risk and bowel distension.
-2. Resuscitate: **balanced crystalloid 10–20 mL/kg IV** boluses with reassessment, correcting the hypochloremic, hypokalemic metabolic alkalosis of prolonged vomiting and third-space losses.
+2. Resuscitate: **balanced crystalloid 10–20 mL/kg IV** boluses with reassessment
+- Correct third-space losses and the hypochloremic, hypokalemic alkalosis of prolonged vomiting
 3. Antibiotics for peritonitis, ischemia, perforation or sepsis, per local policy:
 >> Regimen | Give
 > Either | **Ceftriaxone 50 mg/kg IV (max 2 g)** ;; plus **metronidazole 7.5 mg/kg IV q6h (max 500 mg/dose)**
 > Or | **Piperacillin-tazobactam 100 mg/kg IV q8h (max 3 g)**
-4. Analgesia titrated to effect — **morphine 0.1 mg/kg IV (max 10 mg)**; adequate analgesia does not mask a surgical abdomen and withholding it is not a diagnostic strategy.
-5. Suspected volvulus: immediate OR for Ladd procedure — resuscitate in parallel, give antibiotics, and do not wait for contrast studies in the unstable or peritonitic child.
+4. Analgesia titrated to effect. It does not mask a surgical abdomen, and withholding it is not a diagnostic strategy.
+>> Age | Morphine IV, titrated
+> [0-0.5] Under 6 months | **0.025–0.05 mg/kg (max 2 mg)** ;; Continuous cardiorespiratory monitoring
+> [0.5-] From 6 months | **0.1 mg/kg (max 10 mg)**
+5. Suspected volvulus:
+- Immediate OR for Ladd procedure
+- Resuscitate in parallel, give antibiotics, and do not wait for contrast studies in the unstable or peritonitic child
 6. Intussusception without peritonitis: air / contrast enema reduction at an experienced center with surgical cover; failed reduction or peritonitis means OR.
-7. Catheterize and monitor urine output, replace NG losses per local protocol, and re-examine at defined intervals with the surgical team — a changing abdomen is an indication for operative review.`,
-    escalation: `• Pediatric surgical referral at first suspicion — triggers: bilious vomiting in an infant, peritonism, free air, uncontrolled pain, rising lactate, or failure to improve with decompression.
+7. Catheterize and monitor urine output, replace NG losses per local protocol, and re-examine at defined intervals with the surgical team
+- A changing abdomen is an indication for operative review`,
+    escalation: `• Pediatric surgical referral at first suspicion
+• Triggers: bilious vomiting in an infant, peritonism, free air, uncontrolled pain, rising lactate, or failure to improve with decompression
 • OR without delay for volvulus, perforation, peritonitis or ischemic bowel.
 • PICU for shock, sepsis physiology, post-operative ventilation, or abdominal compartment concern (measure bladder pressure if the abdomen is tense with oliguria).
 • Transfer early to a pediatric surgical center if not on site — before, not after, deterioration.`,
@@ -368,24 +448,36 @@ Sickle Cell Disease. Transfus Med Hemother. 2024. PMID: 39371249. (Sequestration
 Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "necrotizing-enterocolitis": {
-    presentation: `Necrotizing enterocolitis: predominantly the preterm neonate — feeding intolerance, bilious / blood-stained aspirates, abdominal distension and tenderness, bloody stools, apnea and temperature instability progressing to sepsis, shock and perforation.
-• Bell staging: stage I suspected (systemic and GI signs, non-specific imaging), stage II definite (pneumatosis intestinalis, portal venous gas), stage III advanced (peritonitis, pneumoperitoneum, shock).
-• Post-operative and PICU course: prolonged ventilation, ileus, strictures, short bowel and cholestasis from prolonged parenteral nutrition dominate after the acute phase.
+    presentation: `Necrotizing enterocolitis:
+- Predominantly the preterm neonate
+- Feeding intolerance, bilious / blood-stained aspirates, abdominal distension and tenderness, bloody stools, apnea and temperature instability progressing to sepsis, shock and perforation
+• Bell staging:
+- Stage I, suspected: systemic and GI signs, non-specific imaging
+- Stage II, definite: pneumatosis intestinalis, portal venous gas
+- Stage III, advanced: peritonitis, pneumoperitoneum, shock
+• Later course: prolonged ventilation, ileus, strictures, short bowel, cholestasis from prolonged parenteral nutrition
 • Term infants with NEC usually have a predisposing cause — congenital heart disease, Hirschsprung disease, sepsis, polycythemia.
 • ABCDE, NPO and neonatal surgical involvement from the moment NEC is suspected.`,
-    differentials: `• Sepsis with ileus — the commonest mimic, and it coexists
+    differentials: `• Sepsis with ileus — the most common mimic, and it coexists
 • Spontaneous intestinal perforation — usually earlier, more focal, less systemic inflammation than NEC
 • Malrotation with volvulus, Hirschsprung-associated enterocolitis
 • Cow milk protein-induced proctocolitis and infective enterocolitis
 • Feeding intolerance of prematurity without NEC
 • In the post-operative child: anastomotic leak, adhesional obstruction, stricture`,
     investigations: `• Serial abdominal examination and girth; chart aspirate volume / character and stool blood.
-• CBC (falling platelets are a severity marker), CRP, U&E, blood gas and lactate, coagulation, blood culture; glucose monitoring.
-• Supine and left lateral decubitus / cross-table abdominal radiographs: pneumatosis, portal venous gas, fixed dilated loop, pneumoperitoneum; serial radiographs track progression.
-• Abdominal ultrasound with Doppler increasingly used for bowel wall perfusion, pneumatosis and free fluid — complements, and does not replace, radiographs and examination.
+• CBC (falling platelets are a severity marker), CRP, electrolytes, creatinine, blood gas and lactate, coagulation, blood culture; glucose monitoring.
+• Supine and left lateral decubitus / cross-table abdominal radiographs:
+- Pneumatosis, portal venous gas, fixed dilated loop, pneumoperitoneum
+- Serial radiographs track progression
+• Abdominal ultrasound with Doppler increasingly used for bowel wall perfusion, pneumatosis and free fluid
+• Complements, and does not replace, radiographs and examination
 • Surgical review with every radiograph: the decision for the OR is clinical plus radiological, not radiological alone.`,
-    treatment: `1. Stop feeds immediately, insert a large-bore NG / Replogle tube on free drainage with regular aspiration, and make NPO for a planned 7–14 days in definite NEC, per surgical / neonatal direction.
-2. Resuscitate and support: IV fluids for third-space and NG losses, correct electrolytes and acidosis, respiratory support for apnea / distension splinting — intubate before exhaustion, not after.
+    treatment: `1. Stop feeds immediately:
+- Large-bore NG or Replogle tube on free drainage with regular aspiration
+- NPO for a planned 7–14 days in definite NEC, per surgical or neonatal direction
+2. Resuscitate and support:
+- IV fluids for third-space and NG losses, correct electrolytes and acidosis, respiratory support for apnea / distension splinting
+- Intubate before exhaustion, not after
 3. Antibiotics from the moment of suspicion. Confirm regimen and intervals in the neonatal formulary:
 >> Drug | Each dose
 > Ampicillin | **50 mg/kg IV**
@@ -397,11 +489,17 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 > NEC likely | Laparotomy is probably preferable to a peritoneal drain
 > Isolated perforation likely | Laparotomy or drain: no clear difference
 - A drain can also be a bridge in an infant too unstable for the operating room.
-6. Post-operative care: anticipate prolonged ventilation and ileus, central-line parenteral nutrition with meticulous line care, liver-protective nutrition strategies, and early dietetic / neonatal follow-up for short bowel and cholestasis.
-7. Refeeding and surveillance: restart feeds cautiously on neonatal / surgical advice after the NPO period and clinical resolution; monitor for strictures (contrast study if obstructive symptoms) in the weeks after recovery.`,
+6. Postoperative care:
+- Anticipate prolonged ventilation and ileus
+- Central parenteral nutrition with meticulous line care and liver-protective strategies
+- Early nutrition and neonatal follow-up for short bowel and cholestasis
+7. Refeeding and surveillance:
+- Restart feeds cautiously on neonatal / surgical advice after the NPO period and clinical resolution
+- Monitor for strictures (contrast study if obstructive symptoms) in the weeks after recovery`,
     escalation: `• Neonatal / pediatric surgical referral at suspicion (stage I) — not at perforation.
 • NICU / PICU joint care for shock, ventilation, or stage III disease; transfer to a surgical neonatal center if not on site.
-• OR immediately for pneumoperitoneum or deterioration; discuss peritoneal drainage versus laparotomy for the extremely low birth weight infant with the surgical center.
+• OR immediately for pneumoperitoneum or deterioration
+• Discuss peritoneal drainage versus laparotomy for the extremely low birth weight infant with the surgical center
 • Long-term: gastroenterology / intestinal rehabilitation referral for short bowel after extensive resection.`,
     pitfalls: `• Continuing feeds or delaying antibiotics while waiting for confirmatory imaging in a clinically typical case.
 • Underestimating a falling platelet count and rising lactate — they mark progression before the radiograph changes.
