@@ -291,43 +291,5 @@ van Doorn PA et al. European Academy of Neurology/Peripheral Nerve Society Guide
 • Spinal reflex movements misread as brain-mediated responses — explain them to family and staff in advance.`,
     sources: `Greer DM et al. Pediatric and Adult Brain Death / Death by Neurologic Criteria Consensus Practice Guideline. Neurology. 2023 (AAN, AAP, CNS, SCCM).
 Nakagawa TA et al. Guidelines for the determination of brain death in infants and children: an update of the 1987 Task Force recommendations. Crit Care Med / Pediatr Crit Care Med. 2011.`
-  },
-  "sedation-delirium": {
-    presentation: `Most PICU patients need analgosedation for ventilation, procedures and comfort; the goals are a calm, comfortable, lightly sedated child who can be assessed daily.
-• Score regularly: COMFORT-B or State Behavioral Scale (SBS) for sedation, validated pain scores by age, WAT-1 for withdrawal, CAPD for delirium.
-• Typical targets: SBS **0 to −1** or COMFORT-B in the lightly sedated range, unless deep sedation is specifically indicated (e.g. raised ICP, severe ARDS).
-• Delirium presents as fluctuating inattention and altered awareness — hyperactive, hypoactive (commonest and most missed) or mixed.`,
-    differentials: `• Under-treated pain, hunger, full bladder, uncomfortable position or lines
-• Hypoxia, hypercapnia, sepsis, electrolyte disturbance, seizures
-• Iatrogenic withdrawal from opioids or benzodiazepines after prolonged infusion
-• Delirium from critical illness, sleep disruption, anticholinergic or sedative load
-• Raised ICP or new intracranial event in the head-injured child
-• Anxiety and ICU-related stress, especially in older children`,
-    investigations: `Bedside scoring every shift: pain score, COMFORT-B / SBS, WAT-1 once daily after prolonged infusions, CAPD once or twice daily for delirium screening.
-• Review the drug chart daily: cumulative opioid and benzodiazepine exposure, anticholinergic burden, sleep-wake pattern.
-• If delirium or unexplained agitation: check glucose, electrolytes, blood gas, sepsis screen as indicated; review for seizures and consider EEG if fluctuating consciousness is unexplained.
-• ECG / QTc before and during antipsychotic therapy if used for severe delirium.
-• Daily sedation interruption or target review on the ward round, with a documented weaning plan once infusions exceed 5–7 days.`,
-    treatment: `1. Treat pain first: **morphine infusion 10–40 mcg/kg/h IV** (bolus **100 mcg/kg, max 10 mg**) or fentanyl per local protocol; add regular paracetamol and regional techniques where possible.
-2. Sedation, titrated to a score:
->> Drug | Dose
-> Dexmedetomidine, preferred if BP allows | **0.2–1 mcg/kg/h** ;; Optional load 0.5–1 mcg/kg over 10 min
-> Midazolam | **30–120 mcg/kg/h IV** ;; Keep to a minimum: risk of delirium
-> Clonidine, enteral | An alternative
-3. Use the lightest effective target, daily interruption / reassessment, early mobilization, day-night routine, parental presence and sleep protection.
-4. Prevent withdrawal: after ≥ 5 days of infusion, convert to enteral methadone / clonidine or a structured taper per local protocol rather than stopping abruptly; score with WAT-1.
-5. Treat withdrawal when WAT-1 ≥ 3: give rescue opioid / benzodiazepine dose per protocol and slow the taper.
-6. Delirium: correct causes, reduce deliriogenic drugs, restore sleep and orientation; reserve antipsychotics (e.g. haloperidol or risperidone) for severe agitation endangering the child, with specialist advice and QTc monitoring — specific doses are deliberately protocol-led.
-7. Document scores, target range and weaning plan daily; hand over the plan at every transition of care.`,
-    escalation: `• Uncontrolled agitation or pain despite protocolized therapy: pain / sedation specialist review; reconsider occult causes (raised ICP, seizures, sepsis).
-• Severe hyperactive delirium endangering airway or lines: senior review, psychiatry / neurology input, consider antipsychotic therapy with monitoring.
-• Prolonged or complex withdrawal: pharmacy-led taper, consider methadone conversion and specialist pain service.
-• SBS persistently −2 to −3 without indication: escalate as over-sedation — delay in weaning and ventilation harm.`,
-    pitfalls: `• Sedating pain as agitation: always assess and treat pain before adding sedatives.
-• Benzodiazepine-heavy regimens increase delirium and withdrawal; cumulative dose creeps up without daily review.
-• Stopping long infusions abruptly and precipitating withdrawal.
-• Missing hypoactive delirium because the child is quiet — screen with CAPD, do not rely on impression.
-• Neuromuscular blockade without confirmed adequate sedation and analgesia first.`,
-    sources: `Smith HAB et al. 2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients (PANDEM). Pediatr Crit Care Med. 2022;23(2):e74-e110. DOI: 10.1097/PCC.0000000000002873. PMID: 35119438.`
   }
 });

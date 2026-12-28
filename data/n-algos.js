@@ -176,6 +176,67 @@ var ALGOS = (function () {
 % Severity || Mild | Vancomycin orally 10 mg/kg (max 125 mg) every 6 h ;; or metronidazole orally || Severe | Vancomycin orally 10 mg/kg (max 500 mg) every 6 h || Fulminant | Vancomycin by tube, and by rectum with ileus ;; Metronidazole IV ;; PICU and surgeon
 ? Improved in 3–5 days? || No || Assess colonic drug delivery ;; CT, GI, infectious diseases || Yes
 = 10-day course complete, no repeat test, isolation until 48 h of normal stool` },
+    { ids: ["analgesia"], title: "Pain: score, treat, repeat", src: "PANDEM 2022; Harriet Lane 2026; ESPNIC 2016 (under Sources). The sequence is a teaching layout.", t: `
+* Ventilated, postoperative, injured, or agitated child
+> Score: NIPS, FLACC, COMFORT-B or self-report
+? Score below 4? || Yes || Regular acetaminophen, nonpharmacologic measures ;; Repeat every 4 h || No
+? Correctable cause: tube, bladder, position, ischemia, compartment syndrome? || Yes || **Correct it first** || No
+> **Acetaminophen 15 mg/kg (max 1 g)** every 6 h ± NSAID if kidneys, platelets and perfusion allow
+% Severity || Mild, 1–3 | Non-opioid only || Moderate, 4–6 | Low opioid bolus, enteral if tolerated || Severe, 7–10 | **Morphine 0.1 mg/kg IV (max 10 mg)** ;; Unstable or renal failure: **fentanyl 1 mcg/kg IV (max 100 mcg)**
+> Repeat the score 15–30 min after IV, 60 min after enteral
+? 3 or more boluses in 4 h? || Yes || Start or increase the infusion by 10–20% || No
+? Still 4 or more? || Yes || Add a second mechanism: regional, ketamine, gabapentin ;; Senior or pain service review || No
+! Bradypnea or apnea: stop the opioid, ventilate, **naloxone**
+= Score below 4. Convert to enteral as soon as feeds are tolerated. **After 5 days: weaning plan**` },
+    { ids: ["sedation-delirium"], title: "Sedation to a written target", src: "PANDEM 2022; ESPNIC 2016 (under Sources). The sequence is a teaching layout.", t: `
+* Ventilated child, or child on noninvasive support, not tolerating care
+! Exclude first: tube displacement, obstruction, pneumothorax, hypoxemia, hypoglycemia, seizure
+? Pain score 4 or more? || Yes || **Analgesia first** ;; Then score sedation || No
+> Write today's target. Default SBS 0 to −1
+> **Dexmedetomidine 0.2–1 mcg/kg/h**, plus the analgesic
+% Score every 4 h || Below target | Reduce by 10–20% or pause || On target | Continue. Assess extubation || Above target | **Bolus: midazolam 0.05 mg/kg IV (max 2 mg)**
+? 3 or more boluses in 4 h? || Yes || Increase the infusion by 10–20% ;; Or add enteral clonidine or lorazepam || No
+? Agitated despite adequate doses? || Yes || Score WAT-1 and CAPD ;; Treat withdrawal or delirium, not with more midazolam || No
+? Deep sedation still indicated this morning? || No || Return to SBS 0 to −1 || Yes
+> Extubation within 48 h: dexmedetomidine continues, propofol as a short bridge
+= Calm, arousable, breathing. **Day 5: weaning plan**` },
+    { ids: ["neuromuscular-blockade"], title: "Neuromuscular blockade: start, titrate, stop", src: "PANDEM 2022; Fuhrman 6th ed., ch. 131 (under Sources). The sequence is a teaching layout.", t: `
+* Asynchrony, ICP crisis or dangerous movement despite optimal sedation
+? Airway secured, ventilator alarms active? || No || **Do not give the drug** || Yes
+> Deep sedation and analgesia: SBS −2 to −3. Baseline pupils and train-of-four
+% Drug || Renal or hepatic failure, asthma | **Cisatracurium 0.15 mg/kg IV** || Rapid onset | **Rocuronium 0.6 mg/kg IV** || Hemodynamic instability | **Vecuronium 0.1 mg/kg IV (max 10 mg)** ;; Or cisatracurium
+? Repeated doses required? || No || Intermittent bolus only || Yes
+> Continuous infusion at the lowest effective rate
+% Train-of-four || 0 of 4 | Check electrodes ;; Pause or reduce 10–15% || 1–2 of 4 | Target: continue || 3–4 of 4 | Goal met: no change ;; Not met: bolus, increase 10–15%
+! Tachycardia, hypertension or lacrimation: **assume awareness**, give an analgesic and sedative bolus
+> Every 24 h, if safe: pause until movement returns. Continue only if still indicated
+? Four equal twitches and spontaneous movement? || No || Continue full sedation ;; Exclude residual block, electrolytes, myopathy || Yes
+= Reduce sedation, resume the scores. Blocked for days: expect opioid tolerance` },
+    { ids: ["withdrawal-weaning"], title: "From infusion to enteral, and off", src: "PANDEM 2022; Tobias 2000; Siddappa 2003; Rogers 5th ed., ch. 14 (under Sources). The sequence is a teaching layout.", t: `
+* Opioid, benzodiazepine or alpha2-agonist infusion, patient improving
+% Days of infusion || Below 3 | Halve, then stop || 3–5 | 20% of the starting rate daily || Above 5 | **Convert to enteral**
+> Total of 24 h: infusion plus boluses. QTc before methadone
+% Convert || Opioid | **Methadone every 8 h** || Midazolam | **Lorazepam every 6 h** || Dexmedetomidine | **Clonidine every 6 h**
+> Infusion: 50% after enteral dose 2, 25% after dose 3, **stop after dose 4**
+> Same enteral dose for 24–48 h, rescue doses, WAT-1 every 12 h
+? WAT-1 3 or more? || Yes || Exclude pain, sepsis, hypoxemia, hypoglycemia ;; **Rescue dose**, repeat the score after 1 h ;; Still positive: previous dose, hold 24–48 h || No
+? SBS −2 or below, or bradypnea? || Yes || Hold the next dose ;; Methadone accumulation: monitored bed, naloxone || No
+> Reduce one class by 10–20% of the **original** dose. Alternate the days
+> Opioid and benzodiazepine stopped: taper clonidine over 7–10 days
+= Off all drugs, WAT-1 below 3 for 72 h. **Written plan at transfer**` },
+    { ids: ["delirium"], title: "Delirium: screen, cause, bundle", src: "PANDEM 2022; ESPNIC 2016 (under Sources). The sequence is a teaching layout.", t: `
+* Every PICU patient, twice daily
+? Responds to voice? || No || Cannot be assessed ;; Reduce sedation if not indicated, repeat || Yes
+> CAPD, or psCAM-ICU (6 months to 5 years), or pCAM-ICU (from 5 years)
+? CAPD 9 or more, or CAM positive? || No || Continue the bundle, repeat in 12 h || Yes
+! Life-threatening causes first: hypoxemia, shock, hypoglycemia, sepsis, seizure, raised ICP
+? Pain score 4 or more, or WAT-1 3 or more? || Yes || Treat pain, then withdrawal ;; Repeat the screen || No
+> Reduce benzodiazepine, stop anticholinergics. Sedation needed: dexmedetomidine
+> Bundle: light and dark cycle, parent, glasses and hearing aids, mobility, devices out
+? Severe, refractory and dangerous after 24–48 h? || No || Continue, rescreen every 12 h || Yes
+> ECG, potassium, magnesium. Psychiatry or senior approval
+> Low-dose quetiapine or risperidone. **QTc 500 ms or more: stop**
+= Screen negative for 24–48 h: stop the antipsychotic before transfer` },
     { ids: ["procedural-sedation"], title: "Procedural sedation: from request to discharge", src: "AAP/AAPD 2019, reaffirmed 2025; Korean guideline 2026; Harriet Lane 2026 (under Sources). The sequence is a teaching layout.", t: `
 * Procedure requested in a spontaneously breathing child
 ? Achievable with distraction, sucrose, topical or local anesthesia? || Yes || No sedative || No

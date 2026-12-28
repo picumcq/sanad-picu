@@ -434,18 +434,6 @@ Confounders to exclude: hypothermia, barbiturate, high cervical cord injury, Gui
 a: `Speak of "death", not "brain death with life support". Use consistent terminology across the team.
 Refer to the organ donation center early, separately from the clinical team's discussion.
 Donor care: MAP by age, urine output 0.5–3 mL/kg/h, sodium 130–150 mmol/L, lung-protective ventilation.` },
-"sedation-delirium": { n: `COMFORT-B 11–17 is usually light sedation; above 17 undersedation. State Behavioral Scale goal: 0 to −1.
-Withdrawal risk rises after 5 days of opioid or benzodiazepine, or total midazolam above about 60 mg/kg.
-WAT-1 of 3 or more suggests withdrawal; CAPD of 9 or more suggests delirium.`,
-m: `Pain score first, then sedation, withdrawal and delirium scores every 4–12 h with a daily documented target.
-Propofol: below 4 mg/kg/h and under 48 h. Check triglyceride, CK and lactate.
-With neuromuscular blockers: deep sedation first, train-of-four 1–2 twitches, eye care, daily pause.`,
-w: `Benzodiazepines are the main modifiable risk factor for delirium. Dexmedetomidine and adequate analgesia reduce requirements.
-Receptor adaptation occurs within days. Abrupt cessation causes sympathetic hyperactivity.
-Hypoactive delirium is more common than hyperactive delirium and is often missed.`,
-a: `Under 5 days: rapid wean. Longer: reduce 10–20% of the original dose each day, changing to enteral methadone or lorazepam.
-Do not wean opioid and benzodiazepine simultaneously.
-Delirium bundle: parental presence, daylight exposure, sleep hygiene, glasses and hearing aids, early mobilization, minimal restraints and devices. Drugs are last-line.` },
 "vp-shunt-emergencies": { n: `Mechanical failure is most common in the first year, infection within 6 months.
 Shunt tap: opening pressure above 20–25 cmH₂O suggests distal obstruction; no flow suggests proximal obstruction.
 Infected CSF can have minimal pleocytosis. Culture for 10–14 days for Cutibacterium.`,

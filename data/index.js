@@ -73,7 +73,6 @@ const PATHWAYS = [
   { id: "peds-stroke",         system: "neurology", star: false, title: "Pediatric Stroke" },
   { id: "gbs-weakness",        system: "neurology", star: false, title: "Guillain–Barré & Neuromuscular Weakness" },
   { id: "brain-death-pathway", system: "neurology", star: false, title: "Brain Death Determination" },
-  { id: "sedation-delirium",   system: "neurology", star: true,  title: "Sedation, Analgesia, Withdrawal & Delirium" },
   { id: "vp-shunt-emergencies", system: "neurology", star: false, title: "VP Shunt Emergencies" },
   { id: "pres",                system: "neurology", star: false, title: "PRES (Posterior Reversible Encephalopathy Syndrome)" },
   { id: "status-dystonicus",   system: "neurology", star: false, title: "Status Dystonicus" },

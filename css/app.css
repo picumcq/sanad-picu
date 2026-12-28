@@ -390,3 +390,10 @@ figure:is([id^="fig-vv-"], [id^="fig-va-"], [id^="fig-ck-"], [id^="fig-px-"], [i
 @media screen and (max-width: 345px) {
   main td, main th { -webkit-hyphens: auto; hyphens: auto; }
 }
+
+/* Weaning plan: compact result tables that wrap */
+.res .rset .rx { table-layout: auto; width: 100%; }
+.res .rset .rx :is(th, td) { width: auto; white-space: normal; }
+.res .rset .rx td:last-child { font-weight: inherit; }
+.res .rset .rx.rx3 tr > :first-child { width: 14%; }
+@media print { .rxg .rx { margin-bottom: 6px; } }
