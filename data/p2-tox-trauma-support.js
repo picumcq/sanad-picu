@@ -28,7 +28,7 @@ Do not delay treatment for venom identification — management is by clinical gr
 7. Bradycardia with hypotension: **atropine 0.02 mg/kg (min 0.1 mg, max 0.5 mg) IV**; treat hyperglycemia only if severe.
 8. Intubate for refractory pulmonary edema or falling GCS — anticipate hemodynamic instability at induction.
 9. Antivenom: early, where a product matched to local scorpions exists, with toxicology and epinephrine ready.
-- The proof is strongest for Centruroides in the Americas, and weaker elsewhere.
+- Efficacy depends on the species: best established for Centruroides. Follow the regional protocol.
 - Prazosin added to antivenom can lower the number of vials needed.
 - **No** routine steroids, antihistamines or lytic cocktails.`,
     escalation: `PICU for any grade III–IV envenomation, pulmonary edema, arrhythmia, or need for inotrope / prazosin dosing.
@@ -72,7 +72,7 @@ Do not apply a tourniquet for investigations, and do not wait for species identi
 5. Antivenom dose is set by the product and regional protocol. **Do not scale it down by weight:** the venom load is the same, so a child gets the adult first dose.
 - Give by IV infusion, with **epinephrine drawn up and ready**.
 6. Before and during antivenom:
-- Low-dose **subcutaneous** epinephrine beforehand lowers reactions (BMJ 2022). Follow the poison center. Routine antihistamine does not help.
+- Low-dose **subcutaneous** epinephrine beforehand lowers the risk of a reaction. Follow the poison center. Routine antihistamine does not help.
 - Anaphylaxis: stop the infusion, **epinephrine 0.01 mg/kg (max 0.5 mg) IM**, restart slower when settled.
 7. Supportive care: **0.9% saline 10–20 mL/kg IV** for hypotension; blood products only for active bleeding — they do not correct venom coagulopathy while venom is unneutralized.
 8. Neurotoxic respiratory failure: early intubation and ventilation; anticholinesterase (neostigmine) trial only on specialist advice for postsynaptic neurotoxicity.
@@ -412,7 +412,7 @@ Cultures from patient and unit if bacterial contamination suspected; report ever
 > TACO | Sit up, oxygen, **furosemide 0.5–1 mg/kg (max 40 mg) IV**. Slow or stop further fluids
 > TRALI | Oxygen and lung-protective support, CPAP or intubation as needed ;; Diuretics do NOT help and may harm
 7. Bacterial contamination: stop unit, cultures, and start broad-spectrum **antibiotics per sepsis pathway** immediately with PICU support.
-8. Document fully, complete the hemovigilance report, and inform the family honestly — duty of candour applies to transfusion errors.`,
+8. Document fully, complete the hemovigilance report, and inform the family honestly — open disclosure is mandatory for transfusion errors.`,
     escalation: `PICU for hemolytic reaction, anaphylaxis, TRALI, significant TACO, or any reaction with hypotension / hypoxemia.
 Hematology / transfusion consultant advice for hemolysis work-up, future transfusion strategy (washed / phenotyped products), and IgA deficiency in recurrent anaphylactic reactions.
 TRALI may need full PARDS management including ventilation escalation; TACO with cardiac disease needs cardiology input.

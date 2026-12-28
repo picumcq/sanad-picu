@@ -418,7 +418,7 @@ Continuous ECG and BP for dysautonomia. Use short-acting drugs and small doses.
 Bladder, bowel, pain, skin and eye care, and thromboprophylaxis.`,
 w: `Postinfectious antibodies (Campylobacter, viruses) cause demyelination or axonal injury.
 Weakness ascends, but respiratory failure can occur with preserved arm movement. Neck flexor weakness is predictive.
-Suxamethonium can cause fatal hyperkalemia after a few days of denervation. Use rocuronium.`,
+Succinylcholine can cause fatal hyperkalemia after a few days of denervation. Use rocuronium.`,
 a: `IVIG or plasma exchange, not both in sequence; corticosteroids are ineffective.
 A sensory level, early bladder dysfunction or hyperreflexia: urgent MRI spine, consider cord compression or myelitis.
 Deterioration beyond 8 weeks suggests CIDP.` },

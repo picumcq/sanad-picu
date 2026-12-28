@@ -63,7 +63,7 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 • Dilated retinal examination and echocardiogram in candidemia; abdominal imaging for hepatosplenic disease as fever recovers with neutrophils.
 • Therapeutic drug monitoring for voriconazole (trough levels) and review of interactions — it is a strong CYP inhibitor.`,
     treatment: `1. ABCDE, sepsis resuscitation and empiric antibacterial cover per febrile neutropenia / sepsis pathway — fungal therapy is added, not substituted.
-2. Remove or replace the central venous catheter as early as possible in candidemia — line removal is source control and improves outcome; discuss tunneled lines / ports with the primary team the same day.
+2. Remove or replace the central venous catheter as early as possible in candidemia — line removal is source control; discuss tunneled lines / ports with the primary team the same day.
 3. Invasive candidiasis or candidemia:
 >> Phase | Give
 > First line, an echinocandin | **Micafungin 2 mg/kg IV daily (max 100 mg)** ;; Infants need more, 4–10 mg/kg: ask pharmacy
@@ -115,7 +115,7 @@ Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infection
 3. Neutralize unbound toxin: **human tetanus immunoglobulin 500 IU IM as a single dose**, as early as possible.
 - Infiltrate part around the wound per local protocol.
 - None available: equine antitoxin, only on specialist advice.
-- Intrathecal antitoxin is not recommended (2025 review).
+- Intrathecal antitoxin is not recommended.
 4. Wound care: thorough debridement and cleaning of the entry wound after immunoglobulin has been given, removing necrotic tissue and foreign material.
 5. Stop further toxin: **metronidazole 7.5 mg/kg IV q6h (max 500 mg/dose)** for 7–10 days.
 - Penicillin is the fallback.
@@ -354,7 +354,7 @@ Sickle Cell Disease. Transfus Med Hemother. 2024. PMID: 39371249. (Sequestration
 4. Analgesia titrated to effect — **morphine 0.1 mg/kg IV (max 10 mg)**; adequate analgesia does not mask a surgical abdomen and withholding it is not a diagnostic strategy.
 5. Suspected volvulus: immediate OR for Ladd procedure — resuscitate in parallel, give antibiotics, and do not wait for contrast studies in the unstable or peritonitic child.
 6. Intussusception without peritonitis: air / contrast enema reduction at an experienced center with surgical cover; failed reduction or peritonitis means OR.
-7. Catheterize and monitor urine output, replace NG losses per local protocol, and re-examine at defined intervals with the surgical team — a changing abdomen is a OR decision.`,
+7. Catheterize and monitor urine output, replace NG losses per local protocol, and re-examine at defined intervals with the surgical team — a changing abdomen is an indication for operative review.`,
     escalation: `• Pediatric surgical referral at first suspicion — triggers: bilious vomiting in an infant, peritonism, free air, uncontrolled pain, rising lactate, or failure to improve with decompression.
 • OR without delay for volvulus, perforation, peritonitis or ischemic bowel.
 • PICU for shock, sepsis physiology, post-operative ventilation, or abdominal compartment concern (measure bladder pressure if the abdomen is tense with oliguria).
@@ -396,9 +396,9 @@ Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign Internation
 >> Extremely low birth weight | First operation
 > NEC likely | Laparotomy is probably preferable to a peritoneal drain
 > Isolated perforation likely | Laparotomy or drain: no clear difference
-- A drain can also be a bridge in an infant too unstable for theater.
+- A drain can also be a bridge in an infant too unstable for the operating room.
 6. Post-operative care: anticipate prolonged ventilation and ileus, central-line parenteral nutrition with meticulous line care, liver-protective nutrition strategies, and early dietetic / neonatal follow-up for short bowel and cholestasis.
-7. Refeeding and surveillance: restart feeds cautiously on neonatal / surgical advice after the nil-by-mouth period and clinical resolution; monitor for strictures (contrast study if obstructive symptoms) in the weeks after recovery.`,
+7. Refeeding and surveillance: restart feeds cautiously on neonatal / surgical advice after the NPO period and clinical resolution; monitor for strictures (contrast study if obstructive symptoms) in the weeks after recovery.`,
     escalation: `• Neonatal / pediatric surgical referral at suspicion (stage I) — not at perforation.
 • NICU / PICU joint care for shock, ventilation, or stage III disease; transfer to a surgical neonatal center if not on site.
 • OR immediately for pneumoperitoneum or deterioration; discuss peritoneal drainage versus laparotomy for the extremely low birth weight infant with the surgical center.

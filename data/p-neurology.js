@@ -61,7 +61,7 @@ Object.assign(PATHWAY_CONTENT, {
 > Midazolam | **0.2 mg/kg IV, IM or intranasal (max 10 mg)**
 > Diazepam | **0.2 mg/kg IV (max 10 mg)**
 2. Correct glucose if low: **10% dextrose 5 mL/kg IV (0.5 g/kg, max 250 mL)**; correct other electrolytes as results return.
-3. By 20 min give ONE second-line drug. They worked equally well in ESETT:
+3. By 20 min give ONE second-line drug, chosen by contraindications:
 >> Drug | Dose
 > Levetiracetam | **60 mg/kg IV (max 4500 mg)**
 > Fosphenytoin | **20 mg PE/kg IV (max 1500 mg PE)**
@@ -197,13 +197,13 @@ Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
 > Below 100 g/L | Simple red blood cell transfusion now, not above 110 g/L ;; Recheck within 2 h, then exchange
 > Above 100 g/L | Exchange transfusion from the start
 - Goal of the exchange: HbS about 15%, hemoglobin about 100 g/L.
-- Assess for venous sinus clot too (MRV).
+- Assess for venous sinus thrombosis (MRV).
 7. Hemorrhagic stroke: urgent neurosurgical discussion.
 - Correct a bleeding disorder while imaging is arranged: factor, platelets.
 - Head up 30°, isotonic fluid, normal glucose and temperature. **Avoid hypotension**; lower a high pressure only with specialist advice.
 - No known bleeding disorder: image the vessels urgently. Most have a structural cause.
 - Continuous EEG if impaired consciousness persists.
-8. Venous sinus clot (CSVT): confirm by MRV or CT venography.
+8. Cerebral venous sinus thrombosis (CSVT): confirm by MRV or CT venography.
 - Anticoagulate in most cases, with heparin first if bleeding is a worry. Ear or mastoid cause, bleeding, trauma or recent surgery: decide as a team.
 - Not anticoagulated: repeat imaging in 3–7 days.
 - Fluids, head up 30°, treat infection and seizures. Monitor vision and ICP.`,

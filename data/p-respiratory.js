@@ -33,7 +33,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Any child needing FiO₂ > 0.6, CPAP ≥ 8 cmH₂O or BiPAP belongs in PICU, not a ward.`,
     pitfalls: `• Sedating an obstructed or fatiguing child for agitation — removes their drive and precipitates arrest.
 • Persisting with a failing modality out of reluctance to intubate; exhaustion is a late, pre-arrest sign.
-• High-flow O₂ masking a rising CO₂ — saturation can remain normal while pH falls; get a gas.
+• High-flow O₂ masking a rising CO₂ — saturation can remain normal while pH falls; obtain a blood gas.
 • Fluid overload from repeated boluses worsening pulmonary edema and oxygenation.
 • Missing pneumothorax after starting positive pressure — sudden deterioration needs immediate exclusion.`,
     sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.
@@ -62,7 +62,7 @@ Emeriaud G et al. Executive Summary of the Second International Guidelines for t
 3. Apnea, HFNC failure or rising CO₂ → CPAP **5–7 cmH₂O** in PICU/HDU.
 4. Fluids: small frequent oral/NG feeds if safe; if respiratory rate > 60 or feeding < 50–75% of usual, give NG or IV fluids at **2/3 maintenance** and monitor sodium (SIADH is common).
 5. Suction only if secretions obstruct the nose/airway — routine deep suction worsens edema and apnea.
-6. Do NOT give routine bronchodilators, steroids, epinephrine nebulizers, hypertonic saline or antibiotics — none improve outcomes (AAP; Australasian 2025). In severe ICU disease alone, steroid with epinephrine may be considered.
+6. Do NOT give routine bronchodilators, steroids, epinephrine nebulizers, hypertonic saline or antibiotics. In severe ICU disease alone, steroid with epinephrine may be considered.
 7. Intubate for recurrent apnea, exhaustion or refractory hypercapnia; ventilate with adequate expiratory time and accept permissive hypercapnia if pH acceptable.`,
     escalation: `• Apnea (even brief, in a young infant), SpO₂ < 92% on HFNC, or rising CO₂ → HDU/PICU and CPAP.
 • Increasing work of breathing with poor response to CPAP, or pH < 7.25 → intubation and ventilation.
@@ -121,7 +121,7 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 6. Consider NIV (BiPAP) in PICU for the fatiguing child with a protected airway while infusions run — a bridge, not a substitute for intubation if deteriorating.
 7. Intubate for exhaustion, falling GCS, refractory hypoxia or rising CO₂: most experienced operator, **ketamine 1–2 mg/kg IV** induction, ventilate slowly with long expiratory time and permissive hypercapnia; monitor for breath-stacking and pneumothorax.`,
     escalation: `• Needing IV bronchodilator infusions, magnesium without response, or NIV → PICU.
-• Rising PaCO₂, pH < 7.25, silent chest or drowsiness → prepare for intubation immediately.
+• Rising PaCO₂, pH < 7.25, silent chest or somnolence → prepare for intubation immediately.
 • Post-intubation hypotension: disconnect briefly to allow exhalation, give fluid bolus **10 mL/kg**, reduce rate — consider dynamic hyperinflation and pneumothorax.
 • Refractory cases: discuss ketamine infusion, terbutaline or ECMO with the PICU/ECMO center early, before arrest.`,
     pitfalls: `• Delaying magnesium and steroids while repeating nebulizers that are not working.
@@ -194,7 +194,7 @@ Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extra
 • Flexible nasendoscopy / OR laryngoscopy by ENT–anesthesia is the definitive test for epiglottitis and tracheitis.
 • After the airway is secured: blood cultures, CBC/CRP, then imaging as needed.
 • Westley score documents croup severity and response to treatment.`,
-    treatment: `1. Calm, upright, parent-held; continuous monitoring; summon anesthesia + ENT early for any severe or epiglottitis-suspected case.
+    treatment: `1. Calm, upright, parent-held; continuous monitoring; call anesthesia and ENT early for any severe or epiglottitis-suspected case.
 2. Croup — **dexamethasone 0.6 mg/kg PO/IV (max 16 mg)**; improvement usually within 1–3 h. (Prednisolone 1–2 mg/kg PO is an alternative.)
 3. Croup, moderate–severe or steroid-unresponsive: nebulized **epinephrine 0.5 mL/kg of 1 mg/mL (1:1000) solution (max 5 mL)** driven by O₂ — effect in ~30 min, wears off by ~2 h; observe ≥ 2–3 h after.
 4. Epiglottitis: take straight to the OR with anesthesia + ENT; inhalational induction in the sitting position, intubate (smaller tube ready), rigid bronchoscopy / tracheostomy backup on standby.
@@ -256,7 +256,7 @@ European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resusci
   },
   "pneumonia-empyema": {
     presentation: `Community-acquired pneumonia complicated by parapneumonic effusion or empyema — usually S. pneumoniae, S. aureus or S. pyogenes.
-• Course: several days of fever, cough and breathlessness, then persisting fever and worsening distress despite 48–72 h of antibiotics.
+• Course: several days of fever, cough and dyspnea, then persisting fever and worsening distress despite 48–72 h of antibiotics.
 • Signs: reduced air entry and dullness on one side, splinting, scoliosis away from the effusion, tachypnea, hypoxia.
 • Severity markers: mediastinal shift, large effusion (> 1/2 hemithorax), respiratory failure, sepsis, necrotizing change / pneumatoceles (consider S. aureus / MRSA).
 • Effusion in a child failing to improve on antibiotics is empyema until proven otherwise.`,
@@ -324,7 +324,7 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 - Shocked: fluid bolus **10 mL/kg**.
 - Collapse likely: draw up push-dose epinephrine, **1 mcg/kg IV (max 10 mcg)** from a labeled 10 mcg/mL dilution, per local protocol.
 - 10 mcg/kg is the cardiac ARREST dose. Never give it to a child with a pulse.
-3. Premedicate selectively: **atropine 20 mcg/kg IV (min 100 mcg, max 500 mcg)** for infants, bradycardia risk or suxamethonium use.
+3. Premedicate selectively: **atropine 20 mcg/kg IV (min 100 mcg, max 500 mcg)** for infants, bradycardia risk or succinylcholine use.
 4. Induction. Reduce doses in shock:
 >> Child | Give
 > Unstable, or asthma | **Ketamine 1–2 mg/kg IV (max 150 mg)**
@@ -332,10 +332,10 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 5. Paralyze:
 >> Drug | Dose
 > Rocuronium, preferred | **1.2 mg/kg IV (max 100 mg)**
-> [0-2] Suxamethonium, under 2 years | **2 mg/kg IV (max 150 mg)**
-> [2-] Suxamethonium, from 2 years | **1 mg/kg IV (max 150 mg)**
+> [0-2] Succinylcholine, under 2 years | **2 mg/kg IV (max 150 mg)**
+> [2-] Succinylcholine, from 2 years | **1 mg/kg IV (max 150 mg)**
 > Vecuronium, if neither is at hand | **0.15–0.2 mg/kg IV (max 10 mg)**, wait 1–3 min
-- No suxamethonium with hyperkalemia, burns over 24 h old, or neuromuscular disease.
+- No succinylcholine with hyperkalemia, burns over 24 h old, or neuromuscular disease.
 - Cisatracurium and atracurium have too slow an onset. See Paralytic agents.
 6. Intubate at 45–60 s, later after vecuronium, with video laryngoscopy available; confirm with sustained waveform capnography, bilateral air entry and SpO₂; secure the tube and note depth.
 7. Post-intubation: sedation/analgesia infusion, CXR, blood gas at 15–30 min, set lung-protective settings, NG tube, eye and pressure care.
@@ -353,9 +353,9 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 ### For rapid intubation
 >> Drug | Dose, onset and duration
 > **Rocuronium**, first choice | 1.2 mg/kg IV (max 100 mg) ;; Onset 30–90 s, duration 30–45 min, longer in infants
-> [0-2] **Suxamethonium**, under 2 years | 2 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
-> [2-] **Suxamethonium**, from 2 years | 1 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
-> **Suxamethonium**, no IV line | 3–4 mg/kg IM (max 150 mg) ;; Onset 3–4 min, duration 10–30 min
+> [0-2] **Succinylcholine**, under 2 years | 2 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
+> [2-] **Succinylcholine**, from 2 years | 1 mg/kg IV (max 150 mg) ;; Onset 30–60 s, duration 4–6 min
+> **Succinylcholine**, no IV line | 3–4 mg/kg IM (max 150 mg) ;; Onset 3–4 min, duration 10–30 min
 > **Vecuronium**, if neither is at hand | 0.15–0.2 mg/kg IV (max 10 mg) ;; Onset 1–3 min, duration 30–40 min or more
 ### Onset too slow for rapid sequence intubation
 For a planned, fasted intubation, or to stay paralyzed afterward.
@@ -366,7 +366,7 @@ For a planned, fasted intubation, or to stay paralyzed afterward.
 > [2-] **Atracurium**, from 2 years | 0.4–0.5 mg/kg IV over 1 min ;; Onset 2–3 min, duration 35–45 min
 ### Which one
 >> Child | Choose
-> **Hyperkalemia, burn, crush, spinal cord injury, muscle disease, past malignant hyperthermia** | Rocuronium ;; **Never suxamethonium**
+> **Hyperkalemia, burn, crush, spinal cord injury, muscle disease, past malignant hyperthermia** | Rocuronium ;; **Never succinylcholine**
 > **Renal or hepatic failure** | Rocuronium once is fine, but it lasts longer ;; Cisatracurium to stay paralyzed
 > **Asthma or unstable BP** | Not atracurium: it releases histamine
 > **Myasthenia or weak muscles** | Call anesthesia first ;; Small dose, monitor the twitches
@@ -378,16 +378,16 @@ For a planned, fasted intubation, or to stay paralyzed afterward.
 > **Rocuronium or vecuronium**, deep block | Sugammadex 4 mg/kg IV
 > **Rocuronium or vecuronium**, twitches back | Sugammadex 2 mg/kg IV
 > **Cisatracurium or atracurium** | Neostigmine with atropine, only once twitches are back
-> **Suxamethonium** | Nothing reverses it. Wait 4–6 min
+> **Succinylcholine** | Nothing reverses it. Wait 4–6 min
 - The US label does not advise rocuronium for rapid intubation in children. The dose here is from the Harriet Lane Handbook and is common practice.`]],
     sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.
 Peri-arrest bolus epinephrine practices amongst pediatric resuscitation experts. Resusc Plus. 2022. PMID: 35072126. (Usual first dose 1 mcg/kg, from a 10 mcg/mL syringe; expert survey.)
-Harriet Lane Handbook, 2026: Table 1.2, rapid sequence intubation medications (rocuronium, suxamethonium, vecuronium).
+Harriet Lane Handbook, 2026: Table 1.2, rapid sequence intubation medications (rocuronium, succinylcholine, vecuronium).
 US FDA labels: cisatracurium (Gland Pharma, 2025), atracurium (AuroMedics, 2022; onset and duration are from adults), rocuronium (Sagent, 2026).`
   },
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunized or born to unimmunized mothers.
-• Presentation: coryza, then paroxysmal coughing fits, apnea, cyanosis and post-tussive vomiting; infants may have apnea WITHOUT cough or whoop.
+• Presentation: coryza, then paroxysmal cough, apnea, cyanosis and post-tussive vomiting; infants may have apnea WITHOUT cough or whoop.
 • Hallmark laboratory clue: marked lymphocytosis — WBC can exceed **50 × 10⁹/L**; hyperleukocytosis drives pulmonary hypertension: act early.
 • Severity markers: apnea needing stimulation/ventilation, pneumonia, seizures, pulmonary hypertension, WBC rising rapidly or > 50 × 10⁹/L with cardiorespiratory compromise.
 • Suspect it in any apneic young infant in season, even afebrile — and notify public health.`,

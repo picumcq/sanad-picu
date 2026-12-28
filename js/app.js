@@ -363,6 +363,8 @@
     if (id === "plasma-exchange") { front(parts, ["treat", "when", "figure", "trouble", "ca", "fluid"]); parts[2][1] = "Circuit and alarms"; }
     if (id === "hfov") { front(parts, ["treat", "figure", "trouble", "knobs"]); parts[1][1] = "Graphs"; }
     if (id === "vent-cmv") { var at = function (k) { return parts.splice(parts.findIndex(function (x) { return x[0] === k; }), 1)[0]; }, dz = at("disease"), fx = at("figure"); parts[0][1] = "Initial settings"; parts.unshift(["child", "Mode and settings", '<div id="mvc">' + ventChild() + "</div>"], dz); parts.splice(3, 0, fx); }
+    // One position on every page: the algorithm follows the first card of steps.
+    var al = parts.splice(parts.findIndex(function (x) { return x[0] === "algo"; }), 1)[0]; parts.splice(parts.findIndex(function (x) { return x[0] === "treat"; }) + 1, 0, al);
     return '<article class="path' + (p.system === "toxicology" || (p.also || []).indexOf("toxicology") > -1 ? " tox" : "") + '"><header class="ph"><div><a class="crumb" href="#/pathways/' + s.id + '">' + esc(s.name) + "</a><h1>" + esc(p.title) + "</h1></div>" + pinBtn() + "</header>" + rxLinks(id) + '<nav class="toc" aria-label="Sections">' + parts.map(function (x, i) { return '<button data-act="jump" data-to="' + x[0] + '"' + (i ? "" : ' aria-current="true"') + ">" + x[1] + "</button>"; }).join("") + '</nav><div class="secs">' + parts.map(function (x) { return '<section id="s-' + x[0] + '" class="sec ' + x[0] + '"><h2>' + x[1] + "</h2>" + (x[0] === "treat" ? (id === "vent-cmv" ? "" : setWeight()) + neoNote() : "") + x[2] + "</section>"; }).join("") + "</div></article>";
   }
   function drugs() {

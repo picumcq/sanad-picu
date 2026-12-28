@@ -88,7 +88,7 @@ Confirm it is real (hemolyzed sample) but never delay treatment if the ECG is ab
 • Tumor lysis syndrome and rhabdomyolysis
 • Hemolysis, transfusion of old blood, massive tissue injury
 • Acidosis of any cause, including DKA
-• Drugs: ACE inhibitors, potassium-sparing diuretics, trimethoprim, potassium supplements, suxamethonium in at-risk children
+• Drugs: ACE inhibitors, potassium-sparing diuretics, trimethoprim, potassium supplements, succinylcholine in at-risk children
 • Adrenal insufficiency`,
     investigations: `Continuous ECG — the ECG determines urgency better than the potassium value alone.
 Repeat potassium on blood gas (non-hemolyzed) plus sodium, calcium, magnesium, phosphate, urea, creatinine.
@@ -209,7 +209,7 @@ Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guide
   "dka": {
     presentation: `Diabetic ketoacidosis: hyperglycemia >11 mmol/L, pH <7.3 or bicarbonate <18 mmol/L, with ketonemia/ketonuria — in known or new type 1 diabetes.
 Severity (ISPAD 2026): mild pH <7.3 or bicarbonate <18, moderate <7.2 or <10, severe <7.1 or <5.
-Signs: dehydration, Kussmaul breathing, abdominal pain, vomiting, drowsiness; it can mimic gastroenteritis or an acute abdomen.
+Signs: dehydration, Kussmaul breathing, abdominal pain, vomiting, somnolence; it can mimic gastroenteritis or an acute abdomen.
 Cerebral edema is the killer: headache, falling GCS, bradycardia with hypertension, pupillary change — usually in the first 12 h of treatment. ABCDE, weigh, capillary ketones.`,
     differentials: `• Hyperosmolar hyperglycemic state — extreme hyperglycemia, minimal ketosis, more common in type 2 diabetes
 • Sepsis or pneumonia driving decompensation of known diabetes
@@ -250,7 +250,7 @@ Endocrinology involved from diagnosis in every case; follow the local ISPAD-base
     pitfalls: `• Insulin bolus or insulin before fluids and potassium are known
 • Pushing the corrected sodium up. Measured sodium should rise as glucose falls; corrected sodium should stay normal or fall slowly
 • Stopping insulin when glucose normalizes while ketones persist — add dextrose instead
-• Missing cerebral edema because headache and drowsiness are attributed to "just DKA"
+• Missing cerebral edema because headache and somnolence are attributed to "just DKA"
 • Omitting potassium once urine output is established — total body potassium is depleted even with a normal serum level
 • Treating abdominal pain surgically before correcting DKA — and missing true appendicitis once DKA resolves`,
     sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.

@@ -251,7 +251,7 @@ Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic B
 • Safeguarding screen on every pediatric burn.`,
     treatment: `1. Stop the burning process and remove non-adherent clothing and jewelry.
 - Cool with cool running water, ideally 20 min, within 3 h. No ice.
-- Cover with cling radiograph / clean dressing.
+- Cover with cling wrap (polyvinyl chloride) or a clean, dry dressing.
 - Do not delay transfer for cooling.
 2. Airway: intubate early and electively for suspected inhalation injury, facial / oropharyngeal edema or reduced consciousness — progressive edema rapidly makes intubation impossible; use an uncut tube.
 3. Burns of 10% TBSA or more, balanced crystalloid by Parkland: **4 mL/kg × %TBSA** over 24 h.

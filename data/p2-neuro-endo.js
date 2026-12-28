@@ -3,7 +3,7 @@
 Object.assign(PATHWAY_CONTENT, {
   "vp-shunt-emergencies": {
     presentation: `Child with a ventriculoperitoneal (or other CSF) shunt presenting with raised ICP or infection — a neurosurgical emergency.
-• Malfunction: headache, vomiting, irritability or drowsiness, bulging fontanelle and splayed sutures in infants, papilledema, new seizures, deteriorating GCS.
+• Malfunction: headache, vomiting, irritability or somnolence, bulging fontanelle and splayed sutures in infants, papilledema, new seizures, deteriorating GCS.
 • Infection: fever, shunt-site erythema or edema, abdominal pain or pseudocyst, meningism; may occur weeks after insertion or revision.
 • Severity markers: GCS ≤ 8, pupillary changes, posturing, Cushing triad, status epilepticus.
 • ABCDE first: protect airway if GCS ≤ 8; do not assume a shunt problem excludes another cause of coma.`,

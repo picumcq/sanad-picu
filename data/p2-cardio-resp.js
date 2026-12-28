@@ -131,7 +131,7 @@ Image the legs / line site with Doppler ultrasound for the source thrombus, and 
 > Arrest or near arrest | **0.5 mg/kg (max 50 mg)** over 2 min ;; May repeat once after 15 min. Consider VA-ECMO
 > High-risk PE | 0.5 mg/kg/h for 6 h ;; Total **3 mg/kg (max 100 mg)**
 > Intermediate risk, only if chosen | 0.1–0.3 mg/kg/h for 6 h ;; Total max 50 mg
-- Doses come from one hospital's protocol, not from trials. Follow your local protocol if it differs.
+- Doses follow an institutional protocol. Use the local protocol if it differs.
 - Halve the heparin rate while alteplase runs. Keep platelets at 100 × 10⁹/L or more and fibrinogen at 1 g/L or more.
 - Newborn: plasma **10–20 mL/kg** before or with alteplase, because plasminogen is low.
 - Surgery is preferred with intracardiac thrombus, intracardiac shunt, tumor embolus, ECMO, or contraindication to alteplase.
@@ -316,7 +316,7 @@ Do not bronchoscope routinely; bronchoscopy is for particulate matter, lobar col
     treatment: `1. Stop feeds / oral intake, position head-up **30–45 degrees** (or lateral if actively vomiting and consciousness is reduced), suction the oropharynx, and give oxygen to target saturations.
 2. Supportive care is the treatment for chemical pneumonitis: oxygen, CPAP or intubation and lung-protective ventilation if hypoxemia progresses; bronchodilators for bronchospasm.
 3. **No prophylactic antibiotics** for a witnessed aspiration with early chemical pneumonitis — they select resistant organisms and do not change the course.
-4. **No corticosteroids** — they do not improve outcome in aspiration pneumonitis and may increase infection risk.
+4. **No corticosteroids** — no benefit in aspiration pneumonitis, and a possible increase in infection risk.
 5. Start antibiotics only when bacterial pneumonia is likely:
 - New or growing infiltrate with fever, raised inflammatory markers or purulent secretions.
 - Deterioration after **48 hours**, when improvement is expected.

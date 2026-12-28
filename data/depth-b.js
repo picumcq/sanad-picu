@@ -34,7 +34,7 @@ A normal ECG does not exclude life-threatening hyperkalemia. Repeat hemolyzed sa
 w: `Extracellular hyperkalemia reduces the resting membrane potential, inactivates sodium channels and slows conduction.
 Calcium stabilizes the myocardial membrane without lowering potassium. Insulin and salbutamol shift potassium intracellularly. Only diuresis, resin or dialysis removes it.
 Hypomagnesemia causes refractory hypokalemia and hypocalcemia: correct it first.`,
-a: `Identify the source: renal failure, cell lysis, adrenal insufficiency, drugs, transfusion, suxamethonium.
+a: `Identify the source: renal failure, cell lysis, adrenal insufficiency, drugs, transfusion, succinylcholine.
 Dialysis for anuria, ongoing cell lysis or refractory hyperkalemia.
 Stop all potassium in fluids, feeds and drugs, and review ACE inhibitors, spironolactone and trimethoprim.` },
 "hyponatremia-siadh": { n: `Severe: sodium below 125 mmol/L or any seizure, coma or apnea.
@@ -64,7 +64,7 @@ Calcium deposits in injured muscle early and is released during recovery, causin
 Early volume resuscitation is the key treatment. Evidence for bicarbonate and mannitol is weak.`,
 a: `If CK does not fall, consider ongoing injury: compartment syndrome, drug, seizure, dystonia.
 Recurrent, exercise-induced or infection-triggered episodes, or persistently elevated CK: evaluation for metabolic or muscle disease (acylcarnitines, genetics).
-Avoid suxamethonium and volatile agents until a myopathy has been excluded.` },
+Avoid succinylcholine and volatile agents until a myopathy has been excluded.` },
 "dka": { n: `Diagnosis: glucose above 11 mmol/L, pH below 7.3 or bicarbonate below 18 mmol/L, and ketones 3 mmol/L or more.
 Mild pH 7.2–7.3, moderate 7.1–7.2, severe below 7.1. Assume a deficit of 5%, 7% and 10%.
 Corrected sodium = Na + 1.6 × (glucose − 5.6) ÷ 5.6 (mmol/L). It should stay normal or fall slowly; the measured sodium rises.
@@ -549,7 +549,7 @@ w: `Acetylcholinesterase inhibition causes acetylcholine accumulation at all cho
 Atropine reverses only muscarinic signs. Oximes reactivate the enzyme before aging.
 Red blood cell cholinesterase reflects severity better than plasma, but treatment is clinical.`,
 a: `Protect staff: gloves, gown, adequate ventilation. Remove clothes and wash skin and hair.
-Never give pralidoxime without atropine. Avoid suxamethonium: prolonged paralysis.
+Never give pralidoxime without atropine. Avoid succinylcholine: prolonged paralysis.
 Continue the atropine infusion at 10–20% of the total loading dose per hour, then wean over 24 h or more.
 Lipophilic agents can cause relapse. Delayed neuropathy occurs at 2–3 weeks.` },
 "co-methemoglobinemia": { n: `CO: COHb above 3–4% abnormal; symptoms from 10%, coma above 40%. The level correlates poorly with severity.
@@ -595,7 +595,7 @@ Temperature above 41 °C: intubation, nondepolarizing neuromuscular blockade, ac
 Serotonin toxicity usually resolves in 24 h; NMS takes 7–14 days. Wait at least 2 weeks before a different antipsychotic.
 Avoid physical restraint and avoid chlorpromazine and haloperidol.` },
 "malignant-hyperthermia": { n: `First sign: rising EtCO₂ despite increased ventilation. Then tachycardia, masseter or generalized rigidity, acidosis. Hyperthermia can be late.
-Triggers: volatile agents and suxamethonium only.
+Triggers: volatile agents and succinylcholine only.
 Early dantrolene is the key treatment.`,
 m: `EtCO₂, core temperature, blood gas and potassium every 15–30 min in the acute phase.
 CK every 6–8 h (peak 12–24 h), urine color, coagulation profile, compartment assessment.
@@ -606,7 +606,7 @@ Calcium-channel blockers with dantrolene can cause severe hyperkalemia: avoid th
 a: `Stop the triggering agent, 100% oxygen at 2–3 × minute ventilation, new circuit or charcoal filters.
 Assign two or more staff to dantrolene reconstitution: the older formulation requires 60 mL of sterile water per 20 mg vial.
 Cool to 38.5 °C, then stop.
-Refer patient and family for testing. Hyperkalemic arrest after suxamethonium in a boy: consider undiagnosed muscular dystrophy.` },
+Refer patient and family for testing. Hyperkalemic arrest after succinylcholine in a boy: consider undiagnosed muscular dystrophy.` },
 "ecmo": { n: `Respiratory: OI above 40 for 3–4 h, or P/F below 60–80, or pH below 7.15–7.2 despite lung-protective ventilation.
 Cardiac: rising lactate, low venous saturation and organ failure despite two or more vasoactives.
 Flow: neonate 100–150 mL/kg/min, child 80–120, adolescent 60–80. ECMO-CPR: decision by 10 min, ECMO flow by 60 min.`,

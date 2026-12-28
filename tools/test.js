@@ -209,7 +209,7 @@ for (const id in o.DRUG_CONTENT) for (const k in o.DRUG_CONTENT[id]) { let cols 
   assert(o.PATHWAY_CONTENT["neonatal-jaundice"].extra.length >= 6 && o.SCORE_DEFS["bind-m"].items.length === 4);
   assert(!/calcForm\(by\(CALCS, "pd-fill"/.test(require("fs").readFileSync(__dirname + "/../js/app.js", "utf8")));
 }
-{ const r = o.PATHWAY_CONTENT["rsi-airway"], x = r.extra[0][2]; for (const d of ["Rocuronium", "Suxamethonium", "Vecuronium", "Cisatracurium", "Atracurium", "Sugammadex", "Neostigmine"]) assert(x.includes(d), d); assert(/\[0-2\] Suxamethonium, under 2 years \| \*\*2 mg/.test(r.treatment)); }
+{ const r = o.PATHWAY_CONTENT["rsi-airway"], x = r.extra[0][2]; for (const d of ["Rocuronium", "Succinylcholine", "Vecuronium", "Cisatracurium", "Atracurium", "Sugammadex", "Neostigmine"]) assert(x.includes(d), d); assert(/\[0-2\] Succinylcholine, under 2 years \| \*\*2 mg/.test(r.treatment)); }
 { // post-operative chapters
   const P = ["postop-general", "postop-neurosurgery", "tracheostomy-care"]; assert.equal(o.PATHWAYS.filter(p => p.system === "postop").length, 3);
   for (const id of P) { const c = o.PATHWAY_CONTENT[id]; assert(c && c.extra.length >= 7 && c.sources.length > 500, id); for (const k of o.PATH_LIMITS[id].split(" ")) assert(o.LIMITS[k], k); assert.equal(new Set(c.extra.map(x => x[0])).size, c.extra.length); }
@@ -383,3 +383,12 @@ console.log("total:", n, "assertions");
   for (const id of ["analgesia", "sedation-delirium", "neuromuscular-blockade", "withdrawal-weaning", "delirium"]) { const p = o.PATHWAY_CONTENT[id]; assert.equal(o.PATHWAYS.filter(x => x.id === id).length, 1); assert(p.extra.length >= 5 && p.extra.some(x => x[0] === "algo"), id); for (const k of ["presentation", "differentials", "investigations", "treatment", "escalation", "pitfalls", "sources"]) assert(p[k].length > 100, id + k); assert(!/undefined/.test(JSON.stringify(p))); }
   for (const s of o.PNDWAVE.SETS) for (const k of s.k) assert(!/NaN|undefined|Infinity/.test(o.PNDWAVE.draw(k)), k);
   console.log("version 1.35 checks: ok"); }
+{ // 1.36: every chapter has an algorithm, and every number in it stands on the same page (500 and 1,000 mL are the site-wide crystalloid caps)
+  const o = require("./load.js"), n = s => s.replace(/(\d),(?=\d{3})/g, "$1"), num = s => n(s).match(/\d+(?:\.\d+)?/g) || []; let k = 0;
+  for (const p of o.PATHWAYS) { const c = o.PATHWAY_CONTENT[p.id], all = c.extra.filter(x => x[0] === "algo"); assert.equal(all.length, 1, p.id); const a = all[0][2]; for (const l of a.t.trim().split("\n")) if (!"?%".includes(l[0])) assert(!l.includes(";;"), p.id + l); assert(!/\b(film|shadow|drowsy|suxamethonium)\b/i.test(a.t), p.id);
+    if (!/^the treatment/.test(a.src)) continue; k++;
+    const page = new Set(num(JSON.stringify([c.treatment, c.escalation, c.presentation, c.investigations, c.differentials, c.pitfalls, c.extra.filter(x => x[0] !== "algo"), o.DEPTH[p.id], String(o.PATH_LIMITS[p.id] || "").split(/[ ,]+/).map(q => o.LIMITS[q])])));
+    for (const l of a.t.split("\n")) if (l[0] === "?") assert(l.split("||")[3].trim().length < 9, p.id + l); // long labels crowd the arrow
+    for (const m of n(a.t).replace(/\(max (500|1000) mL\)/g, "").matchAll(/(\d+(?:\.\d+)?)(?:–(\d+(?:\.\d+)?))? ?(mg|mcg|g|mL|units?|milliunits|mmol|J|mmHg|cmH₂O)\b/g)) for (const v of [m[1], m[2]]) if (v) assert(page.has(v), p.id + ": " + m[0]); }
+  assert.equal(k, 124); assert(!/cling radiograph|uxamethonium,/.test(JSON.stringify(o.PATHWAY_CONTENT))); console.log("version 1.36 checks: ok, " + o.PATHWAYS.length + " chapters with an algorithm");
+}

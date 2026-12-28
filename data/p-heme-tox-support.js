@@ -43,7 +43,7 @@ Transcranial Doppler velocities guide chronic stroke-prevention program, not acu
     escalation: `Escalate to PICU / hematology center for SpO₂ <90% on O₂, rising respiratory rate or PaCO₂, multilobar ACS, or need for exchange transfusion.
 Non-invasive ventilation for hypoxemia despite O₂; intubation for exhaustion, apnea or falling GCS.
 Acute stroke: immediate exchange transfusion and transfer to a center with pediatric neurology / neurosurgery.
-Refractory hypoxemia despite ventilation and exchange transfusion: discuss inhaled nitric oxide and ECMO referral with the hematology / ECMO center early — outcomes fall once multi-organ failure is established.
+Refractory hypoxemia despite ventilation and exchange transfusion: discuss inhaled nitric oxide and ECMO referral with the hematology / ECMO center early, before multi-organ failure is established.
 After stroke, enroll in chronic transfusion program (regular transfusion to keep HbS <30%) and stroke surveillance.`,
     pitfalls: `• Treating ACS as simple pneumonia without incentive spirometry, transfusion thresholds or hematology input
 • Over-transfusing — Hb >110 g/L raises viscosity and can worsen vaso-occlusion
