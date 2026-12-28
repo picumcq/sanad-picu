@@ -440,5 +440,9 @@ console.log("total:", n, "assertions");
   const cat = G.ATLAS.CATS.flatMap(c => c.figs); assert.equal(new Set(cat).size, cat.length); G.FIGURES.forEach(f => { assert(G.ATLAS.catOf(f.id), f.id); assert(G.ATLAS.kind(f)[1]); if (/^(ecg|art|vent-m|hf)/.test(f.id)) assert.equal(G.ATLAS.kind(f)[0], "sim"); }); assert.equal(cat.length, G.FIGURES.length);
   // doses agree between chapters, limits, emergency sheet and drug pages
   const ok = new Set(require("./consistency-ok.json").reviewed), odd = require("./consistency.js")().map(x => x.slice(0, 3).join(" | ")).filter(x => !ok.has(x)); assert.deepEqual(odd, []);
-  const v = require("./verify.js"); console.log("version 1.38 checks: ok. Independent calculations: " + v.checks + ". Calculator edge cases: " + v.runs + " over " + v.calcs + " tools, " + v.flagged + " stopped by the range check");
+  const v = require("./verify.js"); // 1.38.1: nothing may cover a field, the Print button or an algorithm label
+{ const A = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"), C = require("fs").readFileSync(__dirname + "/../css/app.css", "utf8"), must = (n, x) => { if (!x) { console.error("FAIL " + n); process.exitCode = 1; } };
+  must("30 minute confirmation", /patientHours: 0\.5,/.test(require("fs").readFileSync(__dirname + "/../js/config.js", "utf8"))); must("Draft and Print share a row", /class="rxtop"><p id="rxs">/.test(A) && /\.rxtop \{ display: flex/.test(C));
+  must("fields stay clear of the keyboard", /function bring\(e\)/.test(A) && /html\.kb/.test(C)); must("algorithm labels take their own space", !/\.fz \{ position: absolute/.test(C)); must("iPhone date fields can shrink", /\[type="datetime-local"\]\) \{ -webkit-appearance: none/.test(C)); }
+console.log("version 1.38 checks: ok. Independent calculations: " + v.checks + ". Calculator edge cases: " + v.runs + " over " + v.calcs + " tools, " + v.flagged + " stopped by the range check");
 }
