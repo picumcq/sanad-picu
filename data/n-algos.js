@@ -75,6 +75,127 @@ var ALGOS = (function () {
 ? No LAP line? || Yes || Echo now: septum, valve, collection || No
 ? Second crisis on nitric oxide? || Yes || Look for a residual lesion ;; ECMO team || No
 = Quiet 24 h before you lighten sedation` },
+    { ids: ["acute-liver-failure"], title: "Liver failure: grade, center, bridge", src: "NASPGHAN position paper 2022, King's College criteria 1989 and 2013, ASFA 2023 (under Sources). The PLEX triggers are our teaching choice.", t: `
+* INR 1.5 or more with encephalopathy, or 2.0 or more without, not corrected by vitamin K
+> **Now:** glucose, paracetamol level, ammonia, gas and lactate. Call the transplant center the same day
+? Paracetamol, or cause not known yet? || Yes || Start NAC now ;; Stop it later with the center if another cause is proven || No
+% Encephalopathy grade || None or I | Quiet room, no sedation ;; Glucose every 1–2 h ;; Grade every 1–2 h || II | PICU, ammonia ;; Transfer talk now ;; Ask about PLEX || III or IV | **Intubate** ;; Sodium 145–150, CO₂ 35–40 ;; Treat ICP
+? Ammonia above 150 µmol/L and climbing, or kidneys failing? || Yes || CKRT early || No
+? **King's College criteria met,** or grade climbing, or Wilson disease? || Yes || Transplant decision today ;; Write down INR and grade, take the blood tests ;; **PLEX: plasma, daily for 3 days** || No: work them out again tomorrow
+! Pupil change or posturing: 3% saline or mannitol now, call the center
+= Awake, glucose stable, INR falling **without** plasma. Or on the way to a graft` },
+    { ids: ["anaphylaxis"], title: "Anaphylaxis, minute by minute", src: "Resuscitation Council UK pack, January 2026; WAO 2020; AHA 2025 (under Sources).", t: `
+* Sudden airway, breathing or BP trouble, with or without a rash
+> Stop the trigger. Call for help. Lie flat, legs up; sit if breathing is hard
+! **Epinephrine 0.01 mg/kg IM (max 0.5 mg)**, outer mid-thigh, now
+> Oxygen 15 L/min. Monitor, BP every 1–2 min
+? No pulse? || Yes || CPR ;; **Epinephrine 0.01 mg/kg IV/IO (max 1 mg)** every 3–5 min ;; Fluid as fast as it goes, ECMO team || No
+? Better at 5 min? || No: dose 2 || Same IM dose, other thigh ;; IV or IO ;; Low BP: fluid 10 mL/kg fast || Yes: observe
+% What is still wrong? || Stridor | Nebulized epinephrine ;; Airway team, intubate early || Wheeze | Salbutamol with ipratropium ;; IM dose first || Low BP | Fluid 10 mL/kg again ;; Echo
+? No better after **2 IM doses**? || Yes: refractory || **Epinephrine infusion 0.1 mcg/kg/min** ;; IM every 5 min until it runs ;; PICU || No
+? Still low on the infusion? || Yes || Norepinephrine, then vasopressin ;; Beta-blocker: glucagon ;; ECMO early || No
+= Clear voice, no wheeze, normal BP. Tryptase at 1–2 h, observe 2, 6 or 12 h, autoinjector and plan` },
+    { ids: ["resp-failure"], title: "Oxygen to ventilator", src: "Royal Children's Hospital Melbourne guideline 2025, Milési 2014, PALS 2025 (under Sources), and the steps of this page.", t: `
+* Low SpO₂ or hard breathing
+! Apnea, gasping or falling consciousness: bag with 100% oxygen, intubate
+% How bad? || Mild, calm | Nasal cannula, lowest flow that works || Moderate | Mask 6–10 L/min ;; Or high flow 2 L/kg/min || Severe | Non-rebreather 15 L/min now ;; Then high flow or CPAP
+> Look at 15 min, then at 60 min: rate, effort, heart rate, FiO₂
+? FiO₂ still above 40–60%, or effort no better on high flow? || Yes || CPAP 5–8 cmH₂O or BiPAP ;; Gas ;; PICU || No: stay, then step down
+? Tiring, pH below 7.25 and falling, or apnea? || Yes || **Intubate.** Do not wait for 100% to fail || No
+= Target SpO₂ on FiO₂ below 40%, calm. Lower the FiO₂ first, then the flow or pressure` },
+    { ids: ["mediastinal-mass"], title: "Mass in the chest: keep the child alive to the diagnosis", src: "Hack 2008 (also in Fuhrman and Zimmerman 2022), Tan 2022, McLeod 2019 (under Sources). The order of steps is our teaching layout.", t: `
+* Wide mediastinum, or a child who cannot lie flat, or a swollen face and neck
+! Do not lay flat. Do not sedate. **Leg IV** if the face is swollen
+> Sit up, oxygen. Call oncology, anesthesia, ENT or thoracic surgeon, PICU, ECMO
+> Bloods with film and flow cytometry, LDH, uric acid, AFP, β-hCG. Chest film and echo sitting
+? Faint, low BP or effusion? || Yes || Fluid 10 mL/kg by the leg ;; Drain a tamponade sitting, local anesthetic || No
+% Risk || **High:** stridor, cannot lie flat, SVC signs, trachea 70% or less, effusion | Local anesthetic only ;; PICU, airway team beside the child || **Low:** none of these | Still sitting and awake ;; Same easy steps first
+? Diagnosis from blood, pleural fluid, marrow or node? || Yes || Tumor lysis plan ;; Treatment the same day || No: go on
+? Airway failing before the biopsy? || Yes || Steroid now with oncology ;; Biopsy within 5 days || No: needle core, awake
+? General anesthesia cannot be avoided? || Yes || Child keeps breathing alone, no relaxant ;; Rigid bronchoscope open ;; **ECMO in the room** || No
+! **Sudden loss:** turn to the side or prone, tube deeper, rigid bronchoscope, ECMO
+= Tissue in hand, treatment started, PICU for 24 h, lysis bloods every 4–6 h` },
+    { ids: ["cord-compression"], title: "Back pain and weak legs", src: "Rogers' Textbook ch. 115, Fuhrman and Zimmerman ch. 92, De Martino 2019 (under Sources). MRI times are usual practice.", t: `
+* Back pain in a child with cancer, or a child with weak legs, a feeling level or a bladder that fails
+> Spine still, log roll. Power, feeling level, reflexes, anal tone, bladder scan. Write the time
+? Weak, or bladder signs? || Yes || **Dexamethasone 1–2 mg/kg IV now** ;; Do not wait for the MRI ;; Lymphoma possible: bloods first, oncology on the phone || No: MRI within 24 h
+> Chest film before any sedation: is there a mediastinal mass?
+> **MRI of the whole spine.** Not possible: CT myelogram
+% MRI shows || Tumor on the cord | Go on below || Abscess | Surgeon now ;; Vancomycin with ceftriaxone || Blood | Fix the clotting, surgeon now || No compression | Myelitis, Guillain–Barré, infarct
+% Which treatment? || Leukemia, lymphoma, neuroblastoma, germ cell | **Chemotherapy** today ;; Tumor lysis plan || No diagnosis, bone or unstable spine, fast or complete loss | **Surgery** today || Known tumor that answers, or relapse | **Radiotherapy**
+> Dexamethasone 0.25–0.5 mg/kg IV every 6 h. BP normal or a little high. Bladder empty
+? One power grade lower? || Yes || Call the surgeon and oncology now ;; Change the treatment ;; Scan again || No
+= Power steady or better, steroid taper, bladder and skin plan, rehabilitation` },
+    { ids: ["clabsi"], title: "Fever with a central line", src: "IDSA 2009 and SHEA 2022 (under Sources).", t: `
+* Fever, chills or shock in a child with a central line
+? Septic shock? || Yes || Sepsis steps now ;; Antibiotics within 1 h ;; Short-term line out || No
+> **Paired cultures** before antibiotics: line and vein, same time, same volume
+> Look at the site, the tunnel, the limb, and every other source
+> Vancomycin plus cefepime. Shock, neutropenia or resistant germ: meropenem. Candida likely: add micafungin
+? Pus in the tunnel, infected clot, or shock with no other source? || Yes || **Line out today** || No
+% Culture at 24–48 h || Both negative | Stop antibiotics ;; Other cause || S. aureus, Candida, Pseudomonas | **Line out** ;; Echo, right drug || Other Gram-negative or enterococcus | Short-term line out ;; Tunneled: may keep, with a lock || Coagulase-negative staph, both samples | Line out: 5–7 days ;; Kept: 10–14 days with a lock
+> Culture every day. **Day 1 = first negative**
+? Still positive at 72 h? || Yes || Line out ;; Echo and ultrasound for a clot ;; 4–6 weeks || No
+= Negative cultures, one narrow drug, stop date on the chart` },
+    { ids: ["vap"], title: "Is it VAP? Treat, narrow, stop", src: "IDSA and ATS 2016 (adults), SHEA 2022, CDC 2026 (under Sources).", t: `
+* On the ventilator more than 2 days: oxygen need up, or fever, or more secretions
+> Suction, tube depth, PEEP, turn. Film or ultrasound today
+? New shadow that stays? || No || Oxygen steady, pus and fever: **tracheitis** ;; Well child: no antibiotic ;; Sick child: about 5 days || Yes
+? Collapse, fluid or PARDS explains it? || Yes || Treat that ;; New film in 24 h || No
+> Aspirate, blood cultures, CBC, CRP. **Before** the antibiotic
+% Risk || No risk of a resistant germ | Cefepime **or** piperacillin-tazobactam || MRSA in child or unit | Add vancomycin || Antibiotics in 90 days, 5 days or more in hospital, PARDS, dialysis, shock | Meropenem ;; Amikacin too in shock
+% At 48–72 h || Better, culture negative | **Stop** || Better, one germ | One narrow drug ;; **7 days** in all || Not better | Wrong drug or dose? ;; Effusion, abscess, other cause ;; Bronchoscopy
+= Oxygen need down, antibiotic stopped at day 7, extubation test every morning` },
+    { ids: ["cauti"], title: "Fever with a urinary catheter", src: "SHEA 2022, IDSA 2009 and 2025, CDC 2026 (under Sources).", t: `
+* Fever, flank or bladder pain, or sepsis with a urinary catheter in
+? Only cloudy, smelly urine, or a positive culture in a well child? || Yes || No antibiotic ;; Catheter out if you can || No
+> Look at the lungs, the lines, the wound and the belly first
+? Is the catheter still needed? || No || **Take it out** ;; Clean catch or in-out sample || Yes: change it, then sample the new one
+> Urine from the port, never the bag. Blood culture if sick
+% How sick? || Stable | Ceftriaxone ;; In PICU for days: cefepime || Septic shock | Meropenem ;; One dose of amikacin
+? Blocked kidney on ultrasound? || Yes || **Drain it today** || No
+% Culture at 48 h || No pus cells, or low count | Stop ;; Other cause || One or two germs | Narrow, oral when absorbing ;; **7 days**, 10–14 if slow || Yeast only | Catheter out ;; Treat only newborn, neutropenia, procedure, sepsis
+= Catheter out, afebrile, urine passed within 6 h` },
+    { ids: ["ssi"], title: "The wound that gets worse", src: "IDSA 2014 and SHEA 2022 (under Sources).", t: `
+* Fever, or a red, painful or wet wound after surgery. **Dressing off, look, mark the edge**
+! Pain beyond the redness, gray or blistered skin, gas, or shock: **surgeon and theatre now**, three antibiotics
+% Day after surgery || 0–2 | Wound looks normal: other cause ;; Severe pain or thin dirty fluid: Gram stain, surgeon || 3 and later | Look for pus, swelling, opening
+? Pus, or a collection on ultrasound? || Yes || **Open and drain** ;; Pus for culture || No: look again in 12–24 h
+% How far? || Small, drained, well child | No antibiotic ;; Look every day || Fever, or redness over 5 cm | Clean surgery: cefazolin, or vancomycin for MRSA ;; Belly or groin: piperacillin-tazobactam || Heart, brain or implant | Vancomycin and cefepime ;; Surgeon and infectious diseases
+? Better at 48 h? || No || Deep collection: scan ;; Open wider ;; Germ and dose right? || Yes
+= Clean wound, narrow drug, short course, stop date` },
+    { ids: ["c-difficile"], title: "Loose stools after antibiotics", src: "IDSA and SHEA 2018 (children) and SHEA 2023 (under Sources).", t: `
+* 3 or more new loose stools in 24 h
+? Laxative, new feeds or a virus explains it? || Yes || Stop or treat that ;; Look again in 24 h || No
+? Under 1 year? || Yes || **Do not test** ;; Find the real cause || No
+? 1 to 2 years? || Yes || Rule out other causes first || No
+> Own room, gown and gloves, **soap and water**. Then send one loose stool
+! Shock, ileus or a tense belly: treat before the result, surgeon, belly film, bladder pressure
+? Toxin positive, or gene positive with a clear picture? || No || No treatment ;; Do not repeat within 7 days || Yes
+> Stop the antibiotic that caused it. No loperamide
+% How bad? || Mild | Vancomycin by mouth 10 mg/kg (max 125 mg) every 6 h ;; or metronidazole by mouth || Severe | Vancomycin by mouth 10 mg/kg (max 500 mg) every 6 h || Fulminant | Vancomycin by tube, and by rectum with ileus ;; Metronidazole IV ;; PICU and surgeon
+? Better in 3–5 days? || No || Is the drug reaching the colon? ;; CT, GI, infectious diseases || Yes
+= 10 days done, no repeat test, isolation until 48 h of normal stool` },
+    { ids: ["thyroid-storm"], title: "Thyroid storm in order", src: "Rogers' Textbook ch. 109, European guideline 2022, Japanese guideline 2016 (under Sources).", t: `
+* High fever, racing heart and confusion, with a goiter or known Graves
+> TSH, free T4 and T3, cortisol, CBC, liver tests, cultures. **Do not wait for them**
+> Cool, paracetamol, careful fluid. No aspirin
+> **Hydrocortisone 2 mg/kg IV (max 100 mg)**
+% Heart on echo || Strong | Propranolol 0.5 mg/kg PO (max 40 mg) every 6 h || Weak or not sure | Esmolol 50 mcg/kg/min, small steps || Shock | No beta-blocker ;; Cardiology, vasoactive, ECMO team
+> **Methimazole** by mouth, tube or rectum
+! Wait **1–2 h**. Only then iodine: SSKI 5 drops, infant 2 drops, every 6–8 h
+> Treat the trigger. Antibiotics until infection is ruled out
+? Pulse, fever and mind better at 24–48 h? || No || **Plasma exchange** ;; Cholestyramine ;; Early surgery, ECMO || Yes
+= Pulse normal for age, clear mind, methimazole goes on with endocrinology` },
+    { ids: ["hypothyroid-infant"], title: "Positive screen, or a cold slow baby", src: "AAP 2023, European consensus 2021, Rogers' Textbook ch. 109 (under Sources).", t: `
+* Positive screen, or a cold, slow, puffy or long-jaundiced baby
+> TSH and free T4 from a vein, today
+? Below 35.5 °C, slow heart, apnea, low Na⁺ or coma? || Yes: crisis || Airway, ventilate early ;; Cortisol sample, then **hydrocortisone 2 mg/kg IV (max 100 mg)** ;; Glucose, warm slowly, antibiotics ;; **Levothyroxine IV** with endocrinology || No
+% Result || TSH high, free T4 low | **Start today** ;; 10–15 mcg/kg PO (max 50 mcg) || TSH above 20 mU/L in week 2, free T4 normal | Start || TSH 6–20 mU/L after day 21, free T4 normal | Start, or repeat in 1–2 weeks || TSH not high, free T4 low | **Pituitary:** cortisol first ;; Hydrocortisone before levothyroxine
+? Preterm, sick, or twin of an affected baby with a normal screen? || Yes || Second sample at 10–14 days || No
+> Teach the dose. No soy, iron or calcium with it. Scan and hearing test later
+> TSH and free T4 at 1–2 weeks, then every 2 weeks until TSH is normal
+= TSH normal, free T4 in the upper half for age` },
     { ids: ["abdominal-compartment"], title: "Tense belly to decompression", src: "Consensus 2013 (pediatric definitions and accepted statements) and Rogers' Textbook, chapter 100. The order of steps is our teaching layout.", t: `
 * Tense belly, or shock, oliguria or rising ventilator pressure in a child at risk
 > **Bladder pressure:** flat, end of expiration, 30–60 s after the saline

@@ -528,18 +528,6 @@ CRS cannot be separated from neutropenic sepsis: always give antibiotics.`,
 a: `Tocilizumab at grade 2 or above, repeat after 8 h, at most 3–4 doses. Add steroid if not better.
 HLH-like syndrome with very high ferritin: anakinra and steroid.
 Late: low counts, low immunoglobulin, infections. Agree every step with the treating team.` },
-"oncologic-emergencies": { n: `Mediastinal mass danger: orthopnea, stridor, tracheal area below 50% predicted, peak flow below 50%, pericardial effusion.
-Cord compression: back pain in a child with cancer is this until MRI shows otherwise. Function at treatment decides recovery.
-Causes: T-cell leukemia or lymphoma, Hodgkin, neuroblastoma, Ewing sarcoma.`,
-m: `Position of comfort, upright. Venous access in the leg if the superior cava is blocked.
-Neurology hourly: power, sensory level, anal tone, bladder volume.
-Tumor lysis bloods before steroid, then every 6 h.`,
-w: `Lying flat, sedation and paralysis remove the muscle tone holding the airway open. The mass then closes trachea and heart.
-In cord compression venous edema comes first and is reversible with steroid; infarction is not.
-Steroid can hide the diagnosis in lymphoma. Take the least invasive sample first, but never delay a dying child.`,
-a: `Avoid general anesthesia. Use local anesthetic, sitting up, with ketamine and spontaneous breathing.
-Airway loss: turn lateral or prone, rigid bronchoscope beyond the mass, ECMO ready before induction.
-Cord: decision between chemotherapy, surgery and radiotherapy within hours, by tumor type.` },
 "splenic-sequestration": { n: `Hemoglobin fall of 20 g/L or more with a larger spleen and high reticulocytes; platelets often fall.
 Usual age 3 months–5 years in HbSS, later in HbSC and S-beta thalassemia.
 Recurs in about half, often within 6 months.`,

@@ -124,7 +124,6 @@ const PATHWAYS = [
   { id: "febrile-neutropenia", system: "hemeonc", star: false, title: "Febrile Neutropenia" },
   { id: "hlh-mas",             system: "hemeonc", star: false, title: "HLH & Macrophage Activation Syndrome" },
   { id: "cart-crs-icans",      system: "hemeonc", star: false, title: "CAR-T Cell Therapy: CRS & ICANS" },
-  { id: "oncologic-emergencies", system: "hemeonc", star: false, title: "Oncologic Emergencies: SVC Syndrome & Spinal Cord Compression" },
   { id: "splenic-sequestration", system: "hemeonc", star: false, title: "Splenic Sequestration (Sickle Cell)" },
   /* Toxicology */
   { id: "poisoned-child",      system: "toxicology", star: false, title: "Poisoned Child: First Steps & Toxidromes" },

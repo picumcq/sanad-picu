@@ -283,47 +283,6 @@ Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage 
     sources: `Lee DW, Santomasso BD, Locke FL, et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant. 2019.
 Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children undergoing chimeric antigen receptor T-cell therapy: best practice recommendations of the European Society for Blood and Marrow Transplantation (EBMT) and the Joint Accreditation Committee of ISCT and EBMT (JACIE). Haematologica. 2020.`
   },
-  "oncologic-emergencies": {
-    presentation: `Superior vena cava syndrome / mediastinal mass: orthopnea, cough, stridor, facial and upper-limb swelling, venous distension and headache — the airway and tracheobronchial tree may be compressed as well as the SVC.
-• The critical danger is anesthesia and sedation: loss of muscle tone can cause complete tracheal compression and cardiovascular collapse that cannot be rescued by intubation alone.
-• Spinal cord compression: back pain (often the first and only early sign), limb weakness, sensory level, and bladder / bowel dysfunction — hours of delay cost permanent neurology.
-• Causes: lymphoma / leukemia, neuroblastoma, germ cell tumors, sarcoma; cord compression from epidural tumor or vertebral collapse.
-• Both are treat-first, diagnose-in-parallel emergencies with oncology at the center.`,
-    differentials: `• SVC syndrome mimics: severe asthma / upper airway obstruction, cardiac tamponade, constrictive pericarditis, thrombosis around a central line
-• Mediastinal widening from infection, thymus (young child), vascular anomalies
-• Cord compression mimics: transverse myelitis, Guillain–Barré syndrome, epidural abscess or hematoma, intervertebral disc disease
-• Back pain attributed to musculoskeletal causes or constipation while neurology evolves
-• Raised intracranial pressure presenting with headache and vomiting in CNS disease`,
-    investigations: `• Mediastinal mass: assess airway tolerance — can the child lie flat, what happens supine; chest imaging upright as tolerated; CT with contrast only if the child can lie flat safely, with anesthetics present.
-• Echocardiogram for pericardial effusion and SVC / cardiac compression; anesthetic and ENT / cardiothoracic assessment before any procedure.
-• Tissue diagnosis by the least invasive route possible: peripheral blood / marrow, pleural fluid, peripheral node — under local anesthesia with the child upright where feasible.
-• Cord compression: urgent whole-spine MRI (within hours, immediately if neurology is progressing); plain films do not exclude it.
-• Labs: CBC, U&E, LFTs, LDH, uric acid and tumor lysis profile, group and save; tumor markers per oncology.`,
-    treatment: `1. Mediastinal mass / SVC: sit the child up in their position of comfort and give oxygen.
-- AVOID sedation, paralysis and general anesthesia, unless a senior anesthesiologist directs otherwise.
-- That needs a rescue plan: rigid bronchoscopy, ECMO standby at specialist centers.
-2. Secure access in a lower limb if SVC obstruction is severe (upper-limb infusions may not reach the circulation reliably); avoid upper-limb venepuncture congestion where possible.
-3. Start corticosteroids once oncology directs: **dexamethasone per oncology protocol (commonly 0.5–1 mg/kg IV loading, max 10 mg)**, then protocol maintenance.
-- Ideally after the least-invasive diagnostic sample.
-- Do not delay them in a life-threatening airway.
-4. Urgent oncology-directed therapy: chemotherapy and/or radiotherapy planning starts immediately; diuretics and head-up nursing are adjuncts only.
-5. Cord compression: **dexamethasone 1–2 mg/kg IV once, then 0.25–0.5 mg/kg every 6 h**.
-- Give as soon as compression is suspected. With neurology present, do not wait for MRI.
-- Agree the ceiling with oncology.
-6. Cord compression: urgent neurosurgical and radiation oncology referral; definitive treatment (surgery, radiotherapy or chemotherapy for chemosensitive tumors) is decided jointly within hours, with strict spinal precautions and bladder care meanwhile.
-7. Monitor for tumor lysis as therapy starts (hydration and rasburicase / allopurinol per oncology and lysis risk), and for reperfusion / airway deterioration in the first 24 h of tumor shrinkage.`,
-    escalation: `• PICU / HDU for any mediastinal mass with airway symptoms, SVC syndrome, or new neurology.
-• Anesthetics, ENT and cardiothoracic surgery aware BEFORE any sedation, line insertion under GA, or transfer to a scanner.
-• Neurosurgery immediately for cord compression with neurology; transfer to the oncology center the same day.
-• ECMO-capable center discussion early for the anterior mediastinal mass with critical tracheal compression.`,
-    pitfalls: `• Sedating the child with a mediastinal mass for a scan or line — the classic catastrophic error.
-• Sending the child flat and unaccompanied to CT.
-• Delaying dexamethasone in cord compression until imaging and referrals are complete.
-• Attributing back pain in a child with cancer to constipation or strain without examining neurology.
-• Upper-limb central access and infusions in established SVC obstruction.`,
-    sources: `McLeod M. Anterior mediastinal masses in children. BJA Educ. 2019;19(1):21-26. DOI: 10.1016/j.bjae.2018.10.001.
-Symptomatic malignant spinal cord compression in children: a single-center experience. Ital J Pediatr. 2019;45:80. DOI: 10.1186/s13052-019-0671-5. PMID: 31300063. (Cord-compression section: presentation, urgent MRI and corticosteroid/neurosurgical practice.)`
-  },
   "splenic-sequestration": {
     presentation: `Acute splenic sequestration in sickle cell disease:
 - Sudden splenic enlargement
