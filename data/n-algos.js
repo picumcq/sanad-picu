@@ -20,7 +20,7 @@ var ALGOS = (function () {
 ? No pulse, or wide complex with collapse? || Yes || No pulse: CPR, shock 2 J/kg, then 4 J/kg ;; Wide complex with a pulse: synchronized cardioversion 0.5–1 J/kg || No
 > 12-lead ECG, then an **atrial wire ECG**
 % P wave to QRS relationship || Atrial rate slower, AV dissociation | **JET**: steps below || 1:1 association | Sinus: treat pain, fever, hypovolemia ;; Abrupt onset: SVT chapter || Atrial rate faster than QRS | Flutter or atrial tachycardia ;; Overdrive pace or cardiovert
-> **JET 1.** Reduce catecholamine drive: wean epinephrine and dopamine, treat pain, fever and hypovolemia, dexmedetomidine
+> **JET 1.** Reduce catecholamine drive: epinephrine or dopamine running, wean it. Treat pain, fever and hypovolemia. Start dexmedetomidine
 > **JET 2.** Potassium 4–5 mmol/L, magnesium high-normal, ionized calcium normal
 > **JET 3.** Cool to 35–36 °C, prevent shivering. Some units go to 34 °C
 ? Persistent tachycardia with low output? || Yes || **Amiodarone 5 mg/kg IV (max 300 mg)** over 30–60 min ;; Then 5–15 mcg/kg/min || No
@@ -113,7 +113,7 @@ var ALGOS = (function () {
 ? Diagnosis from blood, pleural fluid, marrow or lymph node? || Yes || Tumor lysis plan ;; Same-day treatment || No: continue
 ? Critical airway compromise before biopsy? || Yes || Corticosteroid now with oncology ;; Biopsy within 5 days || No: core needle biopsy, awake
 ? General anesthesia cannot be avoided? || Yes || Maintain spontaneous breathing, no neuromuscular blocker ;; Rigid bronchoscope ready ;; **ECMO in the room** || No
-!! **Acute airway or circulatory collapse:** lateral or prone position, advance the tube, rigid bronchoscope, ECMO
+!! **Acute airway or circulatory collapse:** lateral or prone position; if intubated, advance the tube; rigid bronchoscope; ECMO
 = Tissue obtained, treatment started, PICU for 24 h, tumor lysis tests every 4–6 h` },
     { ids: ["cord-compression"], title: "Suspected spinal cord compression", src: "Rogers' Textbook ch. 115, Fuhrman and Zimmerman ch. 92, De Martino 2019 (under Sources). MRI times are usual practice.", t: `
 * Back pain with malignancy, or lower-limb weakness, a sensory level or urinary retention
@@ -123,7 +123,7 @@ var ALGOS = (function () {
 > **MRI of the whole spine.** Not possible: CT myelogram
 % MRI findings || Tumor compression | Continue below || Abscess | Urgent surgery ;; Vancomycin with ceftriaxone || Hematoma | Correct coagulopathy, urgent surgery || No compression | Myelitis, Guillain–Barré, spinal cord infarction
 % Definitive treatment || Leukemia, lymphoma, neuroblastoma, germ cell | **Chemotherapy** today ;; Tumor lysis plan || No diagnosis, bony compression or instability, rapid or complete deficit | **Surgery** today || Known radiosensitive tumor, or relapse | **Radiotherapy**
-> Dexamethasone 0.25–0.5 mg/kg IV every 6 h. BP normal to slightly elevated. Bladder catheterization
+> Dexamethasone load given: continue 0.25–0.5 mg/kg IV every 6 h. BP normal to slightly elevated. Bladder catheterization
 ? Loss of one power grade? || Yes || Immediate surgical and oncology review ;; Modify treatment ;; Repeat MRI || No
 = Stable or improving power, corticosteroid taper, bladder and skin care, rehabilitation` },
     { ids: ["clabsi"], title: "Fever with a central line", src: "IDSA 2009 and SHEA 2022 (under Sources).", t: `
@@ -182,9 +182,11 @@ var ALGOS = (function () {
 ? Score below 4? || Yes || Regular acetaminophen, nonpharmacologic measures ;; Repeat every 4 h || No
 ? Correctable cause: tube, bladder, position, ischemia, compartment syndrome? || Yes || **Correct it first** || No
 > **Acetaminophen 15 mg/kg (max 1 g)** every 6 h ± NSAID if kidneys, platelets and perfusion allow
-% Severity || Mild, 1–3 | Non-opioid only || Moderate, 4–6 | Low opioid bolus, enteral if tolerated || Severe, 7–10 | **Morphine 0.1 mg/kg IV (max 10 mg)** ;; Unstable or renal failure: **fentanyl 1 mcg/kg IV (max 100 mcg)**
+! **Under 3 months: give 50% of the opioid dose shown,** with continuous monitoring
+% First opioid bolus, no infusion running || Moderate, 4–6 | **Morphine 0.05 mg/kg IV (max 10 mg)** ;; Or an enteral opioid if feeds are tolerated || Severe, 7–10 | **Morphine 0.1 mg/kg IV (max 10 mg)** || Shock, asthma, pulmonary hypertension or renal failure | **Fentanyl 1 mcg/kg IV (max 100 mcg)** slowly, instead of morphine
 > Repeat the score 15–30 min after IV, 60 min after enteral
-? 3 or more boluses in 4 h? || Yes || Start or increase the infusion by 10–20% || No
+? Score below 4? || Yes || No new infusion. Score every 4 h, bolus if pain recurs || No
+% Opioid infusion running? || No | Repeat the bolus to effect ;; Continuous pain: **start** morphine 10–30 mcg/kg/h, or fentanyl 1–3 mcg/kg/h ;; Understands the button, usually from 6 years: PCA || Yes | Bolus equal to 1 h of the infusion ;; 3 or more boluses in 4 h: increase the infusion by 10–20%
 ? Still 4 or more? || Yes || Add a second mechanism: regional, ketamine, gabapentin ;; Senior or pain service review || No
 ! Bradypnea or apnea: stop the opioid, ventilate, **naloxone**
 = Score below 4. Convert to enteral as soon as feeds are tolerated. **After 5 days: weaning plan**` },
@@ -192,22 +194,25 @@ var ALGOS = (function () {
 * Ventilated child, or child on noninvasive support, not tolerating care
 ! Exclude first: tube displacement, obstruction, pneumothorax, hypoxemia, hypoglycemia, seizure
 ? Pain score 4 or more? || Yes || **Analgesia first** ;; Then score sedation || No
-> Write today's target. Default SBS 0 to −1
-> **Dexmedetomidine 0.2–1 mcg/kg/h**, plus the analgesic
-% Score every 4 h || Below target | Reduce by 10–20% or pause || On target | Continue. Assess extubation || Above target | **Bolus: midazolam 0.05 mg/kg IV (max 2 mg)**
-? 3 or more boluses in 4 h? || Yes || Increase the infusion by 10–20% ;; Or add enteral clonidine or lorazepam || No
-? Agitated despite adequate doses? || Yes || Score WAT-1 and CAPD ;; Treat withdrawal or delirium, not with more midazolam || No
+> Write today's target. Default SBS 0 to −1. Score now
+% Sedative infusion running? || No, on target | No sedative. Score every 4 h || No, above target | **Start dexmedetomidine 0.2–1 mcg/kg/h** ;; Bradycardia, AV block or shock: choose another agent || Yes | Record the drug, the rate and the boluses in the last 4 h ;; Continue with that drug
+> Score every 4 h and after every change
+% Score with the infusion running || Below target | Reduce that infusion by 10–20%, or pause || On target | No change. Assess extubation || Above target | **One bolus: midazolam 0.05 mg/kg IV (max 2 mg)**, repeat after 5 min
+? 3 or more boluses in 4 h? || Yes || Increase the running infusion by 10–20%, within its range ;; Already at the maximum: **start a second agent** || No
+% If a second agent is required, one at a time || Feeds tolerated | Enteral clonidine or lorazepam || Bronchospasm or opioid tolerance | Start ketamine 0.1–0.5 mg/kg/h || Neither suitable | Start midazolam 0.05–0.12 mg/kg/h
+? Agitated despite adequate doses? || Yes || Score WAT-1 and CAPD ;; Treat withdrawal or delirium first. No further benzodiazepine for delirium || No
 ? Deep sedation still indicated this morning? || No || Return to SBS 0 to −1 || Yes
-> Extubation within 48 h: dexmedetomidine continues, propofol as a short bridge
+> Extubation within 48 h: dexmedetomidine, if running, continues through extubation. On midazolam: change to dexmedetomidine or a short propofol bridge
 = Calm, arousable, breathing. **Day 5: weaning plan**` },
     { ids: ["neuromuscular-blockade"], title: "Neuromuscular blockade: start, titrate, stop", src: "PANDEM 2022; Fuhrman 6th ed., ch. 131 (under Sources). The sequence is a teaching layout.", t: `
 * Asynchrony, ICP crisis or dangerous movement despite optimal sedation
 ? Airway secured, ventilator alarms active? || No || **Do not give the drug** || Yes
-> Deep sedation and analgesia: SBS −2 to −3. Baseline pupils and train-of-four
+? SBS −2 to −3 reached? || No || Start, or increase, an opioid **and** a midazolam infusion first ;; Dexmedetomidine alone is insufficient || Yes
+> Baseline pupils and train-of-four
 % Drug || Renal or hepatic failure, asthma | **Cisatracurium 0.15 mg/kg IV** || Rapid onset | **Rocuronium 0.6 mg/kg IV** || Hemodynamic instability | **Vecuronium 0.1 mg/kg IV (max 10 mg)** ;; Or cisatracurium
 ? Repeated doses required? || No || Intermittent bolus only || Yes
-> Continuous infusion at the lowest effective rate
-% Train-of-four || 0 of 4 | Check electrodes ;; Pause or reduce 10–15% || 1–2 of 4 | Target: continue || 3–4 of 4 | Goal met: no change ;; Not met: bolus, increase 10–15%
+> **Start the infusion** of the same drug: cisatracurium 2–4 mcg/kg/min, rocuronium 0.3–0.6 mg/kg/h, or vecuronium 0.05–0.1 mg/kg/h
+% Train-of-four on the infusion || 0 of 4 | Check electrodes ;; Pause or reduce 10–15% || 1–2 of 4 | Target: continue || 3–4 of 4 | Goal met: no change ;; Not met: bolus, increase 10–15%
 ! Tachycardia, hypertension or lacrimation: **assume awareness**, give an analgesic and sedative bolus
 > Every 24 h, if safe: pause until movement returns. Continue only if still indicated
 ? Four equal twitches and spontaneous movement? || No || Continue full sedation ;; Exclude residual block, electrolytes, myopathy || Yes
@@ -231,7 +236,8 @@ var ALGOS = (function () {
 ? CAPD 9 or more, or CAM positive? || No || Continue the bundle, repeat in 12 h || Yes
 ! Life-threatening causes first: hypoxemia, shock, hypoglycemia, sepsis, seizure, raised ICP
 ? Pain score 4 or more, or WAT-1 3 or more? || Yes || Treat pain, then withdrawal ;; Repeat the screen || No
-> Reduce benzodiazepine, stop anticholinergics. Sedation needed: dexmedetomidine
+? Receiving a benzodiazepine or an anticholinergic? || Yes || Benzodiazepine: reduce and stop, taper after 5 days or more ;; Anticholinergic: stop or replace || No
+> Sedation still required: dexmedetomidine 0.2–1 mcg/kg/h
 > Bundle: light and dark cycle, parent, glasses and hearing aids, mobility, devices out
 ? Severe, refractory and dangerous after 24–48 h? || No || Continue, rescreen every 12 h || Yes
 > ECG, potassium, magnesium. Psychiatry or senior approval
@@ -293,21 +299,21 @@ var ALGOS = (function () {
     { ids: ["op-btt"], title: "BTT shunt: SpO₂ out of target", src: MAN + "II, pp. 165–169 (over- and under-shunting guides).", t: `
 * SpO₂ below 70% or above 85–90%
 ? Abrupt fall and **absent murmur**? || Yes: shunt occlusion || FiO₂ 1.0, manual ventilation ;; **Heparin 100 units/kg IV (max 5,000 units)** ;; Volume 10 mL/kg, raise the BP ;; OR, catheter lab or ECMO || No
-% Direction || Pulmonary undercirculation, below 70% | Airway, lungs, radiograph for pneumothorax ;; Increase BP: 5 mL/kg steps, norepinephrine ;; Increase FiO₂, pH 7.40–7.45, PEEP 5 or less ;; Nitric oxide 20 ppm ;; Echo today || Pulmonary overcirculation, above 85–90% | FiO₂ to 0.21, no alkalosis ;; PaCO₂ 45–50, increase PEEP ;; Milrinone; diuretic ;; Withhold feeds: NEC risk ;; Echo for a patent duct or collaterals
+% Direction || Pulmonary undercirculation, below 70% | Airway, lungs, radiograph for pneumothorax ;; Increase BP: 5 mL/kg steps, norepinephrine ;; Increase FiO₂, pH 7.40–7.45, PEEP 5 or less ;; Nitric oxide 20 ppm ;; Echo today || Pulmonary overcirculation, above 85–90% | FiO₂ to 0.21, no alkalosis ;; Ventilated: PaCO₂ 45–50, higher PEEP ;; Start milrinone, diuretic ;; Withhold feeds: NEC risk ;; Echo for a patent duct or collaterals
 ? Diastolic below 25–30 mmHg, or lactate rising? || Yes || Urgent surgery: clip or revise the shunt || No
 ? More than 20–30 mL/kg given? || Yes || Reconsider the diagnosis || No
 = SpO₂ 75–85%, diastolic above 30 mmHg, lactate falling` },
     { ids: ["op-norwood"], title: "Norwood: balancing Qp and Qs", src: MAN + "II, pp. 174–175; " + CHD + "66.", t: `
 * Review lactate, NIRS, SvO₂ and diastolic pressure, then SpO₂
 ? Sudden fall in SpO₂, no murmur? || Yes || Shunt occlusion: **heparin 100 units/kg IV (max 5,000 units)**, increase BP, ECMO || No
-% Pattern (gap = SpO₂ − SvO₂) || SpO₂ above 85%, gap above 35, low diastolic | **Pulmonary overcirculation** ;; FiO₂ to 0.21 ;; PaCO₂ 45–50: reduce the rate, not the tidal volume ;; Increase milrinone || SpO₂ 75–85%, gap 25–30 | **Balanced** ;; No change || SpO₂ below 70% | **Pulmonary undercirculation** ;; Airway, lungs, radiograph ;; Increase BP and FiO₂, nitric oxide || SpO₂ 75–80%, gap above 35 | **Low total output** ;; Ventricular function, valve regurgitation, rhythm, tamponade
+% Pattern (gap = SpO₂ − SvO₂) || SpO₂ above 85%, gap above 35, low diastolic | **Pulmonary overcirculation** ;; FiO₂ to 0.21 ;; Ventilated: PaCO₂ 45–50, reduce the rate, not the tidal volume ;; Milrinone 0.5–0.75 mcg/kg/min: start, or increase if running || SpO₂ 75–85%, gap 25–30 | **Balanced** ;; No change || SpO₂ below 70% | **Pulmonary undercirculation** ;; Airway, lungs, radiograph ;; Increase BP and FiO₂, nitric oxide || SpO₂ 75–80%, gap above 35 | **Low total output** ;; Ventricular function, valve regurgitation, rhythm, tamponade
 ? Persistent pulmonary overcirculation? || Yes || Exclude arch obstruction: four-limb BP, echo ;; Then clip or revise the shunt || No
 ! Lactate rising on two drugs: ECMO before arrest
 = Lactate falling, diastolic above 30 mmHg, warm extremities` },
     { ids: ["op-glenn"], title: "Low SpO₂ after a Glenn", src: CHD + "31 (ventilation after a Glenn, table 31.4); " + MAN + "II, pp. 93 and 200.", t: `
 * SpO₂ below 75%
 > Head elevation 30–45°, midline. Airway, lungs and radiograph
-? PaCO₂ below 40? || Yes || **Reduce the ventilator rate: PaCO₂ 45–50** ;; Reduce mean airway pressure, PEEP 3–5 || No
+? Ventilated with PaCO₂ below 40? || Yes || **Reduce the ventilator rate: PaCO₂ 45–50** ;; Reduce mean airway pressure, PEEP 3–5 || No
 ? Hb below 90–100 g/L, or low output? || Yes || Red blood cells; support the ventricle || No
 % SVC pressure and gradient (SVC − atrium) || SVC high, gradient above 10 | Treat atelectasis or effusion ;; Nitric oxide 20 ppm ;; Echo: anastomotic stenosis or thrombus || SVC high, gradient normal | Ventricle, valve or rhythm ;; Milrinone, pace || SVC low | Venovenous collaterals or hypovolemia ;; Volume, contrast study
 ? SVC above 18–20 mmHg, or SpO₂ persistently below 70%? || Yes || Same-day catheterization || No
@@ -334,7 +340,7 @@ var ALGOS = (function () {
 ! Williams syndrome, supravalvar repair or Ross procedure: exclude **coronary ischemia** first. 12-lead ECG, notify surgeon and ECMO team
 ? New ST change or ectopy? || Yes || Norepinephrine to maintain diastolic BP ;; Immediate coronary imaging or revision || No
 ? Tachycardia, or loss of atrial contraction? || Yes || Treat pain and fever; restore sinus rhythm or pace both chambers || No
-% Echo || Small, hyperdynamic ventricle | Volume in 5 mL/kg increments ;; Stop inotropes; esmolol if obstruction persists || Preserved function, vasodilation | Norepinephrine || Reduced contractility | Milrinone if BP allows, low-dose epinephrine || New VSD, valve regurgitation or gradient | Surgical review
+% Echo || Small, hyperdynamic ventricle | Volume in 5 mL/kg increments ;; Inotrope running: stop it ;; Esmolol if obstruction persists || Preserved function, vasodilation | Norepinephrine || Reduced contractility | Milrinone if BP allows, low-dose epinephrine || New VSD, valve regurgitation or gradient | Surgical review
 ? AV block after myectomy or Konno procedure? || Yes || Dual-chamber pacing, await recovery to day 10–12 || No
 = Slow regular rhythm, diastolic above 35 mmHg` },
     { ids: ["op-coarctation"], title: "Hypertension after coarctation repair", src: CHD + "15 and 19 (post-coarctectomy syndrome, drugs) and 45; " + MAN + "II, p. 201.", t: `
@@ -367,8 +373,8 @@ var ALGOS = (function () {
     { ids: ["op-paivs", "op-ebstein"], title: "Shock with preserved SpO₂: circular shunt", src: "AATS consensus on pulmonary atresia with intact septum 2025 (DOI 10.1016/j.jtcvs.2025.03.034); practice-based steps are marked on the page.", t: `
 * SpO₂ above 85–90%, low diastolic BP, lactate rising
 > Color Doppler echo: duct, shunt, pulmonary valve, tricuspid valve
-? Flow from duct or shunt → PA → right ventricle → right atrium? || Yes: circular shunt || Stop or reduce prostaglandin, with cardiology ;; **Close or clip the duct or shunt today** || No
-% Mechanism || Pulmonary overcirculation | FiO₂ to 0.21, PaCO₂ 45–50 ;; Reduce SVR || ST change after RV decompression | RV-dependent coronary circulation ;; Maintain RV preload, immediate surgical review || Infundibular spasm | Volume, rate control ;; Stop inotropes
+? Flow from duct or shunt → PA → right ventricle → right atrium? || Yes: circular shunt || Prostaglandin running: reduce or stop, with cardiology ;; **Close or clip the duct or shunt today** || No
+% Mechanism || Pulmonary overcirculation | FiO₂ to 0.21, PaCO₂ 45–50 ;; Reduce SVR || ST change after RV decompression | RV-dependent coronary circulation ;; Maintain RV preload, immediate surgical review || Infundibular spasm | Volume, rate control ;; Inotrope running: stop it
 ? Left ventricle small and compressed? || Yes || Avoid boluses ;; Open chest, drain effusions || No
 ! Acidosis on support: ECMO or surgery, not more drugs
 = Lactate falling, diastolic above 30 mmHg` },

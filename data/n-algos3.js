@@ -376,7 +376,7 @@
 > K⁺, Cl⁻, Mg²⁺, urine chloride, BP and volume status
 % Urine chloride || Low, hypovolemic | **Chloride-responsive:** 0.9% saline 10 mL/kg IV (max 500 mL), then sodium chloride with potassium || High, hypertensive | Mineralocorticoid excess: nephrology || High, normal BP | Diuretic, Bartter or Gitelman syndrome
 > Replace potassium and magnesium
-> Reduce loop diuretic, gastric loss and citrate
+> Remove the cause if present: loop diuretic, gastric drainage, citrate
 ? Fluid overload, or after cardiac surgery? || Yes || **Acetazolamide 5 mg/kg IV (max 375 mg)** once daily, with potassium || No
 ! Compensatory hypercapnia: do not increase ventilation. It can delay weaning
 ? pH above 7.6, seizure or arrhythmia? || Yes || PICU, central potassium ;; CKRT, or dilute hydrochloric acid with a specialist || No

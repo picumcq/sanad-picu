@@ -323,7 +323,7 @@ h1 + .filter { margin-top: 14px; }
 .fh { font-weight: 650; font-size: 1.0625rem; margin-bottom: 12px; }
 .alg { display: grid; } .alg > li { position: relative; padding-bottom: 26px; min-width: 0; } .alg > li:last-child { padding-bottom: 0; }
 .alg > li:not(:last-child)::before { content: ""; position: absolute; left: 24px; bottom: 5px; height: 17px; border-left: 2px solid var(--ink2); } .alg > li:not(:last-child)::after { content: ""; position: absolute; left: 20px; bottom: 5px; width: 8px; height: 8px; border: solid var(--ink2); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.alg p { overflow-wrap: break-word; } .fa1 > p, .fa2 > p, .fa3 > p, .fa4 > p, .fb1 { padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.alg p, .alg li { overflow-wrap: break-word; } .fa1 > p, .fa2 > p, .fa3 > p, .fa4 > p, .fb1 { padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
 .fa1 > p { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; } .fa3 > p { background: var(--red-soft); border-color: var(--red); } .fa4 > p { background: var(--acc-soft); border-color: var(--acc); font-weight: 600; }
 .fa1 .dose, .fa3 .dose { background: none; color: inherit; padding: 0; }
 .fb1 { background: var(--amb-soft); border-color: var(--amb); font-weight: 600; }
@@ -331,7 +331,9 @@ h1 + .filter { margin-top: 14px; }
 .fz { position: absolute; left: 36px; bottom: 2px; font-size: .875rem; line-height: 22px; font-weight: 650; color: var(--ink2); } .alg > li.fq { padding-bottom: 30px; }
 .fo { display: grid; gap: 8px; margin-top: 8px; } .fo > div { padding: 10px 12px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--amb); min-width: 0; } .fo b { font-weight: 650; } .fo > div > b { display: block; margin-bottom: 4px; }
 .alg .pts { gap: 5px; }
-@media (min-width: 700px) { .fq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0 26px; align-items: center; } .fy { margin: 0; } .fy::before { content: ""; position: absolute; right: 100%; top: 50%; width: 26px; margin-right: 3px; border-top: 2px solid var(--amb); } .fo { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fo.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 700px) { .fq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0 26px; align-items: center; } .fy { margin: 0; } .fy::before { content: ""; position: absolute; right: 100%; top: 50%; width: 26px; margin-right: 3px; border-top: 2px solid var(--amb); } .fo.n2, .fo.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Three boxes stand side by side only when the column itself has room, so long drug names never leave the box. */
+.alg { container-type: inline-size; } @container (min-width: 600px) { .fo.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media print { .alg > li, .fo > div { break-inside: avoid; } .fa1 > p { background: none; color: #000; border: 2px solid #000; } .fa3 > p, .fa4 > p, .fb1 { background: none; } }
 .vgp { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .vgp button { min-height: 44px; padding: 0 13px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); font: inherit; font-size: .875rem; } .vgp button[aria-pressed="true"] { border-color: var(--acc); background: var(--acc); color: var(--on-acc); font-weight: 600; }
 .vgc[hidden] { display: none; } figure p.vgh { margin: 0 0 8px; font-weight: 600; } figure p.vgl { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; font-size: .8125rem; color: var(--ink2); } .vgl b { color: var(--ink); text-align: right; }

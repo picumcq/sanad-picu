@@ -70,7 +70,9 @@
 > **Stable hemodynamics** | **Morphine 0.05–0.1 mg/kg IV (max 10 mg)** ;; Then 10–30 mcg/kg/h
 > **Shock, pulmonary hypertension, asthma, renal failure** | **Fentanyl 1 mcg/kg IV (max 100 mcg)** slowly ;; Then 1–3 mcg/kg/h
 > **Morphine intolerance, or renal impairment with caution** | **Hydromorphone 0.015 mg/kg IV (max 0.6 mg)** every 3–6 h
-6. **Breakthrough pain:** bolus equal to 1 h of infusion. **Increase the infusion only after 3 or more boluses in 4 h.**
+6. **Breakthrough pain, no infusion running:** repeat the bolus to effect. Continuous pain: start an infusion at the rate above.
+- **Infusion running:** bolus equal to 1 h of infusion. Increase the rate by 10–20% only after 3 or more boluses in 4 h.
+- **Under 3 months:** start at 50% of the opioid dose, with continuous monitoring.
 7. **Before a painful procedure:** bolus at the time to peak effect, plus local anesthesia.
 8. **Still in pain: add a second mechanism**, not only more opioid: regional block, ketamine, gabapentin for neuropathic pain, dexmedetomidine.
 9. **Prevent adverse effects:** laxative from day 1 of opioid, antiemetic, bladder check.
@@ -205,16 +207,16 @@ Discharge from the PICU: state the last opioid dose, the plan to stop, and who r
 2. **Score** with SBS or COMFORT-B (RASS also accepted).
 3. **Write today's target** on the order sheet. Default SBS 0 to −1. Review it every day.
 4. **Ensure analgesia** before any sedative.
-5. **Primary sedative: dexmedetomidine 0.2–1 mcg/kg/h.** Loading dose 0.5–1 mcg/kg over 10 min only if hemodynamically stable.
-6. **Target not reached: bolus first**, then increase:
+5. **No sedative running and above target: start dexmedetomidine 0.2–1 mcg/kg/h.** Loading dose 0.5–1 mcg/kg over 10 min only if hemodynamically stable.
+6. **Infusion running, target not reached: bolus first**, then change the infusion:
 >> Step | Drug
 > **Bolus** | **Midazolam 0.05 mg/kg IV (max 2 mg)**, repeat after 5 min
 > **Add enteral** | Clonidine or lorazepam, if feeds are tolerated
 > **Add a second agent** | Ketamine 0.1–0.5 mg/kg/h, or midazolam 0.05–0.12 mg/kg/h
 > **Short bridge to extubation** | Propofol 1–4 mg/kg/h, below 48 h
-7. **Increase an infusion only after 3 or more boluses in 4 h**, by 10–20%.
+7. **Increase the running infusion only after 3 or more boluses in 4 h**, by 10–20%. At its maximum, start a second agent.
 8. **Score after every change**, and at least every 4 h.
-9. **Oversedated: reduce by 10–20%,** or pause until the target is regained.
+9. **Oversedated: reduce the running infusion by 10–20%,** or pause until the target is regained.
 10. **Every morning:** is deep sedation still indicated? Which benzodiazepine can stop? Is the child ready for extubation?
 11. **Day 5 of infusion:** start the weaning plan.`,
     escalation: `• Target not reached with three drug classes at maximum dose: senior review, search again for pain, withdrawal, delirium and seizure.

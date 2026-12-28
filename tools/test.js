@@ -392,3 +392,7 @@ console.log("total:", n, "assertions");
     for (const m of n(a.t).replace(/\(max (500|1000) mL\)/g, "").matchAll(/(\d+(?:\.\d+)?)(?:–(\d+(?:\.\d+)?))? ?(mg|mcg|g|mL|units?|milliunits|mmol|J|mmHg|cmH₂O)\b/g)) for (const v of [m[1], m[2]]) if (v) assert(page.has(v), p.id + ": " + m[0]); }
   assert.equal(k, 124); assert(!/cling radiograph|uxamethonium,/.test(JSON.stringify(o.PATHWAY_CONTENT))); console.log("version 1.36 checks: ok, " + o.PATHWAYS.length + " chapters with an algorithm");
 }
+{ // 1.36.1: an infusion is started, or asked about, before any step changes its rate
+  const o = require("./load.js"); for (const p of o.PATHWAYS) { const t = o.PATHWAY_CONTENT[p.id].extra.find(x => x[0] === "algo")[2].t, m = t.search(/\b(increase|reduce|pause)[^.;|\n]{0,25}\binfusion/i); if (m < 0) continue; assert(/running|\bstart|\d[^|\n]{0,8}(mcg|mg|units?|mL)\/kg\/(min|h)|infusion/i.test(t.slice(0, m)), p.id + ": rate change before the start"); }
+  const A = i => o.PATHWAY_CONTENT[i].extra.find(x => x[0] === "algo")[2].t; for (const i of ["analgesia", "sedation-delirium"]) { const t = A(i); assert(t.indexOf("running?") > 0 && t.indexOf("running?") < t.search(/increase the/i), i); } assert(/Under 3 months: give 50%/.test(A("analgesia"))); console.log("version 1.36.1 checks: ok");
+}

@@ -36,6 +36,7 @@ function addAlgo(id, title, t) {
   addAlgo("pards", "PARDS: stepwise ventilation and escalation", `
 * Acute hypoxemia with new parenchymal infiltrate, within 7 days of an insult
 > Treat the cause. Calculate OI or OSI
+? Invasively ventilated? || No || High flow or noninvasive support with early reassessment ;; Worsening oxygenation or work of breathing: intubate || Yes
 > **Tidal volume 6–8 mL/kg** predicted weight, plateau 28 cmH₂O or less, driving pressure 15 or less
 > Titrate PEEP by the PEEP–FiO₂ table, usually 10–15 cmH₂O in moderate to severe disease
 ? Plateau or driving pressure above the limit? || Yes || Tidal volume 4–6 mL/kg ;; Accept hypercapnia to pH 7.20 ;; Plateau to 32 only with reduced chest wall compliance || No
@@ -490,12 +491,13 @@ function addAlgo(id, title, t) {
   addAlgo("super-refractory-se", "Super-refractory status, NORSE and FIRES", `
 * Seizures beyond 24 h of anesthetic infusion, or recurring on withdrawal
 > Continuous EEG. Confirm infusion delivery and drug levels
-> **Add ketamine to midazolam.** Two or three maintenance drugs at therapeutic levels
+% Infusion running || Midazolam | At an effective rate with boluses: **add ketamine** ;; Do not increase midazolam alone || Another anesthetic | Confirm the rate and EEG effect, then add a second agent with neurology
+> Two or three maintenance drugs at therapeutic levels
 ? Infant or unknown cause? || Yes || Pyridoxine 50–100 mg IV, monitored ;; Then pyridoxal phosphate and folinic acid || No
 > MRI, CSF, autoimmune and infectious panels. Acyclovir and antibiotics until results
 ? Structural or focal lesion? || Yes || Epilepsy surgery review || No
 ? No cause by 72 h? || Yes || **Immunotherapy:** methylprednisolone 20–30 mg/kg/day (max 1 g), or IVIG 2 g/kg (max 100 g), or plasma exchange || No
-? No response by day 7? || Yes || **Ketogenic diet**, after excluding a fat-oxidation defect. Stop propofol ;; Cryptogenic: anakinra or tocilizumab ;; Antibody proven: rituximab || No
+? No response by day 7? || Yes || **Ketogenic diet**, after excluding a fat-oxidation defect ;; Propofol running: stop it first ;; Cryptogenic: anakinra or tocilizumab ;; Antibody proven: rituximab || No
 > Every 24–48 h: attempt to wean one infusion under EEG
 ! Monitor for propofol infusion syndrome, infection, ileus and hypotension
 = Accept brief infrequent seizures rather than prolonged coma. Weekly multidisciplinary review`);
