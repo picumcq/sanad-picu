@@ -510,3 +510,4 @@ input[type="checkbox"]:checked { border-color: var(--acc); background-color: var
 @media (max-width: 699px) { .cbfull .cb-head { gap: 8px; } .cbfull .cb-head > div:first-child { flex: 1; } .cbfull .cb-head h1 { position: absolute; clip-path: inset(50%); } .cbfull .cb-head .link { min-width: 0; line-height: 1.25; } .cbfull .cb-hb { flex: none; } }
 .res .rset .tb tr > :first-child { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
 @media (max-width: 420px) { .cb-met { grid-template-columns: 44px minmax(0, 1fr) 44px minmax(40px, auto) 44px; } }
+.kb .path .toc { position: static; }
