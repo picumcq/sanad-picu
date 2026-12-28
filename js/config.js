@@ -7,6 +7,6 @@ var APP = {
   updated: "December 2026",
   email: "sajjad.alkadhem@gmail.com",   // developer contact, shown at the foot of the home page
   store: "sanad.v1",
-  patientHours: 4,   // after this long the weight is set aside until a clinician confirms it is the same patient
+  patientHours: 0.5,   // 30 minutes: after this long the weight is set aside until a clinician confirms it is the same patient
   deleteHours: 12    // and it is deleted after this long
 };

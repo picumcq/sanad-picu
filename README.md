@@ -41,4 +41,4 @@ node tools/stamp.js
 
 ## Privacy
 
-Weight and age stay in the browser. After four hours they are set aside until a clinician confirms the same patient, and after twelve they are deleted. Arrest records are kept for 24 hours and boards for 48 hours, without a name. Nothing is sent anywhere.
+Weight and age stay in the browser. After 30 minutes they are set aside until a clinician confirms the same patient, and after twelve they are deleted. Arrest records are kept for 24 hours and boards for 48 hours, without a name. Nothing is sent anywhere.
