@@ -492,7 +492,8 @@ figure:is([id^="fig-vv-"], [id^="fig-va-"], [id^="fig-ck-"], [id^="fig-px-"], [i
 @media (max-width: 345px) { .sec > .fold:not(.more) { border-inline: 0; border-radius: 0; background: none; } .sec > .fold:not(.more) > :not(summary) { margin-inline: 0; } }
 .fold.more { display: block; padding: 0; min-height: 0; } .sec.pitfalls .fold.more { background: none; }
 .bf .unit input { padding-right: 78px; } @media (max-width: 345px) { .cdg { grid-template-columns: 1fr; } }
-@media (min-width: 960px) { .path .mrow { grid-column: 1 / -1; grid-row: 2; } .path > .rxl { grid-column: 1; grid-row: 3; } .path .toc { grid-row: 3 / span 2; } .path > .secs { grid-column: 1; grid-row: 4; } .home > .now { grid-row: 2; align-content: stretch; } }
+/* the last row takes the height of the side menu, else a short part gets a blank area above it */
+@media (min-width: 960px) { .path { grid-template-rows: auto auto auto 1fr; } .path .mrow { grid-column: 1 / -1; grid-row: 2; } .path > .rxl { grid-column: 1; grid-row: 3; } .path .toc { grid-row: 3 / span 2; } .path > .secs { grid-column: 1; grid-row: 4; } .home > .now { grid-row: 2; align-content: stretch; } }
 .tiles b { hyphens: manual; -webkit-hyphens: manual; }
 /* Patient card and keyboard */
 .pfoot { z-index: 5; } #gaw { border-top: 1px solid var(--line); } #gaw[hidden] { display: none; } .pr + .hint, #gaw + .hint { margin-top: 0; border-top: 1px solid var(--line); } #patient .pg .seg { margin: 10px 0; }
