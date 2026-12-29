@@ -254,6 +254,9 @@ No air travel until resolution is confirmed.` });
     sources: `Singh Y, Tissot C, Fraga MV, et al. International evidence-based guidelines on Point of Care Ultrasound (POCUS) for critically ill neonates and children issued by the POCUS Working Group of the European Society of Paediatric and Neonatal Intensive Care (ESPNIC). Crit Care. 2020;24(1):65. DOI: 10.1186/s13054-020-2787-9. PMID: 32093763.
 Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.
 ${SCCM}
+Di Sarno L, Caroselli A, Pansini V, et al. Lung ultrasound in children: principles, techniques, and clinical applications. Diagnostics (Basel). 2026;16(19):3079. DOI: 10.3390/diagnostics16193079. PMID: 42882234.
+Ammirabile A, Buonsenso D, Di Mauro A. Lung ultrasound in pediatrics and neonatology: an update. Healthcare (Basel). 2021;9(8):1015. DOI: 10.3390/healthcare9081015. PMID: 34442152.
+Colares PFB, Mafort TT, Sanches FM, et al. Thoracic ultrasound: a review of the state-of-the-art. J Bras Pneumol. 2024;50(4):e20230395. DOI: 10.36416/1806-3756/e20230395. PMID: 39356907.
 Optic nerve sheath limits vary between studies.`, extra: []
   }, { n: `IVC: judge collapse and distension, not one diameter.
 B-lines: 3 or more in one intercostal space are abnormal.

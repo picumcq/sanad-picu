@@ -8,7 +8,7 @@ var ATLAS = (function () {
     ["chd", "Congenital heart disease", "les-pda les-asd les-vsd les-avsd les-tapvr les-truncus les-ross les-tof les-paivs les-mitral les-ebstein"], ["postop", "Postoperative cardiac physiology", "sv-balance sv-norwood sv-glenn sv-fontan coarct-patch"],
     ["ecmo", "ECMO", "ecmo ecmo-sites vv-press vv-sat va-press ecmo-harlequin"], ["ckrt", "CKRT", "ck-how ck-press ck-safe"], ["pd", "Peritoneal dialysis", "pd-how pd-alarm"], ["plex", "Plasma exchange", "px-how px-alarm"],
     ["neuro", "Neurological emergencies", "status icp nw-icp palsy bd-order bd-apnoea bd-types bd-coma bd-pupils bd-cornea bd-dolls bd-caloric bd-gag"], ["tox", "Toxicology", "nw-tox rumack kw-bat kw-mhb"],
-    ["proc", "Procedures and airway", "airway kw-fb needle nw-lung kw-lp trach-types trach-side trach-stay trach-star sed-onset pnd-tof pnd-overlap"], ["other", "Metabolic, abdomen, burns, allergy", "dka nw-dka kw-na ac-what ac-measure ac-treat burns nw-burn ana-time"]
+    ["proc", "Procedures and airway", "airway kw-fb needle nw-lung nw-dia kw-lp trach-types trach-side trach-stay trach-star sed-onset pnd-tof pnd-overlap"], ["other", "Metabolic, abdomen, burns, allergy", "dka nw-dka kw-na ac-what ac-measure ac-treat burns nw-burn ana-time"]
   ].map(function (c) { return { id: c[0], name: c[1], figs: c[2].split(" ") }; });
   var SIM = /^(vent-(?!async)|hf-|ecg-|art-|capno|sed-capno|svt$|block$|kecg|jet-strip|pnd-tof)/;
   // The reference panel shown beside each abnormal set.
@@ -17,7 +17,9 @@ var ATLAS = (function () {
   function fig(id) { return FIGURES.find(function (f) { return f.id === id; }); }
   function cat(id) { return CATS.find(function (c) { return c.figs.indexOf(id) > -1; }); }
   function catOf(id) { var c = cat(id); return c ? c.name : ""; }
-  function kind(f) { return f.id === "kw-ph" ? ["pub", "Patient echo images and simulated trend"] : f.id === "kw-bat" || f.id === "kw-fb" ? ["pub", "Patient radiographs and drawing"] : f.credit ? f.id === "vent-async" ? ["pub", "Published patient recording"] : f.id === "airway" ? ["pub", "Published radiograph"] : ["pub", "Published illustration"] : SIM.test(f.id) ? ["sim", "Simulated waveform, not a patient recording"] : ["draw", "Schematic drawing"]; }
+  // Figures built from published patient images say so.
+  var REAL = { "kw-ph": "Patient echo images and simulated trend", "kw-bat": "Patient radiographs and drawing", "kw-fb": "Patient radiographs and drawing", "nw-lung": "Patient ultrasound images", "nw-dia": "Patient ultrasound images", "vent-async": "Published patient recording", "airway": "Published radiograph" };
+  function kind(f) { return REAL[f.id] ? ["pub", REAL[f.id]] : f.credit ? ["pub", "Published illustration"] : SIM.test(f.id) ? ["sim", "Simulated waveform, not a patient recording"] : ["draw", "Schematic drawing"]; }
   function panels(f) { var d = document.createElement("div"); d.innerHTML = f.svg; var vg = d.querySelector(".vg"); if (!vg) return []; return Array.prototype.map.call(vg.querySelectorAll(".vgp [data-vg]"), function (b) { return { k: b.dataset.vg, name: b.textContent, el: vg.querySelector('.vgc[data-k="' + b.dataset.vg + '"]') }; }).filter(function (x) { return x.el; }); }
 
   /* ---------- Page ---------- */

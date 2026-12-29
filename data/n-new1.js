@@ -227,6 +227,8 @@ Echo or diaphragm ultrasound after a failed trial.`,
 • Extubating a deeply sedated child because the blood gas is normal.
 • Using HFNC as rescue for a child who requires reintubation.`,
     sources: `Abu-Sultaneh S, Iyer NP, Fernández A, et al. Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator Liberation, A Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) Network Document. Am J Respir Crit Care Med. 2023;207(1):17-28. DOI: 10.1164/rccm.202204-0795SO. PMID: 36583619.
+Zhuang Y, Zhu X. Integrated lung-diaphragm ultrasound in pediatric weaning assessment: a mini review. Front Pediatr. 2026;14:1904927. DOI: 10.3389/fped.2026.1904927. PMID: 42564184.
+Xue Y, Zhang Z, Sheng CQ, et al. The predictive value of diaphragm ultrasound for weaning outcomes in critically ill children. BMC Pulm Med. 2019;19(1):270. DOI: 10.1186/s12890-019-1034-0. PMID: 31888586. (Probe positions and measurement.)
 ${FZB} (Extubation readiness trial parameters.)
 ${SCCM}`, extra: []
   }, { n: `Trial: CPAP 5 cmH₂O for 30 min; high risk 60–120 min.

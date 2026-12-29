@@ -12,6 +12,10 @@ var CIRCWAVE = (function () {
   function dot(x, y, r, f, s, sw) { return '<circle cx="' + (+x).toFixed(1) + '" cy="' + (+y).toFixed(1) + '" r="' + r + '" style="fill:' + f + ";stroke:" + s + '" stroke-width="' + (sw || 1.4) + '"/>'; }
   function arr(x, y, a, c) { return '<path d="M5 0L-4.500 -4V4Z" style="fill:' + c + '" transform="translate(' + x + " " + y + ") rotate(" + a + ')"/>'; }
   function neg(v) { return v < 0 ? "−" + -v : "" + v; }
+  // A published picture in a tile with rounded corners, and a pointer that stays readable on it.
+  var uid = 0;
+  function film(f, x, y, w, h) { var k = "pic" + (++uid); return '<clipPath id="' + k + '"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="9"/></clipPath><g clip-path="url(#' + k + ')"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" style="fill:#14181d"/><image href="img/' + f + '.webp" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" preserveAspectRatio="xMidYMid slice"/></g>'; }
+  function lead(d) { return pth(d, "#14181d", 4.4, 'stroke-linecap="round" opacity=".55"') + pth(d, "#ffb84d", 2, 'stroke-linecap="round"'); }
   function badge(x, y, n) { return dot(x, y, 8.5, C1.k, C1.b, 1.5) + tx(x, y + 3.8, n, C1.b, "middle", 11, 1); }
   function svg(h, o, label) { return '<svg viewBox="0 0 ' + W + " " + h + '" role="img" aria-label="' + label.replace(/\*\*/g, "").replace(/"/g, "") + '">' + o + "</svg>"; }
   /* name, value now, value before, change that counts; centered on x, value baseline at y */
@@ -158,5 +162,5 @@ var CIRCWAVE = (function () {
     { id: "ck-press", title: "Pressure alarms on the circuit", k: ["ckn", "cka", "ckr", "ckd", "ckt", "ckg", "cktr"], ids: ["ckrt"], note: "Example values at a fixed blood flow. Orange marks a change of 40 mmHg or more. TMP is the distance from the blood line down to the effluent line." },
     { id: "ck-safe", title: "Safety alarms and fluids", k: ["ckair", "ckb", "ckf"], ids: ["ckrt"], note: "Alarm names vary by machine; the causes are the same." }
   ];
-  return { kit: { C1: C1, tx: tx, pth: pth, box: box, dot: dot, arr: arr, badge: badge, svg: svg, kv: kv, cap: cap, narrow: narrow, neg: neg, val: val, pump: pump, cut: cut, profile: profile }, C: ALL, SETS: SETS, draw: draw, solve: solve, VV0: VV0, VA0: VA0, eval: eval_, ck: ck, set: function (k) { return ECGWAVE.wrap(ALL, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(ALL, draw, s.k)); }, note: s.note }; }) };
+  return { kit: { film: film, lead: lead, C1: C1, tx: tx, pth: pth, box: box, dot: dot, arr: arr, badge: badge, svg: svg, kv: kv, cap: cap, narrow: narrow, neg: neg, val: val, pump: pump, cut: cut, profile: profile }, C: ALL, SETS: SETS, draw: draw, solve: solve, VV0: VV0, VA0: VA0, eval: eval_, ck: ck, set: function (k) { return ECGWAVE.wrap(ALL, draw, k); }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(ALL, draw, s.k)); }, note: s.note }; }) };
 })();

@@ -6,10 +6,7 @@ var KEYWAVE = (function () {
   function shape(d, fill, stroke, w, more) { return '<path d="' + d + '" style="fill:' + (fill || "none") + ";stroke:" + (stroke || "none") + '" stroke-width="' + (w || 1.5) + '" stroke-linejoin="round" ' + (more || "") + "/>"; }
   function sig(t, m, w) { return 1 / (1 + Math.exp(-(t - m) / w)); }
   function curve(x0, x1, n, X, Y) { var d = "", i, t; for (i = 0; i <= n; i++) { t = x0 + (x1 - x0) * i / n; d += (i ? "L" : "M") + f1(X(t)) + " " + f1(Y(t)); } return d; }
-  // A published radiograph in a tile with rounded corners.
-  var uid = 0;
-  function film(f, x, y, w, h) { var k = "kwx" + (++uid); return '<clipPath id="' + k + '"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="9"/></clipPath><g clip-path="url(#' + k + ')"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" style="fill:#14181d"/><image href="img/' + f + '.webp" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" preserveAspectRatio="xMidYMid slice"/></g>'; }
-  function lead(d) { return pth(d, "#14181d", 4.4, 'stroke-linecap="round" opacity=".55"') + pth(d, "#ffb84d", 2, 'stroke-linecap="round"'); }
+  var film = Z.film, lead = Z.lead; // published pictures in a tile, and the pointer on them
 
   var C = {
     phm: { chip: "Monitor", h: "Pulmonary pressure reaches systemic pressure", m: [1], n: ["**Trigger:** suction, pain, hypoxia or acidosis.", "**Crisis:** BP and SpO₂ fall together and CVP rises.", "**Response** to oxygen, sedation, neuromuscular blockade, normal pH and nitric oxide 20 ppm."], d: "Stop all stimulation. Hand-ventilate with 100% oxygen and exclude a tube problem or pneumothorax.", no: "Bradycardia during a crisis is preterminal.", x: "Simulated trend with example values. Without a pulmonary artery line, rely on BP, SpO₂ and CVP." },

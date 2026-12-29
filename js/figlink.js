@@ -12,7 +12,7 @@ var FIGLINK = (function () {
     "bradycardia-block": "ecg-slow:brady,wenck,mob2,chb", "cardiac-arrest": "ecg-wide:vf,asys art-heart:cpr", "post-rosc": "art-circ:weak,dilate", "duct-dependent": "art-heart:coarc", "kawasaki": "ecg-heart:myo art-circ:weak",
     "cardiac-tamponade": "ecg-heart:alt art-resp:paradox", "pulmonary-embolism": "nw-tamp:ivct", "hypertensive-emergency": "art-line:under,level art-heart:coarc", "wide-complex": "ecg-wide:vt,tdp,paf ecg-met:lqt", "endocarditis": "ecg-slow:av1 art-heart:runoff",
     // neurology, sedation
-    "encephalopathy-coma": "icp", "meningitis": "icp kw-lp:lpt", "cerebral-salt-wasting": "kw-na:nav,nau", "hypernatremia": "kw-na:nad,nav", "pres": "art-line:under,level", "gbs-weakness": "px-how:pxn", "myasthenic-crisis": "px-how:pxn", "analgesia": "sed-capno:capslow,capapn", "sedation-delirium": "sed-capno:caplow,capslow",
+    "encephalopathy-coma": "icp", "meningitis": "icp kw-lp:lpt", "cerebral-salt-wasting": "kw-na:nav,nau", "hypernatremia": "kw-na:nad,nav", "pres": "art-line:under,level", "pocus": "nw-dia", "gbs-weakness": "px-how:pxn nw-dia", "myasthenic-crisis": "px-how:pxn", "analgesia": "sed-capno:capslow,capapn", "sedation-delirium": "sed-capno:caplow,capslow",
     // toxicology
     "tca-poisoning": "ecg-met:tca", "cardiac-drug-poisoning": "ecg-met:dig ecg-slow:brady,chb", "opioid-sedative-poisoning": "nw-tox sed-capno:capslow,capapn", "organophosphate-poisoning": "nw-tox", "agitated-toxidrome": "nw-tox", "serotonin-nms": "nw-tox", "malignant-hyperthermia": "kecg",
     // renal, endocrine, metabolic
