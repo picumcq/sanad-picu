@@ -12,7 +12,7 @@ var FIGLINK = (function () {
     "bradycardia-block": "ecg-slow:brady,wenck,mob2,chb", "cardiac-arrest": "ecg-wide:vf,asys art-heart:cpr", "post-rosc": "art-circ:weak,dilate", "duct-dependent": "art-heart:coarc", "kawasaki": "ecg-heart:myo art-circ:weak",
     "cardiac-tamponade": "ecg-heart:alt art-resp:paradox", "pulmonary-embolism": "nw-tamp:ivct", "hypertensive-emergency": "art-line:under,level art-heart:coarc", "wide-complex": "ecg-wide:vt,tdp,paf ecg-met:lqt", "endocarditis": "ecg-slow:av1 art-heart:runoff",
     // neurology, sedation
-    "encephalopathy-coma": "icp", "meningitis": "icp", "pres": "art-line:under,level", "gbs-weakness": "px-how:pxn", "myasthenic-crisis": "px-how:pxn", "analgesia": "sed-capno:capslow,capapn", "sedation-delirium": "sed-capno:caplow,capslow",
+    "encephalopathy-coma": "icp", "meningitis": "icp kw-lp:lpt", "cerebral-salt-wasting": "kw-na:nav,nau", "hypernatremia": "kw-na:nad,nav", "pres": "art-line:under,level", "gbs-weakness": "px-how:pxn", "myasthenic-crisis": "px-how:pxn", "analgesia": "sed-capno:capslow,capapn", "sedation-delirium": "sed-capno:caplow,capslow",
     // toxicology
     "tca-poisoning": "ecg-met:tca", "cardiac-drug-poisoning": "ecg-met:dig ecg-slow:brady,chb", "opioid-sedative-poisoning": "nw-tox sed-capno:capslow,capapn", "organophosphate-poisoning": "nw-tox", "agitated-toxidrome": "nw-tox", "serotonin-nms": "nw-tox", "malignant-hyperthermia": "kecg",
     // renal, endocrine, metabolic
@@ -29,10 +29,10 @@ var FIGLINK = (function () {
     "postop-approach": "art-line:normal,over,under,flush", "postop-bleeding": "nw-tamp:tamp art-resp:paradox", "postop-arrest": "art-heart:cpr", "postop-lcos": "art-circ:weak,constrict art-heart:altern", "postop-jet": "ecg-narrow:jet,ajr", "postop-pacing": "ecg-slow:pace,chb", "chylothorax": "nw-lung:lus2",
     "op-vsd": "ecg-slow:chb", "op-avsd": "ecg-slow:chb", "op-cctga": "ecg-slow:chb", "op-tof": "ecg-narrow:jet", "op-ebstein": "ecg-narrow:wpw", "op-alcapa": "ecg-heart:alca", "op-lvoto": "art-heart:as", "op-coarctation": "art-heart:coarc", "op-btt": "art-heart:runoff", "op-truncus": "art-heart:runoff", "op-rings": "vent-fv:capped",
     // other post-operative care
-    "postop-general": "art-circ:empty", "postop-neurosurgery": "icp", "postop-airway": "vent-fv:capped", "postop-thoracic": "nw-lung", "postop-abdominal": "ac-what:acgrade ac-measure", "postop-spine": "art-line:level", "postop-liver": "art-circ:empty nw-lung:lus2", "postop-kidney": "kecg"
+    "postop-general": "art-circ:empty", "postop-neurosurgery": "icp kw-na:nav", "postop-airway": "vent-fv:capped", "postop-thoracic": "nw-lung", "postop-abdominal": "ac-what:acgrade ac-measure", "postop-spine": "art-line:level", "postop-liver": "art-circ:empty nw-lung:lus2", "postop-kidney": "kecg"
   };
   // The name in front of a single pattern.
-  var PRE = { "ecg": "ECG", "art": "Arterial waveform", "vent": "Ventilator waveform", "vent-modes": "Ventilator mode", "vent-pv": "Pressure–volume loop", "vent-fv": "Flow–volume loop", "sed-capno": "Capnography", "nw-lung": "Lung ultrasound", "nw-tamp": "Ultrasound", "ac-what": "Intra-abdominal pressure", "ck-how": "CKRT", "px-how": "Plasma exchange" };
+  var PRE = { "ecg": "ECG", "art": "Arterial waveform", "vent": "Ventilator waveform", "vent-modes": "Ventilator mode", "vent-pv": "Pressure–volume loop", "vent-fv": "Flow–volume loop", "sed-capno": "Capnography", "nw-lung": "Lung ultrasound", "nw-tamp": "Ultrasound", "ac-what": "Intra-abdominal pressure", "ck-how": "CKRT", "px-how": "Plasma exchange", "kw-na": "Sodium", "kw-lp": "Lumbar puncture" };
   function fig(id) { return FIGURES.find(function (f) { return f.id === id; }); }
   function list(id) { return (MAP[id] || "").split(" ").filter(Boolean).map(function (x) { var p = x.split(":"); return { f: fig(p[0]), keys: p[1] ? p[1].split(",") : null }; }); }
   // The same figure with only the chosen patterns, the first one open.

@@ -117,7 +117,7 @@ Normal values by age are in the Meningitis chapter and CSF calculator.`,
 • Serum glucose taken after the procedure.`,
     sources: `${HLH} (Procedures: lumbar puncture.)
 ${SCCM}
-Needle length by age and the platelet threshold follow Harriet Lane; opening pressure limit is the accepted pediatric upper normal.`, extra: []
+Baxter B, Evans J, Morris R, et al. Neonatal lumbar puncture: are clinical landmarks accurate? Arch Dis Child Fetal Neonatal Ed. 2016;101(5):F448-F450. DOI: 10.1136/archdischild-2015-308894. PMID: 26785857.\nNeedle length by age and the platelet threshold follow Harriet Lane; opening pressure limit is the accepted pediatric upper normal.`, extra: []
   }, { n: `Level L3–L4 or L4–L5. Platelets above 50 × 10⁹/L.
 Opening pressure: up to 28 cmH₂O normal in children, lateral position.
 Volume: 8–10 drops, about 0.5 mL, per tube.`, m: `SpO₂, heart rate and color throughout, particularly in infants.
