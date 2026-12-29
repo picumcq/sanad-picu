@@ -529,7 +529,7 @@ input[type="checkbox"]:checked { border-color: var(--acc); background-color: var
 .done .evt { opacity: .7; }
 #grd { margin: auto; width: min(480px, calc(100vw - 24px)); border-radius: 16px; } #grd form { padding: 16px 18px 20px; display: grid; gap: 12px; } #grd header { display: flex; justify-content: space-between; align-items: center; } #grd h2 .eg { font-size: 1.125rem; } #grd p { line-height: 1.45; } a.btn { text-decoration: none; }
 .evq { display: grid; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); } .evq > div { display: grid; grid-template-columns: 104px 1fr; gap: 12px; padding: 9px 14px; } .evq > div + div { border-top: 1px solid var(--line); } .evq dt { color: var(--ink2); font-size: .875rem; } .evq dd { font-weight: 600; }
-.evg { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; } .evg a { display: inline-flex; align-items: center; min-height: 44px; } .evl small b { font-weight: 600; color: var(--ink); } .evl small a { display: inline-block; padding: 6px 4px; margin: -6px 0; }
+.evg { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; } .evg a { display: inline-flex; align-items: center; min-height: 44px; } .evl small b { font-weight: 600; color: var(--ink); } .evl small a { display: block; width: fit-content; padding: 7px 12px 5px 0; }
 .evk { display: grid; gap: 8px; margin: 16px 0 12px; padding: 12px 14px; border-radius: 12px; background: var(--sunk); font-size: .875rem; } .evk > div { display: grid; grid-template-columns: 150px 1fr; gap: 10px; } .evk dd { color: var(--ink2); line-height: 1.4; } @media (max-width: 480px) { .evk > div { grid-template-columns: 1fr; gap: 1px; } }
 
 /* Dose: mass, volume, strength, route */

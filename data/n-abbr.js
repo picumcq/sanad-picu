@@ -3,6 +3,15 @@
 var ABBR = (function () {
   var t = `abg|Arterial blood gas|=calc/abg;blood gas
 acs|Abdominal compartment syndrome, or acute chest syndrome|abdominal compartment;acute chest
+cdh|Congenital diaphragmatic hernia|=pathway/postop-thoracic
+ea|Esophageal atresia|=pathway/postop-thoracic
+tef|Tracheoesophageal fistula|=pathway/postop-thoracic
+ltr|Laryngotracheal reconstruction|=pathway/postop-airway
+hat|Hepatic artery thrombosis|=pathway/postop-liver
+dgf|Delayed graft function|=pathway/postop-kidney
+psf|Posterior spinal fusion|=pathway/postop-spine
+haec|Hirschsprung-associated enterocolitis|=pathway/postop-abdominal
+vats|Video-assisted thoracoscopic surgery|=pathway/postop-thoracic
 adem|Acute disseminated encephalomyelitis|
 aki|Acute kidney injury|
 akd|Acute kidney disease|acute kidney injury

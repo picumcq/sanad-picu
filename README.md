@@ -1,6 +1,6 @@
 # Sanad PICU
 
-Pediatric intensive care at the bedside: 185 pathways, 165 drugs, 167 calculators, 32 scores, an arrest timer, daily boards, a visual atlas and a weight-based emergency sheet. Installs on a phone and works offline.
+Pediatric intensive care at the bedside: 191 pathways, 165 drugs, 167 calculators, 32 scores, an arrest timer, daily boards, a visual atlas and a weight-based emergency sheet. Installs on a phone and works offline.
 
 Live: https://sanadpicu.pages.dev/ (mirror: https://picumcq.github.io/sanad-picu/)
 

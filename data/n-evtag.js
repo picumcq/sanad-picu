@@ -31,4 +31,13 @@
   t("super-refractory-se", [[T, "- Ketogenic diet, and", "Start within 1 week"], [T, "- No propofol with", "Caution with propofol"], [T, "- All fluids and drugs", "Review all drugs"]]);
   t("peds-stroke", [[T, "3. **IV alteplase", "IV alteplase may"], [T, "- From 6 years", "Thrombectomy from 6"], [T, "- 28 days to 6 years", "Thrombectomy from 28"]]);
   t("ckrt", [[T, "- Sepsis or septic shock: hemo", "If kidney replacement"]]);
+  /* Post-operative Care */
+  t("postop-general", [["fluids", "> **Maintenance** |", "Isotonic maintenance"], ["pain", "> **Add**, if", "Add an NSAID"]]);
+  t("tracheostomy-care", [["emergency", "2. **Pass a suction", "Oxygen to the face"]]);
+  t("postop-airway", [["pain", "• With ibuprofen", "Ibuprofen, paracetamol"], ["pain", "• **No codeine", "No codeine after"], [T, "6. **Severe obstructive", "Overnight inpatient"], ["pain", "• Opioid or benzodiazepine for 3–5", "Assess withdrawal"]]);
+  t("postop-thoracic", [["pain", "> **Open thoracotomy** |", "Open thoracotomy"], ["pain", "> **Thoracoscopy** |", "Thoracoscopy"], ["fluids", "> **Esophageal repair** |", "Esophageal atresia: feeding"], ["fluids", "• **Isotonic maintenance", "Isotonic maintenance"]]);
+  t("postop-abdominal", [["fluids", "> **Stable, anastomosis", "Enteral feeds within"], ["fluids", "> **Necrotizing enterocolitis surgery", "Necrotizing enterocolitis"], ["fluids", "• Target urine Na⁺", "Stoma: urine sodium"], ["pain", "• Paracetamol **scheduled**", "Scheduled paracetamol"], ["pain", "• **Opioid at the lowest", "Opioid-limiting"], [T, "7. **Antibiotic:**", "Stop antibiotics"]]);
+  t("postop-spine", [[X, "3. **Raise MAP now", "Loss of neuromonitoring"], [X, "6. **Surgical options", "Avoid postoperative"], ["pain", "> **NSAID, from day 1** |", "Paracetamol and an NSAID"], ["fluids", "• **Isotonic maintenance", "Isotonic maintenance"]]);
+  t("postop-liver", [["graftrx", "Only after the surgeon confirms", "Unfractionated heparin"], [T, "2. **Doppler ultrasound on", "Routine bedside"], [T, "5. **Coagulation", "Avoid aggressive"], [T, "8. **Early extubation", "Extubation in the"]]);
+  t("postop-kidney", [["fluids", "> **2. Urine, graft", "Replace urine"], [X, "4. **Well filled", "Urine below 1.5"], ["graftrx", "> **Pneumocystis** |", "Co-trimoxazole prophylaxis"], ["graftrx", "> **CMV, unless", "CMV prophylaxis"]]);
 })();
