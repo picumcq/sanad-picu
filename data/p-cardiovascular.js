@@ -520,6 +520,7 @@ Repeated crises → catheter laboratory review for residual lesions or a treatab
 • Dropping systemic pressure with sedative or vasodilator boluses — the RV perfuses against systemic pressure
 • Missing a simple DOPE cause while escalating exotic therapy`,
     sources: `Abman SH et al. Pediatric Pulmonary Hypertension: Guidelines From the American Heart Association and American Thoracic Society. Circulation. 2015;132:2037-2099. DOI: 10.1161/CIR.0000000000000329. PMID: 26534956.
+Jone PN, Ivy DD. Echocardiography in pediatric pulmonary hypertension. Front Pediatr. 2014;2:124. DOI: 10.3389/fped.2014.00124. PMID: 25429362. (Septal flattening, eccentricity index.)
 Ivy D, Rosenzweig EB, Abman SH, et al. Embracing the challenges of neonatal and paediatric pulmonary hypertension (7th World Symposium on Pulmonary Hypertension, paediatric task force). Eur Respir J. 2024;64(4):2401345. DOI: 10.1183/13993003.01345-2024. PMID: 39209483.
 Hansmann G, Idorn L, Melicoff E, et al. Treatment of pulmonary hypertension in infants, children and young adults. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network. J Heart Lung Transplant. 2026. DOI: 10.1016/j.healun.2026.01.013. PMID: 43018529. (Full text read: drug table and newborn table.)`
   },

@@ -17,7 +17,7 @@ var ATLAS = (function () {
   function fig(id) { return FIGURES.find(function (f) { return f.id === id; }); }
   function cat(id) { return CATS.find(function (c) { return c.figs.indexOf(id) > -1; }); }
   function catOf(id) { var c = cat(id); return c ? c.name : ""; }
-  function kind(f) { return f.id === "kw-bat" || f.id === "kw-fb" ? ["pub", "Patient radiographs and drawing"] : f.credit ? f.id === "vent-async" ? ["pub", "Published patient recording"] : f.id === "airway" ? ["pub", "Published radiograph"] : ["pub", "Published illustration"] : SIM.test(f.id) ? ["sim", "Simulated waveform, not a patient recording"] : ["draw", "Schematic drawing"]; }
+  function kind(f) { return f.id === "kw-ph" ? ["pub", "Patient echo images and simulated trend"] : f.id === "kw-bat" || f.id === "kw-fb" ? ["pub", "Patient radiographs and drawing"] : f.credit ? f.id === "vent-async" ? ["pub", "Published patient recording"] : f.id === "airway" ? ["pub", "Published radiograph"] : ["pub", "Published illustration"] : SIM.test(f.id) ? ["sim", "Simulated waveform, not a patient recording"] : ["draw", "Schematic drawing"]; }
   function panels(f) { var d = document.createElement("div"); d.innerHTML = f.svg; var vg = d.querySelector(".vg"); if (!vg) return []; return Array.prototype.map.call(vg.querySelectorAll(".vgp [data-vg]"), function (b) { return { k: b.dataset.vg, name: b.textContent, el: vg.querySelector('.vgc[data-k="' + b.dataset.vg + '"]') }; }).filter(function (x) { return x.el; }); }
 
   /* ---------- Page ---------- */

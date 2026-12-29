@@ -13,7 +13,7 @@ var KEYWAVE = (function () {
 
   var C = {
     phm: { chip: "Monitor", h: "Pulmonary pressure reaches systemic pressure", m: [1], n: ["**Trigger:** suction, pain, hypoxia or acidosis.", "**Crisis:** BP and SpO₂ fall together and CVP rises.", "**Response** to oxygen, sedation, neuromuscular blockade, normal pH and nitric oxide 20 ppm."], d: "Stop all stimulation. Hand-ventilate with 100% oxygen and exclude a tube problem or pneumothorax.", no: "Bradycardia during a crisis is preterminal.", x: "Simulated trend with example values. Without a pulmonary artery line, rely on BP, SpO₂ and CVP." },
-    phe: { chip: "Echo", h: "Short-axis view: the septum shifts left", m: [1], n: ["**Right ventricle** dilates and its contraction fails.", "**Septum** flattens, so the left ventricle becomes D-shaped.", "**Left ventricle** underfills. Output, BP and coronary perfusion fall."], d: "Norepinephrine or vasopressin to maintain BP. Volume only if clearly underfilled: 5–10 mL/kg.", no: "Look for effusion and a residual lesion in the same study.", x: "Schematic, in systole." },
+    phe: { chip: "Echo", h: "Short-axis view: the septum flattens", m: [1], n: ["**Right ventricle** dilates and its contraction fails.", "**Septum** flattens, so the left ventricle becomes D-shaped. Judge it at end-systole.", "**Left ventricle** underfills. Output, BP and coronary perfusion fall."], d: "Norepinephrine or vasopressin to maintain BP. Volume only if clearly underfilled: 5–10 mL/kg.", no: "Look for effusion and a residual lesion in the same study.", x: "Published images in pulmonary hypertension, shown for the pattern. Lower row: septal flattening by severity. D2/D1 is the eccentricity index: abnormal above 1." },
     batx: { chip: "Radiograph", h: "Battery or coin", m: [1], n: ["**Double ring** on the frontal view.", "**Step at the edge** on the lateral view. It marks the negative pole, the side of the deepest injury.", "**Coin:** uniform density and a straight edge without a step."], d: "Battery in the esophagus: removal within 2 h, regardless of fasting.", no: "Two stacked coins can look the same, and a battery under 20 mm can lack the double ring. If uncertain, treat as a battery.", x: "Patient radiographs of two children." },
     batt: { chip: "Timeline", h: "What is due, and when", m: [1], n: ["**Injury starts within 2 h** and continues after removal.", "**Remove first.** Honey only while waiting, above 1 year and able to swallow: 10 mL every 10 min, up to 6 doses.", "**After 12 h:** CT angiogram before removal.", "**Fistula bleeding** can occur weeks after removal."], no: "Any hematemesis or melena in the following weeks is an aorto-esophageal fistula until excluded.", x: "Time from ingestion. The axis is not to scale." },
     mhg: { chip: "Saturation gap", h: "SpO₂ against the measured fractions", m: [1], n: ["**Carbon monoxide:** carboxyhemoglobin is read as oxyhemoglobin. SpO₂ is falsely normal.", "**Methemoglobin:** SpO₂ approaches 85% and does not rise with oxygen.", "PaO₂ and the calculated saturation stay normal in both. Only **co-oximetry** shows the fractions."], d: "100% oxygen, and co-oximetry on the blood gas.", x: "Example values, percent of total hemoglobin." },
@@ -43,27 +43,11 @@ var KEYWAVE = (function () {
   };
 
   P.phe = function () {
-    var o = "", musc = "color-mix(in srgb, var(--cw-art) 30%, var(--cw-bg))", lv = "color-mix(in srgb, var(--cw-art) 9%, var(--cw-bg))", rv = "color-mix(in srgb, var(--cw-vein) 26%, var(--cw-bg))";
-    function heart(crisis) {
-      var x = crisis ? 262 : 92, y = 104, s = "";
-      if (!crisis) {
-        s += shape("M" + (x + 8) + " " + (y - 48) + "C" + (x - 46) + " " + (y - 60) + " " + (x - 82) + " " + (y - 20) + " " + (x - 74) + " " + (y + 14) + "C" + (x - 68) + " " + (y + 40) + " " + (x - 40) + " " + (y + 56) + " " + (x + 4) + " " + (y + 47) + "Z", musc, Q.a, 1.5);
-        s += shape("M" + (x - 14) + " " + (y - 44) + "C" + (x - 48) + " " + (y - 52) + " " + (x - 75) + " " + (y - 18) + " " + (x - 68) + " " + (y + 12) + "C" + (x - 63) + " " + (y + 34) + " " + (x - 40) + " " + (y + 47) + " " + (x - 18) + " " + (y + 43) + "Z", rv);
-        s += dot(x + 14, y, 50, musc, Q.a, 1.5) + dot(x + 14, y, 29, lv, Q.a, 1.3);
-        s += shape("M" + (x + 2) + " " + (y + 25) + "q6 -10 13 -2M" + (x + 24) + " " + (y + 26) + "q2 -11 12 -9", musc, Q.a, 1.1);
-        s += tx(x - 52, y + 4, "RV", Q.v, "middle", 13, 1) + tx(x + 14, y + 5, "LV", Q.a, "middle", 13, 1);
-      } else {
-        s += shape("M" + (x + 16) + " " + (y - 46) + "C" + (x - 18) + " " + (y - 80) + " " + (x - 88) + " " + (y - 56) + " " + (x - 90) + " " + (y + 2) + "C" + (x - 90) + " " + (y + 60) + " " + (x - 24) + " " + (y + 80) + " " + (x + 16) + " " + (y + 46) + "Z", musc, Q.a, 1.5);
-        s += shape("M" + (x + 10) + " " + (y - 47) + "C" + (x - 22) + " " + (y - 68) + " " + (x - 78) + " " + (y - 48) + " " + (x - 79) + " " + (y + 2) + "C" + (x - 79) + " " + (y + 50) + " " + (x - 22) + " " + (y + 68) + " " + (x + 10) + " " + (y + 47) + "Z", rv);
-        s += shape("M" + (x + 4) + " " + (y - 47) + "C" + (x + 44) + " " + (y - 62) + " " + (x + 70) + " " + (y - 30) + " " + (x + 70) + " " + y + "C" + (x + 70) + " " + (y + 30) + " " + (x + 44) + " " + (y + 62) + " " + (x + 4) + " " + (y + 47) + "C" + (x + 1) + " " + (y + 20) + " " + (x + 1) + " " + (y - 20) + " " + (x + 4) + " " + (y - 47) + "Z", musc, Q.a, 1.5);
-        s += shape("M" + (x + 22) + " " + (y - 28) + "C" + (x + 40) + " " + (y - 34) + " " + (x + 50) + " " + (y - 16) + " " + (x + 50) + " " + y + "C" + (x + 50) + " " + (y + 16) + " " + (x + 40) + " " + (y + 34) + " " + (x + 22) + " " + (y + 28) + "Z", lv, Q.a, 1.3);
-        s += [-22, 0, 22].map(function (d) { return pth("M" + (x - 30) + " " + (y + d) + "H" + (x - 10), Q.h, 2.4) + arr(x - 7, y + d, 0, Q.h); }).join("");
-        s += tx(x - 52, y + 5, "RV", Q.v, "middle", 13, 1) + tx(x + 37, y + 5, "LV", Q.a, "middle", 13, 1) + badge(x - 62, y - 38, 1) + badge(x + 12, y + 60, 2) + badge(x + 58, y - 42, 3);
-      }
-      return s;
-    }
-    o = tx(82, 16, "Normal", Q.g, "middle", 12, 1) + tx(252, 16, "Crisis", Q.h, "middle", 12, 1) + heart(false) + heart(true);
-    return svg(190, o, "Short-axis echo schematic. Normal: round left ventricle and crescent-shaped right ventricle. Crisis: dilated right ventricle, flat septum and a small D-shaped left ventricle");
+    var X = function (v) { return 6 + (v - 128) * 328 / 470; }, Y = function (v) { return 4 + (v - 64) * 232 / 332; }, L = function (a, b, c, d) { return lead("M" + f1(X(a)) + " " + f1(Y(b)) + "L" + f1(X(c)) + " " + f1(Y(d))); };
+    var o = film("xr-phecho", 6, 4, 328, 232);
+    o += badge(X(292), Y(170), 1) + L(214, 326, 331, 260) + badge(X(206), Y(330), 2) + L(462, 344, 384, 288) + badge(X(470), Y(350), 3);
+    ["Normal", "Mild", "Moderate", "Severe"].forEach(function (t, i) { var x = 6 + i * 83; o += film("xr-sep" + i, x, 246, 79, 79) + tx(x + 39.5, 340, t, i ? Q.k : Q.g, "middle", 11.5, 1); });
+    return svg(346, o, "Echo images in the short-axis view. Large image: dilated right ventricle, flattened septum and small D-shaped left ventricle. Small images: normal septum, then mild, moderate and severe flattening");
   };
 
   P.batx = function () {
@@ -197,7 +181,7 @@ var KEYWAVE = (function () {
 
   function draw(k) { return '<div class="cwa">' + P[k]() + "</div>"; }
   var SETS = [
-    { id: "kw-ph", title: "Pulmonary hypertensive crisis", k: ["phm", "phe"], ids: ["ph-crisis"], note: "" },
+    { id: "kw-ph", title: "Pulmonary hypertensive crisis", k: ["phm", "phe"], ids: ["ph-crisis"], note: "", credit: 'Echo images: Jone PN, Ivy DD. Front Pediatr 2014;2:124. <a href="https://doi.org/10.3389/fped.2014.00124">doi.org/10.3389/fped.2014.00124</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>. Cropped, contrast adjusted, numbers added.' },
     { id: "kw-bat", title: "Button battery", k: ["batx", "batt"], ids: ["caustic-battery"], note: "", credit: 'Battery radiographs: Banhidy NF, et al. Cureus 2022;14(6):e25721. <a href="https://doi.org/10.7759/cureus.25721">doi.org/10.7759/cureus.25721</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Coin radiographs: James Heilman, MD, Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:CoinAP.jpg">frontal</a> and <a href="https://commons.wikimedia.org/wiki/File:CoinL.jpg">lateral</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped, contrast adjusted, numbers added. The adapted coin radiographs keep the same license.' },
     { id: "kw-mhb", title: "Carbon monoxide and methemoglobin", k: ["mhg", "mhl"], ids: ["co-methemoglobinemia"], note: "" },
     { id: "kw-na", title: "Sodium: volume and rate of correction", k: ["nav", "nau", "nad"], ids: ["hyponatremia-siadh"], note: "" },
