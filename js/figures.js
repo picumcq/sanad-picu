@@ -155,7 +155,7 @@ var FIGURES = (function () {
     pards: ["pARDS severity and limits", pards, ["pards"], "PALICC-2, 2023."],
     dka: ["DKA: potassium and timing", dka, ["dka"], "Limits from ISPAD 2026."],
     icp: ["Raised ICP: stepwise management", icp, ["severe-tbi", "vp-shunt-emergencies"], ""],
-    shock: ["Shock phenotypes", shock, ["undifferentiated-shock", "septic-shock", "cardiogenic-shock"], "Green: initial treatment. Phenotypes overlap and evolve; echo clarifies."],
+    shock: ["Shock phenotypes", shock, ["undifferentiated-shock", "septic-shock", "cardiogenic-shock"], "Green: initial treatment. Phenotypes overlap and evolve; echo clarifies. In septic shock the first agent is chosen by physiology: evidence is insufficient to prefer epinephrine or norepinephrine."],
     svt: ["Tachyarrhythmias", fast, ["svt"], S],
     block: ["Bradyarrhythmias", slow, ["bradycardia-block"], S],
     kecg: ["ECG changes in hyperkalemia", kecg, ["hyperkalemia", "tumor-lysis"], S + " ECG changes correlate poorly with the serum level."],

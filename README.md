@@ -30,7 +30,7 @@ No build step. Open `index.html` through any local web server.
 | Grades beside the steps | `data/n-evid.js` (statements), `data/n-evtag.js` (which step) |
 | Abbreviations and older names in the search | `data/n-abbr.js` |
 | Atlas categories, comparison and self-test | `js/atlas.js` |
-| Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams) |
+| Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams). `js/figlink.js` says which chapters show each figure |
 
 Before publishing:
 

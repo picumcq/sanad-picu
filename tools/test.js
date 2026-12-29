@@ -489,3 +489,18 @@ console.log("version 1.38 checks: ok. Independent calculations: " + v.checks + "
   console.log("version 1.40 checks: ok.", P.length, "post-operative chapters,", n, "headings"); }
 // 1.40.1: on a wide window the side menu spans two rows. The last row must take its height, else a short part gets a blank area above it
 { const css = require("fs").readFileSync(__dirname + "/../css/app.css", "utf8"); assert(/@media \(min-width: 960px\) \{ \.path \{ grid-template-rows: auto auto auto 1fr; \}/.test(css), "chapter grid: last row must be flexible"); console.log("version 1.40.1 checks: ok"); }
+// 1.40.2: an update is stored only when every file matches its fingerprint in sw.js
+{ const fs = require("fs"), root = __dirname + "/../", sw = fs.readFileSync(root + "sw.js", "utf8"), F = JSON.parse(sw.match(/^const FILES = (\{.*\});$/m)[1]), html = fs.readFileSync(root + "index.html", "utf8");
+  for (const f in F) assert(require("crypto").createHash("sha256").update(fs.readFileSync(root + (f === "./" ? "index.html" : f))).digest("hex").slice(0, 16) === F[f], "run tools/stamp.js, changed since: " + f);
+  for (const m of html.matchAll(/<script src="([^"]+)"/g)) assert(F[m[1]], "not in the offline list: " + m[1]);
+  assert(F["./"] && F["css/app.css"] && !/addAll/.test(sw)); new Function(sw); console.log("version 1.40.2 checks: ok.", Object.keys(F).length, "files with a fingerprint"); }
+// 1.41: figures stand inside the chapters, in Bedside and Learning, opened on the pattern that belongs to the chapter
+{ const G = require("./load.js"), L = G.FIGLINK, ids = new Set(G.PATHWAYS.map(p => p.id)), app = require("fs").readFileSync(__dirname + "/../js/app.js", "utf8"); let n = 0;
+  for (const id in L.MAP) { assert(ids.has(id), id); const own = G.FIGURES.filter(f => f.ids.includes(id)).map(f => f.id), l = L.list(id); assert(new Set(own.concat(l.map(x => x.f && x.f.id))).size === own.length + l.length, "figure twice in " + id);
+    for (const x of l) { assert(x.f, id + ": unknown figure"); const c = L.cut(x.f, x.keys); n++; assert(!/undefined/.test(c.title + c.svg), id + " " + x.f.id); assert.equal((c.svg.match(/<div\b/g) || []).length, (c.svg.match(/<\/div>/g) || []).length, id + " " + x.f.id + " markup");
+      if (x.keys) { assert.deepEqual([...c.svg.matchAll(/class="vgc" data-k="([^"]+)"/g)].map(m => m[1]), JSON.parse(JSON.stringify(x.keys)), id); assert.equal((c.svg.match(/class="vgc" data-k="[^"]+" hidden/g) || []).length, x.keys.length - 1); } } }
+  // a pattern whose treatment is wrong for the chapter must stay out: sodium channel blockers, IV fluid and vasopressor before epinephrine
+  for (const id of ["tca-poisoning", "local-anaesthetic-toxicity", "cardiac-drug-poisoning"]) assert(!/ecg-wide:[a-z,]*(vt|paf)/.test(L.MAP[id] || ""), id); assert(!L.MAP.anaphylaxis && !/icp/.test([L.MAP["dka-cerebral-edema"], L.MAP.hyperammonemia, L.MAP["acute-liver-failure"]].join()));
+  assert(/insufficient to prefer/.test(G.FIGURES.find(f => f.id === "shock").note));
+  assert(/if \(k === "figure"\) return "act";/.test(app)); G.FIGURES.forEach(f => assert(L.chapters(f).length && L.chapters(f).every(i => ids.has(i)), f.id));
+  const none = G.PATHWAYS.filter(p => !L.of(p.id).length); console.log("version 1.41 checks: ok.", n, "links,", G.PATHWAYS.length - none.length, "chapters with a figure, without:", none.map(p => p.id).join(" ")); }

@@ -585,3 +585,5 @@ dialog h2:focus { outline: none; }
 @media (min-width: 900px) { .kb #patient { width: min(900px, calc(100vw - 40px)); } .kb #patient .pg:has(#pw) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; } .kb #patient .pr + .pr { border-top: 0; } .kb #patient .pg > :is(#gaw, #dobw) { grid-column: 1 / -1; } }
 /* "Add sex" marks the whole row, never one of the two answers */
 .pr.sx:focus { outline: none; } .pr.sx:focus:not(:has([aria-pressed="true"])) { --t: color-mix(in srgb, var(--acc) 13%, var(--surface)); background: var(--t); box-shadow: 0 0 0 14px var(--t); clip-path: inset(0 -14px); } .pr.sx:focus:not(:has([aria-pressed="true"])) button { background: var(--surface); }
+/* 1.41: figures stand in every chapter on screen. The Bedside print keeps its length. */
+@media print { .path.fx:not(.learn) #s-figure { display: none !important; } }
