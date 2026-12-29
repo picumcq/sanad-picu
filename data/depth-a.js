@@ -169,7 +169,7 @@ Never induce vomiting after hydrocarbon ingestion.` },
 Shock index (HR ÷ systolic) that remains elevated after fluid is a warning sign.
 Blood volume is about 80 mL/kg; hypotension occurs after loss of approximately 30%.`,
 m: `Every 5–10 min initially: heart rate, pulses, capillary refill, mental status, liver edge, lung bases.
-Targets: capillary refill 2 s or less, urine output above 1 mL/kg/h (0.5 in older children), falling lactate, MAP above the 5th percentile or higher.
+Targets: capillary refill 2 s or less, urine output above 1 mL/kg/h (0.5 in older children), falling lactate. MAP is read against the reference range for age; set an individual goal.
 Early point-of-care echo: contractility, filling, effusion, right heart.`,
 w: `Oxygen delivery = cardiac output × oxygen content.
 Stroke volume reserve is limited in children, so output depends on heart rate, until tachycardia limits diastolic filling
@@ -182,7 +182,7 @@ Document the first lactate, time of antibiotics and time of vasoactive start.` }
 Antibiotics: within 1 h in shock, within 3 h when sepsis is possible but there is no shock.
 Vasoactive-Inotropic Score above 15–20 indicates severe shock.`,
 m: `Capillary refill, pulse volume and extremity temperature to guide therapy; lactate every 1–2 h until it is falling.
-MAP goal: at least the 5th percentile for age. Evidence is insufficient to choose the 5th or the 50th percentile as target (SSC 2026).
+MAP: set an individual goal by perfusion, lactate, urine output and echo. The 5th and 50th percentiles for age are reference values; SSC 2026 makes no recommendation for either as a target.
 Glucose, ionized calcium and potassium every 2–4 h. Serial echo is more informative than a single central venous pressure.`,
 w: `Children, especially infants, often have myocardial depression with high systemic vascular resistance, which is the physiological reason epinephrine is often chosen for low cardiac output.
 Norepinephrine raises systemic vascular resistance and is often chosen when vasodilation dominates

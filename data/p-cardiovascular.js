@@ -26,7 +26,7 @@ ECG and chest radiograph; consider CT or surgical review if an occult source (ab
 2. Fluid bolus **10–20 mL/kg** balanced crystalloid (max per bolus per local policy), reassess after each bolus
 - Stop if hepatomegaly, crackles or worsening oxygen requirement
 3. If fluid-refractory, start vasoactive support — do not delay for central access; peripheral or IO infusion is acceptable initially.
-4. Vasoactive infusion, chosen by physiology and titrated to perfusion and age-appropriate MAP:
+4. Vasoactive infusion, chosen by physiology and titrated to perfusion. Read MAP against the reference range for age, not as a fixed target:
 - Low cardiac output: **epinephrine 0.05–0.3 mcg/kg/min**
 - Low systemic vascular resistance: **norepinephrine 0.05–0.3 mcg/kg/min**
 - In septic shock neither is established as the preferred first agent
@@ -72,18 +72,23 @@ Reassess fluid responsiveness and overload signs after every bolus.`,
 - Up to **40–60 mL/kg in the first hour** where intensive care is available and there are no signs of overload
 3. Fluid-refractory shock → start vasoactive infusion peripherally or via IO while central access is secured.
 4. **Epinephrine or norepinephrine, 0.05–0.3 mcg/kg/min.** Evidence is insufficient to prefer either as the first agent (SSC 2026). Choose by physiology:
+- Titrate to capillary refill, extremity temperature, lactate, urine output and consciousness. Read MAP with these: percentiles for age are reference values, not an established target
 >> Dominant finding | Common choice in practice
 > Myocardial dysfunction, low cardiac output | Epinephrine
 > Low systemic vascular resistance | Norepinephrine
+5. **Shock persists on high-dose catecholamine.** First reassess volume status, echo, source control, ionized calcium and drug delivery. Then:
+>> Option | Guideline position
+> Vasopressin | **Vasopressin 0.0005–0.002 units/kg/min** added, or further titration of the catecholamine. Neither is preferred
+> Milrinone or another inodilator | **No recommendation for or against.** Not a routine second agent. Individual decision when echo shows persistent cardiac dysfunction and blood pressure is adequate, no loading dose
+> Angiotensin II or methylene blue | **No recommendation for or against.** Specialist decision
 ---
-- Titrate to perfusion, capillary refill and MAP
-5. Catecholamine-resistant shock with suspected or proven adrenal insufficiency:
-- **Hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h
-6. Correct glucose, ionized calcium and potassium; transfuse if hemoglobin is low with ongoing poor oxygen delivery per local threshold.
-7. Source control early — drain collections, remove infected lines, surgical review where indicated.`,
+6. Suspected or documented adrenal insufficiency: **hydrocortisone 2 mg/kg IV (max 100 mg)**, then 50–100 mg/m²/day divided every 6 h
+- Not indicated when fluid and vasoactive therapy restore stability
+7. Correct glucose, ionized calcium and potassium; transfuse if hemoglobin is low with ongoing poor oxygen delivery per local threshold.
+8. Source control early — drain collections, remove infected lines, surgical review where indicated.`,
     escalation: `Any child needing vasoactives → PICU; inform the attending at recognition, not after deterioration.
 Fluid- and catecholamine-refractory shock:
-- Add a second agent, e.g. vasopressin or milrinone, by phenotype and local policy
+- Second-line options and their guideline position: step 5 of the treatment
 - Arterial line, ultrasound-guided management
 Consider intubation and ventilation to reduce work of breathing and oxygen consumption — use a cautious induction with vasoactives running and avoid etomidate.
 Once resuscitated and intubated, an **SpO₂ target of 88–92%** is acceptable
@@ -94,7 +99,7 @@ Begin individualized rehabilitation during the acute illness, and arrange post-d
 • Fluid overload from un-reassessed boluses — hepatomegaly and crackles are stop signs
 • Missing warm shock because the peripheries are warm
 • Missing meningococcal disease or a surgical source (necrotizing soft tissue infection, perforated viscus)
-• No stress-dose steroid considered in catecholamine-resistant shock or known adrenal suppression
+• Stress-dose hydrocortisone omitted in suspected or documented adrenal insufficiency
 • Routine procalcitonin-guided antibiotic de-escalation where an antimicrobial stewardship program is in place`,
     sources: `Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.
 National Institute for Health and Care Excellence. Suspected sepsis in under 16s: recognition, diagnosis and early management. NICE guideline NG254. 2025.`
@@ -433,7 +438,7 @@ Neuroimaging once stable (CT acutely if a cause is sought; MRI for prognosticati
 Troponin, coagulation, CBC, cultures and cause-directed tests; document arrest duration and CPR quality for prognostication.`,
     treatment: `1. Titrate oxygen to SpO₂ **94–98%** — avoid both hypoxia and prolonged 100% oxygen after ROSC.
 2. Ventilate to normocapnia (PaCO₂ **4.7–6.0 kPa / 35–45 mmHg**); avoid hyperventilation unless there are signs of herniation.
-3. Maintain MAP above the 10th percentile for age
+3. After cardiac arrest, maintain systolic BP and MAP above the 10th percentile for age
 - Treat hypotension early with fluid aliquots **10 mL/kg** and vasoactive infusions (epinephrine or norepinephrine per echo phenotype)
 4. Active temperature control:
 - Prevent fever

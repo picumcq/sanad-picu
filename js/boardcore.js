@@ -3,12 +3,23 @@
    Fluid terms follow the pediatric ADQI consensus 2024 (PMID 37934274). Cardiac thresholds are those of the app's low cardiac output and bleeding chapters. */
 var BOARDK = (function () {
   function n(x) { return typeof x === "number" && isFinite(x); }
-  // rows: [{ i: mL in, o: mL out, h: hours, u: urine mL }]. anchor in kg.
-  function fluid(anchor, rows, now) {
-    var cum = 0, out = []; if (!(anchor > 0)) return null;
-    rows.forEach(function (r) { var b = (r.i || 0) - (r.o || 0), h = r.h > 0 ? r.h : 24; cum += b; out.push({ bal: b, cum: cum, pct: cum / 1000 / anchor * 100, day: b / 1000 / anchor * 100, uo: n(r.u) ? r.u / anchor / h : null }); });
-    var L = out[out.length - 1] || null, w = now > 0 ? (now - anchor) / anchor * 100 : null;
-    return { rows: out, cum: cum, pct: L ? L.pct : 0, weight: w, gap: w != null && L ? w - L.pct : null };
+  /* rows: [{ i: mL in, o: mL out in total, u: urine mL, h: hours, x: { field: 1 } when the typed value is not usable }]. base in kg, or null until it is confirmed.
+     A blank is "not recorded" and is never read as 0. A period with a gap or an error has no balance, and the cumulative value is withheld until every period is complete. */
+  function fluid(base, rows, now) {
+    var W = base > 0 ? base : null, cum = 0, ok = 0, out = [], errs = [], gaps = [], LAB = { i: "intake", o: "total output", u: "urine", h: "hours" }; if (!rows.length && !W) return null;
+    rows.forEach(function (r, k) {
+      var no = k + 1, bad = [], miss = [], x = r.x || {}, q = { bal: null, cum: null, pct: null, uo: null, miss: miss, bad: bad, warn: [] };
+      ["i", "o", "u", "h"].forEach(function (f) { if (x[f]) bad.push("Check " + LAB[f] + ": the value is outside the accepted range"); else if (!n(r[f])) miss.push(f); });
+      if (n(r.u) && n(r.o) && r.u > r.o) bad.push("Urine " + r.u + " mL exceeds the total output of " + r.o + " mL. Total output includes urine");
+      if (n(r.h) && !(r.h > 0)) bad.push("Hours must be above 0");
+      if (!bad.length && n(r.i) && n(r.o)) { q.bal = r.i - r.o; cum += q.bal; ok++; if (ok === no) { q.cum = cum; q.pct = W ? cum / 1000 / W * 100 : null; } }
+      if (!bad.length && n(r.u) && n(r.h) && W) q.uo = r.u / W / r.h;
+      if (!bad.length && n(r.u) && r.u === 0) q.warn.push("Urine recorded as 0 mL: confirm catheter patency and the record");
+      if (W && n(r.h) && r.h > 0) ["i", "o"].forEach(function (f) { if (n(r[f]) && r[f] / W / r.h * 24 > 300) q.warn.push(LAB[f].replace(/^./, function (c) { return c.toUpperCase(); }) + " above 300 mL/kg/day: check the unit and the hours"); });
+      bad.forEach(function (t) { errs.push([no, t]); }); miss.forEach(function (f) { if (f === "i" || f === "o") gaps.push([no, LAB[f]]); }); out.push(q);
+    });
+    var full = rows.length > 0 && ok === rows.length, w = now > 0 && W ? (now - W) / W * 100 : null, pct = full && W ? cum / 1000 / W * 100 : null;
+    return { rows: out, base: W, complete: full, counted: ok, sum: cum, cum: full ? cum : null, pct: pct, weight: w, gap: w != null && pct != null ? w - pct : null, errors: errs, gaps: gaps };
   }
   function vis(v) { return (v.dop || 0) + (v.dob || 0) + 100 * (v.epi || 0) + 100 * (v.nor || 0) + 10 * (v.mil || 0) + 10000 * (v.vas || 0); }
   // One set of observations; p: the previous set, for the trend. sv: single-ventricle or mixing lesion.

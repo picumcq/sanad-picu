@@ -198,7 +198,8 @@ function addAlgo(id, title, t) {
 ? Shock persists? || No || Monitor, repeat lactate, source control || Yes
 % Start a vasoactive infusion peripherally. Either agent is acceptable first; choose by physiology || Myocardial dysfunction, low output | **Epinephrine 0.05–0.3 mcg/kg/min** || Low systemic vascular resistance | **Norepinephrine 0.05–0.3 mcg/kg/min**
 > Arterial line, echo, correct glucose, calcium and potassium. Source control
-? Catecholamine-resistant? || Yes || Second agent by echo: vasopressin or milrinone ;; Adrenal insufficiency suspected: **hydrocortisone 2 mg/kg IV (max 100 mg)** || No
+? Shock persists on high-dose catecholamine? || Yes || Reassess volume, echo, source, calcium ;; **Add vasopressin, or titrate the catecholamine further:** neither is preferred ;; Adrenal insufficiency suspected or documented: **hydrocortisone 2 mg/kg IV (max 100 mg)** || No
+? Echo: cardiac dysfunction persists? || Yes || Milrinone: **no recommendation for or against.** Individual decision, adequate blood pressure, no loading dose || No
 ? Respiratory failure or altered consciousness? || Yes || Intubate with vasoactive running. **No etomidate** || No
 ? Worsening lactate or multiorgan failure? || Yes || **ECMO center** ;; Repeat the search for an undrained source || No
 = Narrow antibiotics by culture, remove fluid, wean vasoactive drugs`);

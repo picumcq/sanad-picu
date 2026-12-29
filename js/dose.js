@@ -87,7 +87,7 @@
         if (lo >= cap) { lo = cap; capped = true; }
         if (hi === lo) hi = null;
       }
-      out.push({ twin: { unit: unit, per: +m[2], cap: cap }, start: start, end: end, text: range(lo, hi, unit), capped: capped, uncapped: cap == null && weight >= 40 });
+      out.push({ twin: { unit: unit, per: +m[2], cap: cap }, lo: lo, hi: hi, unit: norm(unit), start: start, end: end, text: range(lo, hi, unit), capped: capped, uncapped: cap == null && weight >= 40 });
     }
     return out;
   }

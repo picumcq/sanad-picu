@@ -25,6 +25,10 @@ No build step. Open `index.html` through any local web server.
 | Guideline grades and educational cases | `data/n-evid.js`, `data/n-cases.js` |
 | Arrest decisions | `js/arrestcore.js` (rules), `js/codeblue.js` (page) |
 | Rounding, fluid and cardiac boards | `js/boardcore.js` (arithmetic), `js/boards.js` (page) |
+| SBAR handover | `js/handover.js` |
+| Volume, strength and route of every dose | `data/n-volume.js` |
+| Grades beside the steps | `data/n-evid.js` (statements), `data/n-evtag.js` (which step) |
+| Abbreviations and older names in the search | `data/n-abbr.js` |
 | Atlas categories, comparison and self-test | `js/atlas.js` |
 | Figures | `js/art.js` (anatomy) and `js/figures.js` (diagrams) |
 
@@ -41,4 +45,4 @@ node tools/stamp.js
 
 ## Privacy
 
-Weight and age stay in the browser. After 30 minutes they are set aside until a clinician confirms the same patient, and after twelve they are deleted. Arrest records are kept for 24 hours and boards for 48 hours, without a name. Nothing is sent anywhere.
+Weight and age stay in the browser. After 60 minutes they are set aside until a clinician confirms the same patient, and after twelve they are deleted. Arrest records are kept for 24 hours and boards for 48 hours, without a name. Nothing is sent anywhere.

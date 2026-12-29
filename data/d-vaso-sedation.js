@@ -18,7 +18,7 @@ Hyperglycemia, hyperlactatemia (beta-2 effect — do not misread as worsening sh
 Extravasation causes tissue necrosis; splanchnic and digital ischemia at high/prolonged doses.`,
     source: `DailyMed: EPINEPHRINE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2026.` },
   "norepinephrine": { dosePerKg: 0.1,
-    infusion: `Titrate to MAP for age and to perfusion:
+    infusion: `Titrate to perfusion and to the individual MAP goal:
 >> Phase | Rate
 > Start | **0.1 mcg/kg/min**
 > Usual | **0.05–1 mcg/kg/min**
