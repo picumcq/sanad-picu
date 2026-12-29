@@ -113,6 +113,8 @@ Refractory shock before drainage can be achieved → discuss ECMO as a bridge on
 • Missing late tamponade after chest drains are removed post-operatively
 • Assuming a small effusion cannot tamponade — acute, rapidly accumulating fluid tamponades at small volumes`,
     sources: `Schulz-Menger J et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. DOI: 10.1093/eurheartj/ehaf192. (Successor to the 2015 ESC pericardial diseases guideline; adult guideline — tamponade management unchanged.)
+Hamed M, Karuppaswamy V. Hemopericardium following norovirus gastroenteritis in a child: an uncommon presentation. Cureus. 2025;17(10):e93767. DOI: 10.7759/cureus.93767. PMID: 41189868. (Images.)
+Toquica Gahona CC, Watts A, Patel KV. Transthoracic M-mode echocardiography demonstrating cardiac tamponade. Cureus. 2021;13(12):e20106. DOI: 10.7759/cureus.20106. PMID: 34993044. (Images; adult patient.)
 Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.`
   },
   "pulmonary-embolism": {

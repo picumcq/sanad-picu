@@ -257,6 +257,10 @@ ${SCCM}
 Di Sarno L, Caroselli A, Pansini V, et al. Lung ultrasound in children: principles, techniques, and clinical applications. Diagnostics (Basel). 2026;16(19):3079. DOI: 10.3390/diagnostics16193079. PMID: 42882234.
 Ammirabile A, Buonsenso D, Di Mauro A. Lung ultrasound in pediatrics and neonatology: an update. Healthcare (Basel). 2021;9(8):1015. DOI: 10.3390/healthcare9081015. PMID: 34442152.
 Colares PFB, Mafort TT, Sanches FM, et al. Thoracic ultrasound: a review of the state-of-the-art. J Bras Pneumol. 2024;50(4):e20230395. DOI: 10.36416/1806-3756/e20230395. PMID: 39356907.
+Gaspar HA, Morhy SS. The role of focused echocardiography in pediatric intensive care: a critical appraisal. Biomed Res Int. 2015;2015:596451. DOI: 10.1155/2015/596451. PMID: 26605333.
+Di Nicolò P, Tavazzi G, Nannoni L, et al. Inferior vena cava ultrasonography for volume status evaluation: an intriguing promise never fulfilled. J Clin Med. 2023;12(6):2217. DOI: 10.3390/jcm12062217. PMID: 36983218.
+Toquica Gahona CC, Watts A, Patel KV. Transthoracic M-mode echocardiography demonstrating cardiac tamponade. Cureus. 2021;13(12):e20106. DOI: 10.7759/cureus.20106. PMID: 34993044. (Images; adult patient.)
+Hamed M, Karuppaswamy V. Hemopericardium following norovirus gastroenteritis in a child: an uncommon presentation. Cureus. 2025;17(10):e93767. DOI: 10.7759/cureus.93767. PMID: 41189868. (Images.)
 Optic nerve sheath limits vary between studies.`, extra: []
   }, { n: `IVC: judge collapse and distension, not one diameter.
 B-lines: 3 or more in one intercostal space are abnormal.

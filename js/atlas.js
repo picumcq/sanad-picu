@@ -18,7 +18,7 @@ var ATLAS = (function () {
   function cat(id) { return CATS.find(function (c) { return c.figs.indexOf(id) > -1; }); }
   function catOf(id) { var c = cat(id); return c ? c.name : ""; }
   // Figures built from published patient images say so.
-  var REAL = { "kw-ph": "Patient echo images and simulated trend", "kw-bat": "Patient radiographs and drawing", "kw-fb": "Patient radiographs and drawing", "nw-lung": "Patient ultrasound images", "nw-dia": "Patient ultrasound images", "vent-async": "Published patient recording", "airway": "Published radiograph" };
+  var REAL = { "kw-ph": "Patient echo images and simulated trend", "kw-bat": "Patient radiographs and drawing", "kw-fb": "Patient radiographs and drawing", "nw-tamp": "Patient ultrasound images", "nw-lung": "Patient ultrasound images", "nw-dia": "Patient ultrasound images", "vent-async": "Published patient recording", "airway": "Published radiograph" };
   function kind(f) { return REAL[f.id] ? ["pub", REAL[f.id]] : f.credit ? ["pub", "Published illustration"] : SIM.test(f.id) ? ["sim", "Simulated waveform, not a patient recording"] : ["draw", "Schematic drawing"]; }
   function panels(f) { var d = document.createElement("div"); d.innerHTML = f.svg; var vg = d.querySelector(".vg"); if (!vg) return []; return Array.prototype.map.call(vg.querySelectorAll(".vgp [data-vg]"), function (b) { return { k: b.dataset.vg, name: b.textContent, el: vg.querySelector('.vgc[data-k="' + b.dataset.vg + '"]') }; }).filter(function (x) { return x.el; }); }
 
