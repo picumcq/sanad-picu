@@ -11,7 +11,7 @@ var ACSWAVE = (function () {
     acset: { chip: "Set-up", h: "Intravesical measurement", m: [1, 2, 3, 4], n: ["**Supine,** calm, no straining.", "**Clamp the drainage tubing,** then instill saline: 1 mL/kg, at least 3 mL, never above 25 mL.", "**Zero at the mid-axillary line,** where it crosses the iliac crest.", "**Read** after 30–60 s, at end-expiration. **Release the clamp.**"], no: "Subtract the instilled saline from the hourly urine output." },
     acread: { chip: "Reading", h: "Equilibrate, then read at end-expiration", m: [1, 2], n: ["**Wait 30–60 s.** Detrusor contraction after instillation causes a falsely high reading.", "**Read at end-expiration:** the lowest points, here 14 mmHg. Pressure rises with each breath."], x: "Simulated trace, ventilated child, 20 breaths a minute. On a water column divide cmH₂O by 1.36." },
     acways: { chip: "Nonsurgical measures", h: "Medical reduction of IAP", m: [1, 2, 3, 4], n: ["**Bowel decompression:** gastric tube on free drainage, rectal tube, feeds stopped.", "**Improve wall compliance:** analgesia, sedation, brief neuromuscular blockade, release of constrictive dressing or eschar.", "**Drain free fluid** gradually under ultrasound guidance.", "**Restrict fluid:** discontinue ineffective boluses. Zero or negative balance once stable."], d: "Remeasure after each step. Bedside surgical review." },
-    acopen: { chip: "Open abdomen", h: "Layers of temporary closure", m: [1, 2, 3, 4], n: ["**Fenestrated nonadherent sheet** over the bowel, extended laterally to prevent adhesions.", "**Foam** fills the wound defect.", "**Transparent film** seals it to dry skin.", "**Suction:** removes fluid and approximates the fascial edges."], no: "Do not let foam touch bowel: it can cause a fistula." }
+    acopen: { chip: "Open abdomen", h: "Layers of temporary closure", m: [1, 2, 3, 4], n: ["**Fenestrated nonadherent sheet** over the bowel, extended laterally to prevent adhesions.", "**Foam** fills the wound defect.", "**Transparent film** seals it to dry skin.", "**Suction:** removes fluid and approximates the fascial edges."], x: "Photograph: 8-year-old child after damage control laparotomy. The sheet (1) lies under the foam.", no: "Do not let foam touch bowel: it can cause a fistula." }
   };
   function halo(s) { return s.replace('style="', 'stroke-width="3.500" style="paint-order:stroke;stroke:' + Q.b + ';'); }
   function shape(d, f, s, w, x) { return '<path d="' + d + '" style="fill:' + f + ";stroke:" + (s || "none") + '" stroke-width="' + (w || 1.2) + '" stroke-linejoin="round" ' + (x || "") + "/>"; }
@@ -139,13 +139,14 @@ var ACSWAVE = (function () {
     /* film and suction */
     o += pth("M44 58Q100 58 122 62H218Q240 58 296 58", Q.g, 2.4) + shape("M150 61Q152 50 170 50Q188 50 190 61Z", Q.b, Q.k, 1.5) + tube("M170 50V32Q170 20 184 20H286", Q.k, Q.b, 6) + arr(300, 20, 0, Q.e) + pth("M288 20H297", Q.e, 2.6);
     o += badge(56, 134, 1) + badge(170, 92, 2) + badge(78, 46, 3) + badge(214, 34, 4) + tx(302, 38, "suction", Q.k, "middle", 11) + tx(8, 78, "skin and fat", Q.k, "start", 10.5) + tx(8, 103, "muscle", Q.k, "start", 10.5) + halo(tx(332, 78, "fascia left open", Q.k, "end", 10.5)) + tx(154, 152, "bowel", Q.k, "middle", 10.5, 1);
-    return svg(192, o, "Cross section of an open abdomen: smooth sheet over the bowel, foam in the gap, transparent film on the skin and suction");
+    var ph = Z.film("ph-open", 50, 4, 240, 218.4) + badge(196, 48, 2) + badge(112, 92, 3) + badge(196, 152, 4);
+    return svg(436, ph + tx(170, 238, "Cross section", Q.k, "middle", 11.5, 1) + '<g transform="translate(0 244)">' + o + "</g>", "Photograph of an open abdomen with a negative pressure dressing in a child, and its cross section: smooth sheet over the bowel, foam in the gap, transparent film on the skin and suction");
   };
   function draw(k) { return '<div class="cwa">' + P[k]() + "</div>"; }
   var ids = ["abdominal-compartment"], SETS = [
     { id: "ac-what", title: "Effects of raised pressure", k: ["acbody", "acgrade", "acapp", "acloop"], ids: ids, note: "Orange marks the abnormality." },
     { id: "ac-measure", title: "Bladder pressure measurement", k: ["acset", "acread"], ids: ids },
-    { id: "ac-treat", title: "Reducing the pressure", k: ["acways", "acopen"], ids: ids }
+    { id: "ac-treat", title: "Reducing the pressure", k: ["acways", "acopen"], ids: ids, credit: 'Open abdomen photograph: Soma J, et al. Surg Case Rep 2021;7(1):269. <a href="https://doi.org/10.1186/s40792-021-01348-8">doi.org/10.1186/s40792-021-01348-8</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cropped, numbers added.' }
   ];
-  return { C: C, SETS: SETS, draw: draw, mark: function (v) { return '<div class="cwa">' + cap("On the pediatric scale, mmHg") + scale(v) + "</div>"; }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(C, draw, s.k)); }, note: s.note }; }) };
+  return { C: C, SETS: SETS, draw: draw, mark: function (v) { return '<div class="cwa">' + cap("On the pediatric scale, mmHg") + scale(v) + "</div>"; }, figures: SETS.map(function (s) { var c; return { id: s.id, title: s.title, ids: s.ids, get svg() { return c || (c = ECGWAVE.wrap(C, draw, s.k)); }, note: s.note, credit: s.credit }; }) };
 })();

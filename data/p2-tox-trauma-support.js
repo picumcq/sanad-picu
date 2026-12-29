@@ -306,6 +306,8 @@ Hematology advice for G6PD-deficient or congenital cases.`,
 • Stopping O₂ in CO poisoning as soon as symptoms improve, before carboxyhemoglobin has cleared
 • Missing rebound methemoglobinemia from long-acting oxidants after a good initial response`,
     sources: `Weaver LK. Carbon monoxide poisoning. N Engl J Med. 2009.
+Osborne AM, Rice S, Seifert K, et al. Out of the blue: cyanosis and methemoglobinemia in a renal transplant patient following phenazopyridine ingestion. Cureus. 2025;17(10):e94820. DOI: 10.7759/cureus.94820. PMID: 41250720. (Image.)
+Liu Y, Zhao X, Li W, et al. Case report: methemoglobinemia associated with compound aminopyrine-phenacetin tablets supported by toxicological evidence. Front Pharmacol. 2026;17:1876072. DOI: 10.3389/fphar.2026.1876072. PMID: 42638915. (Images.)
 Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023. (methaemoglobinaemia section).`
   },
   "cyanide-poisoning": {
