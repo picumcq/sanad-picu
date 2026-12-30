@@ -588,5 +588,5 @@ dialog h2:focus { outline: none; }
 /* 1.41: figures stand in every chapter on screen. The Bedside print keeps its length. */
 @media print { .path.fx:not(.learn) #s-figure { display: none !important; } }
 /* 1.42: the numbers in the list look like the numbers in the drawing, also in full screen */
-figure:is([id^="fig-kw-"], [id^="fig-nw-"]) .vgc ol li::before, #atl .vgc ol li::before { background: var(--cw-n, #14253b); color: #fff; }
-@media (prefers-color-scheme: dark) { figure:is([id^="fig-kw-"], [id^="fig-nw-"]) .vgc ol li::before, #atl .vgc ol li::before { background: #eaf1f9; color: #14253b; } }
+figure:is([id^="fig-kw-"], [id^="fig-nw-"], [id^="fig-pace-"]) .vgc ol li::before, #atl .vgc ol li::before { background: var(--cw-n, #14253b); color: #fff; }
+@media (prefers-color-scheme: dark) { figure:is([id^="fig-kw-"], [id^="fig-nw-"], [id^="fig-pace-"]) .vgc ol li::before, #atl .vgc ol li::before { background: #eaf1f9; color: #14253b; } }

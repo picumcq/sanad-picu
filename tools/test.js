@@ -401,7 +401,7 @@ console.log("total:", n, "assertions");
   assert(/2 mL\/kg/.test(D.forAge(G, 0.03)) && !/5 mL\/kg/.test(D.forAge(G, 0.03))); assert.strictEqual(D.forAge(G, 2), G); assert(/0\.025–0\.05 mg\/kg/.test(D.forAge(M, 0.2)) && !/0\.1 mg/.test(D.forAge(M, 0.2))); assert.strictEqual(D.forAge(M, 5), M);
   const A = i => o.PATHWAY_CONTENT[i].extra.find(x => x[0] === "algo")[2].t; for (const i of ["meningitis", "febrile-infant", "foreign-body", "status-epilepticus"]) assert(/\|\| ?\[[\d.]*-[\d.]*\] /.test(A(i)), i + " has no age tag");
   assert(!/<b>Avoid<\/b>/.test(fs.readFileSync(__dirname + "/../js/ecgwave.js", "utf8")), "a warning label must not negate the sentence");
-  assert(!/tier 3|third tier/i.test(JSON.stringify(o.PATHWAY_CONTENT["severe-tbi"]))); assert(o.PATHWAYS.length === 191);
+  assert(!/tier 3|third tier/i.test(JSON.stringify(o.PATHWAY_CONTENT["severe-tbi"]))); assert(o.PATHWAYS.length === 192);
   const ids = new Set([...o.PATHWAYS.map(p => "p:" + p.id), ...[...o.CORE_CALCS, ...o.LIB_CALCS].map(c => "c:" + c.id), ...o.SCORES.map(s => "s:" + s.id)]); for (const m of app.match(/var LINKS = \{[\s\S]*?\};/)[0].matchAll(/"([pcs]:[\w-]+)"/g)) assert(ids.has(m[1]), "broken link " + m[1]);
   console.log("version 1.37 checks: ok");
 }
@@ -518,3 +518,9 @@ console.log("version 1.38 checks: ok. Independent calculations: " + v.checks + "
 // 1.46: photographs and radiographs replace five drawn panels, each with its credit and its source in the chapter
 { const G = require("./load.js"), n = { "kw-mhb": [3, "94820"], "pd-alarm": [6, "pediatric17050100"], "ac-treat": [1, "s40792-021-01348-8"], "hf-bed": [2, "s13244-011-0113-4"] }, P = { "kw-mhb": "co-methemoglobinemia", "pd-alarm": "peritoneal-dialysis", "ac-treat": "abdominal-compartment", "hf-bed": "hfov" };
   for (const id in n) { const f = G.FIGURES.find(x => x.id === id); assert.equal((f.svg.match(/<image /g) || []).length, n[id][0], id); assert(f.credit.includes(n[id][1]), id); assert(G.PATHWAY_CONTENT[P[id]].sources.includes(n[id][1]), id + " source"); } console.log("version 1.46 checks: ok."); }
+// 1.47: temporary pacing. Every numbered point exists in its picture, the arithmetic holds, and the rules that prevent harm are on the page
+{ const G = require("./load.js"), X = G.PACEWAVE, keys = X.SETS.flatMap(s => s.k), c = G.PATHWAY_CONTENT["temporary-pacing"], all = JSON.stringify(c); assert.equal(new Set(keys).size, Object.keys(X.C).length);
+  for (const k of keys) { const s = X.draw(k), q = X.C[k]; assert(!/NaN|undefined|Infinity/.test(s), k); for (const m of q.m) assert(s.includes(">" + m + "</text>"), k + " " + m); if (q.m.length) assert.equal(q.m.length, q.n.length, k); }
+  assert(/193\/min/.test(X.draw("tarp")) && Math.floor(60000 / 310) === 193 && 60000 / 400 === 150); assert(/at least 2 × capture threshold/.test(c.treatment) && /half of the sensing threshold/.test(c.treatment)); assert(/A \*\*lower\*\* number is more sensitive/.test(c.pitfalls));
+  assert(/Program before connecting/.test(all) && /tamponade until excluded/.test(all) && /Never through ventricular wires/.test(all)); assert(!/PMID: *\n|undefined/.test(c.sources)); assert.equal(G.FIGLINK.of("temporary-pacing").length, 3); assert.equal(G.PATHWAYS.find(p => p.id === "postop-pacing").title, "Heart Block after Cardiac Surgery");
+  assert(/2 × threshold/.test(c.extra.find(x => x[0] === "algo")[2].t)); console.log("version 1.47 checks: ok.", keys.length, "pacing panels"); }

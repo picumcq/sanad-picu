@@ -36,7 +36,7 @@ var ALGOS = (function () {
 % Conduction || Block | DDD, or DVI if sensing is poor || Sinus bradycardia, normal QRS | AAI
 > Output at 2–3 × threshold, tested every shift
 ? Threshold above 10 mA, or doubled within a day? || Yes || Establish alternative pacing access || No
-? AV conduction recovered by day 10–12? || Yes || Retain the wires for another 48 h ;; 24 h ECG || No
+? AV conduction recovered by day 7–10? || Yes || Retain the wires for another 48 h ;; 24 h ECG || No
 = Permanent pacemaker` },
     { ids: ["postop-bleeding"], title: "Excessive or abruptly reduced chest drainage", src: MAN + "II, pp. 101–103; " + CHD + "10 (tamponade). Thresholds differ between centers.", t: `
 * Drains above 4–5 mL/kg/h, or a sudden stop
